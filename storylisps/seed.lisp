@@ -1,0 +1,7 @@
+(rule (pick up ?thing) (take ?thing))
+(rule (grasp ?thing) (grasp ?thing))
+(rule (set down ?thing) (move ?thing table))
+(rule (set ?thing down) (move ?thing table))
+(rule (put ?thing in ?place) (put-in ?thing ?place))
+(rule (put ?thing on ?place) (put-on ?thing ?place))
+(rule (clear off ?thing) (clear ?thing))
