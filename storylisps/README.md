@@ -189,28 +189,52 @@ on warm Puddles calls and 2,475 on warm Pirates calls.
 [Deduplicated transcripts](.samples/diversity/distinct-playthroughs-seed27.jsonl.gz) ·
 [Live run](.samples/diversity/luna-live-seed27.jsonl)
 
+## Village adventures
+
+The village's playable checks use the Adventure runtime and sampler. The Hy
+fact modules supply streets, people, and starting conditions. Each registered
+check adds an episode with goals, actions, dialogue, and state-based answers.
+
+```sh
+hy -m storylisps.village.sampling --world from-stone-arch --sample 20 --unique-plot
+hy -m storylisps.village.checks.check_058 --play
+```
+
+See the [village story catalogue](village/README.md) for the playable checks and
+their saved walkthroughs.
+
 ## Linked worlds
 
 ```sh
 hy -m storylisps --linked --offline
 hy -m storylisps --world street --offline
+hy -m storylisps --world alderbank --offline
 hy -m storylisps --linked --samples 160 --seed 27 --summary
 hy -m storylisps --linked --samples 160 --seed 27 --unique --jsonl
 hy -m storylisps --linked --samples 3 --seed 0 --sample-luna --api-key-file .API_KEY --luna-stats
 ```
 
-In linked play, the park exit is by the bench. Take the street past the
-crossing to the blue doorstep, then type `GO HOME` to join Tom on the sofa.
-The street is playable. Ask Mrs Reed what happened, look under the bus
-timetable, and give her back the library card. You can return to the park or
-the street after finishing a local story.
+The park exit is by the bench. From the crossing on the Street you can enter
+the Library, `GO TO ALDERBANK`, or head to the blue doorstep and `GO HOME` to
+join Tom on the sofa. Gateways stay open after local endings.
 
-The linked journey starts with the paper boat and harbor premises. Fold a
-paper boat and pick it up from the still pool to take it home. Tom calls it
-a paper skiff, and it fits between the harbor gate's bricks. Ask
-`WHERE DID I GET THE PAPER SKIFF?` or `WHICH WORLDS HAVE I VISITED?`.
-If you leave the skiff in the harbor on the way back, `WHERE IS THE PAPER BOAT?`
-still finds it there.
+- Help Mrs Reed find her library card under the bus timetable. Then `OFFER TO
+  RETURN THE BOOK FOR MRS REED`. Check it in with the librarian, and `GIVE THE
+  RETURN RECEIPT TO MRS REED` back at the crossing.
+- On Alderbank's Wren Lane, help Ida Vale protect the Hall notice in *Rain on
+  the Rail*. `ASK IDA FOR A MENDING REMINDER` and `POST THE MENDING REMINDER ON
+  THE COMMUNITY BOARD` in the Library foyer. Examine the board to read the time.
+- Pick up the Puddles paper boat from the still pool and take it home. It fits
+  between the bricks at the Pirates harbor gate. Or fold a boat in the Library
+  workshop. That boat can take the channel past the painted shells once you draw
+  the chart. You can take a boat back after the race.
+
+The sampler chooses whether to help Mrs Reed or Ida, who keeps the lost sketch,
+which boats to carry, how to finish the race, and where to go afterward. Try
+`WHERE DID I GET THE WORKSHOP BOAT?`, `WHERE IS MRS REED'S RECEIPT?`, or `WHAT
+SOLVED THE PROBLEM IN ALDERBANK?` from another world. The sketch and the errands
+keep their state when you leave. You can finish the Library errands after
+settling the sketch.
 
 Worlds declare their gateways with a local departure room, a destination
 world and arrival room, and player-facing names. The shared runtime checks
@@ -234,6 +258,75 @@ used the ordinary command when Luna skipped one harbor phrase.
 [Readable playthroughs](.samples/linked/playthroughs.md) ·
 [Counts](.samples/linked/summary-seed27.json) ·
 [Live Luna playthroughs](.samples/linked/live-playthroughs.md)
+
+### Neighborhood integration · 2026-12-02
+
+[Two readable playthroughs](.samples/integration-20261202/playthroughs.md) ·
+[1,000-run summary](.samples/integration-20261202/linked-summary.json) ·
+[State checks](.samples/integration-20261202/checks.json)
+
+## Library and the Terra authoring trial · 2026-11-28
+
+```sh
+hy -m storylisps --world library --offline
+hy -m storylisps --world library --samples 50 --seed 27 --summary
+```
+
+The Library is also accessible from the crossing in linked play. Lily finds
+a lost sketch and can hand it to the librarian or put it in the returns tray.
+Both actions change the sketch's stored location. Ask `WHO HAS THE SKETCH?`
+or `WHERE IS THE SKETCH?` after choosing. In linked play, the whereabouts
+question can still read the result from the street.
+
+GPT-6.1 Terra authored the module and two test walkthroughs using the
+Storylisps runtime and Street as context. Both calls reported Flex.
+
+| Call | Input tokens | Output tokens | API time | Estimated cost |
+| --- | ---: | ---: | ---: | ---: |
+| First draft | 8,015 | 1,649 | 18.021 s | $0.00905 |
+| Repair | 9,473 | 1,633 | 11.026 s | $0.00532 |
+| Total | 17,488 | 3,282 | 29.047 s | $0.01437 |
+
+The first draft left a placeholder in the ending and had an incomplete
+answer function. The repair reused 7,367 cached input tokens and passed
+both walkthroughs before local integration. Integration registered the
+world, connected the street exit, made the optional workshop boat a real
+item, and added custody questions to the sampler. All 50 offline samples
+finished, with 25 taking each custody path. The estimate covers the two
+Terra requests. [Flex pricing](https://developers.openai.com/api/docs/pricing?latest-pricing=flex)
+
+[Two walkthroughs](.samples/terra-library/walkthroughs.md) ·
+[Usage and cost record](.samples/terra-library/summary.json) ·
+[Offline sample counts](.samples/terra-library/offline-samples.json)
+
+The linked CLI also carried a workshop boat to Pirates and traced it back to
+the Library. On the return visit, a rule installed with `/teach` put the
+sketch in the tray. The street could still report its location.
+[Compatibility transcript](.samples/terra-library/linked-compatibility.txt)
+
+### Library in the linked sampler · 2026-11-28
+
+```sh
+hy -m storylisps --linked --samples 1000 --seed 27 --summary
+```
+
+All 1,000 offline journeys finished in 1.8 seconds locally. The sampler
+reached 88 combinations of choices and endings. In the first 160 journeys,
+it reached 76 combinations. The earlier 160-run park-to-house experiment
+reached 22. The sketch went to the returns tray 517 times and to the
+librarian 483 times. Every custody answer in Pirates matched the recorded
+Library outcome. All 497 workshop boats that reached Pirates could be
+traced back to the Library. The checker matched 9,484 question records
+against their transcript turns.
+
+Both live Flex journeys finished. Luna learned “File the sketch in the
+returns tray” and “Entrust the sketch to the librarian.” The resulting
+custody was still queryable from Pirates in both journeys.
+
+[Two readable journeys](.samples/linked-library/two-playthroughs.md) ·
+[All 88 outcomes](.samples/linked-library/playthroughs.jsonl) ·
+[Sample counts](.samples/linked-library/summary-1000.json) ·
+[Live run](.samples/linked-library/live-playthroughs.jsonl)
 
 ## Historical verification · 2026-11-27
 

@@ -1,0 +1,143 @@
+(require storylisps.village.dsl [defentity])
+(defentity :object :will-day-pocket-tin
+  (named "Will's pocket tin")
+  (within :primrose)
+  (value :portable True)
+  (value :use :keep)
+  (value :state :ready)
+  (value :slot :shelf)
+  (link :owner :will-day)
+  (link :kept-at :primrose-27-rose-bend)
+  (permit :take :will-day)
+  (permit :lend :will-day)
+  (permit :shift :will-day)
+  (axes
+    :form :size :mass :base :trim :face :back :hue :shine :grip
+    :edge :shape :mark :icon :tag :count :part :state :wear :join
+    :use :fit :reach :move :loan :care :case :risk :store :view
+    :cover :dust :damp :scent :water :heat :glare :light :dry :sound)
+  (at :baseline :any
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :low :soft :yes :none)
+  (at :spring :dawn
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :low :dim :yes :none)
+  (at :spring :morning
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :low :clear :yes :none)
+  (at :spring :noon
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :mid :bright :yes :none)
+  (at :spring :afternoon
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :mid :warm :yes :none)
+  (at :spring :dusk
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :none :dim :yes :none)
+  (at :spring :night
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :none :dark :yes :none)
+  (at :summer :dawn
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :warm :low :dim :yes :none)
+  (at :summer :morning
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :warm :low :clear :yes :none)
+  (at :summer :noon
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :warm :mid :bright :yes :none)
+  (at :summer :afternoon
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :warm :mid :warm :yes :none)
+  (at :summer :dusk
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :warm :none :dim :yes :none)
+  (at :summer :night
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :warm :none :dark :yes :none)
+  (at :autumn :dawn
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :low :dim :yes :none)
+  (at :autumn :morning
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :low :clear :yes :none)
+  (at :autumn :noon
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :mid :bright :yes :none)
+  (at :autumn :afternoon
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :mid :warm :yes :none)
+  (at :autumn :dusk
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :none :dim :yes :none)
+  (at :autumn :night
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :mild :none :dark :yes :none)
+  (at :winter :dawn
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :cool :low :dim :yes :none)
+  (at :winter :morning
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :cool :low :clear :yes :none)
+  (at :winter :noon
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :cool :mid :bright :yes :none)
+  (at :winter :afternoon
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :cool :mid :warm :yes :none)
+  (at :winter :dusk
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :cool :none :dim :yes :none)
+  (at :winter :night
+    :box :medium :light :tin :gray :plain :plain :red :matte :firm
+    :round :oval :none :none :none :one :whole :ready :low :seam
+    :keep :hand :mid :yes :ask :wipe :none :low :shelf :clear
+    :partial :low :low :wood :none :cool :none :dark :yes :none))

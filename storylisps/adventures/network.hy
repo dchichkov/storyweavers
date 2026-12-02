@@ -2,6 +2,7 @@
 
 (import collections [deque namedtuple])
 (import .runtime [AdventureSession noun])
+(import ..blocks [normalize])
 (import ..rules [RuleError])
 
 (setv TravelItem (namedtuple "TravelItem" ["key" "entity" "worn"])
@@ -119,11 +120,13 @@
   (defn key-for [self phrase]
     (setv known (| (set (gfor memory self.memory key memory.gained key))
                    (set (gfor passage self.passages key passage.cargo key)))
-          candidates (list (dict.fromkeys
-           (gfor name (if (in phrase #("it" "them" "that")) [self.active] self.visited)
-                 item ((. (self.session name) select-items) phrase)
-             :setv key (object-key name (self.world name) item)
-             :if (in key known) key))))
+          matches (lfor name (if (in phrase #("it" "them" "that")) [self.active] self.visited)
+                        :setv world (self.world name)
+                        item ((. (self.session name) select-items) phrase)
+                        :setv key (object-key name world item)
+                        :if (in key known) #(key (= (noun phrase) (noun (normalize (world.name item))))))
+          exact (lfor [key exact-name] matches :if exact-name key)
+          candidates (list (dict.fromkeys (or exact (lfor [key _] matches key)))))
     (when (= (len candidates) 1) (get candidates 0)))
 
   (defn provenance [self phrase]
@@ -165,6 +168,12 @@
             "You haven't gone anywhere yet."))
       (.startswith command "where did i get ") (self.provenance (cut command 16 None))
       (.startswith command "where is ") (self.whereabouts (cut command 9 None))
+      (.startswith command "what solved the problem in ")
+        (do
+          (setv name (self.named-world (cut command (len "what solved the problem in ") None)))
+          (when name
+            (if (in name self.visited) ((. (self.world name) problem-answer))
+              (+ "You haven't visited " (. (self.world name) place-name) " yet."))))
       (.startswith command "how do i get to ")
         (do
           (setv name (self.named-world (cut command 16 None)))

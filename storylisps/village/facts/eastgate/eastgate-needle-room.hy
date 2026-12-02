@@ -1,0 +1,145 @@
+(require storylisps.village.dsl [defentity])
+(defentity :building :eastgate-needle-room
+  (named "Eastgate Needle Room")
+  (within :eastgate)
+  (value :number 48)
+  (value :address "48 East Avenue")
+  (value :use :workshop)
+  (value :access :staff)
+  (link :street :east-avenue)
+  (link :stewards :meg-gray)
+  (link :places :eastgate-needle-room-thread-drawers :eastgate-needle-room-pressing-table :eastgate-needle-room-cloth-window)
+  (link :objects :eastgate-needle-room-thread-drawers-location-marker :eastgate-needle-room-pressing-table-place-marker :eastgate-needle-room-cloth-window-desk-bell :eastgate-needle-room-kit-bench-key)
+  (slot :floor :access :staff :cover :full)
+  (slot :hook :access :staff :cover :full)
+  (permit :manage :meg-gray)
+  (axes
+    :wall :roof :door :trim :glass :floor :levels :entry :step :ramp
+    :rail :yard :plan :use :keys :bench :window :eaves :sign :access
+    :lock :staff :crowd :noise :light :lamp :shade :wind :heat :damp
+    :mat :roofline :drain :sill :porch :exit :scent :sound :bars :shadecloth)
+  (at :baseline :any
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :soft :off :mixed :low :mild :low
+    :dry :flat :clear :dry :small :front :wood :clock :none :none)
+  (at :spring :dawn
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :dim :on :mixed :low :cool :mid
+    :damp :flat :fast :wet :small :front :wood :clock :none :none)
+  (at :spring :morning
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :clear :off :mixed :low :cool :mid
+    :damp :flat :fast :wet :small :front :wood :clock :none :none)
+  (at :spring :noon
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :mid :low :bright :off :mixed :low :cool :mid
+    :damp :flat :fast :wet :small :front :wood :clock :none :none)
+  (at :spring :afternoon
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :mid :clear :off :mixed :low :cool :mid
+    :damp :flat :fast :wet :small :front :wood :clock :none :none)
+  (at :spring :dusk
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :dim :on :mixed :low :cool :mid
+    :damp :flat :fast :wet :small :front :wood :clock :none :none)
+  (at :spring :night
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :none :low :dark :off :mixed :low :cool :mid
+    :damp :flat :fast :wet :small :front :wood :clock :none :none)
+  (at :summer :dawn
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :dim :on :short :low :warm :low
+    :dry :flat :clear :dry :small :front :wood :clock :none :none)
+  (at :summer :morning
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :clear :off :short :low :warm :low
+    :dry :flat :clear :dry :small :front :wood :clock :none :none)
+  (at :summer :noon
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :mid :low :bright :off :short :low :warm :low
+    :dry :flat :clear :dry :small :front :wood :clock :none :none)
+  (at :summer :afternoon
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :mid :clear :off :short :low :warm :low
+    :dry :flat :clear :dry :small :front :wood :clock :none :none)
+  (at :summer :dusk
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :dim :on :short :low :warm :low
+    :dry :flat :clear :dry :small :front :wood :clock :none :none)
+  (at :summer :night
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :none :low :dark :off :short :low :warm :low
+    :dry :flat :clear :dry :small :front :wood :clock :none :none)
+  (at :autumn :dawn
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :dim :on :mixed :high :cool :low
+    :leaf :flat :slow :dry :small :front :wood :clock :none :none)
+  (at :autumn :morning
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :clear :off :mixed :high :cool :low
+    :leaf :flat :slow :dry :small :front :wood :clock :none :none)
+  (at :autumn :noon
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :mid :low :bright :off :mixed :high :cool :low
+    :leaf :flat :slow :dry :small :front :wood :clock :none :none)
+  (at :autumn :afternoon
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :mid :clear :off :mixed :high :cool :low
+    :leaf :flat :slow :dry :small :front :wood :clock :none :none)
+  (at :autumn :dusk
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :dim :on :mixed :high :cool :low
+    :leaf :flat :slow :dry :small :front :wood :clock :none :none)
+  (at :autumn :night
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :none :low :dark :off :mixed :high :cool :low
+    :leaf :flat :slow :dry :small :front :wood :clock :none :none)
+  (at :winter :dawn
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :dim :on :long :low :cool :low
+    :wet :flat :clear :frost :small :front :wood :clock :none :none)
+  (at :winter :morning
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :clear :off :long :low :cool :low
+    :wet :flat :clear :frost :small :front :wood :clock :none :none)
+  (at :winter :noon
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :mid :low :bright :off :long :low :cool :low
+    :wet :flat :clear :frost :small :front :wood :clock :none :none)
+  (at :winter :afternoon
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :mid :clear :off :long :low :cool :low
+    :wet :flat :clear :frost :small :front :wood :clock :none :none)
+  (at :winter :dusk
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :low :low :dim :on :long :low :cool :low
+    :wet :flat :clear :frost :small :front :wood :clock :none :none)
+  (at :winter :night
+    :wood :tin :wood :white :clear :tile :two :front :none :none
+    :wood :small :open :workshop :held :none :wide :low :none :staff
+    :shut :none :none :low :dark :off :long :low :cool :low
+    :wet :flat :clear :frost :small :front :wood :clock :none :none))

@@ -7,7 +7,8 @@
       predicates {"at" 2 "marked" 2}
       places #("table" "box")
       atom "[a-z][a-z0-9-]*"
-      phrase (+ atom "(?: " atom "){0,7}?"))
+      command-word "[a-z0-9][a-z0-9'-]*"
+      phrase (+ command-word "(?: " command-word "){0,7}?"))
 
 (defclass RuleError [ValueError])
 

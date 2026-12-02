@@ -35,7 +35,7 @@
     (setv (get weights finish) (+ 1.1 (.get weights finish 0))))
   (if weights (get (rng.choices (list weights) :weights (list (.values weights))) 0) finish))
 
-(defn sample-one [world-type rng propose premise]
+(defn sample-one [world-type rng propose premise [max-actions None]]
   (setv session (AdventureSession (world-type) :propose propose)
         world session.world)
   (world.start-episode premise)
@@ -60,7 +60,7 @@
       (.add asked question)
       (.append questions {"question" question "answer" (turn question) "turn" (len turns)})))
 
-  (for [step (range (+ explore-for 24))]
+  (for [step (range (if (is max-actions None) (+ explore-for 24) max-actions))]
     (setv world session.world)
     (when world.ending (break))
     (when (in step question-at) (ask (when (and goal (= step 0)) "What am I trying to do?")))
@@ -96,7 +96,7 @@
    "questions" questions "luna_turns" novel-turns
    "learned_rules" (lfor rule session.rules rule.source)})
 
-(defn playthroughs [worlds count seed [proposer-for None] [premise None]]
+(defn playthroughs [worlds count seed [proposer-for None] [premise None] [max-actions None]]
   (for [[world-name world-type] (.items worlds)]
     ;; Each world gets the same sequence whether or not the other is selected.
     (setv rng (random.Random (+ (str seed) "/" world-name))
@@ -109,7 +109,8 @@
         (setv deck (list choices))
         (.shuffle schedule deck))
       (yield (| {"world" world-name "sample" index "seed" seed}
-                (sample-one world-type (random.Random (.getrandbits rng 64)) propose (.pop deck)))))))
+                (sample-one world-type (random.Random (.getrandbits rng 64)) propose (.pop deck)
+                            :max-actions max-actions))))))
 
 (defn print-sample [sample json-lines]
   (if json-lines
@@ -125,13 +126,13 @@
         (print "This sample did not reach an ending.")))))
 
 (defn emit-samples [worlds count seed json-lines [proposer-for None] [summary False]
-                    [unique False] [unique-plot False] [premise None]]
+                    [unique False] [unique-plot False] [premise None] [max-actions None]]
   (setv counts (dfor name worlds name (Counter))
         seen (dfor name worlds name (set))
         covered (dfor name worlds name (set))
         endings (dfor name worlds name (Counter))
         plots (dfor name worlds name {}))
-  (for [sample (playthroughs worlds count seed :proposer-for proposer-for :premise premise)]
+  (for [sample (playthroughs worlds count seed :proposer-for proposer-for :premise premise :max-actions max-actions)]
     (setv name (get sample "world") route (get sample "route") stats (get counts name)
           first-time (and route (not (in route (get seen name))))
           resolutions (.setdefault (get plots name) (get sample "premise") (Counter))

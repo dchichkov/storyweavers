@@ -15,9 +15,14 @@
         gateways {"street" (Gateway "deck" "street" "doorstep" "the street" #("front door"))}
         import-views {#("puddles" "boat") (ItemView "park-skiff"
           (Entity "item" "the paper skiff" #("paper boat" "boat from the park")
-            "The paper boat has its blue stripe and a sharp little bow. Tom calls it a skiff."))}
+            "The paper boat has its blue stripe and a sharp little bow. Tom calls it a skiff."))
+                      #("library" "workshop-boat") (ItemView "workshop-skiff"
+          (Entity "item" "the workshop boat" #("library boat")
+            "The boat from the library has wide folded sides and a colored paper sail."))}
         linked-outcomes {"harbor-race" {"sailed-park-skiff" #("park-boat-past-the-gate"
-          "Tom moves the finish pillow closer. The blue stripe touches it first.")}}
+          "Tom moves the finish pillow closer. The blue stripe touches it first.")
+          "sailed-workshop-boat" #("workshop-boat-past-the-reef"
+          "Tom follows the sail with his finger. He stops when it touches the finish pillow.")}}
         classic-goal "Get a safe light, find the shoebox treasure, and bring it back to Tom."
         classic-finish "With an electric light, you found the shoebox treasure and brought paper coins back to Tom."
         entities {"deck" (Entity "room" "the ship" #("deck" "sofa" "pirate ship") "You are Lily, on the sofa ship with Captain Tom. A dark cave waits under the big table.")
@@ -36,7 +41,12 @@
         beats (+ ship.beats #((Beat "sailed-park-skiff" "sail-skiff" "gate"
           "The paper skiff is narrow enough to slip between the bricks. Tom watches its blue stripe glide onto the carpet sea."
           "The paper boat you brought from the park fit between the bricks and sailed past the closed harbor gate."
-          :carry #("park-skiff") :reveal #(#("park-skiff" "here")) :pattern "sail the paper skiff past ?thing")))
+          :carry #("park-skiff") :reveal #(#("park-skiff" "here")) :pattern "sail the paper skiff past ?thing")
+          (Beat "sailed-workshop-boat" "sail-workshop-boat" "shells"
+            "The workshop boat's wide sides would catch on the bricks. You follow the pencil line round the cushions instead. Its colored sail passes the last reef mark."
+            "The boat folded at the library could go around the reef once you charted a route from the painted shells."
+            :after #("charted-channel") :carry #("workshop-skiff")
+            :reveal #(#("workshop-skiff" "here")) :pattern "sail the workshop boat past ?thing")))
         episodes ship.episodes
         actions {"talk-to" 1 "warn" 1 "ask-for" 2 "switch-on" 1 "switch-off" 1 "open" 1 "show" 2}
         predicates {"lit" 1 "open?" 1}
@@ -73,6 +83,12 @@ Tests: (lit ?light), (open? ?chest)."))
   (defn fork [self]
     (setv trial (.fork (super)) trial.on (.copy self.on))
     trial)
+
+  (defn start-episode [self name]
+    (.start-episode (super) name)
+    (when (and self.linked (= name "harbor-race"))
+      (setv self.episode (self.episode._replace :goal
+        "Get a boat to the finish pillow. A narrow boat can slip through the harbor gate. A wider boat needs the charted route around the reef."))))
 
   (defn cave-lit? [self]
     (any (gfor light self.on (or (self.carried? light) (= (.get self.positions light) "cave")))))
@@ -134,9 +150,13 @@ Tests: (lit ?light), (open? ?chest)."))
       (raise (RuleError "It's too dark to search the cave. Bring a safe light and turn it on."))))
 
   (defn scene-detail [self]
-    (if (and (= self.location "cave") (not (self.cave-lit?)))
-      "It's dark under the table. The opening back to the ship is the bright patch ahead."
-      (.scene-detail (super))))
+    (cond
+      (and (= self.location "cave") (not (self.cave-lit?)))
+        "It's dark under the table. The opening back to the ship is the bright patch ahead."
+      (and self.linked (= self.premise "harbor-race") (= self.location "deck"))
+        (if self.ending "The race is over. Tom is still on the sofa ship."
+          "Tom waves you over to the sofa ship. “The finish line's at the far pillow. What have we got that can reach it?”")
+      True (.scene-detail (super))))
 
   (defn accessible? [self item]
     (and (.accessible? (super) item)

@@ -13,7 +13,7 @@
    "reeds" (Entity "feature" "the reeds" #() "Something orange is caught in the reeds beside the bridge.")
    "mitten" (Entity "item" "the orange mitten" #("mitten") "Little drops gather on the orange wool.")
    "paper" (Entity "feature" "the scrap paper" #("paper") "The top sheet has a blue stripe good for a boat's sail.")
-   "boat" (Entity "item" "the paper boat" #("boat") "Only the blue stripe will show above water.")
+   "boat" (Entity "item" "the paper boat" #("boat" "boat from the park") "Only the blue stripe will show above water.")
    "dock" (Entity "feature" "the toy dock" #("dock") "Two sticks make a slipway onto the shallow water.")
    "pool" (Entity "feature" "the still pool" #("pool") "A ring of willow roots holds a shallow pool away from the current.")
    "peg" (Entity "item" "the spare peg" #("peg") "A wooden peg is just the right size to hold a pinwheel straight.")
