@@ -6,6 +6,7 @@
 (setv seed-file (.with-name (pathlib.Path __file__) "seed.lisp"))
 
 (defn normalize [line]
+  (setv line (.replace line "’" "'"))
   (.join " " (.split (.rstrip (.lower (.strip line)) ".?!"))))
 
 (defn match-proposal [source command [compile-rule read-rule]]

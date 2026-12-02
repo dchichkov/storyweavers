@@ -34,7 +34,7 @@
     (+ "(rule (" (beat-pattern beat) ") (" beat.verb " ?thing))")))))
 
 (defclass Adventure []
-  (setv beats #() episodes {} gateways {} linked-outcomes {} import-views {} offstage {}
+  (setv beats #() episodes {} gateways {} linked-outcomes {} linked-epilogues #{} import-views {} offstage {}
         world-aliases #())
 
   (defn __init__ [self start positions]
@@ -139,14 +139,25 @@
       prerequisite (self.toward-beat prerequisite)
       equipment (self.retrieve equipment)
       (self.accessible? beat.item) (self.beat-command beat)
-      True (self.go-toward (.get self.positions beat.item))))
+      True (self.go-toward (self.target-room beat.item))))
+
+  (defn target-room [self id]
+    (if (= (self.kind id) "room") id (.get self.positions id)))
 
   (defn episode-plans [self]
     (dfor outcome self.episode.outcomes outcome (self.toward-beat outcome)))
 
+  (defn epilogue? [self beat]
+    (and self.linked (in beat.id self.linked-epilogues)))
+
+  (defn beat-commands [self]
+    (lfor beat self.beats
+      :if (and (or (not self.ending) (self.epilogue? beat))
+               (self.accessible? beat.item) (not (self.beat-blocker beat)))
+      (self.beat-command beat)))
+
   (defn activities [self]
-    (+ (lfor beat self.beats :if (and (self.accessible? beat.item) (not (self.beat-blocker beat)))
-          (self.beat-command beat))
+    (+ (self.beat-commands)
        (lfor item self.positions :if (and (= (self.kind item) "item") (self.here? item)
                   (any (gfor beat self.beats (in item beat.carry))))
           (self.command "take" item))))
@@ -200,11 +211,11 @@
 
   (defn look [self]
     (setv visible (lfor item self.positions :if (self.here? item) (self.name item))
-          exits (lfor room (+ (list (get self.exits self.location)) (list (self.local-gates))) (self.name room)))
+          exits (lfor room (+ (list (self.travel-options)) (list (self.local-gates))) (self.name room)))
     (+ (if (and self.episode (not self.history) (= self.location self.episode.start))
            self.episode.opening (self.scene-detail))
        (if visible (+ "\nHere you can see " (.join ", " visible) ".") "")
-       "\nYou can go to " (.join " or " exits) "."
+       (if exits (+ "\nYou can go to " (.join " or " exits) ".") "")
        (if self.ending "\nThe story is complete." "")))
 
   (defn inventory [self]
@@ -215,6 +226,12 @@
          (if worn "You're carrying nothing loose." "You're carrying nothing."))))
 
   (defn query [self command] None)
+  (defn problem-answer [self]
+    (cond
+      self.resolution (get self.story self.resolution)
+      self.ending self.classic-finish
+      True "You haven't solved it yet."))
+
   (defn model-state [self] "")
 
   (defn description [self item]
@@ -273,7 +290,11 @@
       (setv labels (sorted (.get self.marks item #{})))
       (when labels (self.tell (+ "It bears " (.join ", " labels) " markings.")))
       (return))
-    (when (and self.ending (not (and self.linked (in verb #("go" "take" "drop" "move")))))
+    (when (and self.ending
+               (not (and self.linked
+                         (or (in verb #("go" "take" "drop" "move"))
+                             (any (gfor beat self.beats
+                               (and (= beat.verb verb) (= beat.item item) (self.epilogue? beat))))))))
       (raise (RuleError "The story is complete. You can still look around.")))
     (cond
       (= verb "go") (self.travel item)
@@ -328,7 +349,7 @@
       (return (if self.focus [self.focus] [])))
     (when (= wanted "here") (return [self.world.location]))
     (lfor [id entry] (.items self.world.entities)
-      :if (in wanted (+ #(id (noun (.lower entry.name))) entry.aliases)) id))
+      :if (in wanted (+ #(id (noun (normalize entry.name))) (tuple (map normalize entry.aliases)))) id))
 
   (defn resolve-item [self phrase overrides]
     (when (in phrase overrides) (return (get overrides phrase)))
@@ -393,11 +414,7 @@
         (if world.story (get world.story (next (reversed world.story))) "You haven't made a choice that changed the story yet.")
       (= command "what am i trying to do")
         (if world.episode world.episode.goal world.classic-goal)
-      (= command "what solved the problem")
-        (cond
-          world.resolution (get world.story world.resolution)
-          world.ending world.classic-finish
-          True "You haven't solved it yet.")
+      (= command "what solved the problem") (world.problem-answer)
       (= command "where was i before this")
         (do
           (setv previous (next (gfor event (reversed world.history) :if (= event.verb "go") event.room) None))
@@ -407,8 +424,9 @@
           (do
             (setv finish (when (and (not world.episode) (not world.ending)) (world.finish-command))
                   commands (+ (if world.ending
-                                (lfor item world.positions :if (and (= (world.kind item) "item") (world.here? item))
-                                  (world.command "take" item))
+                                (+ (world.beat-commands)
+                                   (lfor item world.positions :if (and (= (world.kind item) "item") (world.here? item))
+                                     (world.command "take" item)))
                                 (world.activities))
                              (list (.values (world.travel-options)))
                              (list (.values (world.local-gates)))
