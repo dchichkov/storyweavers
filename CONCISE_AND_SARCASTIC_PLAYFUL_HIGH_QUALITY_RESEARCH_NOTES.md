@@ -133,3 +133,7 @@ All 1,728 Hy fact files executed and matched the authored plan byte for byte. Th
 ### Mrs Reed gets a receipt · 2026-12-02
 
 In 1,000 offline journeys at seed 27, the linked sampler went from 88 combinations of choices and endings to 370. The Library boat took the charted channel 401 times and made it back to its workshop 70 times. Ida's notice supplied 510 reminders that could be read on the Library board. All 477 checked-in books left a receipt with Mrs Reed, and an audit matched 12,440 sampled answers to the playthroughs. The book stays at the Library. The receipt is the piece of paper that gets to go home. [Baseline](storylisps/.samples/integration-20261202/baseline.json) · [Linked run](storylisps/.samples/integration-20261202/linked-summary.json) · [State checks](storylisps/.samples/integration-20261202/checks.json) · [Two playthroughs](storylisps/.samples/integration-20261202/playthroughs.md)
+
+### The reef has a small vocabulary · 2026-12-02
+
+A case-insensitive count of opening narration and world replies across 3,030 offline playthroughs found 4,176 distinct words. The linked route found 537, all by run 50, even as later runs found more combinations of outcomes. Sampling each of the 173 village stories ten times produced 4,059 words. The catalog's 1,728,000 attribute slots reuse 164 attribute names and 387 values. A million slots still leave plenty of work for the dialogue. [Dictionary counts](storylisps/.samples/integration-20261202/dictionary-summary.json) · [Word frequencies](storylisps/.samples/integration-20261202/dictionary.tsv)
