@@ -1,0 +1,85 @@
+"Ron chooses who may see his order detail and what Ray can help check."
+(import sys)
+(import storylisps.adventures.runtime [Beat Entity])
+(import storylisps.village.catalog [Village])
+(import storylisps.village.connected [connected-story play-connected at-item])
+(setv v (Village) rail (v.fact "maplefold-menswear-measure-rail") shop (v.one rail.id "building") road (v.one shop.id "street") clip (v.fact "maplefold-menswear-measure-rail-spring-clip") tom (v.one shop.id "stewards") ray (v.fact "ray-soto") ron (v.fact "ron-ford") board "rail-consent-board" card "rail-consent-order" number "rail-consent-number" color "rail-consent-color" cover "rail-consent-cover" blue "rail-consent-blue" green "rail-consent-green" tray "rail-consent-tray" chosen "rail-consent-chosen" strip "rail-consent-strip" rule "rail-consent-rule" measure "rail-consent-measure" color-note "rail-consent-color-note" shared-note "rail-consent-shared-note" private-note "rail-consent-private-note")
+(assert (= "public" (get shop.fields "access")))
+(assert (= "public" (get rail.fields "access")))
+(assert (shop.allowed? "manage" tom.id))
+(assert (= shop.id (clip.one "owner")))
+(assert (= rail.id (clip.one "kept-at")))
+(assert (clip.allowed? "shift" tom.id))
+(assert (not (clip.allowed? "take" ray.id)))
+(assert (in ray.id (tom.targets "child")))
+(assert (in ron.id (tom.targets "neighbor")))
+(defn permission-answer [w] (cond (in "choose-share" w.story) "Ron permits the order length to be opened and shown at the public rail for this check, including to Ray and the visitor." (in "choose-private" w.story) "Ron permits the blue color to be shared, but keeps the order length for Tom only." (in "ask-ron" w.story) "Ron has not yet chosen whether the order length may be shown at the public rail." True "Ron has not yet explained his information choice."))
+(defn detail-answer [w] (cond (in "open-size" w.story) "The public order card says the requested sample length is 32 cm. Ron allowed it to be opened for this check." (in "choose-private" w.story) "The order length remains folded for Tom; Ray and the visitor have not been shown it." True "The order length remains folded and has not been shown at the public rail."))
+(defn work-answer [w] (cond (in "finish-private" w.story) "Ray matched Ron's blue swatch; Tom keeps the folded order detail and will handle the length himself." (in "finish-share" w.story) "Ray read the allowed length and checked the practice strip; the opened card remains at the public rail." (in "check-strip" w.story) "Ray checked the practice strip against the shared order length; the result note remains." (in "open-size" w.story) "The order detail is open at the rail; Ray's strip check remains." (in "match-blue" w.story) "Ray matched the blue swatch; Tom's folded order detail is still waiting." (in "choose-private" w.story) "Ray can match blue while Tom handles the folded order detail; neither task is complete." (in "choose-share" w.story) "Ron allowed public opening, but the order detail is still folded until opened." True "Ron has not yet chosen what Ray may help check."))
+(setv base (connected-story "What Ron Lets the Rail Show" road.id
+ "Ron asks Tom to prepare a small order at the public Measure Rail. A folded card holds the order length; a separate color card says blue. Ron can let Ray and other people at the rail see the length and help check a practice strip, or keep the length for Tom alone while Ray matches the blue cloth. The two duties and actual card places differ."
+ "Ask Ron what may be shown, then carry out only the permission he chooses."
+ {"finish-private" #("finish-private" "Ray matches blue while Tom keeps the folded length for his own check.") "finish-share" #("finish-share" "Ron opens the length publicly and Ray checks the practice strip.")}
+ #(
+ (Beat "ask-ron" "ask-ron" ron.id
+ "Ron brings a small cloth order to Maplefold Menswear on Maple Drive. Tom has written the requested sample length on a folded card for Ron. A separate card says BLUE for the cloth. Ron is comfortable with Ray helping, but wants to decide whether the length may be opened at the public rail. ‘Please ask me before showing it,’ he says. No one has unfolded the card for the visitor."
+ "Ron wants to choose who may see the order length." :pattern "ask ?thing about the order")
+ (Beat "ask-tom" "ask-tom" tom.id
+ "Tom manages the public menswear shop and knows the length because he wrote the order with Ron. He can keep the folded detail for his own check, or clip it at the public Measure Rail if Ron explicitly permits that. Tom says people at the public rail, including the visitor, could see an opened card. His child Ray can help with a task Ron permits, but should not assume that the length is public."
+ "Tom will keep the order detail folded unless Ron permits public opening." :after #("ask-ron") :pattern "ask ?thing about the folded detail")
+ (Beat "ask-ray" "ask-ray" ray.id
+ "Ray offers two different kinds of help. If Ron shares only the color, Ray can compare the blue card with two separate cloth cloth samples. If Ron permits the length to be shown, Ray can read it and check a separate practice strip. ‘I can do either, but you choose what I get to see,’ he says. Ron thanks him for asking rather than reaching for the folded card."
+ "Ray offers either a color match or a length check, depending on Ron's choice." :after #("ask-tom") :pattern "ask ?thing about helping")
+ (Beat "visit" "visit" tom.id
+ "Tom brings Ron and Ray to the public Measure Rail. Its spring clip belongs to the shop and is kept here; Tom may shift or lend it, while Ray may not take it. Tom sets the folded order card, its separate cover and the color card on a small board. Two cloth cloth samples and a practice strip wait on a tray. The folded detail is not opened when it is set down."
+ "The group is at the public rail; the order length remains folded." :after #("ask-ray") :pattern "visit the measure rail with ?thing" :reveal #(#(tom.id rail.id) #(ray.id rail.id) #(ron.id rail.id) #(board rail.id) #(card board) #(number card) #(cover card) #(color board) #(tray rail.id) #(blue tray) #(green tray) #(strip tray) #(rule tray) #(chosen rail.id)))
+ (Beat "check-color" "check-color" ron.id
+ "Ron points to the separate BLUE card. He says that everyone at the rail may read this color, regardless of what he decides about the folded length. Ray holds the blue and green cloth samples side by side without touching the folded order card. He can see that only the blue swatch matches the allowed color. He returns both to the tray before Ron decides."
+ "Ron permits the color to be shared and Ray compares the two cloth samples." :after #("visit") :pattern "check the allowed color with ?thing")
+ (Beat "check-rail" "check-rail" tom.id
+ "Tom points out the public spring clip at the Measure Rail. It can hold the opened order card where people at the rail can read it, but he will not use it for that purpose unless Ron agrees. A separate covered place on the board can hold the folded card if Ron keeps the detail private. Ray says knowing how the clip works does not give him permission to open the card."
+ "The rail clip is available but no permission to open the order has been given." :after #("check-color") :pattern "check the rail clip with ?thing")
+ (Beat "discuss" "discuss" ron.id
+ "Ron compares the options. If he shares the length publicly for this check, Ray can read it at the rail and compare the practice strip; other people at the rail may see it too. If he keeps the length for Tom alone, Ray can still match the blue cloth while Tom keeps the card folded and handles the length himself. Ron says neither choice changes the cloth order or permits anyone to change his clothes."
+ "Ron can share the length at the rail or keep it for Tom alone." :after #("check-rail") :pattern "discuss the information choice with ?thing")
+ (Beat "choose-private" "choose-private" ron.id
+ "Ron chooses to keep the order length for Tom alone. ‘Ray may use the blue card, but please do not open the length here,’ he says. Tom agrees to keep the order card folded and handle the length himself. Ray agrees to do the color match instead. The blue swatch remains on the tray until Ray moves it, and the folded card is still on the board."
+ "Ron permits the color match but keeps the length for Tom only." :after #("discuss") :group "choice" :pattern "keep the length for tom with ?thing")
+ (Beat "match-blue" "match-blue" ray.id
+ "Ray reads the allowed BLUE card and chooses the actual blue swatch from the two on the tray. He puts it in the separate chosen place for Tom. The green swatch stays on the tray. Ray has not opened the length card. Tom says he will take responsibility for the folded detail rather than asking Ray to guess the number."
+ "Ray put the matching blue swatch in the chosen place." :after #("choose-private") :pattern "match the blue swatch with ?thing" :reveal #(#(blue chosen)))
+ (Beat "finish-private" "finish-private" tom.id
+ "Tom takes the still-folded order card with its cover from the board and keeps it in his own care. Ray's blue swatch stays in the chosen place, and the green swatch remains on the tray. Tom writes COLOR MATCHED; LENGTH FOR TOM on a separate work note. He will handle the length himself; Ray and the visitor have not been shown it. The shop clip stays at its rail."
+ "Tom keeps the folded detail while Ray's blue match remains available." :after #("match-blue") :group "ending" :pattern "finish the private order with ?thing" :reveal #(#(card tom.id) #(private-note board)))
+ (Beat "choose-share" "choose-share" ron.id
+ "Ron permits Tom to open the order length at the public rail for this check. He understands that Ray, the visitor, and anyone else at the rail may see it. Tom repeats the limits and Ron confirms. The order card remains folded until Tom actually opens it; permission itself does not make its contents visible. Ray waits for that separate action before trying the strip."
+ "Ron allowed public opening, but the order card is still folded." :after #("discuss") :group "choice" :pattern "allow the public length with ?thing")
+ (Beat "open-size" "open-size" tom.id
+ "Tom opens the actual order card and clips it at the public rail with Ron's permission. It says SAMPLE LENGTH: 32 CM. The separate cover is set on the board, and the shop clip remains at its own rail holding the card. Ray reads the length aloud once, while Ron checks that it is the value he agreed to share. The practice strip has not yet been checked."
+ "The allowed order length is open on the public rail." :after #("choose-share") :pattern "open the length at the rail with ?thing" :reveal #(#(card clip.id) #(cover board)))
+ (Beat "check-strip" "check-strip" ray.id
+ "Ray takes the separate practice strip from the tray, reads the allowed 32 cm order detail at the rail, and checks it against Tom's marked rule. He places the strip at a separate measuring place and finds that it reaches the 32 cm mark. The result concerns that actual strip and the shared sample length, not a measurement of Ron's body. Ron watches and agrees Ray may leave the checked strip there."
+ "Ray checked the actual strip against the shared 32 cm sample length." :after #("open-size") :pattern "check the practice strip with ?thing" :reveal #(#(measure rail.id) #(strip measure) #(rule measure)))
+ (Beat "finish-share" "finish-share" ray.id
+ "Ray writes STRIP CHECKED AGAINST SHARED LENGTH on a separate note and sets it on the board. The actual practice strip remains at the measuring place; the opened order card remains clipped at the public rail as Ron allowed for this check. Tom thanks Ron for saying the limits, and Ron says he can ask for the card to be folded again afterward. No clothes has been changed."
+ "Ray's checked strip and Ron's publicly shared order card remain in their places." :after #("check-strip") :group "ending" :pattern "finish the shared check with ?thing" :reveal #(#(shared-note board)))
+ (Beat "ask-clip" "ask-clip" ray.id
+ "Ray identifies the Measure Rail spring clip as belonging to the shop and kept at the rail. Tom may shift or lend it, but Ray may not take it. Whether it holds an opened card depends on Ron's separate permission; the clip being here does not itself authorize showing it."
+ "The shop clip stays at the public rail." :after #("visit") :pattern "ask ?thing about the spring clip")
+ (Beat "ask-color" "ask-color" ron.id
+ "Ron recalls that he allowed everyone at the rail to see the blue color card. That choice by itself did not open the folded length. If he later shares the length, the new permission is a separate decision; if he keeps it for Tom, Ray can still use the color."
+ "The color permission is separate from the length decision." :after #("check-color") :pattern "ask ?thing about the color permission")
+ (Beat "ask-limits" "ask-limits" tom.id
+ "Tom says Ron chooses the limits of the information he shares. A folded card can stay in Tom's care, while an opened card at the public rail can be read by people there. The two arrangements give Ray different work. Tom will not treat a color match as permission to reveal the length, or a shared length as permission to change clothes."
+ "The two choices allow different duties at the rail." :after #("discuss") :pattern "ask ?thing about the limits")
+ ) :rooms [road.id shop.id rail.id] :cast {tom.id road.id ray.id road.id ron.id road.id} :props {clip.id rail.id board None card None number None color None cover None blue None green None tray None chosen None strip None rule None measure None color-note None shared-note None private-note None}
+ :local {board (Entity "feature" "order work board" #("work board") "A separate board for the order cards and notes.") card (Entity "feature" "Ron's order card" #("order card") "Ron's card for the sample order; its length begins folded.") number (Entity "item" "order length detail" #("length detail" "order length") "SAMPLE LENGTH: 32 CM.") cover (Entity "item" "folded order cover" #("order cover" "cover") "The cover of Ron's folded order detail.") color (Entity "item" "allowed color card" #("color card") "BLUE: Ron permits this color to be shared at the rail.") blue (Entity "item" "blue cloth swatch" #("blue swatch") "The blue cloth swatch Ray may match to the allowed color.") green (Entity "item" "green cloth swatch" #("green swatch") "A separate green cloth swatch on the tray.") tray (Entity "feature" "cloth and strip tray" #("sample tray" "tray") "A tray for the two cloth samples and the practice strip.") chosen (Entity "feature" "chosen cloth place" #("chosen place") "The separate place for the matching blue swatch.") strip (Entity "item" "practice length strip" #("practice strip") "The separate practice strip for a possible length check.") rule (Entity "item" "marked practice rule" #("marked rule" "rule") "Tom's marked rule for checking the practice strip.") measure (Entity "feature" "strip measuring place" #("measuring place") "The separate place for the checked practice strip.") color-note (Entity "item" "color check note" #("color note") "Ron permits the blue color to be shared.") shared-note (Entity "item" "shared check note" #("shared note") "STRIP CHECKED AGAINST SHARED LENGTH.") private-note (Entity "item" "private work note" #("private note") "COLOR MATCHED; LENGTH FOR TOM.")}
+ :fixtures [clip.id board card number color cover blue green tray chosen strip rule measure color-note shared-note private-note] :open-holders {board "on" card "on" clip.id "on" tray "on" chosen "on" measure "on"} :aliases {tom.id #("tom") ray.id #("ray") ron.id #("ron") clip.id #("spring clip")} :answers {"permission" permission-answer "detail" detail-answer "work" work-answer "where is order card" (fn [w] (at-item w card))} :village v))
+(defclass RailConsent [base]
+ (defn here? [self id]
+  (if (and (= id number) (not (in "open-size" self.story))) False (.here? (super) id))))
+(setv story-type RailConsent entry-room road.id anchor-facts #("maplefold-menswear-measure-rail" "maplefold-menswear-measure-rail-spring-clip" "maplefold-menswear" "maple-drive" "tom-soto" "ray-soto" "ron-ford"))
+(setv common #("ask ron about the order" "ask tom about the folded detail" "ask ray about helping" "visit the measure rail with tom" "go to maplefold menswear" "go to measure rail" "check the allowed color with ron" "check the rail clip with tom" "discuss the information choice with ron"))
+(setv walkthroughs {"finish-private" (+ common #("keep the length for tom with ron" "match the blue swatch with ray" "finish the private order with tom")) "finish-share" (+ common #("allow the public length with ron" "open the length at the rail with tom" "check the practice strip with ray" "finish the shared check with ray"))})
+(setv optional-walkthroughs {"finish-private" (+ common #("ask ray about the spring clip" "ask ron about the color permission" "ask tom about the limits" "keep the length for tom with ron" "match the blue swatch with ray" "finish the private order with tom"))})
+(when (and (= __name__ "__main__") (in "--play" sys.argv)) (play-connected story-type))

@@ -1,7 +1,9 @@
 "Load village modules and prepare small backstory packets for Storylisps or Terra."
 
 (import json runpy)
+(import functools [lru-cache])
 (import pathlib [Path])
+(import types [MappingProxyType])
 (import .dsl [Fact contexts])
 (require .dsl [unless])
 
@@ -19,13 +21,20 @@
     (raise (ValueError (+ "Village entity does not match its path " (str path)))))
   fact)
 
+(defn [(lru-cache :maxsize 4)] fact-paths [directories]
+  (setv paths {})
+  (for [[directory _] directories path (sorted (.glob directory "*.hy"))]
+    (when (in path.stem paths)
+      (raise (ValueError (+ "Duplicate village ID " path.stem))))
+    (setv (get paths path.stem) path))
+  (MappingProxyType paths))
+
 (defclass Village []
   (defn __init__ [self [root facts-root]]
-    (setv self.paths {} self.loaded {})
-    (for [path (sorted (.glob (Path root) "*/*.hy"))]
-      (when (in path.stem self.paths)
-        (raise (ValueError (+ "Duplicate village ID " path.stem))))
-      (setv (get self.paths path.stem) path)))
+    (setv directories (tuple (gfor directory (sorted (.glob (.resolve (Path root)) "*"))
+                              :if (.is-dir directory) #(directory (. (.stat directory) st-mtime-ns))))
+          self.paths (fact-paths directories)
+          self.loaded {}))
 
   (defn fact [self id]
     (unless (in id self.loaded)

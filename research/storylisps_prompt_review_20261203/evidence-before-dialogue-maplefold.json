@@ -1,0 +1,63 @@
+{
+  "ordinary": {
+    "primary": "anwar-hess-pocket-ruler",
+    "first_green_sha256": "ef35d3e70e11f1db4a896bf9441115c78b97aad8c621fc9570d7f711bc90c85e",
+    "substantive_repairs_after_first_green": 0,
+    "optional_replies": [
+      "GOAL finish-tab",
+      "HOLDERS [('anwar-hess-pocket-ruler', 'anwar-hess'), ('anwar-start-board', 'anwar-start-table'), ('anwar-start-near', 'anwar-start-board'), ('anwar-start-far', 'anwar-start-board'), ('anwar-start-tab', 'anwar-start-near'), ('anwar-start-card', 'anwar-start-table')]",
+      "RULER Anwar holds his own pocket ruler.",
+      "RESULT The same marked section is six units: first read from 2 to 8, then from 0 to 6.",
+      "TAB The removable tab is at the board's near mark.",
+      "CARD The result card is blank.",
+      "END finish-tab",
+      "GOAL finish-card",
+      "HOLDERS [('anwar-hess-pocket-ruler', 'anwar-hess'), ('anwar-start-board', 'anwar-start-table'), ('anwar-start-near', 'anwar-start-board'), ('anwar-start-far', 'anwar-start-board'), ('anwar-start-tab', 'anwar-start-table'), ('anwar-start-card', 'noel-kim')]",
+      "RULER Anwar holds his own pocket ruler.",
+      "RESULT The same marked section is six units: first read from 2 to 8, then from 0 to 6.",
+      "TAB The removable tab is on the public table.",
+      "CARD The card says NEAR 2; FAR 8; DIFFERENCE 6 and ZERO AT NEAR; FAR 6.",
+      "END finish-card"
+    ]
+  },
+  "revised_brief": {
+    "primary": "maple-first-aid-room-towel-peg-location-marker",
+    "first_green_sha256": "f1cebafa00cf1ef721174a61066cf499ff8ae0e496ec64bedb4a6805290d04a9",
+    "evidence_map": [
+      "Optional-answer evidence plan, written before Hy:",
+      "- ask Sami where the room marker is: use actual marker holder (canonical Towel Peg, or guide board while he temporarily shifts it). The same function describes the marker and answers the direct location question. Sami is present for both shifts and the return; no borrowed ownership is implied.",
+      "- ask Tao what the guide shows: use completed trace/label/check beats. Before trace the guide is blank; after trace it has only a shape; after label it names Towel Peg; after Lise checks, report the actual shape-and-place check without claiming the shape uniquely identifies other places. Guide inspection uses the same function.",
+      "- ask Lise where the guide is: use actual guide holder (board, Lise, or the public display place); Lise sees each local move and personally takes it in the carry branch. Direct location question uses the same function.",
+      "- ask Lise whether she found the peg: use completed arrive/check beats and actual Lise position. Before the check she has not checked; after she has seen the marker at the peg. Do not claim she knows an offstage move.",
+      "- ask Sami what is allowed: marker movement only while Sami has explicitly agreed, and guide carry only after Tao chooses and Lise accepts. Derive guide agreement from choice beats and actual handoff, not from an intention alone. No one is authorized to take the room marker.",
+      "Both branches: marker is returned to its canonical public Towel Peg before the guide comparison. A public-area return to a marker is not a transfer to a visitor. Visitor and named characters physically traverse the room, peg, and street. No optional reply may infer a future use or a remote delivery."
+    ],
+    "substantive_repairs_after_first_green": 1,
+    "first_green_offstage_probe": [
+      "POSITIONS [('sami-park', 'maple-first-aid-room'), ('tao-park', 'maple-first-aid-room'), ('lise-clay', 'maple-first-aid-room-towel-peg'), ('maple-first-aid-room-towel-peg-location-marker', 'maple-first-aid-room-towel-peg'), ('towel-guide-sheet', 'lise-clay')]",
+      "TAO BEFORE REPORT Tao's guide has the outline and TOWEL PEG label; Lise checked them against the marker at that peg."
+    ],
+    "revised_offstage_probe": [
+      "POSITIONS [('sami-park', 'maple-first-aid-room'), ('tao-park', 'maple-first-aid-room'), ('lise-clay', 'maple-first-aid-room-towel-peg'), ('maple-first-aid-room-towel-peg-location-marker', 'maple-first-aid-room-towel-peg'), ('towel-guide-sheet', 'lise-clay')]",
+      "TAO BEFORE REPORT Lise took the labeled guide to check the peg; Tao has not yet heard her result."
+    ],
+    "optional_replies": [
+      "GOAL finish-carry",
+      "HOLDERS [('maple-first-aid-room-towel-peg-location-marker', 'maple-first-aid-room-towel-peg'), ('towel-guide-sheet', 'lise-clay'), ('towel-guide-outline', 'towel-guide-sheet'), ('towel-guide-label', 'towel-guide-sheet'), ('sami-park', 'maple-first-aid-room'), ('tao-park', 'maple-first-aid-room'), ('lise-clay', 'maple-drive')]",
+      "LISE HOLDER Lise holds Tao's guide.",
+      "LISE CHECK Lise checked the guide against the marker at the actual Towel Peg.",
+      "SAMI MARKER Sami returned the room marker to its keeper shelf at the Towel Peg.",
+      "TAO GUIDE Tao's guide has the outline and TOWEL PEG label; Lise checked them against the marker at that peg.",
+      "SAMI AGREEMENT Tao offered his checked guide to Lise and she accepted; nobody may take the room marker.",
+      "END finish-carry",
+      "GOAL finish-display",
+      "HOLDERS [('maple-first-aid-room-towel-peg-location-marker', 'maple-first-aid-room-towel-peg'), ('towel-guide-sheet', 'towel-guide-display'), ('towel-guide-outline', 'towel-guide-sheet'), ('towel-guide-label', 'towel-guide-sheet'), ('sami-park', 'maple-first-aid-room'), ('tao-park', 'maple-first-aid-room'), ('lise-clay', 'maple-first-aid-room')]",
+      "LISE HOLDER Tao's guide is on the public display place in the room.",
+      "LISE CHECK Lise checked the guide against the marker at the actual Towel Peg.",
+      "SAMI MARKER Sami returned the room marker to its keeper shelf at the Towel Peg.",
+      "TAO GUIDE Tao's guide has the outline and TOWEL PEG label; Lise checked them against the marker at that peg.",
+      "SAMI AGREEMENT Tao chose a public room display and Lise agreed to return his guide; nobody may take the room marker.",
+      "END finish-display"
+    ]
+  }
+}

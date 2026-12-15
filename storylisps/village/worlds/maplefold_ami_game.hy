@@ -1,0 +1,75 @@
+"Ami helps choose how everyone gets a turn."
+(import sys)
+(import storylisps.adventures.runtime [Beat Entity])
+(import storylisps.village.catalog [Village])
+(import storylisps.village.connected [connected-story at-item play-connected])
+(setv v (Village) ami (v.fact "ami-dan") moss (v.fact "moss-dan") rin (v.fact "rin-dan") toy (v.fact "ami-dan-toy-boat") home (v.one ami.id "home") road (v.one home.id "street") table "ami-turn-table" red "ami-red-counter" blue "ami-blue-counter" box "ami-counter-box" line "ami-counter-line" cue "ami-turn-cue" card "ami-turn-note" dot "ami-dot-card" bell "ami-small-bell")
+(assert (= (get ami.fields "age") 2))
+(assert (in moss.id (ami.targets "parent")))
+(assert (in moss.id (rin.targets "parent")))
+(assert (= (toy.one "owner") ami.id))
+(setv entry-room road.id anchor-facts #("ami-dan" "moss-dan" "rin-dan" "ami-dan-toy-boat" home.id road.id))
+(defn result [w] (cond (in "copy-end" w.story) "Ami and Rin took turns adding counters to one line; Moss held the cue until each finished." (in "sound-end" w.story) "Ami and Rin took turns making and answering a sound; the bell stayed in the box and Ami held the cue." True "Ami and Rin have not finished choosing how to play."))
+(defn rules [w] (cond (in "copy-choice" w.story) "One person adds a counter, then passes the cue. The other may add a counter or stop." (in "sound-choice" w.story) "One person makes a sound, then passes the cue. The other may answer or stay quiet." (in "heard-ami" w.story) "Ami wants a turn she can see; Rin wants a game that can change if either player wants to stop." True "The players have not yet agreed on a turn."))
+(setv story-type (connected-story "A Turn Ami Can See" road.id
+ "Ami wants to play with Rin outside their home. Rin has ideas for a counter game and a sound game, but keeps starting before Ami can join. Moss asks them to make a turn Ami can see. The players can build a line with counters or take turns making and answering sounds, with a clear way for either child to stop."
+ "Hear both players, agree on a turn, and play one round together."
+ {"copy-end" #("counter-round" "Ami and Rin made a line in turns.") "sound-end" #("sound-round" "Ami and Rin made and answered sounds in turns.")}
+ #((Beat "heard" "ask-game" moss.id
+ "On Red Sill, Moss sets a low table outside. Rin puts a small box on it and begins to explain a game. Ami reaches toward the box, but Rin is already on the next part. Moss says, 'Let's stop and find a turn that both of you can see.' Rin closes the box and listens."
+ "Moss asked the players to make room for Ami's turn." :reveal #(#(table road.id) #(box table) #(red box) #(blue box) #(cue table) #(bell box)) :pattern "ask ?thing about the game")
+ (Beat "heard-ami" "ask-ami" ami.id
+ "Moss asks Ami what she wants. Ami points to the box and says, 'Me.' Rin says, 'You want a turn.' Ami nods and points again. Moss puts a small turn cue on the table: the person holding it can act, then offer it to the other. Nobody has to act just because the cue is nearby."
+ "Ami asked for a turn she can see." :after #("heard") :pattern "ask ?thing about her turn")
+ (Beat "heard-rin" "ask-rin" rin.id
+ "Rin opens the box and shows Ami two counters and a small bell. 'We could add counters to a line, or make sounds for each other,' Rin says. Moss asks if a player may stop. Rin says yes: the other can wait or end the round. Ami looks at the counters, then taps the table."
+ "Rin offered two games with a way to stop." :after #("heard-ami") :pattern "ask ?thing about the two games")
+ (Beat "make-stop-card" "make-stop-card" moss.id
+ "Moss draws a hand on a separate card and places it beside the cue. Ami puts her own hand up and says, 'Done.' Rin says she will stop when Ami shows her hand or says the word. Moss asks Rin to show the same sign; Rin does, and Ami looks at her hand. The card stays on the table for either game. Rin puts it where Ami can see it beside the cue, without covering the counters."
+ "The players made and practiced a visible stop sign." :after #("heard-rin") :reveal #(#(dot table)) :pattern "make a stop card with ?thing")
+ (Beat "copy-choice" "choose-counters" rin.id
+ "Rin asks Ami about the counters. Ami says 'Yes' and reaches for one. Moss sets a clear card on the table for the line and holds the turn cue until Rin is ready to offer it. The bell stays in the box."
+ "The players chose the counter game." :after #("heard-rin") :group "game" :reveal #(#(line table) #(cue moss.id)) :pattern "choose counters with ?thing")
+ (Beat "rin-counter" "rin-counter" rin.id
+ "Rin places the red counter on the line and gives the cue to Ami. 'Your turn,' she says, then waits. The blue counter is still in the box. Ami can add it or leave it there; Rin keeps her hand away from the line while Ami decides."
+ "Rin placed the first counter and offered Ami the cue." :after #("copy-choice") :reveal #(#(red line) #(cue ami.id)) :pattern "start the counter line with ?thing")
+ (Beat "ami-counter" "ami-counter" ami.id
+ "Ami takes the blue counter and places it beside the red one. 'Blue,' she says. Rin says, 'You put it next to mine.' Ami gives the cue back to Moss. Moss points to the two counters and asks if they want another round; both children say they are finished."
+ "Ami added the second counter and returned the cue." :after #("rin-counter") :reveal #(#(blue line) #(cue moss.id)) :pattern "add the blue counter with ?thing")
+ (Beat "copy-end" "finish-counters" moss.id
+ "The red and blue counters remain in the line. Moss writes that Rin placed red, then Ami placed blue, and that each had a turn with the cue. Rin says waiting was hard at first but let Ami join. Ami points at the blue counter and smiles."
+ "Both children completed a counter turn." :after #("ami-counter") :reveal #(#(card table)) :pattern "finish the counter game with ?thing")
+ (Beat "sound-choice" "choose-sound" rin.id
+ "Rin asks Ami about making sounds. Ami taps the table once and says 'Yes.' Moss leaves the counters in their box and puts the turn cue between them. Rin asks about the bell; Ami shakes her head, so the bell stays in the box. They can use hands and voices."
+ "The players chose sounds without the bell." :after #("heard-rin") :group "game" :reveal #(#(cue rin.id)) :pattern "choose sounds with ?thing")
+ (Beat "rin-sound" "rin-sound" rin.id
+ "Rin taps the table once, then gives Ami the cue and waits. She does not tap again over Ami's turn. Moss says Ami may answer with a sound or simply hold the cue. Ami looks at Rin, then puts her hand on the table."
+ "Rin made one tap and offered the cue." :after #("sound-choice") :reveal #(#(cue ami.id)) :pattern "start the sound game with ?thing")
+ (Beat "ami-sound" "ami-sound" ami.id
+ "Ami taps twice. Rin starts to copy, then waits until Ami offers the cue. Ami holds it and says, 'More.' Moss says Rin can answer when Ami passes it; Ami gives it to her. Rin taps twice and gives the cue back to Ami."
+ "Ami made two taps and Rin answered after receiving the cue." :after #("rin-sound") :reveal #(#(cue ami.id)) :pattern "answer the sound with ?thing")
+ (Beat "sound-end" "finish-sound" moss.id
+ "Ami holds the cue and says, 'Done.' Rin stops, and Moss writes that the players used hands rather than the bell. The counters and bell remain in the box. Rin says the quiet wait helped her hear Ami's two taps. Ami keeps the cue until she is ready to put it down."
+ "Both children completed a sound turn and stopped." :after #("ami-sound") :reveal #(#(card table)) :pattern "finish the sound game with ?thing")
+ (Beat "detail-turn" "detail-turn" moss.id "Moss says the cue is a small piece the players can see and pass. Having it gives someone a chance to act, not an order to act. If Ami holds it and does nothing, Rin can wait or ask whether the round is done. The cue does not decide for either player." "They discussed turn." :after #("heard-rin") :pattern "ask ?thing about the cue")
+ (Beat "detail-ami" "detail-ami" rin.id "Rin says Ami is her younger sister. Ami pointed and said 'Me' when Rin began too quickly. Rin can ask a short question and wait for Ami's answer rather than finishing it for her. Moss says pointing and a nod can be part of the answer too." "They discussed ami." :after #("heard-rin") :pattern "ask ?thing about ami")
+ (Beat "detail-stop" "detail-stop" ami.id "Moss asks Ami what she can do when she is done. Ami puts her hand up and says, 'Done.' Rin says she will stop if Ami says that or offers the cue back. Ami repeats the word and puts her hand down. Moss says Rin can stop on her own turn too." "They discussed stop." :after #("heard-rin") :pattern "ask ?thing about stopping")
+ (Beat "detail-counters" "detail-counters" rin.id "Rin shows the red and blue counters. In that game she can add one to a clear line, pass the cue, and wait. Ami can add the other or choose not to. Rin says the line does not have to be long to count as a game; two turns can make a complete round." "They discussed counters." :after #("heard-rin") :pattern "ask ?thing about counters")
+ (Beat "detail-sounds" "detail-sounds" rin.id "Rin says one player can make a small sound and pass the cue. The other may answer with a sound or stay quiet. Moss asks what happens if the answer is different. Rin says that is fine: the point is to hear each other, not to make a perfect copy." "They discussed sounds." :after #("heard-rin") :pattern "ask ?thing about sounds")
+ (Beat "detail-bell" "detail-bell" ami.id "Moss holds the small bell where Ami can see it without ringing it. Ami touches the box and moves her hand away. Rin says the bell can stay inside unless Ami wants to use it. They can tap a table or use a voice instead. Nobody needs to make a loud sound." "They discussed bell." :after #("heard-rin") :pattern "ask ?thing about the bell")
+ (Beat "detail-wait" "detail-wait" moss.id "Moss says waiting gives Ami time to show whether she wants the turn. Rin asks how long to wait. Moss says to watch Ami and ask a short question if needed, rather than count down and take the cue away. Ami points to the cue, and Rin leaves it where Ami can see it." "They discussed wait." :after #("heard-rin") :pattern "ask ?thing about waiting")
+ (Beat "detail-home" "detail-home" moss.id "Moss says they can play outside their home on Red Sill where the low table leaves the way clear. If the game moves, they can carry the small box and cue together. Today everyone can stay beside the table. Rin checks that the box is not in Ami's way." "They discussed home." :after #("heard-rin") :pattern "ask ?thing about playing here")
+ (Beat "detail-boat" "detail-boat" ami.id "Ami's toy boat is hers. Moss says she does not need to lend it for this game. Ami says 'Boat' and points toward home; Moss answers that the boat can stay there. Rin agrees to use the counters or sounds instead, so Ami's own toy remains her choice." "They discussed boat." :after #("heard-rin") :pattern "ask ?thing about her boat")
+ (Beat "detail-again" "detail-again" rin.id "Rin says she would like more than one round if Ami also wants to continue. Moss suggests asking after the first rather than deciding now. A finished round can be put away, or the players can agree on a different game. Ami taps the table and watches Rin." "They discussed again." :after #("heard-rin") :pattern "ask ?thing about another round")
+ (Beat "detail-different" "detail-different" moss.id "Moss says an answer may be another sound, a different counter, a wave, or no action at all. Rin can notice what Ami offers without telling her the answer must match. Rin says she likes the idea of hearing a new sound. Ami puts a hand over the cue for a moment." "They discussed different." :after #("heard-rin") :pattern "ask ?thing about different answers")
+ (Beat "detail-note" "detail-note" rin.id "Rin asks if Moss can write what they played so she can remember to wait next time. Moss agrees to record whose turn came first and what the children actually did. The note will not say that Ami must choose the same game another day or that either child must continue." "They discussed note." :after #("heard-rin") :pattern "ask ?thing about a note")
+ ) :rooms [road.id] :cast {ami.id road.id moss.id road.id rin.id road.id}
+ :props {table None red None blue None box None line None cue None card None dot None bell None}
+ :local {table (Entity "feature" "the low game table" #("table") "A low table outside the Dan home.") red (Entity "item" "the red counter" #("red counter") "A red counter for the line game.") blue (Entity "item" "the blue counter" #("blue counter") "A blue counter for the line game.") box (Entity "feature" "the game box" #("box") "A box holding the counters and small bell.") line (Entity "feature" "the line card" #("line card" "line") "A clear card for the counter line.") cue (Entity "item" "the turn cue" #("turn cue" "cue") "A cue the players offer to one another.") card (Entity "item" "the round note" #("round note" "note") "Moss's note about the round the children played.") dot (Entity "item" "the stop card" #("stop card") "A separate card showing the players can stop.") bell (Entity "item" "the small bell" #("bell") "A bell the players may leave in the box.")}
+ :fixtures [table red blue box line cue card dot bell] :open-holders {table "on" box "in" line "on"} :aliases {ami.id #("ami") rin.id #("rin") moss.id #("moss")}
+ :answers {"what did the children play" result "what are the turn rules" rules "where is the turn cue" (fn [w] (at-item w cue)) "where is the blue counter" (fn [w] (at-item w blue)) "where is the bell" (fn [w] (at-item w bell))} :village v))
+(defclass AmiTurns [story-type] (defn description [self item] (cond (and (= item card) (in "copy-end" self.story)) "The note says Rin placed red and Ami placed blue, each on a turn." (and (= item card) (in "sound-end" self.story)) "The note says Rin and Ami took turns making sounds without the bell." True (.description (super) item))))
+(setv story-type AmiTurns)
+(setv walkthroughs {"copy-end" #("ask moss about the game" "ask ami about her turn" "ask rin about the two games" "choose counters with rin" "start the counter line with rin" "add the blue counter with ami" "finish the counter game with moss") "sound-end" #("ask moss about the game" "ask ami about her turn" "ask rin about the two games" "choose sounds with rin" "start the sound game with rin" "answer the sound with ami" "finish the sound game with moss")})
+(setv optional-walkthroughs {"sound-end" #("ask moss about the game" "ask ami about her turn" "ask rin about the two games" "ask moss about the cue" "ask rin about ami" "ask ami about stopping" "ask rin about counters" "ask rin about sounds" "ask ami about the bell" "ask moss about waiting" "ask moss about playing here" "ask ami about her boat" "ask rin about another round" "ask moss about different answers" "ask rin about a note" "make a stop card with moss" "choose sounds with rin" "start the sound game with rin" "answer the sound with ami" "finish the sound game with moss")})
+(when (and (= __name__ "__main__") (in "--play" sys.argv)) (play-connected story-type))

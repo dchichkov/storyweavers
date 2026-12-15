@@ -27,6 +27,12 @@
 (defn noun [phrase]
   (re.sub "^(the|a|an|my|this) " "" phrase))
 
+(defn normalize-adventure [line]
+  (normalize (.replace line "," " ")))
+
+(defn item-names [id entry]
+  (+ #(id (noun (normalize-adventure entry.name))) (tuple (map normalize-adventure entry.aliases))))
+
 (defn beat-pattern [beat] (or beat.pattern (+ beat.verb " ?thing")))
 
 (defn beat-rules [beats]
@@ -86,6 +92,8 @@
 
   (defn name [self id] (. (get self.entities id) name))
   (defn kind [self id] (. (get self.entities id) kind))
+  (defn named-items [self wanted]
+    (lfor [id entry] (.items self.entities) :if (in wanted (item-names id entry)) id))
   (defn carried? [self id] (= (.get self.positions id) "pack"))
   (defn cargo [self]
     (lfor item self.positions :if (and (self.carried? item) (= (self.kind item) "item")) item))
@@ -348,8 +356,7 @@
     (when (in wanted #("it" "them" "that"))
       (return (if self.focus [self.focus] [])))
     (when (= wanted "here") (return [self.world.location]))
-    (lfor [id entry] (.items self.world.entities)
-      :if (in wanted (+ #(id (noun (normalize entry.name))) (tuple (map normalize entry.aliases)))) id))
+    (self.world.named-items wanted))
 
   (defn resolve-item [self phrase overrides]
     (when (in phrase overrides) (return (get overrides phrase)))
@@ -357,6 +364,13 @@
     (when (not possibilities) (raise (RuleError (+ "I can't find '" phrase "'."))))
     (setv reachable (lfor item possibilities :if (self.world.accessible? item) item)
           choices (or reachable possibilities))
+    (when (> (len choices) 1)
+      (setv wanted (noun phrase)
+            exact (lfor item choices
+                    :if (or (= wanted item)
+                            (= wanted (noun (normalize-adventure (self.label item)))))
+                    item)
+            choices (or exact choices)))
     (when (> (len choices) 1)
       (raise (Ambiguous phrase choices (+ "Which do you mean, " (.join " or " (map self.label choices)) "?"))))
     (get choices 0))
@@ -446,7 +460,7 @@
                          True "You haven't found that yet.")) {})))))
 
   (defn turn [self line]
-    (setv command (normalize line))
+    (setv command (normalize-adventure line))
     (cond
       (in command #("look" "/look")) (return (self.look))
       (in command #("inventory" "i" "/inventory")) (return (self.world.inventory))

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-03",
+  "drafts": [
+    {
+      "story": "gorsewell-ott-puzzle-choice",
+      "first_green_sha256": "bd60bfba4b192bfb4a1f6c578020451f65561806ff9d2be80269b8e7565985e4",
+      "final_sha256": "41f3cadb8d540fa6dd67562fb135c8346752fa39a73d477a53c0ca3280a2feaf",
+      "predraft": "| Boundary | Truth and evidence |\n| Opening | Ott has his own puzzle book on Whitepath; Eva is at the public laundry on Gorse Way and has not seen his card checks. The family home is private. |\n| Permission change | Ott alone chooses whether the visitor may tell Eva the checked answer or only that he tried the two cards. Eva cannot infer the answer from an invitation to try. Ott may remove his own card from the page before asking her. |\n| Indirect holders | The book is on Ott's table on Whitepath; its page is inside the book and any answer card is on that page, hence also on the table. The other card is on a tray on the same table. Eva stays at the laundry until she agrees and walks via Gorse Way to Whitepath; Ott and the book do not move. |\n| Delayed witness | Eva has not seen the checks. Before the visitor reports, she says so. After an actual report she knows Ott tried two cards and, only in the show branch, which one he chose. In the fresh-try branch she must not claim or reveal his answer before her own try. |\n",
+      "fresh_try_before_eva_places_her_card": {
+        "Look at the puzzle page.": {
+          "first_green": "The page asks for red, then blue, to repeat. Ott took his blue card off the page so Eva can try the open place herself.",
+          "revised": "The page asks for red, then blue, to repeat. The open place is empty and both cards are on the tray for Eva to try."
+        },
+        "Ask Ott about the red try.": {
+          "first_green": "Ott says the red try made two reds in a row after red, blue. He removed that card before trying blue. The red card belongs to the trial and did not mark the book.",
+          "revised": "Ott says he tried both cards and wants Eva to work out the open place herself."
+        },
+        "Ask Ott about the blue try.": {
+          "first_green": "Ott recalls reading red, blue, red, blue. Ott asked the visitor to say he tried the cards without telling Eva the answer.",
+          "revised": "Ott says he will keep his checked answer for Eva's own try."
+        }
+      },
+      "repair": "Ott authorized a fresh try. Direct inspection and two late questions now preserve his answer until Eva has tried."
+    },
+    {
+      "story": "dovecote-cora-chalk-next",
+      "first_green_sha256": "29ffb774a99e3ca94b3e2be6c67a6dadda6e24c1c9c49c470c1dabf9c45cd2ec",
+      "final_sha256": "54d1a2d081ea227c482039ff3f7c4084533e5288dbaa38aafd2465b51127fe1e",
+      "predraft": "| Boundary | Planned state and evidence |\n| --- | --- |\n| Opening truth | Cora owns the chalk box at her family home and may take or lend it; no one has yet seen the planned drawing. She brings the box to the public street herself. |\n| Permission change | Cora chooses whether to lend a particular chalk for one agreed stroke or keep it and ask another person to point; the visitor may not take the box or chalk without a real grant. |\n| Indirect holders | Cora's actual box sits at her work board, the chalk sits in the box until the chosen move, and the board is at a public street work place. A drawn mark is a separate item attached to the board and becomes visible only when the stroke is actually made. |\n| Delayed witness | A visitor who arrived after the first stroke can say they missed it; they learn only what Cora reports, and an ordinary question before and after the spoken report must distinguish those knowledge states. |\n\nConcrete choice before coding: Cora makes a first short line on a board while Ivo remains on Church Spinney. Ivo arrives later and can see the line but cannot infer why she stopped. Cora reports she stopped deliberately to invite a joint decision. In one ending she grants Ivo a one-stroke chalk loan to add a turn, then he returns it to her actual box. In the other she keeps the chalk, Ivo points to a straight continuation, and she draws it herself. The chalk box rests on the board at a work place on Pear Tree Row; first, turn and straight marks have separate holders on that board, and no copying or public-path obstruction is involved.\n",
+      "first_green_holder_or_dialogue_repairs": [],
+      "earlier_report": "You ask Ivo why Cora stopped her line. ‘I can see it ends here, but I wasn't here and she hasn't told me why,’ he says. ‘Maybe it is finished, or maybe she wants to decide something else. I can't tell from looking.’ Cora says she can explain what she intended.",
+      "later_report": "You ask Ivo again why Cora stopped. ‘Cora told me she stopped on purpose so we could choose what comes next,’ he says. ‘I saw the line when I arrived, not when she drew it.’ Cora agrees that is what she told him. No next mark has been made during the explanation."
+    },
+    {
+      "story": "maplefold-wind-marker-flag",
+      "first_green_sha256": "cfe86f9920f955360a8059a5f19872c112ac20cb791f516bddea44413e8347d8",
+      "final_sha256": "6f6ff15faeab4a87ed8a3b6ac67c16c769af27889dd6e37f7a54d0d246efc945",
+      "predraft": "Before coding: Wind Screen marker scene\n1. Opening truth: the public shelter owns its marker at Wind Screen; Lise may shift or lend it and the visitor may not take it. Sami has not witnessed the later street test.\n2. Permission change: Lise first lets Tao look at her separate paper flag on its stand. Only her explicit later choice lends him the flag and stand for one street test, with a direct return afterward. A premature carry leaves the flag, stand, marker and story unchanged. The alternative keeps the flag sheltered and records that only the sheltered check occurred.\n3. Every indirect holder: stand is at Wind Screen, in Tao's hand during the trip, or on Elm Turn for the check; flag is on the stand, in Tao's hand, or in Lise's hand; its flat and lifted places are on the flag, and the loose paper strip is in exactly one of them. Verify each parent, including the stand's own position, before and during use. The actual shelter marker stays at Wind Screen.\n4. Delayed witness: Sami waits at Wind Screen while Tao and Lise check the real street in the loan branch. Before their return he has no report; only after Tao reports can Sami state what happened there. In the sheltered branch Sami witnesses the single local check. The note must distinguish observation, report and untested street conditions.\n",
+      "first_green_holder_or_dialogue_repairs": [],
+      "authored_design_change": "The marker stays on its shelf in the first passing draft. The revised Lise uses it to mark the stand and returns it to the shelter before the separate stand and flag may leave with Tao.",
+      "positions": {
+        "first_green_marker_holder": "elm-turn-shelter-wind-screen",
+        "revised_during_check": "wind-flag-stand",
+        "revised_before_stand_leaves": "elm-turn-shelter-wind-screen"
+      }
+    }
+  ]
+}

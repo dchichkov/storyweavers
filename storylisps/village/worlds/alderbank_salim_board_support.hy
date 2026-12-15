@@ -1,0 +1,85 @@
+"Salim repairs a small drawing board only after its owner chooses the cost."
+(import sys)
+(import storylisps.adventures.runtime [Beat Entity])
+(import storylisps.village.catalog [Village])
+(import storylisps.village.connected [connected-story at-item play-connected])
+(setv v (Village) salim (v.fact "salim-dari") mina (v.fact "mina-dari") nora (v.fact "nora-vale") home (v.fact "six-alder-close") street (v.one home.id "street") road (v.fact "miller-row") table "salim-support-table" board "salim-support-board" old "salim-support-old-side" spare "salim-support-spare-side" start "salim-support-start" rest "salim-support-rest" joint "salim-support-joint" tray "salim-support-tray" mark "salim-support-mark" draw-line "salim-support-drawn-line" note "salim-support-note")
+(assert (= (get salim.fields "work") "carpenter"))
+(assert (in salim.id (mina.targets "parent")))
+(assert (in nora.id (salim.targets "neighbor")))
+(assert (= (get home.fields "access") "family"))
+(assert (in road.id (street.targets "joins")))
+(setv entry-room street.id anchor-facts #("salim-dari" "mina-dari" "nora-vale" "six-alder-close" "alder-close" "miller-row"))
+(defn old-place [w] (at-item w old))
+(defn choice [w] (cond (in "fit-spare" w.story) "Mina chose the spare side and Salim has fitted it to the board." (in "save-old" w.story) "Mina chose to keep the marked old side; Salim has put it in the tray." (in "choose-spare" w.story) "Mina chose the spare side; Salim has not fitted it yet." (in "choose-wait" w.story) "Mina chose to wait and keep the old side; Salim has not put it away yet." True "Mina has not chosen what Salim should do with the loose side."))
+(defn test-state [w] (cond (in "check-spare" w.story) "Mina checked the board with the fitted spare side; it held for her light drawing test." (in "fit-spare" w.story) "Salim fitted the spare side; Mina has not yet tested it." (in "check-wait" w.story) "Mina checked that her marked old side is in the tray; the board remains flat." (in "save-old" w.story) "Salim put the old side in the tray; Mina has not yet checked it." (in "test-old" w.story) "The old side shifted during the light test; Salim has not promised it will hold." True "The group has not yet tested the loose side."))
+(defn result [w] (cond (in "end-spare" w.story) "The board is ready for Mina's light drawing with its spare side; the old marked piece stays in the tray." (in "end-wait" w.story) "The board remains flat and the old marked piece stays in the tray; Mina will decide on a later repair." (in "check-spare" w.story) "Mina made a small test line on the raised board; the longer drawing has not yet begun." (in "check-wait" w.story) "Mina checked the saved side and made a small test line on the flat board." True "The group has not finished either plan."))
+(setv story-type (connected-story "Mina's Marked Side" street.id
+ "Salim is a carpenter, and Mina asks him to look at a small drawing board she uses. One removable side has her own mark on it but no longer stays in place. A spare side could make the board usable now; keeping the marked piece means waiting for a different repair. Salim will test the actual side and ask Mina before changing her board."
+ "Watch the loose-side test, hear Mina's choice, and help Salim carry out the plan she permits."
+ {"end-spare" #("a-board-for-today" "The spare side holds the board for a light drawing today.") "end-wait" #("the-marked-side-kept" "The board stays flat while Mina keeps its marked side for a later decision.")}
+ #((Beat "ask-salim" "ask-salim" salim.id
+ "Salim meets you and Mina outside their family home. Mina holds a small drawing board flat against her side. ‘It used to stand up on its little side piece,’ she says. ‘Now it moves when I touch it.’ Salim says he can look as a carpenter, but he will not replace a piece of Mina's board until she agrees. Their neighbor Nora offers a clear table for the check."
+ "Mina asked Salim to check her drawing board." :pattern "ask ?thing about the drawing board")
+ (Beat "ask-mina" "ask-mina" mina.id
+ "Mina points to a small mark she made on the old side. ‘I can tell which side is mine by that mark,’ she says. ‘I want to draw today, but I want to keep the piece.’ Salim says a spare side might let her use the board sooner. Nora suggests looking at the actual loose part before promising any repair."
+ "Mina wants to draw and keep her marked piece." :after #("ask-salim") :pattern "ask ?thing about the marked side")
+ (Beat "ask-nora" "ask-nora" nora.id
+ "Nora puts her empty table beside the public path and keeps the way clear. ‘You may use it for the board check,’ she says. She asks Salim to show Mina what changes before he changes it. Salim agrees to try only a light movement at first; if the side shifts, he will set the board flat instead of making Mina balance it."
+ "Nora offered a table and asked for a visible check." :after #("ask-mina") :pattern "ask ?thing about the table")
+ (Beat "permission" "permission" mina.id
+ "Mina agrees that Salim may put her board on Nora's table and test the loose side gently. ‘Please ask again before changing the side,’ she says. Salim agrees. The visitor may watch but has not been given the board to take. Nora leaves a small tray nearby for any separate piece Mina decides to keep."
+ "Mina allowed a gentle test, not a replacement yet." :after #("ask-nora") :pattern "ask ?thing to permit the test")
+ (Beat "set-out" "set-out" salim.id
+ "With Mina's agreement, Salim sets her board on Nora's table. Its old marked side rests in the small joint; the spare side is separate on the table. Mina points to her mark without touching the joint. Salim places the empty tray nearby. ‘The old piece is still on the board,’ he says. ‘I haven't tried it yet.’"
+ "Salim set out the board, old side, spare, and tray." :after #("permission") :reveal #(#(table street.id) #(board table) #(joint board) #(old joint) #(spare table) #(tray table) #(mark old) #(note None) #(start table) #(rest table)) :pattern "set out the board with ?thing")
+ (Beat "look-old" "look-old" mina.id
+ "Mina looks at the mark on the old side. Nora can see it too and asks if the spare has the same mark. Mina says no: the spare is a plain piece, and she has not decided whether to put a mark on it. Salim points to where the old side enters the joint. It is still in place, but its holding ability has not been tested."
+ "Mina identified her mark before the test." :after #("set-out") :pattern "look over the marked side with ?thing")
+ (Beat "test-old" "test-old" salim.id
+ "Salim holds the board with one hand and gently raises it with the other. The old side shifts in the joint, and the board starts to settle back toward the table. He lowers it flat before Mina tries to draw. ‘This piece did not hold on that try,’ he says. ‘I will take it out only if you agree, and we can keep your mark.’"
+ "The old side shifted during a light test; the board is flat." :after #("look-old") :pattern "test the old side with ?thing")
+ (Beat "discuss" "discuss" nora.id
+ "Nora asks what each plan would mean. Salim says he can remove the loose piece and fit the plain spare, then Mina can test the board for light drawing today. Or he can remove and save the marked piece, leave the board flat, and wait for Mina to decide on a later repair. ‘The spare will not carry your old mark,’ Nora tells Mina. Mina nods and asks to choose."
+ "The group compared using a spare with waiting to decide on the marked side." :after #("test-old") :pattern "discuss the two board plans with ?thing")
+ (Beat "choose-spare" "choose-spare" mina.id
+ "Mina chooses the plain spare so she can try her drawing today. She asks Salim to keep the old marked side in the tray rather than throw it away. Salim agrees to fit the spare only for a light test. The old side is still in the joint; choosing has not moved either piece yet."
+ "Mina permitted the spare side; neither piece has moved yet." :after #("discuss") :group "repair-plan" :pattern "choose the spare side with ?thing")
+ (Beat "fit-spare" "fit-spare" salim.id
+ "Salim removes the old marked side and puts it in the tray. He then fits the plain spare into the joint and raises the board carefully. Mina watches both moves. ‘My marked piece is in the tray, and the plain piece is on the board,’ she says. Salim agrees; she has not yet tried drawing on it."
+ "Salim saved the old piece and fitted the spare side." :after #("choose-spare") :reveal #(#(old tray) #(spare joint) #(board start)) :pattern "fit the spare side with ?thing")
+ (Beat "check-spare" "check-spare" mina.id
+ "Mina rests her hand lightly on the raised board and makes one small line on her own paper. The spare side holds during that try. Salim watches the joint and asks her to stop if it moves later. Nora points out that one light test does not prove the board can bear anything heavy. Mina agrees; this is for her drawing."
+ "Mina made a light drawing test with the spare side." :after #("fit-spare") :reveal #(#(note board) #(draw-line note)) :pattern "test the spare side with ?thing")
+ (Beat "end-spare" "end-spare" mina.id
+ "Mina keeps the board raised for her drawing with the plain spare side. Her old marked piece remains in the tray beside it. She can add a mark to the spare later if she wants, but she has not done so now. Salim leaves the decision to her and Nora keeps the public path clear."
+ "The spare supports the board for Mina's light drawing." :after #("check-spare") :pattern "finish with the spare side with ?thing")
+ (Beat "choose-wait" "choose-wait" mina.id
+ "Mina chooses to wait. ‘I want the marked piece kept while I think about another repair,’ she says. She can draw with the board flat for now. Salim agrees to remove and save the loose piece without fitting the spare. The old side is still in the joint; choosing has not moved either piece yet."
+ "Mina chose to wait and keep the marked side." :after #("discuss") :group "repair-plan" :pattern "choose to keep the old side with ?thing")
+ (Beat "save-old" "save-old" salim.id
+ "Salim removes the old marked side and puts it in the tray. He leaves the plain spare on the table and the board flat. Mina watches both places. ‘My mark is still on the old piece,’ she says. Salim agrees and asks her to check it before they settle how she will draw today."
+ "Salim saved the marked piece and left the board flat." :after #("choose-wait") :reveal #(#(old tray) #(board rest)) :pattern "save the marked side with ?thing")
+ (Beat "check-wait" "check-wait" mina.id
+ "Mina looks at the old side in its tray and finds her mark. The plain spare remains on the table, not in the joint. She places her drawing paper on the flat board and tries a small line. ‘I have to lean over it more,’ she says, ‘but I can use it while I decide.’ Salim agrees not to call this a finished repair."
+ "Mina checked the saved mark and tried drawing on the flat board." :after #("save-old") :reveal #(#(note board) #(draw-line note)) :pattern "check the saved side with ?thing")
+ (Beat "end-wait" "end-wait" mina.id
+ "Mina draws with the board flat. The old marked piece remains in the tray, and the plain spare stays separate. She gives up a raised board for now in order to keep the old piece available for a later decision. Salim says he will ask her before any further change, and Nora keeps the public path clear."
+ "The board stays flat while Mina keeps the marked piece." :after #("check-wait") :pattern "finish with the marked side with ?thing")
+ (Beat "detail-owner" "detail-owner" mina.id "Mina says the drawing board is hers. She allowed Salim to test the old side and will decide before any replacement; the visitor has not been given it to take." "Mina explained who decides about the board." :after #("set-out") :pattern "ask ?thing who decides about the board")
+ (Beat "detail-test" "detail-test" salim.id "Salim says the old side shifted during one light test. He lowered the board rather than asking Mina to draw on a support that moved. That observation does not say what another piece would do." "Salim described the old-side test." :after #("test-old") :pattern "ask ?thing what the test showed")
+ (Beat "detail-mark" "detail-mark" mina.id "Mina says her mark belongs to the old piece. Keeping that piece lets her see it later; putting in a plain spare will not automatically copy the mark." "Mina explained the old mark." :after #("look-old") :pattern "ask ?thing why the mark matters")
+ (Beat "detail-spare" "detail-spare" salim.id "Salim says the spare is a separate plain piece. He can fit it only if Mina chooses, and even then she should test the board lightly before relying on it." "Salim explained the spare side." :after #("set-out") :pattern "ask ?thing about the spare side")
+ (Beat "detail-choice" "detail-choice" nora.id "Nora says a spare can make the board usable today, while waiting keeps the marked piece available for another repair. Mina can choose after she sees the test." "Nora compared the plans." :after #("discuss") :pattern "ask ?thing what the choice changes")
+ (Beat "detail-path" "detail-path" nora.id "Nora says her table is beside the public path. She asks the group to keep the board and tray on the table, leaving space for people to pass. Mina can stop drawing and move her things if the table must be cleared." "Nora explained the clear path." :after #("set-out") :pattern "ask ?thing about the public path")
+ (Beat "detail-drawing" "detail-drawing" mina.id "Mina says a raised board lets her see the page without leaning so far. A flat board is still usable for a short drawing, but she would notice the difference. She does not need to decide that the spare is better just because it is ready." "Mina explained why the board position matters." :after #("ask-mina") :pattern "ask ?thing about drawing flat")
+ ) :rooms [street.id road.id home.id] :closed [home.id] :cast {salim.id street.id mina.id street.id nora.id street.id} :props {table None board mina.id old None spare None start None rest None joint None tray None mark None draw-line None note None}
+ :local {table (Entity "feature" "Nora's table" #("table") "A table beside the public path.") board (Entity "feature" "Mina's drawing board" #("drawing board" "board") "Mina's small board for drawing.") old (Entity "feature" "the marked old side" #("old side") "The old side has Mina's mark.") spare (Entity "feature" "the plain spare side" #("spare side") "A separate plain side for the board.") start (Entity "feature" "the raised board place" #("raised place") "A place where the board can stand for a light test.") rest (Entity "feature" "the flat board place" #("flat place") "A place where the board can lie flat.") joint (Entity "feature" "the board joint" #("joint") "The place where a side can fit to support the board.") tray (Entity "feature" "the side tray" #("tray") "A tray for the old marked piece.") mark (Entity "feature" "Mina's mark" #("mark") "Mina's mark remains on the old side.") draw-line (Entity "feature" "the small test line" #("test line") "Mina drew this small line during her light test.") note (Entity "feature" "the drawing paper" #("paper") "Mina's paper for the light drawing test.")}
+ :fixtures [table board old spare start rest joint tray mark draw-line note] :open-holders {table "on" board "on" joint "in" tray "on" old "on" note "on" start "on" rest "on"} :aliases {salim.id #("salim") mina.id #("mina") nora.id #("nora")}
+ :answers {"where is the marked old side" old-place "what did mina choose" choice "what did the board test show" test-state "what is the drawing plan" result} :village v))
+(defclass SalimBoardSupport [story-type]
+ (defn description [self item] (if (= item board) (+ (at-item self board) " " (test-state self)) (.description (super) item)))
+ (defn play-beat [self beat] (cond (= beat.id "detail-owner") (.play-beat (super) (beat._replace :reply (+ "Mina owns the board and decides about changing it. " (choice self)))) (= beat.id "detail-choice") (.play-beat (super) (beat._replace :reply (+ (choice self) " " (result self)))) True (.play-beat (super) beat))))
+(setv story-type SalimBoardSupport)
+(setv walkthroughs {"end-spare" #("ask salim about the drawing board" "ask mina about the marked side" "ask nora about the table" "ask mina to permit the test" "set out the board with salim" "look over the marked side with mina" "test the old side with salim" "discuss the two board plans with nora" "choose the spare side with mina" "fit the spare side with salim" "test the spare side with mina" "finish with the spare side with mina") "end-wait" #("ask salim about the drawing board" "ask mina about the marked side" "ask nora about the table" "ask mina to permit the test" "set out the board with salim" "look over the marked side with mina" "test the old side with salim" "discuss the two board plans with nora" "choose to keep the old side with mina" "save the marked side with salim" "check the saved side with mina" "finish with the marked side with mina")})
+(when (= __name__ "__main__") (when (in "--play" sys.argv) (play-connected story-type)))

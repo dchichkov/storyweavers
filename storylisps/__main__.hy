@@ -38,7 +38,7 @@
   (setv baseline (.add-mutually-exclusive-group parser))
   (.add-argument baseline "--archive" :type pathlib.Path :help "Load the historical SHRDLU restoration checkout.")
   (.add-argument baseline "--compact" :action "store_true" :help "Use the compact Hy baseline.")
-  (.add-argument baseline "--world" :choices #("puddles" "street" "pirates" "library" "alderbank") :help "Choose the starting world.")
+  (.add-argument baseline "--world" :choices #("puddles" "street" "pirates" "library" "alderbank" "village-roads") :help "Choose the starting world.")
   (.add-argument parser "--linked" :action "store_true" :help "Travel between playable worlds in one journey.")
   (.add-argument parser "--premise" :help "Choose a starting problem in the selected world.")
   (.add-argument parser "--samples" :type int :help "Print this many playthroughs per selected story, offline by default.")
@@ -56,7 +56,7 @@
   (.add-argument persistence "--session-only" :action "store_true" :help "Start with an empty extension set and keep it in memory.")
   (setv args (.parse-args parser)
         story None
-        linked (or args.linked (in args.world #("street" "alderbank")))
+        linked (or args.linked (in args.world #("street" "alderbank" "village-roads")))
         start (or args.world "puddles"))
   (when (and (or args.jsonl args.summary args.unique args.unique-plot) (is args.samples None))
     (.error parser "Sampling output flags require --samples."))
@@ -69,9 +69,13 @@
     (.error parser "--sample-luna requires --samples and a live Luna connection."))
   (when (and (is-not args.samples None) (or (<= args.samples 0) args.archive args.compact))
     (.error parser "--samples needs a positive count and uses the adventure worlds."))
+  (when (and (is-not args.samples None) (= start "village-roads"))
+    (.error parser "Use hy -m storylisps.village.edition --sample COUNT to sample the published village stories."))
   (when linked
-    (import .adventures.linked-story [linked-story emit-linked world-types])
-    (setv story (get world-types start)))
+    (import .adventures.linked-story [emit-linked world-types])
+    (setv story (if (= start "village-roads")
+      (do (import .village.edition [VillageRoads]) VillageRoads)
+      (get world-types start))))
   (when (and (not linked) (or args.world (is-not args.samples None)))
     (import .adventures.puddles [Puddles])
     (import .adventures.pirates [Pirates])
@@ -93,7 +97,10 @@
   (defn proposer-for [world-type]
     (when (not args.offline)
       (import .adventures.runtime [authoring-prefix])
-      (luna-proposer key (if world-type (authoring-prefix world-type linked) instructions)
+      (luna-proposer key (cond
+          (not world-type) instructions
+          (= world-type.title "Village roads") world-type.instructions
+          True (authoring-prefix world-type linked))
         (when args.luna-stats report-luna))))
   (when (and args.sample-luna (not key)) (.error parser "Set OPENAI_API_KEY or use --api-key-file to sample Luna."))
   (when (and story (not linked) (is args.samples None))
@@ -120,7 +127,9 @@
     (when (and (not (or story args.compact)) (not archive))
       (.error parser "Set --archive to a SHRDLU restoration checkout, or use --compact."))
     (with [session (cond
-                      linked (nullcontext (linked-story start args.premise :proposer-for proposer-for :log-for log-for))
+                      linked (do
+                        (import .village.edition [village-journey])
+                        (nullcontext (village-journey start :premise args.premise :proposer-for proposer-for :log-for log-for)))
                       story (nullcontext (AdventureSession world :propose (proposer-for story) :rule-log (log-for args.world)))
                       archive (HistoricalSession archive :propose (proposer-for None) :rule-log (log-for None))
                       True (nullcontext (Session :propose (proposer-for None) :rule-log (log-for None))))]

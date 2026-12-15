@@ -265,6 +265,8 @@ used the ordinary command when Luna skipped one harbor phrase.
 [1,000-run summary](.samples/integration-20261202/linked-summary.json) ·
 [State checks](.samples/integration-20261202/checks.json)
 
+The [sampled vocabulary](vocabulary/README.md) freezes 4,176 word forms for comparing future runs and records what a 4,000-word cutoff would lose.
+
 ## Library and the Terra authoring trial · 2026-11-28
 
 ```sh

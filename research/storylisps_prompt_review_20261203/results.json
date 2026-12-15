@@ -1,0 +1,617 @@
+{
+  "date": "2026-12-03",
+  "question": "Does a short, concrete request for player-command evidence catch repairs after the usual audit?",
+  "prompts": {
+    "usual_first": "Follow the existing authoring guidance and stop when the normal scoped audit first passes and the draft would otherwise be ready for handoff.",
+    "general_review": "Review the draft for consistency, playability, and possible problems. Fix any problems you find.",
+    "focused_replay": "Pick the moment most likely to lie to a player. Through ordinary commands, show the same observation before and after it, one tempting action that must fail without changing state, and a late question after the player has moved on. Check that the reply and concrete holders agree. Fix what the replay finds.",
+    "conditional_instruction": "If lid/cover/reveal, make that moment the inspection and include the plain room list."
+  },
+  "measures": {
+    "drafts": 3,
+    "drafts_with_repairs_found_by_focused_replay": 2,
+    "defects_found_by_focused_replay": 3,
+    "general_review_drafts": 1,
+    "defects_found_by_general_review": 0,
+    "ordinary_audit_samples_per_version": 24,
+    "audit_reference": "Storylisps checkpoint 472, 5,530 forms",
+    "time_basis": "Approximate active minutes reported by authors, without instrumentation."
+  },
+  "limits": [
+    "The three scene premises differ. The focused review always followed the ordinary review.",
+    "The general prompt was tested once, before the focused prompt on the same story, with unmatched active time.",
+    "Counted defects are discrepancies corrected before handoff and reproduced against saved snapshots. Remaining bugs, repair time saved, and a collection-wide repair rate were unmeasured."
+  ],
+  "reproduce": {
+    "source": "Use the current world source for the final stage. Apply the corresponding -before.patch to a copy to reconstruct the earlier stage. The Token Slot source and the Screen general-review snapshot were byte-identical to their respective baselines.",
+    "example": "hy -c '(import runpy sys) (setv sys.argv (cut sys.argv 1 None)) (runpy.run-path (get sys.argv 0) :run-name \"__main__\")' research/storylisps_prompt_review_20261203/replay.py mika storylisps/village/worlds/coppermead_mika_reading.hy",
+    "audit_option": "Pass --against with the absolute or relative path to the checkpoint 472 word list to repeat the scoped audit as part of the replay."
+  },
+  "cases": {
+    "mika": {
+      "slug": "coppermead-mika-reading",
+      "minutes_focused": [
+        3,
+        3
+      ],
+      "usual_repairs_reported_by_author": [
+        "Private home access",
+        "Actual seat positions",
+        "Parser patterns containing apostrophes"
+      ],
+      "focused_repairs": [
+        "The answer credited only Mika's choice after Ren read.",
+        "The delayed seat dialogue still spoke as if Ren's reading was ahead."
+      ],
+      "stages": {
+        "before": {
+          "source_sha256": "e03acecc41eb5b417c9c03a6f94a4269f1444a81ecb7dd70ab143f1055a8b86e",
+          "before_choice": {
+            "replies": {
+              "Who read the whole page?": "Mika has not yet chosen how to share the page.",
+              "Where is Ren?": "Ren Tan is on the near seat.",
+              "Where is the story copy?": "The separate story copy is on the reading table."
+            },
+            "positions": {
+              "ren-tan": "mika-near-seat",
+              "mika-reading-copy": "mika-reading-table"
+            }
+          },
+          "early_attempt": {
+            "command": "Read the copy with Ren.",
+            "reply": "There's something to discover or put right first.",
+            "unchanged": true
+          },
+          "after_choice": {
+            "command": "choose ren to read with mika",
+            "reply": "Mika chooses to ask Ren to read. 'May I give you the copy?' they ask. Ren agrees and moves back to the far seat. Mika and Jay sit by the table so they can listen together. The separate copy remains on the table until Mika actually gives it to Ren.",
+            "replies": {
+              "Who read the whole page?": "Mika chose to let Ren read a separate copy from the far place.",
+              "Where is Ren?": "Ren Tan is on the far seat.",
+              "Where is the story copy?": "The separate story copy is on the reading table."
+            },
+            "positions": {
+              "ren-tan": "mika-far-seat",
+              "mika-reading-copy": "mika-reading-table"
+            }
+          },
+          "after_gift": {
+            "command": "give the copy to ren with mika",
+            "reply": "Mika hands Ren the separate copy. Mika keeps the original page and sits with Jay. Ren checks that this is the same short story and asks whether Mika is ready to listen. Mika says yes. The copy is in Ren's hands; the reading has not yet begun.",
+            "replies": {
+              "Who read the whole page?": "Mika chose to let Ren read a separate copy from the far place.",
+              "Where is Ren?": "Ren Tan is on the far seat.",
+              "Where is the story copy?": "Ren Tan has the separate story copy."
+            },
+            "positions": {
+              "ren-tan": "mika-far-seat",
+              "mika-reading-copy": "ren-tan"
+            }
+          },
+          "after_reading": {
+            "command": "read the copy with ren",
+            "reply": "Ren reads from the far place: a bird came to the tree, waited for rain and went home. Mika and Jay hear the last word, tree, and Jay asks to hear the ending once more. Ren reads it again. Mika listens beside Jay; they chose a different reader rather than changing their own quiet voice.",
+            "replies": {
+              "Who read the whole page?": "Mika chose to let Ren read a separate copy from the far place.",
+              "Where is Ren?": "Ren Tan is on the far seat.",
+              "Where is the story copy?": "Ren Tan has the separate story copy."
+            },
+            "positions": {
+              "ren-tan": "mika-far-seat",
+              "mika-reading-copy": "ren-tan"
+            }
+          },
+          "late_conversation": {
+            "command": "Ask Ren about the seats.",
+            "reply": "Ren points to the two seats. They tried the line from the far seat first and then the near seat. Ren can stay near for Mika's reading or move back to the far seat for their own turn. The seats stay in their places; Ren is the one who moves."
+          },
+          "finished": {
+            "command": "finish the ren reading with jay",
+            "reply": "Jay writes that Ren read the copy from the far seat while Mika and Jay listened together. Ren hands the separate copy back to Mika, who keeps it with the original. Ren stays at the far seat. Mika says hearing Jay laugh at the ending was worth giving up their own turn to read.\nRen reads a copy while Mika listens with Jay.",
+            "replies": {
+              "Who read the whole page?": "Mika gave Ren a separate copy, and Ren read it from the far place with Mika's agreement.",
+              "Where is Ren?": "Ren Tan is on the far seat.",
+              "Where is the story copy?": "Mika North has the separate story copy."
+            },
+            "positions": {
+              "ren-tan": "mika-far-seat",
+              "mika-reading-copy": "mika-north"
+            }
+          },
+          "normal_audit": {
+            "samples": 24,
+            "title": "Mika's Last Word",
+            "entry_room": "copper-way",
+            "source_bytes": 16627,
+            "focus": "mika-north",
+            "route_commands": 47,
+            "beat_commands": 26,
+            "manual_routes": 3,
+            "state_questions": 300,
+            "endings": [
+              "mika-reads-near",
+              "ren-reads-copy"
+            ],
+            "forms_outside_reference": []
+          }
+        },
+        "after_focused": {
+          "source_sha256": "cf00c21860d2cfbbcdf39fa27fd371ce7a4b32465099765221c4f30948d1c2bf",
+          "before_choice": {
+            "replies": {
+              "Who read the whole page?": "Mika has not yet chosen how to share the page.",
+              "Where is Ren?": "Ren Tan is on the near seat.",
+              "Where is the story copy?": "The separate story copy is on the reading table."
+            },
+            "positions": {
+              "ren-tan": "mika-near-seat",
+              "mika-reading-copy": "mika-reading-table"
+            }
+          },
+          "early_attempt": {
+            "command": "Read the copy with Ren.",
+            "reply": "There's something to discover or put right first.",
+            "unchanged": true
+          },
+          "after_choice": {
+            "command": "choose ren to read with mika",
+            "reply": "Mika chooses to ask Ren to read. 'May I give you the copy?' they ask. Ren agrees and moves back to the far seat. Mika and Jay sit by the table so they can listen together. The separate copy remains on the table until Mika actually gives it to Ren.",
+            "replies": {
+              "Who read the whole page?": "Mika chose to let Ren read a separate copy from the far place.",
+              "Where is Ren?": "Ren Tan is on the far seat.",
+              "Where is the story copy?": "The separate story copy is on the reading table."
+            },
+            "positions": {
+              "ren-tan": "mika-far-seat",
+              "mika-reading-copy": "mika-reading-table"
+            }
+          },
+          "after_gift": {
+            "command": "give the copy to ren with mika",
+            "reply": "Mika hands Ren the separate copy. Mika keeps the original page and sits with Jay. Ren checks that this is the same short story and asks whether Mika is ready to listen. Mika says yes. The copy is in Ren's hands; the reading has not yet begun.",
+            "replies": {
+              "Who read the whole page?": "Mika chose to let Ren read a separate copy from the far place.",
+              "Where is Ren?": "Ren Tan is on the far seat.",
+              "Where is the story copy?": "Ren Tan has the separate story copy."
+            },
+            "positions": {
+              "ren-tan": "mika-far-seat",
+              "mika-reading-copy": "ren-tan"
+            }
+          },
+          "after_reading": {
+            "command": "read the copy with ren",
+            "reply": "Ren reads from the far place: a bird came to the tree, waited for rain and went home. Mika and Jay hear the last word, tree, and Jay asks to hear the ending once more. Ren reads it again. Mika listens beside Jay; they chose a different reader rather than changing their own quiet voice.",
+            "replies": {
+              "Who read the whole page?": "Mika gave Ren a separate copy, and Ren read it from the far place with Mika's agreement.",
+              "Where is Ren?": "Ren Tan is on the far seat.",
+              "Where is the story copy?": "Ren Tan has the separate story copy."
+            },
+            "positions": {
+              "ren-tan": "mika-far-seat",
+              "mika-reading-copy": "ren-tan"
+            }
+          },
+          "late_conversation": {
+            "command": "Ask Ren about the seats.",
+            "reply": "Ren points to the two seats. They tried the line from the far seat first and then the near seat. The plan for Mika's reading uses the near seat; the plan for Ren's turn uses the far seat. The seats stay in their places; Ren is the one who moves."
+          },
+          "finished": {
+            "command": "finish the ren reading with jay",
+            "reply": "Jay writes that Ren read the copy from the far seat while Mika and Jay listened together. Ren hands the separate copy back to Mika, who keeps it with the original. Ren stays at the far seat. Mika says hearing Jay laugh at the ending was worth giving up their own turn to read.\nRen reads a copy while Mika listens with Jay.",
+            "replies": {
+              "Who read the whole page?": "Mika gave Ren a separate copy, and Ren read it from the far place with Mika's agreement.",
+              "Where is Ren?": "Ren Tan is on the far seat.",
+              "Where is the story copy?": "Mika North has the separate story copy."
+            },
+            "positions": {
+              "ren-tan": "mika-far-seat",
+              "mika-reading-copy": "mika-north"
+            }
+          },
+          "normal_audit": {
+            "samples": 24,
+            "title": "Mika's Last Word",
+            "entry_room": "copper-way",
+            "source_bytes": 16634,
+            "focus": "mika-north",
+            "route_commands": 47,
+            "beat_commands": 26,
+            "manual_routes": 3,
+            "state_questions": 300,
+            "endings": [
+              "mika-reads-near",
+              "ren-reads-copy"
+            ],
+            "forms_outside_reference": []
+          }
+        }
+      }
+    },
+    "screen": {
+      "slug": "coppermead-screen-signal",
+      "minutes_general": [
+        1,
+        2
+      ],
+      "minutes_focused": [
+        3,
+        4
+      ],
+      "usual_repairs_reported_by_author": [
+        "The practice board itself gave away the move.",
+        "Card positions needed concrete holders.",
+        "The answer lagged after the reveal.",
+        "A delayed conversation used the wrong tense."
+      ],
+      "general_repairs": [],
+      "focused_repairs": [
+        "The closed screen's hidden card appeared in plain look and could be directly inspected. Both paths now deny access until the screen opens."
+      ],
+      "stages": {
+        "before": {
+          "source_sha256": "83d98d82223ee812374f7cb3dc45a4422d35ce9bb62b834bd281261f3bb6a92b",
+          "before_move": {
+            "replies": {
+              "Look.": "You are at Folding Screen.\nHere you can see Ula Dunn, June Cope, Selma Kaur, Folding Screen location marker, screen game table, arrow game board, arrow start place, arrow left place, arrow right place, movable game arrow, folding screen panel, closed panel place, open panel place, June's move card, hidden card place, visible card place, spoken cue note.\nYou can go to Copper Notice Room.",
+              "Look at the move card.": "June's card for this game.",
+              "Look at the card arrow.": "June's card arrow is out of reach.",
+              "Visibility?": "The screen remains closed; June has said LEFT, but the card itself is still hidden.",
+              "Move?": "June has called LEFT; Selma has not yet moved the arrow."
+            },
+            "positions": {
+              "screen-signal-card": "screen-signal-hidden-card-place",
+              "screen-signal-panel": "screen-signal-closed",
+              "screen-signal-arrow": "screen-signal-start",
+              "screen-signal-secret": null
+            }
+          },
+          "early_attempt": {
+            "command": "Open the screen after the cue with Ula.",
+            "reply": "There's something to discover or put right first.",
+            "unchanged": true
+          },
+          "before_reveal": {
+            "replies": {
+              "Look.": "You are at Folding Screen.\nHere you can see Ula Dunn, June Cope, Selma Kaur, Folding Screen location marker, screen game table, arrow game board, arrow start place, arrow left place, arrow right place, movable game arrow, folding screen panel, closed panel place, open panel place, June's move card, hidden card place, visible card place, spoken cue note.\nYou can go to Copper Notice Room.",
+              "Look at the move card.": "June's card for this game.",
+              "Look at the card arrow.": "June's card arrow is out of reach.",
+              "Visibility?": "The screen remains closed; June has said LEFT, but the card itself is still hidden.",
+              "Move?": "Selma turned left after the spoken cue; the hidden card has not yet been revealed."
+            },
+            "positions": {
+              "screen-signal-card": "screen-signal-hidden-card-place",
+              "screen-signal-panel": "screen-signal-closed",
+              "screen-signal-arrow": "screen-signal-left",
+              "screen-signal-secret": null
+            }
+          },
+          "reveal": {
+            "command": "Open the screen after the cue with Ula.",
+            "reply": "After Selma's move, Ula opens the screen. June turns the actual card so Selma can see its face: an arrow points left. Selma compares that face with the practice arrow already at the left place. The card agrees with June's spoken cue and with Selma's move. The panel remains open so everyone can inspect the card and the board."
+          },
+          "after_reveal": {
+            "replies": {
+              "Look.": "You are at Folding Screen.\nHere you can see Ula Dunn, June Cope, Selma Kaur, Folding Screen location marker, screen game table, arrow game board, arrow start place, arrow left place, arrow right place, movable game arrow, folding screen panel, closed panel place, open panel place, June's move card, hidden card place, visible card place, June's card arrow, spoken cue note, matching arrows note.\nYou can go to Copper Notice Room.",
+              "Look at the move card.": "June's card for this game.",
+              "Look at the card arrow.": "The arrow on June's card points left.",
+              "Visibility?": "The screen panel is open and June's card is visible: its arrow points left.",
+              "Move?": "Selma turned left after the spoken cue; the revealed card now matches."
+            },
+            "positions": {
+              "screen-signal-card": "screen-signal-shown-card-place",
+              "screen-signal-panel": "screen-signal-open",
+              "screen-signal-arrow": "screen-signal-left",
+              "screen-signal-secret": "screen-signal-card"
+            }
+          },
+          "late_conversation": "Selma recalls the earlier view test: with the panel closed, she could not see the face of June's card from her agreed place. That was what she saw from that position, not a claim that the card had no mark. Opening the screen lets the group check the actual face. June agrees that the chosen rule determines whether the check happens before or after the move.",
+          "normal_audit": {
+            "samples": 24,
+            "title": "Before the Screen Opens",
+            "entry_room": "bell-green",
+            "source_bytes": 19654,
+            "focus": "copper-notice-room-folding-screen",
+            "route_commands": 53,
+            "beat_commands": 22,
+            "manual_routes": 3,
+            "state_questions": 280,
+            "endings": [
+              "finish-call",
+              "finish-open"
+            ],
+            "forms_outside_reference": []
+          }
+        },
+        "after_general": {
+          "source_sha256": "83d98d82223ee812374f7cb3dc45a4422d35ce9bb62b834bd281261f3bb6a92b",
+          "before_move": {
+            "replies": {
+              "Look.": "You are at Folding Screen.\nHere you can see Ula Dunn, June Cope, Selma Kaur, Folding Screen location marker, screen game table, arrow game board, arrow start place, arrow left place, arrow right place, movable game arrow, folding screen panel, closed panel place, open panel place, June's move card, hidden card place, visible card place, spoken cue note.\nYou can go to Copper Notice Room.",
+              "Look at the move card.": "June's card for this game.",
+              "Look at the card arrow.": "June's card arrow is out of reach.",
+              "Visibility?": "The screen remains closed; June has said LEFT, but the card itself is still hidden.",
+              "Move?": "June has called LEFT; Selma has not yet moved the arrow."
+            },
+            "positions": {
+              "screen-signal-card": "screen-signal-hidden-card-place",
+              "screen-signal-panel": "screen-signal-closed",
+              "screen-signal-arrow": "screen-signal-start",
+              "screen-signal-secret": null
+            }
+          },
+          "early_attempt": {
+            "command": "Open the screen after the cue with Ula.",
+            "reply": "There's something to discover or put right first.",
+            "unchanged": true
+          },
+          "before_reveal": {
+            "replies": {
+              "Look.": "You are at Folding Screen.\nHere you can see Ula Dunn, June Cope, Selma Kaur, Folding Screen location marker, screen game table, arrow game board, arrow start place, arrow left place, arrow right place, movable game arrow, folding screen panel, closed panel place, open panel place, June's move card, hidden card place, visible card place, spoken cue note.\nYou can go to Copper Notice Room.",
+              "Look at the move card.": "June's card for this game.",
+              "Look at the card arrow.": "June's card arrow is out of reach.",
+              "Visibility?": "The screen remains closed; June has said LEFT, but the card itself is still hidden.",
+              "Move?": "Selma turned left after the spoken cue; the hidden card has not yet been revealed."
+            },
+            "positions": {
+              "screen-signal-card": "screen-signal-hidden-card-place",
+              "screen-signal-panel": "screen-signal-closed",
+              "screen-signal-arrow": "screen-signal-left",
+              "screen-signal-secret": null
+            }
+          },
+          "reveal": {
+            "command": "Open the screen after the cue with Ula.",
+            "reply": "After Selma's move, Ula opens the screen. June turns the actual card so Selma can see its face: an arrow points left. Selma compares that face with the practice arrow already at the left place. The card agrees with June's spoken cue and with Selma's move. The panel remains open so everyone can inspect the card and the board."
+          },
+          "after_reveal": {
+            "replies": {
+              "Look.": "You are at Folding Screen.\nHere you can see Ula Dunn, June Cope, Selma Kaur, Folding Screen location marker, screen game table, arrow game board, arrow start place, arrow left place, arrow right place, movable game arrow, folding screen panel, closed panel place, open panel place, June's move card, hidden card place, visible card place, June's card arrow, spoken cue note, matching arrows note.\nYou can go to Copper Notice Room.",
+              "Look at the move card.": "June's card for this game.",
+              "Look at the card arrow.": "The arrow on June's card points left.",
+              "Visibility?": "The screen panel is open and June's card is visible: its arrow points left.",
+              "Move?": "Selma turned left after the spoken cue; the revealed card now matches."
+            },
+            "positions": {
+              "screen-signal-card": "screen-signal-shown-card-place",
+              "screen-signal-panel": "screen-signal-open",
+              "screen-signal-arrow": "screen-signal-left",
+              "screen-signal-secret": "screen-signal-card"
+            }
+          },
+          "late_conversation": "Selma recalls the earlier view test: with the panel closed, she could not see the face of June's card from her agreed place. That was what she saw from that position, not a claim that the card had no mark. Opening the screen lets the group check the actual face. June agrees that the chosen rule determines whether the check happens before or after the move.",
+          "normal_audit": {
+            "samples": 24,
+            "title": "Before the Screen Opens",
+            "entry_room": "bell-green",
+            "source_bytes": 19654,
+            "focus": "copper-notice-room-folding-screen",
+            "route_commands": 53,
+            "beat_commands": 22,
+            "manual_routes": 3,
+            "state_questions": 280,
+            "endings": [
+              "finish-call",
+              "finish-open"
+            ],
+            "forms_outside_reference": []
+          }
+        },
+        "after_focused": {
+          "source_sha256": "394c67be45402453b73ffce5fdfafe15dd48610806ce47b112e23b1518fe2f79",
+          "before_move": {
+            "replies": {
+              "Look.": "You are at Folding Screen.\nHere you can see Ula Dunn, June Cope, Selma Kaur, Folding Screen location marker, screen game table, arrow game board, arrow start place, arrow left place, arrow right place, movable game arrow, folding screen panel, closed panel place, open panel place, hidden card place, visible card place, spoken cue note.\nYou can go to Copper Notice Room.",
+              "Look at the move card.": "June's move card is out of reach.",
+              "Look at the card arrow.": "June's card arrow is out of reach.",
+              "Visibility?": "The screen remains closed; June has said LEFT, but the card itself is still hidden.",
+              "Move?": "June has called LEFT; Selma has not yet moved the arrow."
+            },
+            "positions": {
+              "screen-signal-card": "screen-signal-hidden-card-place",
+              "screen-signal-panel": "screen-signal-closed",
+              "screen-signal-arrow": "screen-signal-start",
+              "screen-signal-secret": null
+            }
+          },
+          "early_attempt": {
+            "command": "Open the screen after the cue with Ula.",
+            "reply": "There's something to discover or put right first.",
+            "unchanged": true
+          },
+          "before_reveal": {
+            "replies": {
+              "Look.": "You are at Folding Screen.\nHere you can see Ula Dunn, June Cope, Selma Kaur, Folding Screen location marker, screen game table, arrow game board, arrow start place, arrow left place, arrow right place, movable game arrow, folding screen panel, closed panel place, open panel place, hidden card place, visible card place, spoken cue note.\nYou can go to Copper Notice Room.",
+              "Look at the move card.": "June's move card is out of reach.",
+              "Look at the card arrow.": "June's card arrow is out of reach.",
+              "Visibility?": "The screen remains closed; June has said LEFT, but the card itself is still hidden.",
+              "Move?": "Selma turned left after the spoken cue; the hidden card has not yet been revealed."
+            },
+            "positions": {
+              "screen-signal-card": "screen-signal-hidden-card-place",
+              "screen-signal-panel": "screen-signal-closed",
+              "screen-signal-arrow": "screen-signal-left",
+              "screen-signal-secret": null
+            }
+          },
+          "reveal": {
+            "command": "Open the screen after the cue with Ula.",
+            "reply": "After Selma's move, Ula opens the screen. June turns the actual card so Selma can see its face: an arrow points left. Selma compares that face with the practice arrow already at the left place. The card agrees with June's spoken cue and with Selma's move. The panel remains open so everyone can inspect the card and the board."
+          },
+          "after_reveal": {
+            "replies": {
+              "Look.": "You are at Folding Screen.\nHere you can see Ula Dunn, June Cope, Selma Kaur, Folding Screen location marker, screen game table, arrow game board, arrow start place, arrow left place, arrow right place, movable game arrow, folding screen panel, closed panel place, open panel place, June's move card, hidden card place, visible card place, June's card arrow, spoken cue note, matching arrows note.\nYou can go to Copper Notice Room.",
+              "Look at the move card.": "June's card for this game.",
+              "Look at the card arrow.": "The arrow on June's card points left.",
+              "Visibility?": "The screen panel is open and June's card is visible: its arrow points left.",
+              "Move?": "Selma turned left after the spoken cue; the revealed card now matches."
+            },
+            "positions": {
+              "screen-signal-card": "screen-signal-shown-card-place",
+              "screen-signal-panel": "screen-signal-open",
+              "screen-signal-arrow": "screen-signal-left",
+              "screen-signal-secret": "screen-signal-card"
+            }
+          },
+          "late_conversation": "Selma recalls the earlier view test: with the panel closed, she could not see the face of June's card from her agreed place. That was what she saw from that position, not a claim that the card had no mark. Opening the screen lets the group check the actual face. June agrees that the chosen rule determines whether the check happens before or after the move.",
+          "normal_audit": {
+            "samples": 24,
+            "title": "Before the Screen Opens",
+            "entry_room": "bell-green",
+            "source_bytes": 19901,
+            "focus": "copper-notice-room-folding-screen",
+            "route_commands": 53,
+            "beat_commands": 22,
+            "manual_routes": 3,
+            "state_questions": 280,
+            "endings": [
+              "finish-call",
+              "finish-open"
+            ],
+            "forms_outside_reference": []
+          }
+        }
+      }
+    },
+    "token": {
+      "slug": "eastgate-token-two-names",
+      "minutes_focused": [
+        3,
+        3
+      ],
+      "usual_repairs_reported_by_author": [
+        "Overlapping ask patterns",
+        "Premature prose about the waiting trays",
+        "The agreement answer lagged",
+        "Premature calls needed a specific reply"
+      ],
+      "focused_repairs": [],
+      "stages": {
+        "before": {
+          "source_sha256": "0cffe31b4ef376677e5aef3cfe4b9496a5617e4c0afd34a314d97ce11ed4194b",
+          "before_correction": {
+            "replies": {
+              "Which names match the tokens?": "Token one is on Mina's tray and token two on Bina's, while the cards name Bina for one and Mina for two.",
+              "Look at one card": "The original card says one: Bina.",
+              "Look at two card": "The original card says two: Mina.",
+              "Look at minas tray": "Mina's tray holds token one.",
+              "Look at binas tray": "Bina's tray holds token two."
+            },
+            "positions": {
+              "token-name-one": "token-name-mina-tray",
+              "token-name-two": "token-name-bina-tray",
+              "token-name-one-card": "market-box-office-token-slot",
+              "token-name-two-card": "market-box-office-token-slot"
+            }
+          },
+          "early_attempt": {
+            "command": "Call the first turn for Mina with Jem.",
+            "reply": "First correct both name cards and check the tokens.",
+            "unchanged": true
+          },
+          "after_correction": {
+            "replies": {
+              "Which names match the tokens?": "Token one remains on Mina's tray and token two on Bina's; the corrected cards name Mina for one and Bina for two.",
+              "Look at one card": "The corrected card says one: Mina.",
+              "Look at two card": "The corrected card says two: Bina.",
+              "Look at minas tray": "Mina's tray holds token one.",
+              "Look at binas tray": "Bina's tray holds token two."
+            },
+            "positions": {
+              "token-name-one": "token-name-mina-tray",
+              "token-name-two": "token-name-bina-tray",
+              "token-name-one-card": "market-box-office-token-slot",
+              "token-name-two-card": "market-box-office-token-slot"
+            }
+          },
+          "late_conversation": "Token one remains on Mina's tray and token two on Bina's; the corrected cards name Mina for one and Bina for two.",
+          "first_turn": "Jem called Mina for token one, and Mina answered with her sentence; Bina's second turn is still to come.",
+          "final_positions": {
+            "token-name-one": "token-name-mina-tray",
+            "token-name-two": "token-name-bina-tray",
+            "token-name-one-card": "market-box-office-token-slot",
+            "token-name-two-card": "market-box-office-token-slot"
+          },
+          "normal_audit": {
+            "samples": 24,
+            "title": "Two Names at the Token Slot",
+            "entry_room": "market-walk",
+            "source_bytes": 20843,
+            "focus": "market-box-office-token-slot",
+            "route_commands": 57,
+            "beat_commands": 23,
+            "manual_routes": 3,
+            "state_questions": 180,
+            "endings": [
+              "finish-swap",
+              "finish-correct"
+            ],
+            "forms_outside_reference": []
+          }
+        },
+        "after_focused": {
+          "source_sha256": "0cffe31b4ef376677e5aef3cfe4b9496a5617e4c0afd34a314d97ce11ed4194b",
+          "before_correction": {
+            "replies": {
+              "Which names match the tokens?": "Token one is on Mina's tray and token two on Bina's, while the cards name Bina for one and Mina for two.",
+              "Look at one card": "The original card says one: Bina.",
+              "Look at two card": "The original card says two: Mina.",
+              "Look at minas tray": "Mina's tray holds token one.",
+              "Look at binas tray": "Bina's tray holds token two."
+            },
+            "positions": {
+              "token-name-one": "token-name-mina-tray",
+              "token-name-two": "token-name-bina-tray",
+              "token-name-one-card": "market-box-office-token-slot",
+              "token-name-two-card": "market-box-office-token-slot"
+            }
+          },
+          "early_attempt": {
+            "command": "Call the first turn for Mina with Jem.",
+            "reply": "First correct both name cards and check the tokens.",
+            "unchanged": true
+          },
+          "after_correction": {
+            "replies": {
+              "Which names match the tokens?": "Token one remains on Mina's tray and token two on Bina's; the corrected cards name Mina for one and Bina for two.",
+              "Look at one card": "The corrected card says one: Mina.",
+              "Look at two card": "The corrected card says two: Bina.",
+              "Look at minas tray": "Mina's tray holds token one.",
+              "Look at binas tray": "Bina's tray holds token two."
+            },
+            "positions": {
+              "token-name-one": "token-name-mina-tray",
+              "token-name-two": "token-name-bina-tray",
+              "token-name-one-card": "market-box-office-token-slot",
+              "token-name-two-card": "market-box-office-token-slot"
+            }
+          },
+          "late_conversation": "Token one remains on Mina's tray and token two on Bina's; the corrected cards name Mina for one and Bina for two.",
+          "first_turn": "Jem called Mina for token one, and Mina answered with her sentence; Bina's second turn is still to come.",
+          "final_positions": {
+            "token-name-one": "token-name-mina-tray",
+            "token-name-two": "token-name-bina-tray",
+            "token-name-one-card": "market-box-office-token-slot",
+            "token-name-two-card": "market-box-office-token-slot"
+          },
+          "normal_audit": {
+            "samples": 24,
+            "title": "Two Names at the Token Slot",
+            "entry_room": "market-walk",
+            "source_bytes": 20843,
+            "focus": "market-box-office-token-slot",
+            "route_commands": 57,
+            "beat_commands": 23,
+            "manual_routes": 3,
+            "state_questions": 180,
+            "endings": [
+              "finish-swap",
+              "finish-correct"
+            ],
+            "forms_outside_reference": []
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2992 @@
+--- /dev/null
++++ b/storylisps/village/worlds/primrose_abel_nunn_pocket_ruler.hy
+@@ -0,0 +1,269 @@
++"A count that grows when the ruler goes back over its own steps."
++
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item])
++
++(setv v (Village)
++      ruler (v.fact "abel-nunn-pocket-ruler")
++      abel (v.fact "abel-nunn")
++      tari (v.fact "tari-day")
++      blythe (v.fact "blythe-pope")
++      road (v.fact "primrose-road")
++      meadow (v.fact "low-meadow")
++      home (v.fact "primrose-29-primrose-road"))
++
++(assert (= (ruler.attribute "base") "wood"))
++(assert (and (= (ruler.one "owner") abel.id)
++             (ruler.allowed? "lend" abel.id)))
++(assert (and (= (get abel.fields "pronouns") "he")
++             (= (get tari.fields "pronouns") "he")
++             (= (get blythe.fields "pronouns") "she")))
++(assert (and (in blythe.id (abel.targets "neighbor"))
++             (in tari.id (abel.targets "neighbor"))))
++(assert (and (in meadow.id (road.targets "joins"))
++             (= (get home.fields "access") "family")
++             (= (home.one "street") road.id)))
++
++(setv entry-room road.id
++      anchor-facts #("abel-nunn-pocket-ruler" "abel-nunn" "tari-day"
++                     "blythe-pope" "primrose-road" "low-meadow"
++                     "primrose-29-primrose-road")
++      strip "ruler-count-cream-strip"
++      road-table "ruler-count-road-table"
++      meadow-table "ruler-count-meadow-table"
++      slip "ruler-count-counting-slip"
++      offcut "ruler-count-offcut")
++
++(defn ruler-place [w]
++  (+ (at-item w ruler.id)
++     (cond
++       (in "return-rule" w.story)
++       " Abel has his own ruler again. The earlier loan was for the counting, not a gift."
++       (in "lend-rule" w.story)
++       " Abel lent it for this work; the whole ruler is the unit, not a set of printed numbers."
++       True
++       " Abel has not yet lent it for the count.")))
++
++(defn strip-place [w]
++  (+ (at-item w strip)
++     (cond
++       (in "trim-bookmark" w.story)
++       " The long piece is now a bookmark; its small offcut is separate."
++       (in "fold-band" w.story)
++       " The same piece is now folded into a band. No paper was cut away."
++       (in "lift-strip" w.story)
++       " It is still the uncut, unfolded piece used for the count."
++       True
++       " It is the uncut, unfolded piece Tari brought for the count.")))
++
++(defn count-answer [w]
++  (cond
++    (in "correct-count" w.story)
++    "The whole strip takes two ruler lengths, placed end to end. The earlier count was three because the ruler in the second and third positions covered paper already counted. The ruler is plain; the count used its whole length, not numbers printed on its face."
++    (in "find-overlap" w.story)
++    "The three positions reached the far end, but their covered portions overlapped. Finding the repeated paper explains why three is too many; the end-to-end count has not yet been made."
++    (in "repeat-count" w.story)
++    "The repeated count reached three by starting each new position halfway along the last one. Reaching the end did not show that three separate ruler lengths fit on the strip."
++    True
++    "Tari reported three ruler lengths for a strip he expected to be two. Nobody has yet repeated his ruler positions here, so the cause is still a question."))
++
++(defn made-answer [w]
++  (cond
++    (in "trim-bookmark" w.story)
++    "The strip has been trimmed into a long bookmark. A small offcut lies separately on Blythe's table. The bookmark uses the same paper that was measured; the choice alone did not change it."
++    (in "fold-band" w.story)
++    "The strip has been folded into a paper band, with its ends tucked together. It is the same piece that was measured, and there is no offcut. Choosing the band did not fold it; the later work did."
++    (in "choose-bookmark" w.story)
++    "Blythe chose a bookmark, but the strip is still uncut. She has pointed out the part she wants kept long; the visitor still has to make it."
++    (in "choose-band" w.story)
++    "Tari's band has been chosen, but the strip is still flat. Blythe has not yet tucked its ends together, and no paper has been cut."
++    True
++    "No finished thing has been made from the strip. Blythe would like a bookmark; Tari has suggested a band to keep a small bundle together."))
++
++(defn wishes-answer [w]
++  (+ "Abel wants to know why a familiar unit gave an odd result. Tari wants the paper to do a job, and likes the idea of a band. Blythe would rather have a long bookmark she can find between pages. "
++     (cond
++       (in "trim-bookmark" w.story)
++       "Blythe's bookmark has been made; Tari's band was not."
++       (in "fold-band" w.story)
++       "The band has been made; Blythe's bookmark was not."
++       (in "choose-bookmark" w.story)
++       "The bookmark was chosen, but has not yet been made."
++       (in "choose-band" w.story)
++       "The band was chosen, but has not yet been made."
++       True
++       "They have not yet chosen which thing to make.")))
++
++(defn offcut-answer [w]
++  (if (in "trim-bookmark" w.story)
++    (+ (at-item w offcut)
++       " It came from the measured strip when the bookmark was trimmed.")
++    (if (in "fold-band" w.story)
++      "There is no offcut: the strip was folded, not cut."
++      "There is no offcut yet. The strip has not been trimmed.")))
++
++(setv story-type
++  (connected-story
++    "Three Lengths on a Two-Length Strip"
++    road.id
++    "‘Three!’ Tari says, and nearly drops the cream paper. ‘I cut it to two.’ On Primrose Road, Abel holds his small gray pocket ruler beside the strip on a table. Tari has counted with the whole ruler as his unit, but his answer seems very odd. The plain face of the ruler has no numbered marks to read. Blythe is on Low Meadow, where she has a small table and a wish for a bookmark. Find out what Tari counted, then carry the paper to her and decide what it should become."
++    "Repeat the surprising count, find its cause, and make one useful thing from the measured strip."
++    {"bookmark-end" #("paper-bookmark" "Blythe has a long bookmark on her table, with its offcut beside it.")
++     "band-end" #("paper-band" "A folded paper band rests on Blythe's table; the strip has not been cut.")}
++    #((Beat "ask-tari" "hear-count" tari.id
++        "Tari holds up three fingers, then looks at the paper again. ‘I set the ruler down three times. I know what I saw!’ His bright voice drops a little. He explains that he started each new position at a crease left by the middle of the last one. Abel looks surprised. ‘Let us do exactly that again.’"
++        "Tari described the three positions he counted."
++        :pattern "ask ?thing about the count")
++      (Beat "lend-rule" "borrow-rule" abel.id
++        "Abel turns the small wooden ruler in his hand. Its gray face is plain, and its rounded edge feels smooth. ‘Use the whole length,’ he says quietly. ‘I will lend it to you for this. Please give it back when we have finished counting.’ He sets his ruler on the road table beside the cream strip."
++        "Abel lent his ruler and placed it on the table."
++        :after #("ask-tari")
++        :reveal #(#(ruler.id road-table))
++        :pattern "ask ?thing to lend the ruler")
++      (Beat "repeat-count" "repeat-count" strip
++        "You lay the ruler along the strip, then place it halfway along the first position, and a third time halfway along the second. The far end meets the end of the paper: three positions. Tari laughs once. ‘There! Three!’ You put the ruler back in your pack and write a large three on the counting slip."
++        "Three overlapping positions reached the far end."
++        :after #("lend-rule") :carry #(ruler.id)
++        :reveal #(#(slip road-table))
++        :pattern "repeat the count on ?thing")
++      (Beat "find-overlap" "find-overlap" strip
++        "Abel points to the little creases. ‘That part was under the ruler twice.’ You lay it down again and follow each position with a finger. Two stretches of paper belong to two positions each. Tari leans close, then pulls a face. ‘I counted a visit, not a fresh length.’ The ruler returns to your pack."
++        "The repeated positions covered some paper twice."
++        :after #("repeat-count") :carry #(ruler.id)
++        :pattern "trace the overlap on ?thing")
++      (Beat "correct-count" "correct-count" strip
++        "This time you start the second placement at the end of the first. The ruler reaches the far edge in two whole lengths. You put it back in your pack and add a two beside the three on the slip. Tari compares the figures. ‘Both counts happened,’ he says, ‘but only one counted without going back.’"
++        "Two end-to-end ruler lengths cover the strip."
++        :after #("find-overlap") :carry #(ruler.id)
++        :pattern "measure end to end on ?thing")
++      (Beat "return-rule" "return-rule" abel.id
++        "You offer the ruler back. Abel takes it by its rounded end and slips it into his pocket. ‘Thank you. I would have liked to blame the wood,’ he says, with a quick smile. The paper and the slip remain on the table. Tari says Blythe has been waiting for something to use as a bookmark."
++        "Abel took back his own ruler."
++        :after #("correct-count") :carry #(ruler.id)
++        :reveal #(#(ruler.id abel.id))
++        :pattern "return the ruler to ?thing")
++      (Beat "lift-strip" "lift-strip" tari.id
++        "Tari smooths the strip once, leaving its counting creases visible. ‘Take it to Blythe on Low Meadow,’ he says. ‘She asked for a bookmark, but a band for a small bundle would be handy too. Let her see it before you decide.’ You lift the uncut paper from the road table and carry it in your pack."
++        "The visitor took the measured strip to carry to Blythe."
++        :after #("return-rule")
++        :reveal #(#(strip "pack"))
++        :pattern "collect the strip from ?thing")
++      (Beat "choose-bookmark" "choose-bookmark" blythe.id
++        "Blythe looks along the paper you have brought. ‘A long bookmark, please. I can find the end without opening every page.’ You tell her Tari's idea for a band; she smiles at it but points to the narrow edge she would trim. The strip remains flat in your pack. Choosing has not cut anything."
++        "Blythe chose a bookmark; the strip is still uncut."
++        :after #("lift-strip") :carry #(strip) :group "paper-choice"
++        :pattern "choose a bookmark with ?thing")
++      (Beat "trim-bookmark" "trim-bookmark" blythe.id
++        "Blythe lends you her scissors and holds the far end of the paper steady. You trim a narrow piece from one side, then lay both pieces on her table. The long piece will reach well above the pages of a book. The small offcut curls beside it. Blythe takes her scissors back and tests the straight edge with a fingertip."
++        "The strip became a bookmark and a separate offcut."
++        :after #("choose-bookmark") :carry #(strip)
++        :reveal #(#(strip meadow-table) #(offcut meadow-table))
++        :pattern "trim the bookmark with ?thing")
++      (Beat "show-bookmark" "show-bookmark" blythe.id
++        "Blythe holds a book beside the table and slides the long paper between two pages, then returns it to the tabletop. ‘There. I can see it at once.’ The offcut is still beside the bookmark. She asks you to tell Tari that his band was a good idea, even though this time she wanted the long piece."
++        "Blythe tested the bookmark and left it on the table."
++        :after #("trim-bookmark")
++        :pattern "test the bookmark with ?thing")
++      (Beat "bookmark-end" "finish-bookmark" blythe.id
++        "Blythe closes her book and leaves the bookmark and offcut side by side for the moment. ‘Two lengths before we trimmed it,’ she says, tapping the long piece, ‘and three visits from the ruler.’ Her warm laugh carries toward the road. You can still see the result of the cut, rather than having to take anyone's word for it."
++        "The bookmark and its offcut remain on Blythe's table."
++        :after #("show-bookmark")
++        :pattern "finish the bookmark with ?thing")
++      (Beat "choose-band" "choose-band" blythe.id
++        "You describe Tari's idea, and Blythe turns the strip over in her fingers without taking it from your pack. ‘A band for a bundle? I could use one too. Let us try his idea.’ She shows you where the ends could meet. The paper is still flat and whole; agreeing to the band has not folded it."
++        "Blythe chose a band; the strip is still flat."
++        :after #("lift-strip") :carry #(strip) :group "paper-choice"
++        :pattern "choose a band with ?thing")
++      (Beat "fold-band" "fold-band" blythe.id
++        "You bring the ends of the strip together over Blythe's table. She holds one end while you fold and tuck the other through it. The paper stays in a loose band when you let go. You set it on the table; none has been cut away. ‘Tari will like that,’ Blythe says, turning the band to see the join."
++        "The whole strip became a folded band."
++        :after #("choose-band") :carry #(strip)
++        :reveal #(#(strip meadow-table))
++        :pattern "fold the band with ?thing")
++      (Beat "show-band" "show-band" blythe.id
++        "Blythe gathers a few loose papers and slips the band around them. It holds for the short lift she gives the bundle. She removes it again and returns the band to the table. ‘Not a bookmark,’ she says, ‘but I can find a use for it.’ The tucked ends stay together, and there is no offcut beside it."
++        "Blythe tested the band and left it on the table."
++        :after #("fold-band")
++        :pattern "test the band with ?thing")
++      (Beat "band-end" "finish-band" blythe.id
++        "Blythe leaves the folded band on her table and puts the loose papers beside it. ‘Tell Tari his three visits made me a band from two lengths,’ she says. She smiles at the odd sound of it, then points to the tucked ends. The whole measured strip is still there, bent into its new shape rather than cut."
++        "The folded band remains whole on Blythe's table."
++        :after #("show-band")
++        :pattern "finish the band with ?thing")
++      (Beat "tari-witness" "hear-witness" tari.id
++        "Tari describes what he saw during the first count: the end of the third placement met the end of the strip, and he called out three. ‘I was so pleased that the ends met that I did not look behind the ruler,’ he admits. He laughs at himself, not at the paper. ‘I can watch the starts as well as the ends next time.’"
++        "Tari recalled seeing the third placement reach the end."
++        :after #("repeat-count")
++        :pattern "ask ?thing what he saw")
++      (Beat "abel-loan" "hear-loan" abel.id
++        "Abel explains why he lent his pocket ruler rather than giving a number from memory. ‘I wanted you to see every placement. My ruler is just one whole length here; its plain face does not tell you where to start again.’ He speaks of the loan as something he agreed for the count, not as a promise to lend it on another day."
++        "Abel explained the purpose of his loan."
++        :after #("lend-rule")
++        :pattern "ask ?thing about his loan"))
++    :rooms [road.id meadow.id home.id]
++    :closed [home.id]
++    :cast {abel.id road.id tari.id road.id blythe.id meadow.id}
++    :props {ruler.id abel.id
++            strip road-table
++            road-table road.id
++            meadow-table meadow.id
++            slip None
++            offcut None}
++    :local {strip (Entity "item" "the cream strip" #("strip" "paper")
++                         "A long piece of cream paper, with little creases from the ruler positions.")
++            road-table (Entity "feature" "the road table" #("road table" "table")
++                              "A small table on Primrose Road, with room for the paper and ruler.")
++            meadow-table (Entity "feature" "Blythe's table" #("blythes table" "table")
++                                "Blythe's small table on Low Meadow has a clear top.")
++            slip (Entity "feature" "the counting slip" #("counting slip" "slip")
++                         "A separate slip for the results of the counts.")
++            offcut (Entity "feature" "the narrow offcut" #("offcut")
++                           "A narrow piece trimmed from the cream paper.")}
++    :fixtures [strip road-table meadow-table slip offcut]
++    :open-holders {road-table "on" meadow-table "on"}
++    :aliases {abel.id #("abel") tari.id #("tari") blythe.id #("blythe")
++              ruler.id #("ruler" "pocket ruler")}
++    :answers {"where is the ruler" ruler-place
++              "where is the strip" strip-place
++              "what was wrong with the count" count-answer
++              "what has been made" made-answer
++              "what do they want" wishes-answer
++              "where is the offcut" offcut-answer}
++    :village v))
++
++(setv common #("ask tari about the count"
++               "ask abel to lend the ruler"
++               "take ruler"
++               "repeat the count on strip"
++               "trace the overlap on strip"
++               "measure end to end on strip"
++               "return the ruler to abel"
++               "collect the strip from tari"
++               "go low meadow")
++      bookmark-route #("choose a bookmark with blythe"
++                       "trim the bookmark with blythe"
++                       "test the bookmark with blythe"
++                       "finish the bookmark with blythe")
++      band-route #("choose a band with blythe"
++                   "fold the band with blythe"
++                   "test the band with blythe"
++                   "finish the band with blythe")
++      longer-common #("ask tari about the count"
++                      "ask abel to lend the ruler"
++                      "take ruler"
++                      "repeat the count on strip"
++                      "trace the overlap on strip"
++                      "measure end to end on strip"
++                      "return the ruler to abel"
++                      "collect the strip from tari"
++                      "ask tari what he saw"
++                      "ask abel about his loan"
++                      "go low meadow"))
++
++(setv walkthroughs
++  {"bookmark-end" (+ common bookmark-route)
++   "band-end" (+ common band-route)}
++  optional-walkthroughs
++  {"bookmark-end" (+ longer-common bookmark-route)
++   "band-end" (+ longer-common band-route)})
+--- /dev/null
++++ b/storylisps/village/worlds/hazelcross_aki_kish_jump_rope.hy
+@@ -0,0 +1,292 @@
++"Two new rules for a turn they disagree about on Long Paddock."
++
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item])
++
++(setv v (Village)
++      rope (v.fact "aki-kish-jump-rope")
++      aki (v.fact "aki-kish")
++      hana (v.fact "hana-kish")
++      home (v.fact "hazelcross-25-long-paddock")
++      road (v.fact "long-paddock")
++      board "rope-turn-board"
++      card "rope-turn-card"
++      counter "rope-turn-counter"
++      aki-side "rope-turn-aki-side"
++      hana-side "rope-turn-hana-side")
++
++(assert (= (rope.attribute "base") "cotton"))
++(assert (= (rope.one "owner") aki.id))
++(assert (rope.allowed? "lend" aki.id))
++(assert (= (get aki.fields "pronouns") "they"))
++(assert (= (get home.fields "access") "family"))
++
++(setv entry-room road.id
++      anchor-facts #("aki-kish-jump-rope" "aki-kish" "hana-kish"
++                     "hazelcross-25-long-paddock" "long-paddock"))
++
++(defn rope-place [w]
++  (+ (at-item w rope.id)
++     (cond
++       (= (.get w.positions rope.id) hana.id)
++       " Aki has lent it to Hana for this game."
++       (= (.get w.positions rope.id) aki-side)
++       " Aki placed it there after the game."
++       (= (.get w.positions rope.id) hana-side)
++       " Aki agreed that it could rest there after the game."
++       True " It belongs to Aki; a loan needs their agreement.")))
++
++(defn disputed-turn [w]
++  (if (in "hear-hana" w.story)
++    "Aki said their fourth landing came before the rope caught. Hana saw the boot and rope meet so close together that she called the turn over at three. Both saw the catch; they disagree about that landing."
++    "Aki says the fourth landing came before the catch. Hana has not yet told you what she saw."))
++
++(defn rule-state [w]
++  (cond
++    (in "choose-landing" w.story)
++    "The new landing rule counts a landing when the boot and rope meet together. A tie is decided by one short run each."
++    (in "choose-retry" w.story)
++    "The extra run rule keeps the old count for the turn they disagree about, then gives each player one more run. Each player's higher run counts."
++    (in "offer-rules" w.story)
++    "The choices are to count a simultaneous landing and break a tie, or to keep the old count and give each player one extra run. No rule has been chosen yet."
++    True
++    "The old rule ends a run when the rope catches; a swing with a catch does not count. The children have not yet agreed on a replacement."))
++
++(defn score-state [w]
++  (cond
++    (in "landing-end" w.story)
++    "The landing rule made the first score four each. In the tie break Hana landed one and Aki landed two, so Aki won."
++    (in "landing-aki" w.story)
++    "The landing rule made the first score four each. Hana's tie break was one and Aki's was two; the winner has not yet been marked."
++    (in "landing-hana" w.story)
++    "The landing rule made the first score four each. Hana has landed one in the tie break; Aki has not yet taken their tie-break run."
++    (in "choose-landing" w.story)
++    "The landing rule makes the first score four each. Neither tie-break run has been completed."
++    (in "retry-end" w.story)
++    "With the extra run rule Aki's better run was three and Hana's was five, so Hana won."
++    (in "retry-hana" w.story)
++    "Aki's extra run was two, leaving their better run at three. Hana's extra run was five, better than her first four; the winner has not yet been marked."
++    (in "retry-aki" w.story)
++    "Aki's extra run was two, leaving their better run at three. Hana's first run was four; she has not yet completed her extra run."
++    (in "choose-retry" w.story)
++    "The first score still stands at three for Aki and four for Hana. Neither extra run has been completed."
++    True
++    "Under the old rule the score they disagree about is Aki three, Hana four. Aki does not agree that three describes their landing."))
++
++(defn card-state [w]
++  (if (in "mark-turn" w.story)
++    (+ "The card is on the score board. " (score-state w))
++    "Hana has the card. It is not on the score board yet."))
++
++(defn winner-state [w]
++  (cond
++    (in "landing-end" w.story)
++    "Aki won the tie break. The counter and rope are on Aki's side."
++    (in "retry-end" w.story)
++    "Hana won on her higher extra run. The counter and rope are on Hana's side."
++    True
++    "No winner has been marked for the new game yet."))
++
++(defn counter-place [w]
++  (+ (at-item w counter)
++     " The counter is the small marker for the winner, not the score itself."))
++
++(setv story-type
++  (connected-story
++    "The Landing and the Catch" road.id
++    "‘Four!’ says Aki. ‘Three,’ says Hana, at exactly the same time. The gray rope has caught against Aki's boot on the paved edge of Long Paddock. Aki holds both handles, looking at the spot where they landed. Hana holds a small score card. She saw the rope touch the boot; Aki says the landing came first. Under their old rule a caught swing does not count, so Hana has four and Aki has three. Aki wants that landing recognized. Hana wants a rule both of them can use without having to guess which sound came first. They ask you to listen, mark the score they disagree about, and choose a new rule before they play it out. There is room beside the grass verge for their short game."
++    "Help Aki and Hana settle on a new rule, play under it, and mark its winner."
++    {"landing-end" #("landing-winner"
++                      "The counter rests on Aki's side after the tie break.")
++     "retry-end" #("retry-winner"
++                    "The counter rests on Hana's side after the extra runs.")}
++    #(
++      (Beat "listen-aki" "listen-aki" aki.id
++        "Aki holds the rope still, its gray cotton slack between their boots. ‘My foot was down. Then it caught,’ they say softly. They tap the paving once with a toe, then look at Hana. ‘If the landing counts, we're even. I don't want a point just because I say so; I want you to know what I thought happened.’"
++        "Aki described the landing they disagree about."
++        :pattern "listen to ?thing about the landing")
++
++      (Beat "hear-hana" "hear-hana" hana.id
++        "Hana presses the card against her palm. ‘I heard one sound, not two. I called it a catch,’ she says in a low voice. ‘That leaves me ahead, but I can't tell you which touched first.’ She bends to show the narrow space between boot and rope. Aki watches her fingers and nods; neither changes the score yet."
++        "Hana described why she called the catch."
++        :after #("listen-aki")
++        :pattern "hear ?thing describe the catch")
++
++      (Beat "test-sound" "test-sound" board
++        "You tap the edge of the board and the paving almost together. The two little sounds seem to join, even when Hana watches your hands. She tries next, and Aki guesses the wrong order. ‘That won't settle what happened before,’ Aki says, with a quick smile. ‘But it might help us decide what to do when it's that close.’"
++        "The sound test made the close timing hard to distinguish."
++        :after #("hear-hana")
++        :pattern "test the sounds beside ?thing")
++
++      (Beat "mark-turn" "mark-turn" hana.id
++        "Hana offers you the score card. You write Aki's three and Hana's four under the old rule, with a small circle around Aki's fourth landing, which they disagree about, then set the card on the board. Hana keeps the pencil. ‘There,’ she says. ‘We can see the count and the question at once.’ Aki reads it without rubbing the circle out."
++        "The visitor marked the score they disagree about and placed the card on the board."
++        :after #("test-sound")
++        :reveal #(#(card board))
++        :pattern "mark the disputed score with ?thing")
++
++      (Beat "offer-rules" "offer-rules" aki.id
++        "Aki suggests counting a landing when boot and rope meet together; if the score is tied, each person gets a short run to break the tie. Hana suggests keeping the old count but giving each person one extra run, with the better run counting. ‘You choose,’ she tells you. Aki agrees. The card and counter stay where they are while you decide."
++        "Aki and Hana offered two new rules and accepted the visitor's choice."
++        :after #("mark-turn")
++        :pattern "compare the new rules with ?thing")
++
++      (Beat "choose-landing" "choose-landing" aki.id
++        "You choose Aki's landing rule. A simultaneous landing counts, so Aki's circled landing becomes four and the first score is level with Hana's four. Hana adds the count to the card. ‘Then we need the tie break,’ she says. Aki agrees that each will have one short run. Nobody has moved the rope or the counter for that run yet."
++        "The visitor chose the landing rule, making the first score a tie."
++        :after #("offer-rules") :group "rope-turn-rule"
++        :pattern "choose the landing rule with ?thing")
++
++      (Beat "landing-lend" "landing-lend" aki.id
++        "Aki offers Hana the handles for the first run to break the tie. ‘Just for this game,’ they say. Hana accepts the loan and draws the cotton cord into a shallow curve on the paving. Its light gray line lies clear of the card. You stand beside the board, ready to count each landing rather than the sound of the rope."
++        "Aki lent the rope to Hana for her tie-break run."
++        :after #("choose-landing")
++        :reveal #(#(rope.id hana.id))
++        :pattern "arrange the tie break with ?thing")
++
++      (Beat "landing-hana" "landing-hana" hana.id
++        "Hana swings once and lands. On the next swing the rope catches before her boot reaches the paving, so that second swing cannot count even under the new rule. ‘One,’ you call. She laughs at her own quick start and offers the handles back to Aki. Hana adds her one to the card before Aki takes a turn."
++        "Hana landed one in the tie break and returned the rope to Aki."
++        :after #("landing-lend")
++        :reveal #(#(rope.id aki.id))
++        :pattern "count the tie break for ?thing")
++
++      (Beat "landing-aki" "landing-aki" aki.id
++        "Aki turns the rope carefully. One landing, then another: the handles stop with the cotton cord behind their boots. ‘Two,’ you call, and Hana writes it next to her one. Aki's quick smile returns. The tie is broken, although the counter has not been placed on either side yet. Aki keeps hold of their rope."
++        "Aki landed two in the tie break, ahead of Hana's one."
++        :after #("landing-hana")
++        :pattern "count the landing run for ?thing")
++
++      (Beat "landing-end" "landing-end" board
++        "You slide the counter from the board onto Aki's side. Aki lays the rope beside it, its handles together, and Hana reads the card aloud: ‘Four each, then one and two. Aki wins.’ Aki points at the circled landing. ‘That little bit made the tie,’ they say. Hana grins. ‘And your two made the difference after it.’"
++        "Aki won under the landing rule; the counter and rope rest on Aki's side."
++        :after #("landing-aki")
++        :reveal #(#(counter aki-side) #(rope.id aki-side))
++        :pattern "award the landing game at ?thing")
++
++      (Beat "choose-retry" "choose-retry" hana.id
++        "You choose Hana's extra run rule. The old count stays at Aki three and Hana four, but each player gets one more run and keeps the higher result. Hana writes a space for each extra run on the card. ‘Even if mine is worse?’ Aki asks. ‘Even then,’ she says. The rope and counter have not moved for the extra runs yet."
++        "The visitor chose the extra run rule; the old score remains for comparison."
++        :after #("offer-rules") :group "rope-turn-rule"
++        :pattern "choose the retry rule with ?thing")
++
++      (Beat "retry-aki" "retry-aki" aki.id
++        "Aki starts with the rope already in their hands. They land twice, then the cord catches before the next landing. ‘Two, not three,’ you say. Aki makes a face, but Hana points to the first column: their higher run is still three. She writes the two in the extra run space. Aki keeps the handles while she finishes writing."
++        "Aki's extra run was two, so their better run remains three."
++        :after #("choose-retry")
++        :pattern "count the retry for ?thing")
++
++      (Beat "retry-lend" "retry-lend" aki.id
++        "Aki offers the handles to Hana. ‘Your turn, and you can use my rope for it,’ they say. Hana accepts the loan and gives the gray cord a gentle shake; it settles in a curve on the paving. She looks at the four already on the card. ‘I want five,’ she says, then waits for your count."
++        "Aki lent the rope to Hana for her extra run."
++        :after #("retry-aki")
++        :reveal #(#(rope.id hana.id))
++        :pattern "arrange the retry with ?thing")
++
++      (Beat "retry-hana" "retry-hana" hana.id
++        "Hana swings steadily: one, two, three, four. Aki calls the fifth landing with you, and Hana stops the rope before another swing. ‘Five!’ she says, a little out of breath. She writes it on the card beside her first four. Her better run is five; Aki's is three. Hana still holds the borrowed handles."
++        "Hana's extra run was five, making her better run higher than Aki's."
++        :after #("retry-lend")
++        :pattern "count the second run for ?thing")
++
++      (Beat "retry-end" "retry-end" board
++        "You slide the counter from the board onto Hana's side. Aki says the rope may rest there beside it; Hana lays the handles down and leaves the cord in a loose curve. ‘Three and five,’ she reads from the card. ‘Hana wins,’ Aki says, then points to their own two. ‘I'm glad the better run was the one we kept.’"
++        "Hana won under the extra run rule; the counter and rope rest on Hana's side."
++        :after #("retry-hana")
++        :reveal #(#(counter hana-side) #(rope.id hana-side))
++        :pattern "award the retry game at ?thing")
++
++      (Beat "ask-ownership" "ask-ownership" aki.id
++        "Aki points to the gray cord. ‘It's mine. I brought it outside, and I can lend it for the game,’ they say. ‘Please ask me rather than taking it.’ Hana says she is happy to use it when Aki offers. Aki adds that the cotton is light enough for them to carry, and shows you one round handle."
++        "Aki explained that the rope is theirs to lend."
++        :after #("listen-aki")
++        :pattern "ask ?thing about lending the rope")
++
++      (Beat "ask-witness" "ask-witness" hana.id
++        "Hana remembers the turn they disagree about by the sound: one short tap, too close for her to separate the boot from the rope. ‘I called three straight away,’ she says. ‘Aki called four. I thought my call was the only possible one until they told me what they felt.’ She touches the circle on the card, leaving the writing clear."
++        "Hana recalled her first call and Aki's different account."
++        :after #("mark-turn")
++        :pattern "ask ?thing about her first call")
++      )
++    :rooms [road.id home.id]
++    :closed [home.id]
++    :cast {aki.id road.id hana.id road.id}
++    :props {rope.id aki.id
++            board road.id
++            card hana.id
++            counter board
++            aki-side road.id
++            hana-side road.id}
++    :local {board (Entity "feature" "the score board" #("score board" "board")
++                         "A small board lies beside the grass verge, with room for a card and a counter.")
++            card (Entity "feature" "the score card" #("score card" "card")
++                        "A small card for the counts for the players and the landing they disagree about.")
++            counter (Entity "feature" "the winner counter" #("winner counter" "counter")
++                           "A small wooden counter, used to mark the winner.")
++            aki-side (Entity "feature" "Aki's side" #("aki side")
++                            "A clear patch beside the board, marked for Aki.")
++            hana-side (Entity "feature" "Hana's side" #("hana side")
++                             "A clear patch beside the board, marked for Hana.")}
++    :fixtures [rope.id board card counter aki-side hana-side]
++    :open-holders {board "on" aki-side "on" hana-side "on"}
++    :aliases {aki.id #("aki") hana.id #("hana") rope.id #("rope" "jump rope")}
++    :answers {"where is akis rope" rope-place
++              "what happened on the disputed turn" disputed-turn
++              "what is the rule" rule-state
++              "what is the score" score-state
++              "what is on the score card" card-state
++              "who won" winner-state
++              "where is the counter" counter-place}
++    :village v))
++
++(setv common
++  #("listen to aki about the landing"
++    "hear hana describe the catch"
++    "test the sounds beside board"
++    "mark the disputed score with hana"
++    "compare the new rules with aki"))
++
++(setv walkthroughs
++  {"landing-end"
++   (+ common
++      #("choose the landing rule with aki"
++        "arrange the tie break with aki"
++        "count the tie break for hana"
++        "count the landing run for aki"
++        "award the landing game at board"))
++   "retry-end"
++   (+ common
++      #("choose the retry rule with hana"
++        "count the retry for aki"
++        "arrange the retry with aki"
++        "count the second run for hana"
++        "award the retry game at board"))})
++
++(setv optional-walkthroughs
++  {"landing-end"
++   (+ #("listen to aki about the landing"
++        "ask aki about lending the rope"
++        "hear hana describe the catch"
++        "test the sounds beside board"
++        "mark the disputed score with hana"
++        "ask hana about her first call"
++        "compare the new rules with aki")
++      #("choose the landing rule with aki"
++        "arrange the tie break with aki"
++        "count the tie break for hana"
++        "count the landing run for aki"
++        "award the landing game at board"))
++   "retry-end"
++   (+ #("listen to aki about the landing"
++        "ask aki about lending the rope"
++        "hear hana describe the catch"
++        "test the sounds beside board"
++        "mark the disputed score with hana"
++        "compare the new rules with aki"
++        "choose the retry rule with hana"
++        "count the retry for aki"
++        "arrange the retry with aki"
++        "count the second run for hana"
++        "ask hana about her first call")
++      #("award the retry game at board"))})
+--- /dev/null
++++ b/storylisps/village/worlds/fernwick_lake_flint_toy_boat.hy
+@@ -0,0 +1,256 @@
++"Lake's boat meets a turning basin."
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item])
++
++(setv v (Village)
++      boat (v.fact "lake-flint-toy-boat")
++      lake (v.fact "lake-flint")
++      sam (v.fact "sam-flint")
++      home (v.fact "fernwick-23-cress-lane")
++      lane (v.fact "cress-lane")
++      basin "boat-trial-basin"
++      mat "boat-trial-mat"
++      paddle "boat-trial-paddle")
++
++(assert (and (= (boat.attribute "base") "wood")
++             (= (boat.attribute "use") "float")
++             (= (boat.one "owner") lake.id)))
++(assert (and (boat.allowed? "shift" lake.id)
++             (boat.allowed? "lend" lake.id)))
++(assert (and (= (get lake.fields "pronouns") "they")
++             (= (get sam.fields "pronouns") "they")
++             (in lake.id (sam.targets "child"))))
++(assert (and (= (get home.fields "access") "family")
++             (= (home.one "street") lane.id)))
++(assert (in "school-brae" (lane.targets "joins")))
++
++(setv entry-room lane.id
++      anchor-facts #("lake-flint-toy-boat" "lake-flint" "sam-flint"
++                     "fernwick-23-cress-lane" "cress-lane"))
++
++(defn boat-place [w]
++  (at-item w boat.id))
++
++(defn prediction [w]
++  (cond
++    (in "predict" w.story)
++      (if (in "sam-guess" w.story)
++        "You and Lake predicted a straight course. Sam thought the turning water would stop before the boat was released. Those were guesses made before the first launch."
++        "You and Lake have predicted a straight course. Sam has not yet said what they expect the water to do.")
++    True
++      "Nobody has made a prediction for this trial yet. Lake wants a guess before the boat touches the water."))
++
++(defn first-result [w]
++  (if (in "first-float" w.story)
++    "On the first launch, the boat turned with the water instead of traveling straight. Lake saw the gray trim come round past the same side of the basin. Sam saw the water was still moving; their guess that it would have stopped was wrong."
++    "The first launch has not happened. A turning surface is visible in the basin, but nobody has yet seen what it will do to the boat."))
++
++(defn water-state [w]
++  (cond
++    (in "swirl-water" w.story)
++      "You set the water turning with the paddle for the second trial. The boat's path in that turning water is a separate observation from the first launch."
++    (in "settle-water" w.story)
++      "You steadied the basin and waited until the little marks on the surface stopped traveling. The second trial uses that still water."
++    (or (in "lift-calm" w.story) (in "lift-turn" w.story))
++      "Lake has lifted the boat clear. No one has yet prepared the water for the chosen second trial."
++    (in "first-float" w.story)
++      "The water was still turning at the first launch. No one has yet prepared a second trial."
++    True
++      "Sam has just filled the basin. A small turning motion remains from their hand; whether it will still matter at launch is a question to test."))
++
++(defn test-state [w]
++  (cond
++    (in "calm-end" w.story)
++      "The still-water trial is complete. Lake lifted the boat out afterward and left it on the mat."
++    (in "turn-end" w.story)
++      "The turning-water trial is complete. Lake left the boat afloat in the basin."
++    (in "calm-test" w.story)
++      "In the still-water trial, Lake released the boat gently and it traveled only a short way without turning all the way around. It is still in the basin."
++    (in "turn-test" w.story)
++      "In the turning-water trial, Lake released the boat gently and it turned with the moving water. It is still in the basin."
++    (in "settle-water" w.story)
++      "You chose still water and have prepared it. Lake has not yet released the boat for that trial."
++    (in "swirl-water" w.story)
++      "You chose turning water and have set it turning. Lake has not yet released the boat for that trial."
++    (in "choose-calm" w.story)
++      "You chose to try still water. That choice did not move the boat; the second trial is not ready yet."
++    (in "choose-turn" w.story)
++      "You chose to set the water turning again. That choice did not move the boat; the second trial is not ready yet."
++    (in "discuss" w.story)
++      "The two proposed tests are still water and water deliberately set turning again. You have not chosen between them."
++    True
++      "There is no chosen second test yet. First, Lake wants everyone to see what happens at the initial launch."))
++
++(defn witness [w]
++  (+ (first-result w) " " (boat-place w) " " (test-state w)))
++
++(setv story-type
++ (connected-story
++  "The Boat That Turned" lane.id
++  "The water in a basin on Cress Lane is turning, though Sam's hand is already out of it. Lake holds a small tan boat and says, ‘Quick, make a guess before it goes in!’ Sam is not as sure as they sound. The home beside the lane is private; the whole experiment can happen outside."
++  "Predict the boat's first course, then choose and carry out one of two tests of the surprising result."
++  {"calm-end" #("still-water" "Lake's boat rests on the mat after the still-water test.")
++   "turn-end" #("turning-water" "Lake's boat remains afloat after the turning-water test.")}
++  #(
++   (Beat "ask-lake" "ask-lake" lake.id
++    "Lake holds the little boat level in both hands, its gray trim catching the light. ‘I wanted it to cross the basin, not just sit on a shelf,’ they say. Sam has brought the basin outside, and the water is still curling from being filled. Lake grins at you. ‘Don't tell me afterward that you knew. Say it first.’"
++    "Lake invited a prediction before the launch of their boat."
++    :pattern "ask ?thing about the boat")
++
++   (Beat "predict" "predict" lake.id
++    "You predict that the boat will travel straight across the basin. Lake points from one rim to the other. ‘That's my guess too. The boat has a round edge, but I'll put it in straight.’ They hold it above the mat rather than over the water, so nobody can mistake the prediction for a result. Sam watches the small ripples."
++    "You and Lake predicted a straight course."
++    :after #("ask-lake")
++    :pattern "predict a straight course with ?thing")
++
++   (Beat "sam-guess" "sam-guess" sam.id
++    "Sam bends to the basin and follows a bright mark on the surface. ‘I think the water will stop before Lake lets go,’ they say. ‘Then we can see the boat's own course.’ Lake points out that the mark is still moving. Sam smiles. ‘It is now. I'm guessing about the moment it goes in, not this moment.’"
++    "Sam predicted that the water would stop before release."
++    :after #("predict")
++    :pattern "ask ?thing for a water prediction")
++
++   (Beat "launch-agreement" "launch-agreement" lake.id
++    "Lake turns the boat so you can see its smooth wooden base. ‘It's mine, and I'll put it in,’ they say. ‘You can watch the gray trim. Tell me when it points toward Sam again.’ Sam moves back from the basin. Lake has not lent the boat or put it in the water yet; the prediction is still only a prediction."
++    "Lake agreed to launch their own boat while you watch."
++    :after #("sam-guess")
++    :pattern "agree on the launch with ?thing")
++
++   (Beat "first-float" "first-float" lake.id
++    "Lake lowers the boat gently and lets go. Instead of crossing straight, it turns; the gray trim comes round toward Sam, then past them. ‘There!’ you call. The water carries a bright curl alongside the hull. Sam leans close. ‘I was wrong. It hadn't stopped.’ Lake laughs, but keeps watching until the boat has made its slow turn."
++    "The first launch turned with the still-moving water."
++    :after #("launch-agreement")
++    :reveal #(#(boat.id basin))
++    :pattern "launch the boat with ?thing")
++
++   (Beat "discuss" "discuss" lake.id
++    "‘Was it the boat or the water?’ Lake asks. Sam suggests lifting the boat and waiting for the basin to become still, then releasing it in the same way. Lake offers another idea: set the water turning again and see whether the turn comes back. They point to the little paddle on the mat. Both want you to choose the next test."
++    "Lake and Sam proposed still-water and turning-water tests."
++    :after #("first-float")
++    :pattern "discuss the next test with ?thing")
++
++   (Beat "choose-calm" "choose-calm" lake.id
++    "You choose to wait for still water. Lake nods. ‘If it goes straight then, the turning water might have helped it turn before.’ Sam adds that one short trial will not settle every question about the boat. Lake reaches toward the basin but waits for your signal. The boat remains afloat; choosing a test has not lifted it out."
++    "You chose a still-water test; the boat remained in the basin."
++    :after #("discuss") :group "water-choice"
++    :pattern "choose still water with ?thing")
++
++   (Beat "lift-calm" "lift-calm" lake.id
++    "At your signal, Lake reaches into the basin and lifts their boat by its sides. A drop runs from the rounded wooden base back into the water. ‘I'll hold it while you make the water still,’ they say. Sam points to the moving reflection rather than touching the basin. Lake keeps the boat clear, and the basin no longer holds it."
++    "Lake lifted the boat and holds it for the still-water test."
++    :after #("choose-calm")
++    :reveal #(#(boat.id lake.id))
++    :pattern "lift for still water with ?thing")
++
++   (Beat "settle-water" "settle-water" basin
++    "You steady the basin with both hands and wait. A ring from Lake's last drop widens, touches the rim and disappears; the bright mark no longer travels around the surface. ‘Now,’ Sam says softly, then lets you check for yourself. Lake holds the boat ready nearby. You have changed the water for the test without putting the boat back yet."
++    "You steadied the basin and waited for still water."
++    :after #("lift-calm")
++    :pattern "settle the water in ?thing")
++
++   (Beat "calm-test" "calm-test" lake.id
++    "Lake lowers the boat gently, pointing it as before, and lets go. It moves a short way, but the gray trim does not come all the way round. You and Sam watch the same side of the hull. ‘That looks different,’ Lake says. Sam agrees: the water was still this time. The boat remains in the basin after the release."
++    "In still water the boat did not make the earlier full turn."
++    :after #("settle-water")
++    :reveal #(#(boat.id basin))
++    :pattern "release into still water with ?thing")
++
++   (Beat "calm-end" "calm-end" lake.id
++    "Lake lifts the boat from the still basin and sets it on the mat, gray trim on top. They wipe a drop from the wooden base with the edge of the mat. ‘I want to try a longer crossing another day,’ they say. Sam looks at the quiet water. ‘And I'll look before I say it has stopped.’ The boat stays visible on the mat."
++    "Lake left the boat on the mat after the still-water test."
++    :after #("calm-test")
++    :reveal #(#(boat.id mat))
++    :pattern "finish the still test with ?thing")
++
++   (Beat "choose-turn" "choose-turn" lake.id
++    "You choose to set the water turning again. Lake smiles. ‘Let's see if we can get that turn back.’ Sam points to the paddle on the mat and asks you to make the water move before Lake releases the boat. Lake is ready to lift it, but has not done so. The choice leaves the boat floating exactly where it was."
++    "You chose a turning-water test; the boat remained in the basin."
++    :after #("discuss") :group "water-choice"
++    :pattern "choose turning water with ?thing")
++
++   (Beat "lift-turn" "lift-turn" lake.id
++    "At your signal, Lake lifts their boat by its sides and holds it above the mat. A bead of water falls from the gray trim. ‘Give me a moment after you set the water turning,’ they say, ‘so I can point it the same way as before.’ Sam watches the empty basin while Lake keeps hold of the boat. The water has not been set turning again yet."
++    "Lake lifted the boat and holds it for the turning-water test."
++    :after #("choose-turn")
++    :reveal #(#(boat.id lake.id))
++    :pattern "lift for turning water with ?thing")
++
++   (Beat "swirl-water" "swirl-water" basin
++    "You draw the paddle through the water in a circle, then lift it clear. The reflection of Sam's sleeve bends and travels around the basin. Sam follows it with a finger held above the rim. ‘That's moving properly now.’ Lake holds the boat ready, but waits until your paddle is out of the way. The water, not the boat, has been set turning."
++    "You set the water turning for the second test."
++    :after #("lift-turn") :carry #(paddle)
++    :pattern "stir the water in ?thing")
++
++   (Beat "turn-test" "turn-test" lake.id
++    "Lake lowers the boat gently and points it toward the far rim before letting go. The gray trim travels around with the water. ‘There it goes again!’ they say. You follow the trim until it faces Sam, just as you did on the first launch. Sam watches the moving reflection beside it. The boat remains afloat in the turning basin."
++    "In turning water the boat turned again with the surface."
++    :after #("swirl-water")
++    :reveal #(#(boat.id basin))
++    :pattern "release into turning water with ?thing")
++
++   (Beat "turn-end" "turn-end" lake.id
++    "Lake leaves the boat floating while the turn slows. ‘I thought it would cross,’ they say, ‘but I like watching it come round.’ Sam smiles at the gray trim. ‘We made the water move, and this time we knew it was moving when you let go.’ The little boat stays in the basin, where all three of you can see it."
++    "Lake left the boat afloat after the turning-water test."
++    :after #("turn-test")
++    :pattern "finish the turning test with ?thing")
++
++   (Beat "ask-witness" "ask-witness" sam.id
++    "Sam describes the first launch and considers what can be seen now. They keep the earlier observation separate from the second test, if there has been one. Lake listens, looking from Sam to the basin. ‘That's why I wanted someone watching the trim,’ they say. ‘It is easy to remember where it started and miss where it went.’"
++    "Sam described the first launch and the current test."
++    :after #("first-float")
++    :pattern "ask ?thing what they saw")
++   )
++  :rooms [lane.id home.id]
++  :closed [home.id]
++  :cast {lake.id lane.id sam.id lane.id}
++  :props {boat.id lake.id basin lane.id mat lane.id paddle mat}
++  :local {basin (Entity "feature" "the water basin" #("basin")
++                  "A broad basin of water stands on the public side of Cress Lane.")
++          mat (Entity "feature" "the cloth mat" #("mat")
++                "A cloth mat beside the basin has room for the little paddle and the boat.")
++          paddle (Entity "item" "the little paddle" #("paddle")
++                   "A small paddle for stirring the basin water.")}
++  :fixtures [boat.id basin mat]
++  :open-holders {basin "in" mat "on"}
++  :aliases {lake.id #("lake") sam.id #("sam") boat.id #("boat" "toy boat")}
++  :answers {"where is the boat" boat-place
++            "what was predicted" prediction
++            "what happened on the first launch" first-result
++            "what is the water doing" water-state
++            "what is the second test" test-state
++            "what did sam see" witness}
++  :village v))
++
++(defclass BoatTrial [story-type]
++  (defn play-beat [self beat]
++    (if (= beat.id "ask-witness")
++      (.play-beat (super) (beat._replace :reply
++        (+ "Sam points toward the basin. " (witness self)
++           " Lake says, ‘That's why I wanted someone watching the trim.’")))
++      (.play-beat (super) beat))))
++
++(setv story-type BoatTrial)
++
++(setv common #("ask lake about the boat"
++               "predict a straight course with lake"
++               "ask sam for a water prediction"
++               "agree on the launch with lake"
++               "launch the boat with lake"
++               "discuss the next test with lake")
++      calm-route #("choose still water with lake"
++                   "lift for still water with lake"
++                   "settle the water in basin"
++                   "release into still water with lake")
++      turn-route #("choose turning water with lake"
++                   "lift for turning water with lake"
++                   "take paddle"
++                   "stir the water in basin"
++                   "release into turning water with lake")
++      walkthroughs
++        {"calm-end" (+ common calm-route #("finish the still test with lake"))
++         "turn-end" (+ common turn-route #("finish the turning test with lake"))}
++      optional-walkthroughs
++        {"calm-end" (+ common calm-route
++                       #("ask sam what they saw" "finish the still test with lake"))
++         "turn-end" (+ common turn-route
++                       #("ask sam what they saw" "finish the turning test with lake"))})
+--- /dev/null
++++ b/storylisps/village/worlds/birchfield_reading_room.hy
+@@ -0,0 +1,286 @@
++"An afternoon remembered outside the Birchfield Reading Room."
++
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item])
++
++(setv v (Village)
++      library (v.fact "birchfield-reading-room")
++      road (v.fact "birch-walk")
++      steps (v.fact "birchfield-reading-room-reading-steps")
++      iona (v.fact "iona-bell")
++      mae (v.fact "mae-cole")
++      edna (v.fact "edna-marsh"))
++
++(assert (= (library.one "street") road.id))
++(assert (library.allowed? "manage" iona.id))
++(assert (= (get steps.fields "setting") "outside"))
++(assert (= (get mae.fields "pronouns") "she"))
++(assert (in iona.id (mae.targets "neighbor")))
++
++(setv entry-room road.id
++      anchor-facts #("birchfield-reading-room" "birch-walk"
++                     "birchfield-reading-room-reading-steps"
++                     "iona-bell" "mae-cole" "edna-marsh")
++      board "afternoon-memory-board"
++      ledge "afternoon-memory-ledge"
++      sheet "afternoon-memory-sheet"
++      dry-card "afternoon-memory-dry-card"
++      rain-card "afternoon-memory-rain-card")
++
++(defn sheet-place [w]
++  (at-item w sheet))
++
++(defn sheet-words [w]
++  (cond
++    (in "read-sheet" w.story)
++      "Mae's sheet says, ‘First: dry by the window. Later: rain under the window.’ She says she wrote it that afternoon. It supports that order, though it cannot tell Edna exactly when the first drop fell."
++    (in "set-sheet" w.story)
++      "The sheet is open for you to read, but you have not yet read its writing. Mae says she made it on the afternoon they are discussing."
++    True
++      "Mae has a folded sheet from the afternoon. You have not seen its writing, so its marks cannot yet settle anything."))
++
++(defn mae-memory [w]
++  (cond
++    (in "notice-mistake" w.story)
++      "Mae first remembered rain before they began reading. After seeing her own words, she admitted she had taken the dark mark for an early rain mark. She still remembers the two of them taking shelter together later."
++    (in "hear-mae" w.story)
++      "Mae remembers rain before the reading began and wants Edna to hear about Mae and Iona taking shelter together. She has not yet compared that order with the writing on her sheet."
++    True
++      "Mae has not yet told you her account of the afternoon."))
++
++(defn iona-memory [w]
++  (if (in "hear-iona" w.story)
++    "Iona remembers a dry beginning by the wide window and rain later. She wants Edna to hear the beginning, but she does not claim to know the exact minute the rain started."
++    "Iona has not yet told you her account of the afternoon."))
++
++(defn edna-story [w]
++  (cond
++    (in "dry-end" w.story)
++      "Edna heard about the dry beginning and the later rain, with the sheet offered as evidence for that order. The sheet is on the ledge; the dry card is on the board."
++    (in "rain-end" w.story)
++      "Edna heard about Mae and Iona taking shelter together, with the dry beginning placed before the rain. Mae has the folded sheet; the rain card is on the board."
++    (in "choose-dry" w.story)
++      "You chose to tell Edna about the dry beginning. The account has not yet been given; the choice itself did not move the sheet."
++    (in "choose-rain" w.story)
++      "You chose to tell Edna about the later shelter. The account has not yet been given; the choice itself did not move the sheet."
++    (in "hear-edna" w.story)
++      "Edna wants one part of the afternoon to tell, with enough of the order to make sense of it. She has not yet received your account."
++    True
++      "Edna has not yet explained what she wants to hear."))
++
++(defn evidence-state [w]
++  (cond
++    (in "notice-mistake" w.story)
++      "The time is not proved by the dark mark alone. Mae says she wrote the words that afternoon, and those words put the dry window before the rain. Her earlier reading of the mark was a mistake."
++    (in "read-sheet" w.story)
++      "The words put the dry window first and the rain later. Mae says she wrote them that afternoon. The dark mark still needs an explanation."
++    (in "set-sheet" w.story)
++      "Mae has opened her sheet on the board. It is visible, but you have not yet read the words or asked about the dark mark."
++    True
++      "The folded sheet is with Mae. Neither its words nor its dark mark has been checked in this conversation."))
++
++(defn card-state [w]
++  (cond
++    (in "mark-dry" w.story)
++      (+ "You set out the dry card. " (at-item w dry-card))
++    (in "mark-rain" w.story)
++      (+ "You set out the rain card. " (at-item w rain-card))
++    True
++      "No card has been set out. Choosing what to tell Edna does not place either card."))
++
++(setv story-type
++ (connected-story
++  "The Afternoon by the Window" road.id
++  "‘It was raining before we opened the book,’ Mae says. ‘No,’ says Iona, ‘the window was dry.’ Edna has stopped on Birch Walk with a question about the afternoon Mae and Iona spent by the reading room window. Mae has a folded sheet from that day. Find out what it can show, then decide which part Edna should hear."
++  "Hear both of them, examine the sheet, and give Edna one supported account."
++  {"dry-end" #("dry-beginning" "The sheet remains open on the ledge, beside the story of the dry beginning.")
++   "rain-end" #("later-shelter" "Mae holds the folded sheet, and Edna has the story of the later shelter.")}
++  #(
++    (Beat "hear-mae" "hear-mae" mae.id
++      "Mae taps the folded sheet against her palm. ‘Rain first. I remember the sound on the glass before we opened the book.’ Her warm voice slows. ‘I want Edna to hear how we stayed together under that window, not just that we read.’ Edna begins to repeat ‘rain first,’ and Iona raises a hand."
++      "Mae remembered rain first and wanted to tell about the shelter."
++      :pattern "ask ?thing for her afternoon")
++
++    (Beat "hear-iona" "hear-iona" iona.id
++      "Iona shakes her head, her voice soft enough that Edna leans nearer. ‘The light came in clear when we began. I remember the dry sill and Mae turning a page. Rain came later.’ She wants Edna to hear that bright beginning. ‘I could be wrong about the minute,’ she adds, ‘but not about why I remember it.’"
++      "Iona remembered a dry beginning and wanted Edna to hear it."
++      :after #("hear-mae")
++      :pattern "ask ?thing for her account")
++
++    (Beat "hear-edna" "hear-edna" edna.id
++      "Edna studies their faces rather than the folded paper. ‘I want a part I can tell again,’ she says. ‘Not a contest about who has the better memory.’ The reading room door is shut behind her, its green trim bright against the brick. She asks you to look for something Mae and Iona can both consider before you choose."
++      "Edna asked for one part of the afternoon and some evidence."
++      :after #("hear-iona")
++      :pattern "ask ?thing what she wants")
++
++    (Beat "set-sheet" "set-sheet" mae.id
++      "Mae opens her hand. ‘I drew this that afternoon, and wrote on it too. You may open it here.’ You lift the folded sheet from her palm and spread it on the small board beside the public walk. A dark patch crosses one corner; two short lines of writing lie beneath the drawing of a window."
++      "The visitor opened Mae's sheet on the board."
++      :after #("hear-edna")
++      :reveal #(#(sheet board))
++      :pattern "spread the sheet with ?thing")
++
++    (Beat "read-sheet" "read-sheet" sheet
++      "You read aloud: ‘First: dry by the window. Later: rain under the window.’ Mae bends close, following each word with a finger. The drawing shows two small figures and a wide window, though it cannot show when the rain began. ‘I wrote that before I went home,’ she says. Iona lets out a long breath."
++      "Mae's reported words from that day put the dry window before the rain."
++      :after #("set-sheet")
++      :pattern "read the writing on ?thing")
++
++    (Beat "notice-mistake" "notice-mistake" mae.id
++      "Mae points at the dark corner. ‘I thought that was rain, and I thought I drew it first.’ She turns the edge toward the light. The patch is on top of the window line, not under it. ‘I made that mark later. I put too much pencil there.’ She smiles at Iona. ‘I had the order wrong.’"
++      "Mae recognized her mistake about the dark mark and the order."
++      :after #("read-sheet")
++      :pattern "compare the dark mark with ?thing")
++
++    (Beat "compare-accounts" "compare-accounts" iona.id
++      "Iona traces the air above the words, leaving the paper untouched. ‘The writing helps with the order. It doesn't tell us the first minute of rain.’ Mae nods. ‘And it doesn't say how it felt when we stayed there together.’ Edna waits beside the board. You can give her the dry beginning or the later shelter."
++      "Mae and Iona distinguished the written order from their memories."
++      :after #("notice-mistake")
++      :pattern "weigh the accounts with ?thing")
++
++    (Beat "choose-dry" "choose-dry" edna.id
++      "You tell Edna you will start with the dry window. Iona's quick smile appears; Mae tilts her head, listening. ‘Then let me see the words too,’ Edna says. The sheet remains open on the board. You have chosen the part to tell, not moved the paper or given the account yet."
++      "The visitor chose the dry beginning without moving the sheet."
++      :after #("compare-accounts") :group "afternoon-choice"
++      :pattern "choose the dry beginning for ?thing")
++
++    (Beat "mark-dry" "mark-dry" board
++      "You bring out a small card marked ‘dry first’ and set it on the board, clear of Mae's writing. It gives Edna a place to begin without covering the drawing. Mae watches your hand. ‘That part is in my words,’ she says, ‘even if I forgot it when I saw the dark corner.’ The sheet is still on the board."
++      "The dry card was placed on the board."
++      :after #("choose-dry")
++      :reveal #(#(dry-card board))
++      :pattern "mark the dry beginning on ?thing")
++
++    (Beat "display-sheet" "display-sheet" sheet
++      "Mae agrees when you ask to move her sheet. You lift it from the board and lay it open on the low ledge beside Edna. Its writing faces her; the dry card stays on the board. Edna bends to read both lines, then looks back at Mae and Iona. ‘There is a later line as well,’ she says."
++      "The visitor moved the open sheet to the ledge."
++      :after #("mark-dry")
++      :reveal #(#(sheet ledge))
++      :pattern "show the open writing on ?thing")
++
++    (Beat "dry-end" "tell-dry" edna.id
++      "‘They began by the dry window,’ you tell Edna. ‘Mae's writing from that afternoon puts the rain later. It cannot give us the minute.’ Edna reads the sheet once more. Iona points out the drawn window without touching it, and Mae adds that they stayed together when the rain came. The sheet remains open on the ledge."
++      "Edna heard the dry beginning with the later rain in order."
++      :after #("display-sheet")
++      :pattern "tell the dry beginning to ?thing")
++
++    (Beat "choose-rain" "choose-rain" edna.id
++      "You tell Edna you will start with Mae and Iona taking shelter together. Mae's face grows bright, and Iona nods toward the second line of writing. ‘I want to hear the beginning too, if it belongs there,’ Edna says. The sheet remains open on the board. Choosing this part has not folded or moved it."
++      "The visitor chose the later shelter without moving the sheet."
++      :after #("compare-accounts") :group "afternoon-choice"
++      :pattern "choose the later shelter for ?thing")
++
++    (Beat "mark-rain" "mark-rain" board
++      "You bring out a small card marked ‘rain later’ and set it on the board, beside the open sheet. Mae reads the card and gives a little laugh. ‘Later, yes. I can keep the sound of it without putting it at the start.’ Iona watches the drawing while Edna waits for you to finish preparing the account."
++      "The rain card was placed on the board."
++      :after #("choose-rain")
++      :reveal #(#(rain-card board))
++      :pattern "mark the later shelter on ?thing")
++
++    (Beat "fold-sheet" "fold-sheet" sheet
++      "Mae asks for her sheet back before you speak. You fold it along its old crease and hand it to her; she holds it against her coat. The rain card remains visible on the board. ‘I can open the sheet again if Edna wants the words,’ Mae says. Edna nods, ready to listen first."
++      "The visitor folded the sheet and returned it to Mae."
++      :after #("mark-rain")
++      :reveal #(#(sheet mae.id))
++      :pattern "fold the evidence in ?thing")
++
++    (Beat "rain-end" "tell-rain" edna.id
++      "‘They began at a dry window,’ you tell Edna, ‘and later stayed together while the rain sounded on the glass.’ Mae holds the folded sheet and adds that its writing puts the rain later. Edna repeats the order softly, then asks what they were reading. Iona laughs. ‘That is another thing we may remember differently.’"
++      "Edna heard how Mae and Iona took shelter together after the rain began."
++      :after #("fold-sheet")
++      :pattern "tell the later shelter to ?thing")
++
++    (Beat "mae-drawing" "ask-drawing" mae.id
++      "Mae describes how she made the drawing: a broad window first, then two figures small enough to fit beside it. ‘I wanted the page to hold the place, not make us look important.’ She used pencil for the window, the figures and the corner. The drawing matters to her because both Mae and Iona are there."
++      "Mae described making the drawing of Mae and Iona."
++      :after #("hear-mae")
++      :pattern "ask ?thing about making the drawing")
++
++    (Beat "iona-window" "ask-window" iona.id
++      "Iona describes the wide window of the reading room. ‘I remember the light on the sill, and Mae's hand turning the page. I was pleased we had a quiet place for a while.’ She is careful about the limits of that memory: she cannot say exactly when the weather changed just from remembering the light."
++      "Iona described her memory of the window and its limits."
++      :after #("hear-iona")
++      :pattern "ask ?thing about the window")
++
++    (Beat "edna-listener" "ask-listener" edna.id
++      "Edna says she likes a story with a place she can picture. ‘A window is enough to start me. Give me the part you think worth carrying, and tell me if something is only a guess.’ Her quiet voice carries along the paved walk. She would rather hear a small, clear account than an invented detail told confidently."
++      "Edna explained what makes an account useful to her."
++      :after #("hear-edna")
++      :pattern "ask ?thing about listening")
++   )
++  :rooms [road.id library.id]
++  :closed [library.id]
++  :cast {iona.id road.id mae.id road.id edna.id road.id}
++  :props {board road.id ledge road.id sheet mae.id dry-card None rain-card None}
++  :local {board (Entity "feature" "the small board" #("board")
++                  "A small board set beside the public walk, with room for a sheet and a card.")
++          ledge (Entity "feature" "the low ledge" #("ledge")
++                  "A low ledge beside the walk, where an open sheet can be read.")
++          sheet (Entity "feature" "Mae's afternoon sheet" #("sheet" "afternoon sheet")
++                  "Mae's sheet has a drawing of a wide window, a dark corner and two lines of writing.")
++          dry-card (Entity "feature" "the dry card" #("dry card")
++                     "A small card marked ‘dry first’.")
++          rain-card (Entity "feature" "the rain card" #("rain card")
++                      "A small card marked ‘rain later’.")}
++  :fixtures [board ledge sheet dry-card rain-card]
++  :open-holders {board "on" ledge "on"}
++  :aliases {iona.id #("iona") mae.id #("mae") edna.id #("edna")
++            library.id #("reading room") road.id #("walk")}
++  :details {road.id "Birch Walk is paved and quiet outside the brick reading room. Its wide window faces the walk; the green-trimmed door is shut."
++            library.id "The reading room's wooden door is shut. The conversation and the evidence are outside."}
++  :answers {"where is the afternoon sheet" sheet-place
++            "what does the sheet say" sheet-words
++            "what did mae remember" mae-memory
++            "what did iona remember" iona-memory
++            "what will edna hear" edna-story
++            "what is the evidence" evidence-state
++            "where are the cards" card-state}
++  :village v))
++
++(setv common
++  #("ask mae for her afternoon"
++    "ask iona for her account"
++    "ask edna what she wants"
++    "where is the afternoon sheet"
++    "spread the sheet with mae"
++    "where is the afternoon sheet"
++    "read the writing on sheet"
++    "compare the dark mark with mae"
++    "weigh the accounts with iona"))
++
++(setv dry-route
++  #("choose the dry beginning for edna"
++    "where is the afternoon sheet"
++    "mark the dry beginning on board"
++    "where is the afternoon sheet"
++    "show the open writing on sheet"
++    "where is the afternoon sheet"
++    "tell the dry beginning to edna"))
++
++(setv rain-route
++  #("choose the later shelter for edna"
++    "where is the afternoon sheet"
++    "mark the later shelter on board"
++    "where is the afternoon sheet"
++    "fold the evidence in sheet"
++    "where is the afternoon sheet"
++    "tell the later shelter to edna"))
++
++(setv walkthroughs
++  {"dry-end" (+ common dry-route)
++   "rain-end" (+ common rain-route)})
++
++(setv optional-questions
++  #("ask mae about making the drawing"
++    "ask iona about the window"
++    "ask edna about listening"
++    "what is the evidence"
++    "what did mae remember"
++    "what did iona remember"
++    "where are the cards"
++    "what will edna hear"))
++
++(setv optional-walkthroughs
++  {"dry-end" (+ common optional-questions dry-route)
++   "rain-end" (+ common optional-questions rain-route)})
+--- /dev/null
++++ b/storylisps/village/worlds/kingfisher_bird_hide_low_window_desk_bell.hy
+@@ -0,0 +1,288 @@
++"An accidental bell changes a rehearsal on Leat Road."
++
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item])
++
++(setv v (Village)
++      bell (v.fact "kingfisher-bird-hide-low-window-desk-bell")
++      hide (v.fact "kingfisher-bird-hide")
++      window (v.fact "kingfisher-bird-hide-low-window")
++      road (v.fact "leat-road")
++      way (v.fact "kingfisher-way")
++      salma (v.fact "salma-saab")
++      fia (v.fact "fia-saab"))
++
++(assert (= (bell.attribute "base") "brass"))
++(assert (= (bell.one "owner") hide.id))
++(assert (= (bell.one "kept-at") window.id))
++(assert (bell.allowed? "shift" salma.id))
++(assert (in way.id (road.targets "joins")))
++
++(setv entry-room road.id
++      anchor-facts #("kingfisher-bird-hide-low-window-desk-bell"
++                     "kingfisher-bird-hide"
++                     "kingfisher-bird-hide-low-window"
++                     "leat-road"
++                     "kingfisher-way"
++                     "salma-saab"
++                     "fia-saab")
++      bench "bell-rehearsal-bench"
++      tray "bell-rehearsal-tray"
++      board "bell-rehearsal-board"
++      strip "bell-rehearsal-strip")
++
++(defn bell-place [w]
++  (+ (at-item w bell.id)
++     (cond
++       (in "ring-again" w.story)
++       " Salma rang it once on the tray during the new rehearsal; the sound has ended."
++       (in "set-bell" w.story)
++       " Salma has set it on the tray, but has not yet sounded it there."
++       True
++       " Salma brought it out from the Low Window and still holds it. The first sound was accidental.")))
++
++(defn strip-place [w]
++  (+ (at-item w strip)
++     (if (in "set-strip" w.story)
++       " Its written side faces the audience on the board."
++       " Its written side is face up on the bench.")))
++
++(defn first-sound [w]
++  (if (in "repeat-line" w.story)
++    "At the first rehearsal, Fia took the accidental bell for the start of her words and began too soon. On the later quiet try, she left a space before speaking. Salma could hear the beginning on that try."
++    "Salma accidentally sounded the bell as she came outside. Fia thought it was her starting cue and began before her audience was ready; Salma missed the beginning of her line."))
++
++(defn rehearsal-plan [w]
++  (cond
++    (in "bell-end" w.story)
++    "The bell is on the tray. Salma's single deliberate sound came before a pause, and Fia then gave her line. The audience had the sound and the words separately."
++    (in "word-end" w.story)
++    "The strip is on the board. Salma kept the bell in her hand without ringing it again, and Fia gave her line after the audience had seen the first words."
++    (in "hear-line" w.story)
++    "The bell sounded on the tray, then Fia spoke after a pause. They have not yet finished this rehearsal."
++    (in "speak-line" w.story)
++    "The audience saw the words on the board, and Fia spoke while Salma held the bell quiet. They have not yet finished this rehearsal."
++    (in "ring-again" w.story)
++    "Salma has sounded the bell once on the tray. Fia has not yet given the line after that sound."
++    (in "point-words" w.story)
++    "The strip is on the board and the audience has looked at its first words. Fia has not yet given the line from there."
++    (in "set-bell" w.story)
++    "Salma has put the bell on the tray. The planned sound and the line after it are still to come."
++    (in "set-strip" w.story)
++    "The visitor has put the strip on the board. The audience has not yet been asked to read the first words there."
++    (in "choose-bell" w.story)
++    "Fia chose a deliberate bell followed by a pause. Salma still holds the bell; choosing did not put it on the tray."
++    (in "choose-words" w.story)
++    "Fia chose to let the audience see the words first. The strip is still on the bench; choosing did not move it."
++    (in "compare" w.story)
++    "Fia has two plans: use one bell sound and a pause, or show the words and keep the bell quiet. She has not chosen."
++    True
++    "Fia is trying to make the beginning of her line reach her audience. She has not yet settled on a new plan."))
++
++(defn audience-state [w]
++  (cond
++    (in "bell-end" w.story)
++    "Salma and the visitor listened after the bell had finished. Salma could repeat Fia's first word; Fia heard that it had reached her."
++    (in "word-end" w.story)
++    "Salma and the visitor looked at the written beginning before Fia spoke. Salma could repeat it afterward, with no second bell sound."
++    (in "hear-line" w.story)
++    "After the deliberate bell and the pause, Salma and the visitor heard Fia's line. Salma repeated its beginning."
++    (in "speak-line" w.story)
++    "After looking at the board, Salma and the visitor heard Fia's line. Salma repeated its beginning."
++    (in "repeat-line" w.story)
++    "On the quiet try, Salma heard the beginning after Fia left a space. The first accidental sound had made that beginning easy to miss."
++    True
++    "At the first attempt, Salma was still coming out when Fia began. She missed the beginning; the visitor heard the bell and saw Fia start."))
++
++(defn bell-facts [w]
++  "The small bell belongs to the Bird Hide and is kept at the Low Window. Its base is brass, its green finish is dull, and its ordinary use is ringing. Salma may shift it; the visitor has not been offered a loan. The high shelf at the window is for the keeper, not a place the visitor needs to reach.")
++
++(defn strip-words [w]
++  "The strip says, ‘Listen. The reeds are moving.’ Fia wrote the two short sentences as the beginning of her rehearsal. She wants the first word to be heard as a word, not lost under a bell. The strip is a rehearsal prop, not a report that anyone has seen a bird.")
++
++(setv story-type
++  (connected-story
++    "A Sound Before the Words"
++    road.id
++    "A bell rings just as Fia says, ‘Listen.’ Her next words disappear under the little bright sound. Salma has come out of the Bird Hide with its Low Window bell in her hand; she looks as surprised as Fia. ‘I didn't mean to ring it,’ she says. Fia has a strip of words on a bench and an audience of Salma and you. She wants to practise a short spoken beginning for people who might stop on the public street. Salma wants to help without making the bell into a demand for silence. The sound of the bell has already made both of them notice how easily a beginning can be missed."
++    "Help Fia make a new beginning for her audience, with either a deliberate bell and a pause or words shown before she speaks."
++    {"bell-end" #("sound-and-space"
++                   "The bell rests on the tray, and Fia's words have followed its sound rather than been covered by it.")
++     "word-end" #("words-in-view"
++                   "The strip remains on the board, and Salma holds the quiet bell while Fia's words carry across the street.")}
++    #(
++      (Beat "ask-fia" "ask-fia" fia.id
++        "Fia presses her lips together, then laughs once. ‘I thought that was my start. I went straight in, and you weren't even facing me yet.’ She points to the strip on the bench. Her first word is written large; the rest is smaller. ‘I want you to hear the beginning, not just catch the bit after it.’"
++        "Fia explains why the lost beginning matters to her."
++        :pattern "ask ?thing about the beginning")
++
++      (Beat "ask-salma" "ask-salma" salma.id
++        "Salma holds the little bell steady in her palm. ‘I brought it from the Low Window. I was going to show Fia how small it is, and my hand moved as I came through the door.’ She gives a quick smile. ‘That sound was my mistake, not her cue. I can move the bell myself.’"
++        "Salma identifies the accidental sound and keeps hold of the bell."
++        :after #("ask-fia")
++        :pattern "ask ?thing about the sound")
++
++      (Beat "read-strip" "read-strip" strip
++        "You trace the first word in the air above the strip without lifting it. ‘Listen. The reeds are moving.’ Fia watches your finger stop between the sentences. ‘That space is supposed to be there,’ she says. ‘I made the first word large so I wouldn't rush past it. I didn't think a bell would get there first.’"
++        "The visitor reads the written beginning without moving the strip."
++        :after #("ask-salma")
++        :pattern "read the words on ?thing")
++
++      (Beat "repeat-line" "repeat-line" fia.id
++        "Fia tries again without a bell. She waits until Salma turns, leaves a small space, and says, ‘Listen. The reeds are moving.’ Salma repeats the first word at once. Fia's shoulders drop. ‘There! But if we do use that sound, I need to know where my words go after it.’ The strip stays on the bench."
++        "Fia tests a quiet beginning and Salma hears its first word."
++        :after #("read-strip")
++        :pattern "rehearse the line with ?thing")
++
++      (Beat "compare" "compare" fia.id
++        "Fia points first at the tray and then at the board. ‘We could have one bell sound, wait, and then I speak. Or we could put my words where people can see them first and leave the bell quiet.’ Salma says she can set the bell on the tray or keep holding it. Fia asks you to help her choose."
++        "Fia offers a sound followed by a pause or a visible written beginning."
++        :after #("repeat-line")
++        :pattern "weigh the beginnings with ?thing")
++
++      (Beat "choose-bell" "choose-bell" fia.id
++        "‘Let's give the sound its own space,’ Fia says when you choose the bell. ‘Then I'll have mine.’ Salma nods toward the tray but keeps the bell in her hand. Fia keeps her eyes on Salma, ready to see when the sound is over. The strip has not moved from the bench, and nobody has rung again."
++        "Fia chooses a deliberate sound and a pause; the bell is still held."
++        :after #("compare")
++        :group "beginning-choice"
++        :pattern "choose the bell beginning with ?thing")
++
++      (Beat "set-bell" "set-bell" salma.id
++        "Salma bends and sets the bell on the tray herself. Its round edge makes a soft clink against the wood, much smaller than the earlier ring. She takes her hand away and looks at Fia. ‘One sound when you're ready, then I wait.’ The bell is visible on the tray; the strip remains face up on the bench."
++        "Salma moves the actual bell from her hand to the tray."
++        :after #("choose-bell")
++        :reveal #(#(bell.id tray))
++        :pattern "settle the bell with ?thing")
++
++      (Beat "ring-again" "ring-again" salma.id
++        "Fia lifts her hand, and Salma sounds the bell once where it rests on the tray. The clear note carries over the quiet road. Fia does not begin while it is still growing quieter. Salma watches her rather than reaching for the bell again; you can hear the last thin sound make room for the ordinary steps on the pavement."
++        "Salma sounds the bell on the tray and lets the note finish."
++        :after #("set-bell")
++        :pattern "sound the bell with ?thing")
++
++      (Beat "hear-line" "hear-line" fia.id
++        "After the sound has finished, Fia counts a little space on her fingers. ‘Listen. The reeds are moving.’ This time Salma is facing her. ‘Listen,’ Salma repeats, and Fia grins. The bell has not moved from the tray. A passing step comes between the sentences, but the first word has already reached both people in her small audience."
++        "Fia speaks after the bell; Salma hears and repeats the first word."
++        :after #("ring-again")
++        :pattern "hear the spaced line from ?thing")
++
++      (Beat "bell-end" "bell-end" fia.id
++        "Fia tries the space once more with her hand, without asking for another ring. ‘That was long enough for me to see you listening,’ she says. Salma leaves the bell on the tray for this pause and smiles at the strip on the bench. Fia says she can take her words up again when they are ready to continue."
++        "After the last line, the bell rests on the tray."
++        :after #("hear-line")
++        :pattern "finish the bell rehearsal with ?thing")
++
++      (Beat "choose-words" "choose-words" fia.id
++        "‘Let them see it before I say it,’ Fia decides when you choose the words. ‘Then the first word won't have to arrive all by itself.’ Salma closes her hand gently around the bell and agrees to keep it quiet. The strip is still on the bench; Fia points to the board but has not put anything there."
++        "Fia chooses a visible beginning; the strip is still on the bench."
++        :after #("compare")
++        :group "beginning-choice"
++        :pattern "choose the written beginning with ?thing")
++
++      (Beat "set-strip" "set-strip" strip
++        "You lift Fia's strip from the bench and set it on the board, written side out. The edge rests against the board's low lip. Fia steps back to see it from your place and moves her head until the large first word is clear. Salma still holds the bell. The bench is bare where the strip had been."
++        "The visitor moves the actual strip from the bench to the board."
++        :after #("choose-words")
++        :reveal #(#(strip board))
++        :pattern "display the words on ?thing")
++
++      (Beat "point-words" "point-words" salma.id
++        "Salma looks at the strip on the board before Fia speaks. ‘Listen,’ she reads softly, then stops at the space after the word. ‘I can find the beginning before your voice gets here.’ Fia asks you to look too. Salma keeps the bell still in her hand; its accidental sound belongs to the earlier attempt, not this one."
++        "Salma and the visitor look at the first written word."
++        :after #("set-strip")
++        :pattern "share the written start with ?thing")
++
++      (Beat "speak-line" "speak-line" fia.id
++        "Fia waits until both of you have looked up from the board. ‘Listen. The reeds are moving.’ Salma repeats the first word and then the rest, with the little space between. ‘I knew where to begin listening,’ she says. Fia gives the board a pleased glance. The strip stays on its lip and the bell stays quiet in Salma's hand."
++        "Fia speaks after the audience sees the words; Salma repeats them."
++        :after #("point-words")
++        :pattern "hear the written line from ?thing")
++
++      (Beat "word-end" "word-end" fia.id
++        "Fia stands beside the board, not in front of the words. ‘I like being able to see you find them,’ she says. Salma keeps the bell in her hand and gives Fia the first word once more, almost in a whisper. The strip remains on the board for this pause, where the little audience can still read it."
++        "The written beginning remains visible on the board after the line."
++        :after #("speak-line")
++        :pattern "finish the written rehearsal with ?thing")
++
++      (Beat "ask-memory" "ask-memory" salma.id
++        "Salma remembers the first sound clearly: ‘My hand moved at the door, and the bell spoke before I did.’ She had not meant to give Fia a signal. ‘I saw her mouth move, but I was still turning toward her and missed the first word.’ She smiles at Fia. ‘You were quicker than your audience that time.’"
++        "Salma recalls what she saw and missed at the accidental sound."
++        :after #("compare")
++        :pattern "ask ?thing about the first attempt")
++
++      (Beat "ask-space" "ask-space" fia.id
++        "Fia holds two fingers a little way apart. ‘That is how much room I want between my two sentences. Not a great long wait; just enough that you can hear where one ends.’ She taps the air between them. ‘I didn't know I'd need room before the first one too, until Salma's bell surprised us.’"
++        "Fia explains the spaces she wants around her words."
++        :after #("compare")
++        :pattern "ask ?thing about the spaces")
++      )
++    :rooms [road.id way.id hide.id window.id]
++    :cast {salma.id road.id fia.id road.id}
++    :props {bell.id salma.id
++            bench road.id
++            tray road.id
++            board road.id
++            strip bench}
++    :local {bench (Entity "feature" "rehearsal bench" #("bench")
++                    "A small bench beside the public path, with a flat top.")
++            tray (Entity "feature" "wooden tray" #("tray")
++                   "A shallow wooden tray with a flat place for the bell.")
++            board (Entity "feature" "word board" #("board")
++                    "A board with a low lip that can hold a strip facing an audience.")
++            strip (Entity "feature" "rehearsal strip" #("strip" "words")
++                    "A strip of paper with Fia's two short sentences written on one side.")}
++    :details {road.id "The paved road passes the Bird Hide. There is room beside the public path for a small rehearsal."
++              way.id "Kingfisher Way joins Leat Road."
++              hide.id "The Bird Hide stands at 42 Leat Road, with a wooden front door."
++              window.id "The public Low Window is inside the Bird Hide. Its high shelf is for the keeper."
++              salma.id "Salma speaks quietly and has a quick smile."
++              fia.id "Fia has a warm voice and a strip of words to practise."
++              bell.id "The small oval bell has a brass base and a dull green finish."}
++    :aliases {salma.id #("salma")
++              fia.id #("fia")
++              bell.id #("bell" "desk bell")}
++    :fixtures [bell.id bench tray board strip]
++    :open-holders {bench "on" tray "on" board "on"}
++    :answers {"where is the bell" bell-place
++              "where is the strip" strip-place
++              "what happened at the first sound" first-sound
++              "what is the rehearsal plan" rehearsal-plan
++              "what did the audience hear" audience-state
++              "what is the bell" bell-facts
++              "what does the strip say" strip-words}
++    :village v))
++
++(setv common
++  #("ask fia about the beginning"
++    "ask salma about the sound"
++    "read the words on strip"
++    "rehearse the line with fia"
++    "weigh the beginnings with fia"))
++
++(setv walkthroughs
++  {"bell-end"
++   (+ common
++      #("choose the bell beginning with fia"
++        "settle the bell with salma"
++        "sound the bell with salma"
++        "hear the spaced line from fia"
++        "finish the bell rehearsal with fia"))
++   "word-end"
++   (+ common
++      #("choose the written beginning with fia"
++        "display the words on strip"
++        "share the written start with salma"
++        "hear the written line from fia"
++        "finish the written rehearsal with fia"))})
++
++(setv optional-walkthroughs
++  {"word-end"
++   (+ common
++      #("ask salma about the first attempt"
++        "choose the written beginning with fia"
++        "display the words on strip"
++        "share the written start with salma"
++        "hear the written line from fia"
++        "ask fia about the spaces"
++        "finish the written rehearsal with fia"))})
+--- /dev/null
++++ b/storylisps/village/worlds/eastgate_gravel_bus_shelter_kit_route_card.hy
+@@ -0,0 +1,294 @@
++"An oval guide has two appointments at Gravel Bus Shelter."
++
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item])
++
++(setv v (Village)
++      card (v.fact "gravel-bus-shelter-kit-route-card")
++      shelter (v.fact "gravel-bus-shelter")
++      street (v.fact "gravel-cross")
++      bina (v.fact "bina-gray")
++      lia (v.fact "lia-kent")
++      jem (v.fact "jem-nash")
++      hook "route-promise-hook"
++      counter "route-promise-counter"
++      scrap "route-promise-scrap"
++      sheet "route-promise-sheet"
++      tag "route-promise-tag")
++
++(assert (= (card.one "owner") shelter.id))
++(assert (= (card.attribute "base") "card"))
++(assert (card.allowed? "shift" bina.id))
++(assert (card.allowed? "lend" bina.id))
++(assert (= (get jem.fields "pronouns") "they"))
++
++(setv entry-room street.id
++      anchor-facts #("gravel-bus-shelter-kit-route-card"
++                     "gravel-bus-shelter" "gravel-cross"
++                     "bina-gray" "lia-kent" "jem-nash"))
++
++(defn card-place [w]
++  (+ (at-item w card.id)
++     " The shelter's card is a small, plain, blue oval. Bina handles its loans; it is not a timetable to read."))
++
++(defn promise-state [w]
++  (if (in "make-promise" w.story)
++    "You promised to help Lia use the card first and see that Jem gets a turn afterward. Bina agreed to handle the card itself."
++    "No promise has been made yet. Lia wants an oval guide soon; Jem needs the same guide afterward."))
++
++(defn lia-state [w]
++  (cond
++    (or (in "lia-traces-hook" w.story) (in "lia-traces-counter" w.story))
++      (+ "Lia has drawn an oval on her sheet. She plans to cut the opening later; she has not cut it here. "
++         (at-item w sheet))
++    (or (in "lend-lia-hook" w.story) (in "lend-lia-counter" w.story))
++      (+ "Bina has lent the card to Lia, but Lia has not drawn around it yet. " (at-item w sheet))
++    True
++      (+ "Lia has not drawn on her sheet yet. She wants an opening that will frame a small part of the route board. "
++         (at-item w sheet))))
++
++(defn jem-state [w]
++  (cond
++    (or (in "hook-end" w.story) (in "counter-end" w.story))
++      (+ "Jem has drawn the card's oval on the tag for their parcel. "
++         (at-item w tag))
++    (or (in "lend-jem-hook" w.story) (in "lend-jem-counter" w.story))
++      (+ "Jem has the card for their turn, but has not drawn on the tag yet. "
++         (at-item w tag))
++    True
++      (+ "Jem has not drawn on the tag. They want its oval edge as a guide for a parcel label. "
++         (at-item w tag))))
++
++(defn route-plan [w]
++  (cond
++    (in "hook-end" w.story)
++      "Both turns are complete. Bina returned the card to the hook; the two papers with drawn outlines remain on the counter."
++    (in "counter-end" w.story)
++      "Both turns are complete. Bina left the card on the public counter beside the two papers with drawn outlines."
++    (in "park-hook" w.story)
++      "Lia's turn is complete. Bina put the card back on the hook between turns; the plan is to return it there after Jem's turn."
++    (in "park-counter" w.story)
++      "Lia's turn is complete. Bina put the card on the public counter between turns; the plan is to leave it there after Jem's turn."
++    (in "choose-hook" w.story)
++      "You chose the hook as the resting place between turns. The choice itself did not move the card."
++    (in "choose-counter" w.story)
++      "You chose the public counter as the resting place between turns. The choice itself did not move the card."
++    (in "make-promise" w.story)
++      "Lia goes first and Jem afterward. You have not yet chosen where Bina should rest the card between their turns."
++    True
++      "Lia and Jem have different times in mind. They have not yet agreed on a shared plan with you."))
++
++(defn mistake-state [w]
++  "Bina took a folded scrap to be the route card and drew around it. When the scrap opened, the outline had corners rather than the card's oval edge. The wrong outline remains on the scrap outside; it is not a route or a new card.")
++
++(setv story-type
++  (connected-story
++    "The Oval Between Turns"
++    street.id
++    "A piece of paper opens beneath Bina's boot on Gravel Cross. The shape she has just drawn around it has four corners. ‘Oh,’ she says. ‘That was not the card.’ Lia needs the shelter's small oval guide soon; Jem needs it later for something quite different. The actual card is on its hook in the public shelter, and neither paper is ready."
++    "Keep a promise to Lia and Jem by arranging two turns with the shelter's one route card."
++    {"hook-end"
++      #("card-on-hook" "The oval guide hangs on its hook again. Lia's sheet and Jem's tag rest on the public counter.")
++     "counter-end"
++      #("card-on-counter" "The oval guide lies on the public counter beside Lia's sheet and Jem's tag.")}
++    #(
++      (Beat "ask-bina" "hear-bina" bina.id
++        "Bina lifts her boot. The paper stays where it is. A square outline shows on the scrap where she drew round its folded edge. ‘I thought that was the shelter card,’ she says quietly. ‘It isn't. I told Lia she could start, and now she has to wait.’ The real card is on the shelter hook. Bina can lend and shift it."
++        "Bina's mistaken outline delayed Lia; the real card is on its hook."
++        :pattern "ask ?thing about the wrong outline")
++
++      (Beat "ask-lia" "hear-lia" lia.id
++        "Lia holds a sheet against her coat while the breeze lifts a corner. ‘I want an oval opening for looking at one part of the route board,’ she says. ‘First I need to trace the guide. I can cut the opening later.’ She smiles at Bina. ‘I was ready to start with that scrap, until it opened.’"
++        "Lia wants to trace an oval before cutting her sheet later."
++        :after #("ask-bina")
++        :pattern "ask ?thing about the sheet")
++
++      (Beat "ask-jem" "hear-jem" jem.id
++        "Jem pats a small tag in their pocket. ‘My parcel needs a label with a good round edge. The same card would do well, but Lia can use it first.’ They glance at the scrap and smile. ‘Four corners would be a very different label.’ They want the guide afterward, not a second card or Lia's sheet."
++        "Jem wants the same card after Lia, to trace a parcel tag."
++        :after #("ask-lia")
++        :pattern "ask ?thing about the tag")
++
++      (Beat "make-promise" "make-promise" bina.id
++        "You promise Lia the first turn and Jem the next, and offer to keep the two turns in order. Bina nods. ‘I'll handle the shelter card. You can help decide where it rests between them.’ She leads Lia and Jem into the public shelter; you can follow. The card has not moved from its hook."
++        "The visitor promised Lia the first turn and Jem the next."
++        :after #("ask-jem")
++        :reveal #(#(bina.id shelter.id) #(lia.id shelter.id) #(jem.id shelter.id))
++        :pattern "promise the two turns to ?thing")
++
++      (Beat "choose-hook" "choose-hook" bina.id
++        "You suggest using the hook between the two turns, and again when Jem has finished. Bina looks from the low hook to Lia. ‘That will leave the counter clear for the papers.’ Jem agrees to wait while Bina fetches the card for their turn. The blue oval still hangs where it started; a choice has not moved it."
++        "The hook was chosen as the resting place between and after turns."
++        :after #("make-promise") :group "resting-place"
++        :pattern "choose the hook with ?thing")
++
++      (Beat "lend-lia-hook" "lend-lia-hook" bina.id
++        "Bina lifts the card off the hook and lends it to Lia. The hook is bare. Lia turns the small blue oval in her hand; both faces are plain, and its edge is what she needs. ‘No corners this time,’ she says. Jem stays by the counter with their tag in their pocket, waiting for the later turn."
++        "Bina lent the actual route card to Lia."
++        :after #("choose-hook")
++        :reveal #(#(card.id lia.id))
++        :pattern "request lias turn from ?thing")
++
++      (Beat "lia-traces-hook" "lia-traces-hook" lia.id
++        "You steady one corner of Lia's sheet on the public counter while she holds the card flat and draws around its edge. The pencil makes a soft scratch. When she lifts the card, an oval remains on the sheet. ‘That's the opening I want,’ she says. She has drawn it, not cut it; the sheet stays on the counter."
++        "Lia drew around the oval and left her sheet on the counter."
++        :after #("lend-lia-hook")
++        :reveal #(#(sheet counter))
++        :pattern "steady the sheet for ?thing")
++
++      (Beat "park-hook" "park-hook" bina.id
++        "Lia gives the card back to Bina, who hangs it on the hook. You can see the blue edge there, and Lia's pencil oval remains visible on the counter. Jem reaches for their tag rather than for the card. ‘My turn next,’ they say. Bina agrees; putting the card back has not given Jem a turn by itself."
++        "Bina returned the card to the hook between turns."
++        :after #("lia-traces-hook")
++        :reveal #(#(card.id hook))
++        :pattern "rest the guide on the hook with ?thing")
++
++      (Beat "lend-jem-hook" "lend-jem-hook" bina.id
++        "At your reminder, Bina takes the card from the hook and lends it to Jem. They hold the small oval against their palm and bring out their tag. ‘I only need its edge,’ they say. Lia keeps her sheet with the drawn outline on the counter and watches without taking the card back. The hook is bare again during Jem's turn."
++        "Bina lent Jem the card after Lia's completed turn."
++        :after #("park-hook")
++        :reveal #(#(card.id jem.id))
++        :pattern "request jems turn from ?thing")
++
++      (Beat "hook-end" "finish-hook" jem.id
++        "You steady Jem's tag on the counter. They lay the card over it, trace the oval edge, and lift the card to show a clean pencil line. Then they return the guide to Bina, who hangs it on the hook. Lia's sheet and Jem's tag remain on the counter. ‘Two turns,’ Jem says. ‘And one card.’"
++        "Jem drew the oval on the tag. Bina returned the card to the hook."
++        :after #("lend-jem-hook")
++        :reveal #(#(tag counter) #(card.id hook))
++        :pattern "finish the hook plan with ?thing")
++
++      (Beat "choose-counter" "choose-counter" bina.id
++        "You suggest resting the card on the public counter between turns, then leaving it there beside the finished papers. Bina checks that there is space for all three. ‘I can still be the one to pass it on,’ she says. Lia and Jem agree. The card remains on its hook for now; the decision alone has not shifted it."
++        "The counter was chosen as the resting place between and after turns."
++        :after #("make-promise") :group "resting-place"
++        :pattern "choose the counter with ?thing")
++
++      (Beat "lend-lia-counter" "lend-lia-counter" bina.id
++        "Bina lifts the card from its hook and lends it to Lia. The hook is empty. Lia feels the round edge with a fingertip and smiles at the plain blue face. ‘This is the one I meant,’ she says. Jem keeps their tag in their pocket, leaving Lia room at the counter for the first turn."
++        "Bina lent the actual route card to Lia."
++        :after #("choose-counter")
++        :reveal #(#(card.id lia.id))
++        :pattern "begin lias turn with ?thing")
++
++      (Beat "lia-traces-counter" "lia-traces-counter" lia.id
++        "Lia spreads her sheet on the counter, and you hold its corner against the little movement of air. She draws round the card with a pencil. Its oval edge makes a smooth line, different from the outline on Bina's scrap outside. Lia lifts the card and leaves the sheet in place. She will cut the opening later, not now."
++        "Lia drew around the oval and left her sheet on the counter."
++        :after #("lend-lia-counter")
++        :reveal #(#(sheet counter))
++        :pattern "hold the sheet for ?thing")
++
++      (Beat "park-counter" "park-counter" bina.id
++        "Lia hands the card back to Bina, who lays it on the public counter beside the sheet with the drawn outline. Its blue surface is visible, and the hook remains empty. Jem brings out their tag but waits for Bina to pass the guide over. ‘I can see it from here,’ they say. ‘That's not quite the same as my turn.’"
++        "Bina placed the card on the counter between turns."
++        :after #("lia-traces-counter")
++        :reveal #(#(card.id counter))
++        :pattern "rest the guide on the counter with ?thing")
++
++      (Beat "lend-jem-counter" "lend-jem-counter" bina.id
++        "You remind Bina that Lia has finished tracing. Bina picks up the card from the counter and lends it to Jem, leaving Lia's sheet where it is. Jem holds the oval against their tag to see how much space it needs. ‘Just right,’ they say. The counter has room for the tag without covering Lia's pencil line."
++        "Bina lent Jem the card after Lia's completed turn."
++        :after #("park-counter")
++        :reveal #(#(card.id jem.id))
++        :pattern "begin jems turn with ?thing")
++
++      (Beat "counter-end" "finish-counter" jem.id
++        "You hold Jem's tag steady as they trace around the card. The pencil line meets neatly where it began. Jem returns the guide to Bina, who lays it on the public counter beside the tag and Lia's sheet. The hook stays empty. ‘Now I can finish my label,’ Jem says, and Lia points out her own uncut oval."
++        "Jem drew the oval on the tag. Bina left the card on the counter."
++        :after #("lend-jem-counter")
++        :reveal #(#(tag counter) #(card.id counter))
++        :pattern "finish the counter plan with ?thing")
++
++      (Beat "ask-mistake" "discuss-mistake" bina.id
++        "Bina laughs softly at herself. ‘The scrap was folded, and I looked at the folded edge instead of looking for the blue card. I drew round it and told Lia she could start.’ When the paper opened, the four corners showed the mistake. ‘I had made her wait for a guide that wasn't there,’ she says."
++        "Bina explained how the folded scrap led to the wrong outline."
++        :after #("ask-bina")
++        :pattern "discuss the folded scrap with ?thing")
++
++      (Beat "ask-label" "discuss-label" jem.id
++        "Jem describes the parcel label with a small sweep of their hand. ‘A round edge will make it easy to pick out from the other tags. I don't need the card to say anything; I need its shape.’ They tap their pocket. ‘A pencil line first, and I can finish the label afterward. Lia's sheet is for something else.’"
++        "Jem explained why the card's shape suits their parcel tag."
++        :after #("ask-jem")
++        :pattern "discuss the parcel label with ?thing")
++    )
++    :rooms [street.id shelter.id]
++    :cast {bina.id street.id lia.id street.id jem.id street.id}
++    :props {card.id hook
++            hook shelter.id
++            counter shelter.id
++            scrap street.id
++            sheet lia.id
++            tag jem.id}
++    :local
++      {hook (Entity "feature" "the shelter hook" #("hook")
++              "A low public hook belonging to the shelter.")
++       counter (Entity "feature" "the public counter" #("counter")
++                 "A public counter with room for the small card and two papers.")
++       scrap (Entity "feature" "the folded scrap" #("scrap" "paper scrap")
++               "An opened scrap with Bina's pencil outline with four corners.")
++       sheet (Entity "feature" "Lia's sheet" #("sheet")
++               "Lia's sheet of paper; she wants to make an oval opening in it.")
++       tag (Entity "feature" "Jem's tag" #("tag")
++             "Jem's small paper tag for a parcel label.")}
++    :fixtures [card.id hook counter scrap sheet tag]
++    :open-holders {hook "on" counter "on"}
++    :aliases {bina.id #("bina")
++              lia.id #("lia")
++              jem.id #("jem")
++              card.id #("route card" "card" "oval guide" "guide")
++              shelter.id #("shelter")}
++    :details
++      {street.id "Gravel Cross has a paved walk, a gravel edge and a view of the public bus shelter."
++       shelter.id "The public shelter has a low hook and a counter. The route board is here for people to read."
++       bina.id "Bina Gray speaks quietly. She manages loans of the shelter's route card."
++       lia.id "Lia Kent wants an oval opening to help her look at part of the route board."
++       jem.id "Jem Nash wants an oval guide for a parcel label."}
++    :answers
++      {"where is the route card" card-place
++       "what did i promise" promise-state
++       "what has lia done" lia-state
++       "what has jem done" jem-state
++       "what is the plan for the card" route-plan
++       "what was the mistake" mistake-state
++       "where is lias sheet" (fn [w] (at-item w sheet))
++       "where is jems tag" (fn [w] (at-item w tag))}
++    :village v))
++
++(setv common
++  #("ask bina about the wrong outline"
++    "ask lia about the sheet"
++    "ask jem about the tag"
++    "promise the two turns to bina"
++    "go gravel bus shelter"))
++
++(setv hook-route
++  #("choose the hook with bina"
++    "request lias turn from bina"
++    "steady the sheet for lia"
++    "rest the guide on the hook with bina"
++    "request jems turn from bina"
++    "finish the hook plan with jem"))
++
++(setv counter-route
++  #("choose the counter with bina"
++    "begin lias turn with bina"
++    "hold the sheet for lia"
++    "rest the guide on the counter with bina"
++    "begin jems turn with bina"
++    "finish the counter plan with jem"))
++
++(setv walkthroughs
++  {"hook-end" (+ common hook-route)
++   "counter-end" (+ common counter-route)})
++
++(setv optional-walkthroughs
++  {"hook-end"
++    (+ common
++       #("discuss the folded scrap with bina"
++         "discuss the parcel label with jem")
++       hook-route)
++   "counter-end"
++    (+ common
++       #("discuss the folded scrap with bina"
++         "discuss the parcel label with jem")
++       counter-route)})
+--- /dev/null
++++ b/storylisps/village/worlds/maplefold_lise_clay_caliper.hy
+@@ -0,0 +1,301 @@
++"Sid teaches a visitor to measure without letting the first try decide the answer."
++
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item])
++
++(setv v (Village)
++      caliper (v.fact "lise-clay-caliper")
++      lise (v.fact "lise-clay")
++      sid (v.fact "sid-clay")
++      home (v.fact "maplefold-25-acorn-row")
++      road (v.fact "acorn-row")
++      board "caliper-lesson-board"
++      clay "caliper-lesson-clay"
++      card "caliper-lesson-card"
++      chalk "caliper-lesson-chalk"
++      dent "caliper-lesson-dent"
++      lines "caliper-lesson-lines")
++
++(assert (= (caliper.attribute "base") "steel"))
++(assert (and (= (caliper.one "owner") lise.id)
++             (caliper.allowed? "lend" lise.id)))
++(assert (and (= (get lise.fields "pronouns") "she")
++             (= (get sid.fields "pronouns") "he")))
++(assert (and (= (get home.fields "access") "family")
++             (= (home.one "street") road.id)))
++(assert (in sid.id (lise.targets "housemate")))
++
++(setv entry-room road.id
++      anchor-facts #("lise-clay-caliper" "lise-clay" "sid-clay"
++                     "maplefold-25-acorn-row" "acorn-row"))
++
++(defn caliper-place [w]
++  (at-item w caliper.id))
++
++(defn clay-state [w]
++  (cond
++    (in "light-touch" w.story)
++      "The first dent is still visible on the clay. The later, lighter try did not close the caliper on it."
++    (in "press-clay" w.story)
++      "The clay has a dent where the caliper was pressed into it. The dent has not been smoothed away."
++    (in "choose-press" w.story)
++      "The visitor has chosen to try the caliper on the clay, but has not pressed it yet."
++    True
++      "The clay has no dent from this lesson. It rests on the board."))
++
++(defn card-state [w]
++  (cond
++    (in "compare-gap" w.story)
++      "Two chalk lines remain on the card. The gap of the caliper was compared with them, not used to rub them out or correct them."
++    (in "draw-gap" w.story)
++      "Two chalk lines are visible on the card. They record the visitor's first guess at the width."
++    (in "choose-draw" w.story)
++      "The visitor has chosen to draw a guess, but the card has not been marked yet."
++    True
++      "The card has no chalk lines from this lesson."))
++
++(defn first-try [w]
++  (cond
++    (in "press-clay" w.story)
++      "The visitor first pressed the caliper against the clay. That left a dent, which Sid used to teach a lighter approach."
++    (in "draw-gap" w.story)
++      "The visitor first drew a gap in chalk. Sid used the two lines to show why a guess and a measured gap are different."
++    (in "choose-press" w.story)
++      "The visitor has chosen to press the clay, but has not yet made that try."
++    (in "choose-draw" w.story)
++      "The visitor has chosen to draw a gap, but has not yet made that try."
++    True
++      "The visitor has not chosen a first try. Sid is willing to teach from either a touch or a drawing."))
++
++(defn sid-lesson [w]
++  (cond
++    (in "light-touch" w.story)
++      "Sid taught the visitor to open the caliper first and approach the clay lightly. The earlier dent remains as evidence of the first pressure."
++    (in "teach-pressure" w.story)
++      "Sid has shown how to open the caliper before approaching the clay. The visitor has not yet tried his lighter approach."
++    (in "compare-gap" w.story)
++      "Sid taught the visitor to compare the chalk guess with the opening of the caliper. The original lines are still on the card."
++    (in "teach-gap" w.story)
++      "Sid has asked the visitor to keep the chalk guess and compare it with the caliper, rather than quietly changing it."
++    (or (in "press-clay" w.story) (in "draw-gap" w.story))
++      "Sid has seen the visitor's first try. He has not yet given the lesson that follows it."
++    True
++      "Sid has offered to teach, but he wants to see what the visitor tries first."))
++
++(defn owner-plan [w]
++  (cond
++    (or (in "press-end" w.story) (in "draw-end" w.story))
++      "Lise has taken her caliper back. She lent it for this lesson, not for a later errand."
++    (in "lend-caliper" w.story)
++      "Lise lent her caliper for the lesson. She asked for it back when the lesson is finished."
++    True
++      "Lise owns the caliper. She has not yet lent it to the visitor."))
++
++(defn why-clay [w]
++  "The clay is soft enough to keep a mark. Sid wants the visitor to notice the effect of a measuring tool, as well as the gap between its ends.")
++
++(defn whose-lesson [w]
++  "Sid is teaching the visitor. Lise brought her caliper and is willing to listen; she has not asked Sid to repeat her own lesson.")
++
++(setv story-type
++  (connected-story
++    "The Width of a First Try"
++    road.id
++    "A soft roll of clay is bending between Lise's fingers. ‘Oh! I only meant to carry it,’ she says, and sets it on a little board outside 25 Acorn Row. The roll was to be the sample for a lesson; now it already has a flat side. Sid, who is quiet and shares her home, looks at the roll and then at you. ‘There is still a round side,’ he says. Lise has brought her own caliper out from home, and Sid would like a turn at teaching. He wants to see your first attempt before he tells you what to do. Lise wants her caliper returned when you have finished. A card and a piece of chalk lie beside the clay. You can try the caliper on the clay, or draw the width you think you see. Neither choice has been made yet."
++    "Let Sid teach from your first try, then return Lise's caliper."
++    {"press-end" #("clay-dent" "The dent remains on the clay, and Sid's lighter approach has been tried.")
++     "draw-end" #("chalk-gap" "The visitor's chalk guess remains on the card beside the clay.")}
++    #(
++      (Beat "ask-lise" "hear-lise" lise.id
++        "Lise turns the clay so the flat side faces her. ‘That was my thumb. I thought I could carry it and the board in one hand.’ She laughs, but leaves the mark alone. ‘We can still use the round side. This is my caliper; ask me before you take it. Sid has been waiting to show someone his way of measuring.’"
++        "Lise admitted making the flat side and offered Sid the lesson."
++        :pattern "ask ?thing about the clay")
++      (Beat "ask-sid" "hear-sid" sid.id
++        "Sid speaks softly enough that Lise stops moving the board to listen. ‘I want to see what you do before I explain,’ he tells you. ‘A first try gives me something to work with.’ He points to the round side of the clay, then to the blank card. ‘You can use a tool, or make a picture of the width you expect.’"
++        "Sid asked to see a first try before teaching."
++        :after #("ask-lise")
++        :pattern "ask ?thing about teaching")
++      (Beat "lend-caliper" "borrow-caliper" lise.id
++        "‘For this lesson, yes,’ Lise says. She brings her dull gray steel caliper into view and lays it on the board. ‘Please give it back at the end.’ The ends make a small click against the wood. Sid waits rather than reaching for it. The visitor may take the caliper from the board; Lise has not given it away."
++        "Lise lent her caliper for this lesson and placed it on the board."
++        :after #("ask-sid")
++        :reveal #(#(caliper.id board))
++        :pattern "ask ?thing to lend the caliper")
++      (Beat "discuss-tries" "weigh-tries" sid.id
++        "Sid holds a finger above the clay without touching it. ‘You could close the caliper on this side and see how it feels. Or you could draw two lines first, then compare the space with the caliper.’ Lise starts to speak, catches Sid's eye, and smiles. ‘Your lesson,’ she says. Nothing on the board has moved while they talk."
++        "Sid offered a direct touch or a drawn guess."
++        :after #("lend-caliper")
++        :pattern "discuss the first try with ?thing")
++
++      (Beat "choose-press" "choose-pressure" sid.id
++        "‘I'll try the clay with the caliper,’ you say. Sid nods once. He does not tell you how hard to close it, and Lise keeps her hands at her sides. The clay is still on the board, and the caliper is wherever you left it. Sid asks you to use the round side rather than the flat place Lise made."
++        "The visitor chose to try the caliper on the clay."
++        :after #("discuss-tries") :group "first-try"
++        :pattern "choose the clay with ?thing")
++      (Beat "press-clay" "press-clay" caliper.id
++        "You close the ends around the round side. The clay gives before you expect it to; a dent stays when you ease your hand. ‘Oh,’ you say. Sid bends close, and Lise lets out a little breath through her nose. You leave the caliper resting on the clay. The gap you felt is not quite the undisturbed width any more."
++        "The visitor pressed the clay and left a visible dent."
++        :after #("choose-press") :carry #(caliper.id)
++        :reveal #(#(caliper.id clay) #(dent clay))
++        :pattern "press the clay with ?thing")
++      (Beat "teach-pressure" "learn-pressure" sid.id
++        "Sid lifts the caliper from the clay and sets it on the board. ‘The clay answered the pressure,’ he says. ‘That makes the gap tell you about the squeeze as well as the width.’ He opens his fingers wide, then brings them nearer without touching. ‘Start wide. Come in slowly, and stop at the surface. You can leave that dent for us to see.’"
++        "Sid connected the dent to pressure and showed a lighter approach."
++        :after #("press-clay")
++        :reveal #(#(caliper.id board))
++        :pattern "listen to ?thing about pressure")
++      (Beat "light-touch" "try-lightly" clay
++        "With the caliper in your hand again, you open it before approaching the clay. Sid watches the ends rather than your face. This time you stop as they meet the round side, without closing them into it. ‘There,’ he says, and his quiet voice carries. The first dent remains; the careful second touch has not made it disappear."
++        "The visitor tried Sid's lighter approach; the first dent remains."
++        :after #("teach-pressure") :carry #(caliper.id)
++        :pattern "try a lighter touch on ?thing")
++      (Beat "press-end" "return-after-touch" lise.id
++        "You give the caliper back to Lise. She turns it once in her hand, then looks at the clay rather than smoothing it. ‘I was going to tell you to be careful,’ she says to Sid. ‘You showed what careful meant.’ Sid smiles at the dent. He asks you to leave the roll on the board for a little longer."
++        "Lise took back her caliper. The dent is still in the clay."
++        :after #("light-touch") :carry #(caliper.id)
++        :reveal #(#(caliper.id lise.id))
++        :pattern "return the caliper after the touch to ?thing")
++
++      (Beat "choose-draw" "choose-drawing" sid.id
++        "‘I'll draw the gap first,’ you say. Sid slides his hand back to give you room, without moving the card or chalk. ‘Draw what you think you see, not what you think I want,’ he says. Lise watches the round side of the clay. The card is still blank; choosing a drawing has not put any lines on it."
++        "The visitor chose to draw a guess at the width of the clay."
++        :after #("discuss-tries") :group "first-try"
++        :pattern "choose the drawing with ?thing")
++      (Beat "draw-gap" "draw-gap" card
++        "You draw two short chalk lines on the card, guessing the space needed for the round side of the clay. The chalk leaves a pale dust on your finger, and you set it on the card. Sid leans over the marks. ‘Keep those,’ he says, before you can rub one out. They are your first guess, not a measurement yet."
++        "The visitor drew two chalk lines and left the chalk on the card."
++        :after #("choose-draw")
++        :reveal #(#(chalk card) #(lines card))
++        :pattern "draw a guessed gap on ?thing")
++      (Beat "teach-gap" "learn-gap" sid.id
++        "Sid picks up the chalk and sets it back on the board, leaving the two lines untouched. ‘A drawing can hold your guess still,’ he says. ‘Now open the caliper around the clay and bring that gap over to the card. Don't move the lines to meet it.’ Lise bends to see. ‘I would have rubbed mine out already,’ she admits."
++        "Sid kept the guess visible and proposed a comparison."
++        :after #("draw-gap")
++        :reveal #(#(chalk board))
++        :pattern "listen to ?thing about the gap")
++      (Beat "compare-gap" "compare-gap" caliper.id
++        "You open the caliper around the round side of the clay, then carry its opening over the card. Against the two chalk lines, the gap is narrower than your guess. You set the caliper on the card without moving the lines. Sid points between the marks and the ends. ‘Now we can see both answers,’ he says, ‘and know which one was a guess.’"
++        "The visitor compared the opening of the caliper with the wider chalk guess."
++        :after #("teach-gap") :carry #(caliper.id)
++        :reveal #(#(caliper.id card))
++        :pattern "compare the chalk lines with ?thing")
++      (Beat "draw-end" "return-after-drawing" caliper.id
++        "Lise takes her caliper back, leaving the chalk lines on the card. ‘I like being able to see the first answer,’ she says. Sid holds the card steady while she lifts the tool; the pale lines stay where you drew them. He grins at you. ‘Next time you can guess again. Just keep the guess long enough to compare it.’"
++        "Lise took back her caliper; the chalk guess remains visible."
++        :after #("compare-gap")
++        :reveal #(#(caliper.id lise.id))
++        :pattern "return the caliper after the drawing with ?thing")
++
++      (Beat "ask-steel" "discuss-steel" lise.id
++        "Lise describes the caliper in her low voice. ‘Steel, and light enough for my hand. I keep it at home on a hook when I'm not using it.’ She spreads her fingers to show the kind of gap the ends can hold. ‘It belongs to me, so I decide when to lend it. A loan for a lesson is still a loan.’"
++        "Lise described her caliper and its usual storage."
++        :after #("ask-lise")
++        :pattern "ask ?thing about the caliper")
++      (Beat "ask-sample" "discuss-sample" sid.id
++        "Sid points to the clay. ‘It keeps a mark easily. That's useful if we want to see what happened, but it can change the very width we're trying to find.’ He cups his hands without closing them. ‘You can learn from a mark without pretending it was there before your hand touched the clay.’ Lise nods and gives him room to finish."
++        "Sid explained why soft clay makes pressure visible."
++        :after #("ask-sid")
++        :pattern "ask ?thing about the sample")
++      (Beat "ask-guess" "discuss-guess" sid.id
++        "‘A guess isn't a bad thing to have,’ Sid says. He taps the edge of the board, not the card. ‘It gives you something to compare with what you find. But if you change the guess before looking at it, you can't see the difference.’ Lise says, ‘That sounds like something I need to remember.’ Sid's smile is quick."
++        "Sid explained why an unchanged guess can be useful."
++        :after #("discuss-tries")
++        :pattern "ask ?thing about guessing")
++    )
++    :rooms [road.id home.id]
++    :closed [home.id]
++    :cast {lise.id road.id sid.id road.id}
++    :props {caliper.id lise.id
++            board road.id clay board card board chalk board
++            dent None lines None}
++    :local {
++      board (Entity "feature" "the small board" #("board")
++        "A small wooden board rests beside the public path. There is room on it for the clay, the card, the chalk, and Lise's caliper.")
++      clay (Entity "feature" "the clay roll" #("clay" "roll")
++        "A soft roll of clay has one flat side from Lise's thumb and another, round side for the lesson.")
++      card (Entity "feature" "the lesson card" #("card")
++        "A small card lies beside the clay. Its broad face has room for a pair of short chalk lines.")
++      chalk (Entity "feature" "the chalk" #("piece of chalk")
++        "A short piece of pale chalk, small enough to hold between finger and thumb.")
++      dent (Entity "feature" "the caliper dent" #("dent")
++        "A dent in the clay marks where the caliper pressed into the round side.")
++      lines (Entity "feature" "the chalk lines" #("lines" "chalk marks")
++        "Two pale chalk lines preserve the visitor's first guess at the width of the clay.")
++    }
++    :fixtures [board clay card chalk dent lines]
++    :open-holders {board "on" clay "on" card "on"}
++    :aliases {lise.id #("lise") sid.id #("sid")
++              caliper.id #("caliper")}
++    :details {
++      road.id "Acorn Row is a paved public street. Outside 25 Acorn Row, a small board gives a place for the lesson."
++      home.id "Lise and Sid's home is private. The lesson is outside, on the public street."
++      lise.id "Lise Clay speaks in a low voice. She owns the caliper and has brought it outside."
++      sid.id "Sid Clay speaks quietly. He has asked for a chance to teach the visitor."
++      caliper.id "Lise's caliper is a light, dull gray pair of steel measuring ends."
++    }
++    :answers {
++      "where is the caliper" caliper-place
++      "what happened to the clay" clay-state
++      "what is on the card" card-state
++      "what did the visitor try" first-try
++      "what did sid teach" sid-lesson
++      "what did lise agree" owner-plan
++      "why use clay" why-clay
++      "whose lesson is this" whose-lesson
++    }
++    :village v))
++
++(setv common
++  #("ask lise about the clay"
++    "ask sid about teaching"
++    "ask lise to lend the caliper"
++    "discuss the first try with sid"))
++
++(setv walkthroughs
++  {"press-end"
++    (+ common #("choose the clay with sid"
++                "take caliper"
++                "press the clay with caliper"
++                "listen to sid about pressure"
++                "take caliper"
++                "try a lighter touch on clay"
++                "return the caliper after the touch to lise"))
++   "draw-end"
++    (+ common #("choose the drawing with sid"
++                "draw a guessed gap on card"
++                "listen to sid about the gap"
++                "take caliper"
++                "compare the chalk lines with caliper"
++                "return the caliper after the drawing with caliper"))})
++
++(setv optional-walkthroughs
++  {"press-end"
++    (+ #("ask lise about the clay"
++         "ask lise about the caliper"
++         "ask sid about teaching"
++         "ask sid about the sample"
++         "ask lise to lend the caliper"
++         "discuss the first try with sid"
++         "ask sid about guessing")
++       #("choose the clay with sid"
++         "take caliper"
++         "press the clay with caliper"
++         "listen to sid about pressure"
++         "take caliper"
++         "try a lighter touch on clay"
++         "return the caliper after the touch to lise"))
++   "draw-end"
++    (+ #("ask lise about the clay"
++         "ask lise about the caliper"
++         "ask sid about teaching"
++         "ask sid about the sample"
++         "ask lise to lend the caliper"
++         "discuss the first try with sid")
++       #("choose the drawing with sid"
++         "draw a guessed gap on card"
++         "listen to sid about the gap"
++         "take caliper"
++         "compare the chalk lines with caliper"
++         "ask sid about guessing"
++         "return the caliper after the drawing with caliper"))})
+--- /dev/null
++++ b/storylisps/village/worlds/dovecote_alda_daw.hy
+@@ -0,0 +1,327 @@
++"An audience changes the end of a story on Church Spinney."
++
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item])
++
++(setv v (Village)
++      alda (v.fact "alda-daw")
++      em (v.fact "em-daw")
++      ivo (v.fact "ivo-daw")
++      home (v.fact "dovecote-23-church-spinney")
++      street (v.fact "church-spinney"))
++
++(assert (= (get alda.fields "pronouns") "she"))
++(assert (= (get em.fields "pronouns") "they"))
++(assert (in alda.id (em.targets "child")))
++(assert (in alda.id (ivo.targets "sibling")))
++(assert (and (= (get home.fields "access") "family")
++             (= (home.one "street") street.id)))
++
++(setv entry-room street.id
++      anchor-facts #("alda-daw" "em-daw" "ivo-daw"
++                     "dovecote-23-church-spinney" "church-spinney")
++      hat "daw-story-paper-hat"
++      tray "daw-story-tray"
++      ground "daw-story-paving"
++      cloth "daw-story-blue-cloth"
++      chair "daw-story-cardboard-chair")
++
++(defn hat-place [w]
++  (at-item w hat))
++
++(defn hat-shape [w]
++  (cond
++    (in "fold-boat" w.story)
++      "The yellow paper has been folded into a boat. Its old hat crease is still visible along one side. The boat is not only an idea in Ivo's story: you folded the paper and set it on the blue cloth."
++    (in "stand-crown" w.story)
++      "The yellow paper stands as a tall crown on the cardboard chair. Its old hat crease runs across the front. You stood the paper up yourself; the crown in Ivo's story takes its shape from that choice."
++    (in "choose-boat" w.story)
++      "The paper is still a hat. You have chosen a boat ending, but you have not folded the paper into a boat or moved it to the cloth yet."
++    (in "choose-crown" w.story)
++      "The paper is still a hat. You have chosen a crown ending, but you have not stood the paper on the chair yet."
++    (in "tip" w.story)
++      "The paper is still a hat, though the fall has bent one corner. Its long crease catches the light. It has not yet been made into either of the things Ivo imagines."
++    True
++      "It is a yellow paper hat with a long crease and a bent point. Ivo has balanced it on the tray for his story; the paper has not yet fallen."))
++
++(defn story-so-far [w]
++  (cond
++    (in "boat-end" w.story)
++      "Ivo's goose used the paper boat to carry the mayor across an imaginary puddle. Alda had the last sound: a small splash made with her hand beside the cloth. The paper boat remains where you set it."
++    (in "crown-end" w.story)
++      "Ivo's goose gave the mayor's empty chair to the paper crown. The mayor sat beside it rather than under it, and Alda gave a low laugh. The paper crown remains where you stood it."
++    (in "boat-scene" w.story)
++      "The goose has pushed the paper boat into the imaginary puddle with the mayor aboard. Ivo has not yet told the last part. The paper itself is on the blue cloth, not in water."
++    (in "crown-scene" w.story)
++      "The goose has given the paper crown the mayor's imaginary chair. Ivo has not yet told the last part. The actual paper stands on the little cardboard chair."
++    (or (in "fold-boat" w.story) (in "stand-crown" w.story))
++      "The paper is ready for the ending you chose. Ivo has reached the moment when the mayor finds the goose, but he has not yet told what the goose does with the paper."
++    (in "middle" w.story)
++      "A goose has taken the mayor's hat for a boat. The mayor is waiting beside a very small imaginary puddle. Ivo has stopped before the ending so that you can decide what the paper becomes."
++    (in "begin" w.story)
++      "Ivo has told of a mayor with a hat and a goose with an interest in it. He has not yet reached the puddle or offered the two endings."
++    True
++      "Ivo has a paper hat and wants to tell Alda a story with it. He has not begun the story of the mayor and the goose yet."))
++
++(defn choice-state [w]
++  (cond
++    (in "fold-boat" w.story)
++      "You chose a boat and folded the paper. It is on the blue cloth; the cardboard chair has no paper on it."
++    (in "stand-crown" w.story)
++      "You chose a crown and stood the paper on the cardboard chair; the blue cloth has no paper on it."
++    (in "choose-boat" w.story)
++      "You chose a boat. That choice has not moved or folded the hat; it is still on the paving."
++    (in "choose-crown" w.story)
++      "You chose a crown. That choice has not moved or stood up the hat; it is still on the paving."
++    (in "middle" w.story)
++      "Ivo has offered a boat or a crown. You have not chosen either ending, and the paper remains on the paving."
++    True
++      "No ending has been chosen. Ivo wants his listener to have a hand in the story, but he has not yet offered the two endings."))
++
++(defn fall-state [w]
++  (cond
++    (in "tip" w.story)
++      "Earlier, Ivo tapped the tray to make a drumbeat. The tray tilted and the paper hat fell onto the paving. He had expected it to stay balanced. That was a real fall, separate from anything the goose does in the story."
++    True
++      "The hat has not fallen. Ivo is about to use the tray for a drumbeat, and the paper is balanced near its edge."))
++
++(defn alda-state [w]
++  (cond
++    (in "boat-end" w.story)
++      "Alda watched the paper boat and made a little splash sound beside the cloth. Earlier, after the hat fell, she pointed at it; that earlier point did not move the hat."
++    (in "crown-end" w.story)
++      "Alda looked at the paper crown and gave a low laugh when Ivo put the mayor beside the chair. Earlier, after the hat fell, she pointed at it; that earlier point did not move the hat."
++    (in "notice" w.story)
++      "Alda pointed toward the fallen hat and made a low sound. Em noticed her looking. She can watch the paper from beside Em; her earlier point was not a request that anyone take it away."
++    (in "tip" w.story)
++      "Alda has watched the hat fall. You have not yet paused with her to notice where she is pointing."
++    True
++      "Alda is beside Em, looking toward Ivo and the yellow paper. The story has not started. Em stays close while she watches."))
++
++(defn people-want [w]
++  (cond
++    (or (in "boat-end" w.story) (in "crown-end" w.story))
++      "Ivo wanted a listener to change his ending, and you did. Em wanted to give Alda time to watch without hurrying her. Alda followed the paper and answered in her own small way."
++    (in "middle" w.story)
++      "Ivo wants you to make the ending different with the paper, not merely call one out. Em wants Alda to have time to watch. Alda is interested in the bright paper and the sounds around it."
++    True
++      "Ivo wants to make Alda laugh with a story. Em wants a quiet bit of time in which Alda can watch at her own pace. Alda is looking at the yellow paper; nobody needs to speak for her."))
++
++(defn supports-state [w]
++  (cond
++    (in "fold-boat" w.story)
++      "The blue cloth is the imaginary puddle, and the folded paper rests on it. The cardboard chair is still beside it, empty. Em brought both supports out for this little play."
++    (in "stand-crown" w.story)
++      "The cardboard chair holds the paper crown. The blue cloth beside it is empty and can still stand for an imaginary puddle. Em brought both supports out for this little play."
++    True
++      "The blue cloth can stand for a puddle, and the small cardboard chair can stand for the mayor's chair. Both are on the public paving. Neither has the paper on it yet."))
++
++(defn goose-state [w]
++  (cond
++    (or (in "boat-scene" w.story) (in "boat-end" w.story))
++      "In Ivo's story the goose first mistakes the mayor's hat for a boat, then uses the boat you made. There is no actual goose on Church Spinney; Ivo makes its voice by speaking through his teeth."
++    (or (in "crown-scene" w.story) (in "crown-end" w.story))
++      "In Ivo's story the goose first mistakes the mayor's hat for a boat, then gives the mayor's chair to the crown you stood up. There is no actual goose on Church Spinney; Ivo makes its voice by speaking through his teeth."
++    (in "middle" w.story)
++      "The imaginary goose has mistaken the mayor's hat for a boat. It is waiting for the listener's choice, not holding the actual paper. Ivo supplies its very firm voice."
++    (in "begin" w.story)
++      "Ivo's imaginary goose has noticed the mayor's hat. Its next mistake has not been told yet. The actual paper belongs to the little play, not to a goose."
++    True
++      "Ivo has not yet told of a goose. The yellow paper is a prop for a story he wants to tell Alda."))
++
++(setv story-type
++  (connected-story
++    "The Mayor's Unsteady Hat"
++    street.id
++    "A yellow paper hat rocks on a tray on Church Spinney. Ivo lifts a finger to give the tray a drumbeat, but the hat is already leaning over the edge. ‘It won't fall,’ he says confidently. Alda watches from beside Em, who has brought a blue cloth and a tiny cardboard chair out onto the public paving. Ivo wants a funny story; Em wants to give Alda time to watch. You may help decide what the paper becomes."
++    "Hear Ivo's story, then change its ending with the paper."
++    {"boat-end" #("paper-boat" "The paper boat rests on the blue cloth, and Alda has added a splash to the story.")
++     "crown-end" #("paper-crown" "The paper crown stands on the cardboard chair, and Alda has heard the mayor's answer.")}
++    #(
++      (Beat "tip" "tap-tray" ivo.id
++        "Ivo taps the tray with one finger. ‘A drumbeat for the mayor!’ The tray tips, and the yellow hat slides over its edge onto the paving with a dry little tap. Ivo looks at it. ‘I said it wouldn't fall. I didn't say the tray would stay still.’ Em holds back a laugh while Alda looks down."
++        "Ivo tipped the tray; the paper hat fell onto the paving."
++        :reveal #(#(hat ground))
++        :pattern "tap the tray with ?thing")
++
++      (Beat "notice" "notice-alda" alda.id
++        "Alda points toward the yellow paper and says a low ‘Oh.’ Em crouches beside her rather than picking the hat up at once. Ivo follows her pointing hand. ‘You saw that, did you?’ he asks. She looks from his face back to the hat, and he gives a small bow to his watching audience."
++        "Alda pointed at the fallen paper; Em and Ivo gave her time to look."
++        :after #("tip")
++        :pattern "notice the paper with ?thing")
++
++      (Beat "ask-em" "ask-em" em.id
++        "‘We brought these out for a little play,’ Em says, touching the edge of the blue cloth. ‘Ivo wants a story, and Alda likes having time to see what is happening.’ They nod toward the paper on the paving. ‘You can help with that. Let him get to the part where he asks first.’ Ivo gives a loud cough."
++        "Em invited the visitor to help when Ivo asks."
++        :after #("notice")
++        :pattern "ask ?thing about the play")
++
++      (Beat "begin" "begin-tale" ivo.id
++        "Ivo makes his voice deep. ‘There was a mayor whose hat was so important it had its own chair. The mayor had no chair at all.’ He points to the little cardboard chair and waits. Alda looks at it. ‘One morning a goose came by and said, “That is an excellent boat.”’ Ivo makes a very firm goose face."
++        "Ivo told of a mayor, a hat and an interested goose."
++        :after #("ask-em")
++        :pattern "invite ?thing to begin the tale")
++
++      (Beat "middle" "hear-middle" ivo.id
++        "‘The goose took the hat to a puddle,’ Ivo says. ‘The mayor ran after it in one boot and one very wet sock.’ He makes a wet sound; Alda watches his mouth. ‘Now the mayor wants the hat back, and the goose wants a boat. You can make this paper a boat on the cloth or a crown on the chair.’"
++        "Ivo offered two endings for the paper."
++        :after #("begin")
++        :pattern "hear the puddle from ?thing")
++
++      (Beat "choose-boat" "choose-boat" ivo.id
++        "‘A boat,’ you tell Ivo. He considers the cloth as if it were a wide blue sea. ‘Then the goose will need a passenger. A very important passenger with a wet sock.’ Em smiles at Alda. The paper hat is still on the paving; choosing the boat has not folded it or moved it onto the cloth."
++        "The visitor chose the boat ending; the paper has not moved."
++        :after #("middle") :group "paper-ending"
++        :pattern "choose a boat with ?thing")
++
++      (Beat "fold-boat" "fold-boat" hat
++        "You lift the yellow paper, fold its sides along the old crease and settle the little boat on the blue cloth. Its bent point makes a lopsided bow. Ivo peers at it. ‘A fine boat,’ he says, ‘provided the mayor doesn't mind going round in circles.’ Alda leans toward the bright paper while Em stays beside her."
++        "The visitor folded the paper into a boat and placed it on the cloth."
++        :after #("choose-boat") :reveal #(#(hat cloth))
++        :pattern "fold ?thing into a boat")
++
++      (Beat "boat-scene" "sail-tale" ivo.id
++        "Ivo points beside the paper boat without moving it. ‘The goose said, “All aboard!” The mayor said, “I am already a board. I am very stiff because I am so important.”’ Em laughs first. ‘The goose put the mayor in the boat anyway and pushed. The puddle was only one boot wide, so the crossing took a whole second.’ Alda watches his finger."
++        "Ivo sailed the mayor across an imaginary puddle in the paper boat."
++        :after #("fold-boat")
++        :pattern "sail the tale with ?thing")
++
++      (Beat "boat-end" "finish-boat" alda.id
++        "You wait for Alda. She pats the paving beside the blue cloth and makes a soft ‘Plip.’ Ivo takes it up at once. ‘A wave! The mayor has arrived.’ Em grins. ‘And still has one dry sock.’ Alda looks at the boat; it remains on the cloth, its bent bow pointing toward the empty cardboard chair."
++        "Alda added a splash sound; the paper boat remains on the cloth."
++        :after #("boat-scene")
++        :pattern "finish the crossing with ?thing")
++
++      (Beat "choose-crown" "choose-crown" ivo.id
++        "‘A crown,’ you tell Ivo. He looks at the cardboard chair and nods with a straight face. ‘Then the mayor can have something even more important than a hat. Perhaps it will need two chairs.’ Em gives him a surprised look. The paper hat is still on the paving; choosing the crown has not stood it up or moved it onto the chair."
++        "The visitor chose the crown ending; the paper has not moved."
++        :after #("middle") :group "paper-ending"
++        :pattern "choose a crown with ?thing")
++
++      (Beat "stand-crown" "stand-crown" hat
++        "You lift the yellow paper and stand it on the cardboard chair, opening its folded sides so that the point rises like a crown. The old crease runs across its front. Ivo steps back to look. ‘Very fine. The chair has never met anyone so important.’ Alda reaches toward the yellow point, then looks up at Em."
++        "The visitor stood the paper as a crown on the cardboard chair."
++        :after #("choose-crown") :reveal #(#(hat chair))
++        :pattern "stand ?thing as a crown")
++
++      (Beat "crown-scene" "crown-tale" ivo.id
++        "Ivo points to the crown without touching it. ‘The goose said, “Your hat has become a crown. It must sit on your chair.” The mayor said, “Where am I to sit?”’ Ivo pauses and looks at the empty paving beside the chair. ‘The goose said, “There is a perfectly good puddle.”’ Em makes a small, surprised sound."
++        "Ivo gave the mayor's chair to the paper crown in the story."
++        :after #("stand-crown")
++        :pattern "crown the tale with ?thing")
++
++      (Beat "crown-end" "finish-crown" alda.id
++        "Ivo lowers himself beside the cardboard chair as the mayor. ‘I shall sit here and be important on the paving.’ Alda gives a low laugh. Em sits beside Ivo for a moment, leaving the chair to its paper crown. ‘Two of you,’ they say. The crown remains upright on the chair; the blue cloth beside it is empty."
++        "Alda gave a low laugh; the paper crown remains on the cardboard chair."
++        :after #("crown-scene")
++        :pattern "finish the mayor seat with ?thing")
++
++      (Beat "pause-talk" "ask-pause" em.id
++        "Em rubs a thumb along the edge of the blue cloth. ‘Ivo likes a big voice. Alda likes a chance to look before the next thing happens. I thought we could fit both into one story.’ They glance at Ivo. ‘If he forgets to pause, you may remind him. He can fit quite a lot of words into one breath.’"
++        "Em explained why they made time for the story."
++        :pattern "ask ?thing about the pause")
++
++      (Beat "paper-talk" "ask-paper" ivo.id
++        "‘I made the hat from one piece of yellow paper,’ Ivo says. He holds his hands apart to show its original size. ‘I wanted the mayor to be important before the goose arrived. The point came out a little bent, but that makes it easier to tell which way the mayor is facing.’ He gives his imagined mayor a very stiff nod."
++        "Ivo described making the paper hat and its bent point."
++        :pattern "ask ?thing about the paper")
++
++      (Beat "alda-talk" "listen-alda" alda.id
++        "Alda makes a quiet sound, then watches as Ivo answers it with a much longer one. Em smiles. ‘That was his goose voice, not hers.’ Ivo closes his mouth and listens instead. Alda touches her own sleeve and looks toward the yellow paper again. Nobody asks her to explain; there is room for her sound in the play."
++        "Alda made a sound and Ivo paused to listen."
++        :after #("notice")
++        :pattern "listen to ?thing between words")
++
++      (Beat "goose-talk" "ask-goose" ivo.id
++        "‘Why a goose?’ Ivo repeats. ‘Because a goose can say something very funny and still sound as if it has measured every word.’ He demonstrates with a low, firm ‘Boat.’ Em answers, ‘Chair,’ in the same voice. Ivo almost laughs, but keeps his face straight long enough to make Alda look from Ivo to Em."
++        "Ivo explained the firm voice of the goose."
++        :after #("begin")
++        :pattern "ask ?thing why a goose")
++
++      (Beat "crease-talk" "trace-crease" hat
++        "You trace the long crease without shifting the paper from its support. The yellow is paler along that line, and the bent point has a tiny soft edge. ‘That was where I folded it first,’ Ivo says. ‘I thought a mayor's hat ought to have a very straight middle. The point had a different idea.’ Em calls that a good beginning."
++        "The visitor followed the paper's original crease with a finger without moving it."
++        :after #("tip")
++        :pattern "trace the crease on ?thing")
++     )
++    :rooms [street.id home.id]
++    :closed [home.id]
++    :cast {alda.id street.id em.id street.id ivo.id street.id}
++    :props {hat tray tray street.id ground street.id cloth street.id chair street.id}
++    :local {
++      hat (Entity "feature" "the paper hat" #("paper" "hat" "yellow paper")
++             "A single piece of yellow paper with a long crease and a bent point. Ivo made it into a hat for his story.")
++      tray (Entity "feature" "the little tray" #("tray")
++              "A light tray that Ivo uses to make a drumbeat for his story.")
++      ground (Entity "feature" "the clear paving" #("paving" "clear paving")
++                "A clear patch of public paving beside the little tray.")
++      cloth (Entity "feature" "the blue cloth" #("cloth" "blue cloth")
++               "A blue cloth spread on the paving. In Ivo's story it can stand for a puddle.")
++      chair (Entity "feature" "the cardboard chair" #("chair" "cardboard chair")
++               "A tiny cardboard chair, just large enough to support the yellow paper.")
++    }
++    :fixtures [hat tray ground cloth chair]
++    :open-holders {tray "on" ground "on" cloth "on" chair "on"}
++    :aliases {alda.id #("alda") em.id #("em") ivo.id #("ivo")}
++    :answers {
++      "where is the paper hat" hat-place
++      "what shape is the paper" hat-shape
++      "what has ivo told" story-so-far
++      "which ending was chosen" choice-state
++      "why did the hat fall" fall-state
++      "what did alda do" alda-state
++      "what does everyone want" people-want
++      "what are the cloth and chair for" supports-state
++      "what is the goose doing" goose-state
++    }
++    :village v))
++
++(setv common
++  #("where is the paper hat"
++    "tap the tray with ivo"
++    "where is the paper hat"
++    "notice the paper with alda"
++    "ask em about the play"
++    "invite ivo to begin the tale"
++    "hear the puddle from ivo"
++    "where is the paper hat"))
++
++(setv boat-route
++  #("choose a boat with ivo"
++    "where is the paper hat"
++    "fold paper hat into a boat"
++    "where is the paper hat"
++    "sail the tale with ivo"
++    "finish the crossing with alda"))
++
++(setv crown-route
++  #("choose a crown with ivo"
++    "where is the paper hat"
++    "stand paper hat as a crown"
++    "where is the paper hat"
++    "crown the tale with ivo"
++    "finish the mayor seat with alda"))
++
++(setv walkthroughs
++  {"boat-end" (+ common boat-route)
++   "crown-end" (+ common crown-route)})
++
++(setv longer-common
++  #("ask em about the pause"
++    "ask ivo about the paper"
++    "where is the paper hat"
++    "tap the tray with ivo"
++    "where is the paper hat"
++    "notice the paper with alda"
++    "listen to alda between words"
++    "trace the crease on paper hat"
++    "ask em about the play"
++    "invite ivo to begin the tale"
++    "ask ivo why a goose"
++    "hear the puddle from ivo"
++    "where is the paper hat"))
++
++(setv optional-walkthroughs
++  {"boat-end" (+ longer-common boat-route)
++   "crown-end" (+ longer-common crown-route)})
+--- /dev/null
++++ b/storylisps/village/worlds/coppermead_jay_north_pocket_tin.hy
+@@ -0,0 +1,325 @@
++"An oval tin, a torn pocket, and a surprise that needs a little help."
++
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item])
++
++(setv v (Village)
++      tin (v.fact "jay-north-pocket-tin")
++      jay (v.fact "jay-north")
++      mika (v.fact "mika-north")
++      zaki (v.fact "zaki-ames")
++      home (v.fact "coppermead-27-nettle-end")
++      road (v.fact "nettle-end")
++      pond (v.fact "pond-walk")
++      gutter "tin-surprise-gutter"
++      board "tin-surprise-board"
++      cloth "tin-surprise-cloth")
++
++(assert (and (= (tin.one "owner") jay.id)
++             (= (tin.one "kept-at") home.id)))
++(assert (and (= (tin.attribute "base") "tin")
++             (= (tin.attribute "shape") "oval")
++             (= (tin.attribute "hue") "blue")))
++(assert (and (tin.allowed? "shift" jay.id)
++             (tin.allowed? "lend" jay.id)))
++(assert (and (= (get jay.fields "pronouns") "they")
++             (= (get mika.fields "pronouns") "they")
++             (= (get home.fields "access") "family")))
++(assert (and (= (home.one "street") road.id)
++             (in pond.id (road.targets "joins"))
++             (in zaki.id (mika.targets "neighbor"))))
++
++(setv entry-room road.id
++      anchor-facts #("jay-north-pocket-tin" "jay-north" "mika-north"
++                     "zaki-ames" "coppermead-27-nettle-end"
++                     "nettle-end" "pond-walk"))
++
++(defn tin-place [w]
++  (at-item w tin.id))
++
++(defn cloth-place [w]
++  (at-item w cloth))
++
++(defn secret-answer [w]
++  (cond
++    (in "wrap-tin" w.story)
++    "Jay has wrapped the closed tin in Zaki's cloth. They have not named the surprise; Mika knows only that it is meant for them."
++    (in "set-tin" w.story)
++    "The closed tin is on the cloth. Jay has not named the surprise; Mika knows only that it is meant for them."
++    (in "tell-mika" w.story)
++    "Jay let Mika know the closed tin holds a surprise for them. Jay did not say what the surprise is, and Mika did not ask to see inside."
++    (in "hear-jay" w.story)
++    "Jay wants the contents to remain a surprise. They have not yet told Mika even that the tin is meant for them."
++    True
++    "Jay has not yet explained why they are so keen to keep the little blue tin closed."))
++
++(defn accident-answer [w]
++  (cond
++    (in "wrap-tin" w.story)
++    "Earlier, Jay tried their torn pocket and the tin fell into the dry gutter. Jay has since lifted it in the cloth."
++    (in "set-tin" w.story)
++    "Earlier, Jay tried their torn pocket and the tin fell into the dry gutter. Jay has since moved it onto the padded board."
++    (in "slip" w.story)
++    "Jay thought the pocket would hold for a moment. Its torn seam let the tin fall into the dry gutter; the tin stayed closed."
++    True
++    "Jay's pocket has a torn seam. The tin has not fallen, though they are thinking about whether the pocket will hold it."))
++
++(defn help-answer [w]
++  (cond
++    (in "lend-cloth" w.story)
++    "The visitor told Zaki that the closed tin needed a dry place, without naming its contents. Zaki lent a clean cloth for Jay to use."
++    (in "ask-zaki" w.story)
++    "Zaki knows the tin needs a dry place and that its contents are a surprise. He has offered a clean cloth, but has not handed it over yet."
++    (in "message" w.story)
++    "Jay has agreed to tell Zaki that the tin needs a dry place and must stay closed. The visitor has not yet asked him for help."
++    (in "tell-mika" w.story)
++    "Mika knows enough to keep the board clear and wait. Jay has not yet agreed what the visitor may tell Zaki."
++    True
++    "Jay has not yet settled what information they want to share about the tin."))
++
++(defn choice-answer [w]
++  (cond
++    (in "board-end" w.story)
++    "Jay chose the board, and set the closed tin on the cloth. Mika can wait beside it without opening it."
++    (in "hand-end" w.story)
++    "Jay chose the hand plan, and lifted the wrapped tin. The gutter is clear; Jay is holding the bundle."
++    (in "set-tin" w.story)
++    "Jay chose the board and has placed the tin on the cloth. The tin is closed."
++    (in "wrap-tin" w.story)
++    "Jay chose to hold the tin and has lifted it with the cloth around it."
++    (in "pad-board" w.story)
++    "The cloth is on the board. Jay chose that place, but has not moved the tin there yet."
++    (in "fold-cloth" w.story)
++    "The cloth is beside the tin in the gutter. Jay chose to hold the tin, but has not lifted it yet."
++    (in "choose-board" w.story)
++    "Jay chose the board. The choice itself did not move either the cloth or the tin."
++    (in "choose-hand" w.story)
++    "Jay chose to hold the tin. The choice itself did not move either the cloth or the tin."
++    (in "make-plan" w.story)
++    "Jay can choose the padded board or wrap and hold the tin. Neither plan has been chosen yet."
++    True
++    "Jay has not yet compared the two ways of handling the fallen tin."))
++
++(defn mika-answer [w]
++  (cond
++    (in "tell-mika" w.story)
++    "Mika knows the tin contains a surprise for them, and that Jay wants it kept closed. They offered the board rather than asking what is inside."
++    True
++    "Mika has seen Jay with the tin, but Jay has not yet explained why they want to keep it closed."))
++
++(defn zaki-answer [w]
++  (cond
++    (in "lend-cloth" w.story)
++    "Zaki lent a clean cloth after hearing that a closed tin needed a dry place. He was on Pond Walk, not beside Jay when the tin fell."
++    (in "ask-zaki" w.story)
++    "Zaki heard the visitor's request on Pond Walk and offered a cloth. He did not see the fall or learn what is in the tin."
++    True
++    "Zaki is on Pond Walk. He has not yet heard the visitor's request and did not see the tin fall."))
++
++(setv story-type
++ (connected-story
++  "A Little Room for a Surprise"
++  road.id
++  "Jay North catches a little blue tin between two fingers. A torn seam in their pocket nearly let it fall through. ‘Oh! Not yet,’ Jay says, closing their hand over it. Mika is nearby with a small board, and their neighbour Zaki is on Pond Walk. Jay wants to keep a surprise for Mika, but the tin needs somewhere to rest. Nobody has to go inside 27 Nettle End."
++  "Help Jay share enough information to find a place for the closed tin."
++  {"board-end" #("tin-on-board" "The closed tin rests on the cloth on the board, with Jay and Mika beside it.")
++   "hand-end" #("tin-in-hand" "Jay holds the cloth-wrapped tin, and Mika leaves the surprise unopened.")}
++  #((Beat "hear-jay" "hear-jay" jay.id
++     "Jay holds the little dull blue tin against their coat. ‘It's for Mika, but please don't ask me to say what's in it. I want them to have a surprise.’ Their quick smile disappears when a fingertip catches in the torn pocket seam. ‘It was on my shelf at home. I thought I could keep it in here until I was ready.’"
++     "Jay wants to keep the contents a surprise."
++     :pattern "ask ?thing about the tin")
++
++    (Beat "slip" "slip" jay.id
++     "Jay tries the pocket again, holding its torn edge together with one hand. For a moment the tin seems to settle. Then the seam opens; the oval tin drops, taps the paving, and slides into the dry gutter. ‘I thought that would work,’ Jay says. Its seam is still closed. They crouch, looking at the narrow space beside the curb."
++     "Jay tried the torn pocket; the closed tin fell into the gutter."
++     :after #("hear-jay")
++     :reveal #(#(tin.id gutter))
++     :pattern "watch the pocket with ?thing")
++
++    (Beat "tell-mika" "tell-mika" mika.id
++     "Mika starts toward the gutter. Jay says, ‘It's a surprise for you. Could you help without opening it?’ Mika stops and nods. ‘I can do that. I brought this board out, and it can stay clear for you.’ They set a hand on the board's edge. Jay looks less worried, though the tin is still below the curb."
++     "Mika knows the tin is a surprise and offers the clear board."
++     :after #("slip")
++     :pattern "ask ?thing to help without looking")
++
++    (Beat "message" "message" jay.id
++     "Jay looks along the road toward Pond Walk. ‘Zaki might have a clean cloth. You can tell him my tin fell, that it needs a dry place, and that it must stay closed. You can even say the surprise is for Mika. Just don't guess what's inside.’ Jay presses the torn pocket flat. ‘I'd rather choose where the tin goes myself.’"
++     "Jay agreed what the visitor may tell Zaki."
++     :after #("tell-mika")
++     :pattern "agree a message with ?thing")
++
++    (Beat "ask-zaki" "ask-zaki" zaki.id
++     "Zaki listens on Pond Walk, his head tilted. ‘A dry place, and no opening. That's enough to work with.’ He reaches into his bag, then pauses. ‘I didn't see the fall, so I won't tell Jay where to put their tin. I do have a clean cloth they can use.’ A breeze lifts one corner as he brings it out."
++     "Zaki heard the permitted message and offered a cloth."
++     :after #("message")
++     :pattern "tell ?thing about the closed tin")
++
++    (Beat "lend-cloth" "lend-cloth" zaki.id
++     "Zaki folds the cloth once and hands it to you. ‘Please take this to Jay. They can use it on a flat place or wrap the tin in it; either way, they can tell me when they're finished with it.’ The cotton has a faint smell of soap. He adds, with a smile, ‘You haven't made me guess, and I won't start now.’"
++     "Zaki lent the visitor a cloth for Jay."
++     :after #("ask-zaki")
++     :reveal #(#(cloth "pack"))
++     :pattern "accept the cloth from ?thing")
++
++    (Beat "make-plan" "make-plan" jay.id
++     "You bring Zaki's cloth back to Jay. Mika keeps the board steady while Jay considers the gutter. ‘We could spread the cloth on the board and I could set the tin there,’ they say. ‘Or you could put the cloth beside it and I could wrap it and hold it. My pocket isn't ready for another try.’ Mika waits for Jay's choice."
++     "Jay compared a padded board with holding the wrapped tin."
++     :after #("lend-cloth")
++     :carry #(cloth)
++     :pattern "compare the places with ?thing")
++
++    (Beat "choose-board" "choose-board" jay.id
++     "Jay points at the board. ‘There, please. I want both hands free while I mend this pocket later, and I can see where the tin is until then.’ Mika shifts their hand to the far edge, leaving the middle clear. Jay has made a choice, not moved the tin: it remains in the gutter, and you still have the cloth."
++     "Jay chose the board; neither cloth nor tin moved."
++     :after #("make-plan")
++     :group "tin-place-choice"
++     :pattern "choose the board with ?thing")
++
++    (Beat "choose-hand" "choose-hand" jay.id
++     "Jay holds out both hands. ‘I'd rather wrap it and keep it with me. I can find another place for it when I'm ready.’ Mika moves back from the curb to leave them room. Jay has made a choice, not moved the tin: it remains in the gutter, and you still have Zaki's folded cloth."
++     "Jay chose to hold the tin; neither cloth nor tin moved."
++     :after #("make-plan")
++     :group "tin-place-choice"
++     :pattern "choose the hand plan with ?thing")
++
++    (Beat "pad-board" "pad-board" board
++     "You unfold Zaki's cloth across the board. One end hangs over the edge; you fold it back so the middle lies flat. Mika steadies the board with two fingers, and the cloth stays where you put it. ‘That gives it a soft place,’ Jay says. The blue tin is still in the gutter, beyond the edge of the paving."
++     "The visitor spread the cloth on the board."
++     :after #("choose-board")
++     :carry #(cloth)
++     :reveal #(#(cloth board))
++     :pattern "pad ?thing with the cloth")
++
++    (Beat "set-tin" "set-tin" jay.id
++     "Jay reaches into the gutter, grips the tin with round edges, and lifts it onto the cloth. A little dry dust marks their fingertips, but the seam has not come apart. The board gives a small wooden knock against the paving. ‘There,’ Jay says. ‘I can see it, and nobody needs to open it.’ Mika lets go of the board slowly."
++     "Jay moved the closed tin from the gutter onto the cloth."
++     :after #("pad-board")
++     :reveal #(#(tin.id cloth))
++     :pattern "settle the tin on the board with ?thing")
++
++    (Beat "board-end" "board-end" mika.id
++     "Mika looks at the blue oval on the white cloth, then looks up at Jay instead of reaching for it. ‘I'll wait,’ they say. Jay tests the torn seam of their pocket and laughs. ‘Good. I have a little mending to do before I use that again.’ The tin stays on its soft place while the two of them stand together."
++     "The closed tin remains on the padded board."
++     :after #("set-tin")
++     :pattern "leave the board plan with ?thing")
++
++    (Beat "fold-cloth" "fold-cloth" gutter
++     "You crouch and lay Zaki's cloth beside the tin in the dry gutter. Its clean edge reaches almost to the curb, with enough room for Jay to fold it around the little oval. ‘That's just where I can reach it,’ Jay says. The tin has not moved yet. Mika watches from the paving, keeping the board clear."
++     "The visitor placed the cloth beside the tin."
++     :after #("choose-hand")
++     :carry #(cloth)
++     :reveal #(#(cloth gutter))
++     :pattern "lay the cloth beside ?thing")
++
++    (Beat "wrap-tin" "wrap-tin" jay.id
++     "Jay folds the cloth around the tin and lifts the bundle from the gutter with both hands. They press the ends together rather than trying the torn pocket again. A trace of dry dust remains where the tin fell. ‘I can hold this,’ Jay says. Mika offers an arm to help them stand, and Jay takes it without opening the bundle."
++     "Jay wrapped and lifted the tin and holds the bundle."
++     :after #("fold-cloth")
++     :reveal #(#(cloth jay.id) #(tin.id jay.id))
++     :pattern "lift the wrapped tin with ?thing")
++
++    (Beat "hand-end" "hand-end" mika.id
++     "Mika lets Jay take their arm, then steps back as Jay finds a comfortable grip on the bundle. ‘I know it's for me,’ Mika says, ‘and I can still wait.’ Jay tucks a loose corner of cloth under their thumb. The gutter is empty of the tin, and the board remains clear. Jay keeps the wrapped surprise in their hands."
++     "Jay holds the wrapped tin; the board remains clear."
++     :after #("wrap-tin")
++     :pattern "leave the hand plan with ?thing")
++
++    (Beat "jay-boundary" "jay-boundary" jay.id
++     "Jay considers the question. ‘You can tell someone what I need without telling them everything I know. I asked for a dry place and a closed tin; that was enough for Zaki to understand the job.’ They smile. ‘If you don't know what's inside, you can't accidentally tell Mika. That's useful today, even if it makes you curious.’"
++     "Jay described the information they were willing to share."
++     :after #("message")
++     :pattern "ask ?thing about the secret")
++
++    (Beat "zaki-witness" "zaki-witness" zaki.id
++     "Zaki shakes his head. ‘I was here on Pond Walk when you came to ask. I didn't see the pocket or the fall, so I'd only be guessing if I described either.’ He smooths a crease in his bag. ‘I heard what Jay wanted you to tell me, though. A clean cloth seemed useful for a closed tin.’"
++     "Zaki distinguished the message from something he witnessed."
++     :after #("ask-zaki")
++     :pattern "ask ?thing what he saw"))
++  :rooms [road.id pond.id home.id]
++  :closed [home.id]
++  :cast {jay.id road.id mika.id road.id zaki.id pond.id}
++  :props {tin.id jay.id gutter road.id board road.id cloth zaki.id}
++  :local {gutter (Entity "feature" "the dry gutter" #("gutter")
++                 "A narrow dry strip beside the curb, within reach from the paving.")
++          board (Entity "feature" "Mika's board" #("board")
++                "A small flat wooden board that Mika brought outside.")
++          cloth (Entity "item" "Zaki's cloth" #("cloth")
++                "A clean piece of cotton, large enough to pad the board or wrap the small tin.")}
++  :details {road.id "Nettle End bends past the front path of 27 Nettle End. The paving meets a low curb and a dry gutter."
++            pond.id "Pond Walk joins Nettle End. Zaki is here with his bag."
++            home.id "27 Nettle End is Jay and Mika's family home. Its front path meets the street; the home is private."
++            jay.id "Jay has a light coat with a torn pocket seam. Their wire glasses catch the light when they turn."
++            mika.id "Mika speaks quietly and has brought a small board outside."
++            zaki.id "Zaki has a bag and a warm voice. He is Mika's neighbour."
++            tin.id "Jay's small oval tin is dull blue, with a plain face and round edges."}
++  :aliases {jay.id #("jay") mika.id #("mika") zaki.id #("zaki")
++            tin.id #("tin" "pocket tin" "blue tin")}
++  :fixtures [tin.id gutter board]
++  :open-holders {gutter "in" board "on" cloth "on"}
++  :answers {"where is jays pocket tin" tin-place
++            "where is the cloth" cloth-place
++            "what is the surprise" secret-answer
++            "what happened to the tin" accident-answer
++            "what help did jay ask for" help-answer
++            "what did jay choose" choice-answer
++            "what does mika know" mika-answer
++            "what did zaki see" zaki-answer}
++  :village v))
++
++(setv common
++ #("ask jay about the tin"
++   "watch the pocket with jay"
++   "ask mika to help without looking"
++   "agree a message with jay"
++   "go to pond walk"
++   "tell zaki about the closed tin"
++   "accept the cloth from zaki"
++   "go to nettle end"
++   "compare the places with jay"))
++
++(setv walkthroughs
++ {"board-end"
++  (+ common #("choose the board with jay"
++              "pad board with the cloth"
++              "settle the tin on the board with jay"
++              "leave the board plan with mika"))
++  "hand-end"
++  (+ common #("choose the hand plan with jay"
++              "lay the cloth beside gutter"
++              "lift the wrapped tin with jay"
++              "leave the hand plan with mika"))})
++
++(setv optional-walkthroughs
++ {"board-end"
++  (+ #("ask jay about the tin"
++       "watch the pocket with jay"
++       "ask mika to help without looking"
++       "agree a message with jay"
++       "ask jay about the secret"
++       "go to pond walk"
++       "tell zaki about the closed tin"
++       "ask zaki what he saw"
++       "accept the cloth from zaki"
++       "go to nettle end"
++       "compare the places with jay")
++     #("choose the board with jay"
++       "pad board with the cloth"
++       "settle the tin on the board with jay"
++       "leave the board plan with mika"))
++  "hand-end"
++  (+ #("ask jay about the tin"
++       "watch the pocket with jay"
++       "ask mika to help without looking"
++       "agree a message with jay"
++       "go to pond walk"
++       "tell zaki about the closed tin"
++       "ask zaki what he saw"
++       "accept the cloth from zaki"
++       "go to nettle end"
++       "compare the places with jay"
++       "ask jay about the secret")
++     #("choose the hand plan with jay"
++       "lay the cloth beside gutter"
++       "lift the wrapped tin with jay"
++       "leave the hand plan with mika"))})
+--- /dev/null
++++ b/storylisps/village/worlds/gorsewell_jelly_hay_bowl.hy
+@@ -0,0 +1,306 @@
++"An outdoor pause for Jelly's hay bowl."
++
++(import sys)
++(import storylisps.adventures.runtime [Beat Entity])
++(import storylisps.village.catalog [Village])
++(import storylisps.village.connected [connected-story at-item play-connected])
++
++(setv v (Village)
++      bowl (v.fact "gorsewell-jelly-hay-bowl")
++      eva (v.fact "eva-piper")
++      ott (v.fact "ott-piper")
++      jelly (v.fact "gorsewell-jelly")
++      home (v.fact "gorsewell-27-whitepath")
++      street (v.fact "whitepath")
++      board "jelly-pause-board"
++      sheet "jelly-pause-sheet"
++      hay "jelly-pause-hay")
++
++(assert (= (bowl.attribute "base") "clay"))
++(assert (= (bowl.one "owner") eva.id))
++(assert (bowl.allowed? "lend" eva.id))
++(assert (= (get home.fields "access") "family"))
++(assert (= (jelly.one "owner") eva.id))
++
++(setv entry-room street.id
++      anchor-facts #("gorsewell-jelly-hay-bowl" "eva-piper" "ott-piper"
++                     "gorsewell-jelly" "gorsewell-27-whitepath" "whitepath"))
++
++(defn bowl-place [w]
++  (at-item w bowl.id))
++
++(defn hay-place [w]
++  (at-item w hay))
++
++(defn spill-story [w]
++  (if (in "notice-fold" w.story)
++    "Ott saw the folded edge catch under the bowl. Eva had thought the breeze did it; the bowl tipped when she lifted it. The hay fell onto the sheet, not onto the paving."
++    "Eva saw the hay fall onto the sheet. She thinks the breeze caught it, but Ott wants you to look at the folded edge before anyone gathers it."))
++
++(defn fold-story [w]
++  (if (in "notice-fold" w.story)
++    "The fold was caught under the round edge of the bowl before Eva lifted it. Ott saw the bowl tip as the fold came up; that observation changed her next move."
++    "Ott points to a fold in the sheet. He wants someone to look closely before deciding what made the hay fall."))
++
++(defn permission-story [w]
++  (if (in "lend-bowl" w.story)
++    "Eva agreed to lend you her bowl for this outdoor pause. She placed it on the board for you to pick up; she did not give it away."
++    "Eva owns the bowl. She has not yet agreed to lend it, and she is holding it herself."))
++
++(defn plan-story [w]
++  (cond
++    (in "filled-end" w.story)
++      "The hay went into the bowl, and Eva accepted the bowl for the return indoors."
++    (in "separate-end" w.story)
++      "The bowl is resting on the board, with the hay separate on the sheet."
++    (in "offer-bowl" w.story)
++      "Eva has accepted the filled bowl. Ott has not yet given his last word on the plan."
++    (in "gather-hay" w.story)
++      "The hay was gathered into the bowl. The plan is to offer the bowl to Eva."
++    (in "rest-bowl" w.story)
++      "The bowl was set on the board. The hay was left separate on the sheet."
++    (in "choose-filled" w.story)
++      "You chose to gather the hay into the bowl and offer it to Eva. Choosing did not move either thing."
++    (in "choose-separate" w.story)
++      "You chose to leave the hay on the sheet and rest the bowl on the board. Choosing did not move either thing."
++    (in "weigh-plans" w.story)
++      "Eva offered two plans: keep bowl and hay separate outside for a little longer, or gather the hay into the bowl and return it to her."
++    True
++      "No plan has been chosen. Eva wants to understand the slip before the bowl goes back indoors."))
++
++(defn ott-wish [w]
++  (if (in "notice-fold" w.story)
++    "Ott wanted the fallen hay to stay together, and he wanted his observation about the fold to be heard. He saw the tip before anyone began the new plan."
++    "Ott wants the fallen hay to stay together. He also thinks the fold matters, though he has not yet shown you what he saw."))
++
++(defn eva-wish [w]
++  (if (in "lend-bowl" w.story)
++    "Eva wanted to understand the slip and lend the bowl only after the fold was noticed. She agreed to either of the two plans, rather than having Ott guess for her."
++    "Eva wants to understand why the bowl tipped before she moves the hay. She is willing to consider a pause outside; she has not yet lent her bowl."))
++
++(defn jelly-place [w]
++  "Jelly is indoors at home, not on the street. Eva brought its bowl outside; the visitor is not asked to enter the family home or handle Jelly.")
++
++(defn board-story [w]
++  (+ "The board is a level outdoor support. The sheet rests on it, with a clear place beside the sheet for the bowl. "
++     (at-item w bowl.id)))
++
++(defn sheet-story [w]
++  (+ (if (in "notice-fold" w.story)
++       "The folded edge caught the bowl earlier; Ott pointed it out before the new plan. "
++       "One edge of the sheet is folded, and Ott is looking at it. ")
++     (at-item w hay)))
++
++(defn bowl-history [w]
++  (+ "Jelly's bowl is a small, light clay bowl with a round edge. It is Eva's, and she normally keeps it at home on the feeding mat. "
++     (if (in "lend-bowl" w.story)
++       "She has lent it for this pause. "
++       "She has not lent it yet. ")
++     (at-item w bowl.id)))
++
++(defn sight-story [w]
++  (if (in "notice-fold" w.story)
++    "Ott saw the folded sheet lift the edge of the bowl when Eva picked it up. That is what he saw then; ask where the bowl and hay are to check their positions now."
++    "Ott says he saw the bowl catch on something. He is ready to show you the folded edge."))
++
++(defn next-story [w]
++  (cond
++    (or (in "filled-end" w.story) (in "separate-end" w.story))
++      "The chosen pause is complete. The bowl and hay remain where the chosen actions left them."
++    (in "offer-bowl" w.story)
++      "Eva has the bowl; Ott can give his last word."
++    (in "smooth-sheet" w.story)
++      "The separate arrangement is ready for Eva to acknowledge."
++    (in "rest-bowl" w.story)
++      "Ott can press the edge of the sheet while the hay stays separate from the bowl."
++    (in "gather-hay" w.story)
++      "You can offer the filled bowl to Eva."
++    (in "choose-filled" w.story)
++      "The filled plan still needs a physical move: gather the hay into the bowl."
++    (in "choose-separate" w.story)
++      "The separate plan still needs a physical move: rest the bowl on the board."
++    (in "lend-bowl" w.story)
++      "Eva has lent the bowl. Pick it up, then choose which plan to carry out."
++    (in "weigh-plans" w.story)
++      "Ask Eva to lend the bowl before picking it up or choosing a plan."
++    (in "notice-fold" w.story)
++      "Eva can discuss the two plans with you before she lends the bowl."
++    True
++      "Ott can show you the folded edge before anyone makes another move."))
++
++(setv story-type
++  (connected-story
++    "The Fold Under Jelly's Bowl" street.id
++    "A soft hiss of hay interrupts Eva on Whitepath. She lifts Jelly's small cream bowl, and the hay slips out onto a sheet spread on a low board. ‘The breeze?’ she says. Ott points at a fold trapped under the edge of the bowl. ‘It went up with it,’ he says. Eva holds the bowl; Jelly is indoors. The board and sheet are outside, and the family home remains private."
++    "Notice what tipped the bowl, then help Eva and Ott carry out one of two plans for the bowl and hay."
++    {"separate-end" #("hay-left-separate"
++                       "The bowl rests on the board, and the hay remains on the sheet beside it.")
++     "filled-end" #("bowl-returned"
++                    "Eva holds the bowl with the gathered hay inside it.")}
++    #(
++      (Beat "notice-fold" "notice-fold" ott.id
++        "Ott crouches beside the board. ‘There! That bit came up.’ He touches the folded edge of the sheet without disturbing the hay. Eva lowers her hand and looks where he points. A crease is caught in the place where the bowl sat. She had said it was the breeze; now she remembers the little lift against her hand."
++        "Ott showed Eva the fold that caught the bowl."
++        :pattern "notice the fold with ?thing")
++
++      (Beat "weigh-plans" "weigh-plans" eva.id
++        "‘I was too quick,’ Eva says, her low voice almost lost under the rustle. ‘We can leave the hay on the sheet and set the bowl beside it, or gather the hay into the bowl and give it back to me.’ Ott likes being able to see the hay. Eva says both plans leave him time to look."
++        "Eva offered two distinct plans after seeing the fold."
++        :after #("notice-fold") :pattern "consider the plans with ?thing")
++
++      (Beat "lend-bowl" "lend-bowl" eva.id
++        "Eva turns the light clay bowl in her hands. ‘You may borrow it for this,’ she says. She sets it on the clear part of the board, beside rather than on the folded sheet. ‘Please give it back when we are done with the outdoor pause.’ Ott watches the round edge settle without catching on anything."
++        "Eva lent the bowl and placed it on the board."
++        :after #("weigh-plans") :reveal #(#(bowl.id board))
++        :pattern "ask ?thing to lend the bowl")
++
++      (Beat "choose-separate" "choose-separate" eva.id
++        "You suggest leaving the hay where Ott can see it and resting the bowl beside the sheet. Eva nods. ‘All right. We need not hurry it back together.’ Ott holds his hands above the sheet, pleased to have a little longer. Your choice has not moved the bowl or the hay; the next move is yours."
++        "The separate plan was chosen without moving the bowl or hay."
++        :after #("lend-bowl") :carry #(bowl.id) :group "hay-plan"
++        :pattern "choose the separate plan with ?thing")
++
++      (Beat "rest-bowl" "rest-bowl" board
++        "You lower the bowl onto the clear board beside the sheet. Its clay base makes a small, dull sound. Nothing catches under the round edge this time. The hay stays on the sheet, separate from the bowl. Eva leans close enough to see the gap between them, while Ott counts the longer strands with one finger in the air."
++        "You placed the bowl on the board, separate from the hay."
++        :after #("choose-separate") :carry #(bowl.id)
++        :reveal #(#(bowl.id board)) :pattern "rest the bowl on ?thing")
++
++      (Beat "smooth-sheet" "smooth-sheet" ott.id
++        "Ott presses the loose folded edge flat with his palm, stopping short of the hay. ‘It was like a little lift,’ he says, raising his hand to show you. The sheet remains on the board, and the hay stays on it. Eva watches his hand rather than reaching across him. The bowl is beside the sheet."
++        "Ott flattened the edge while the hay remained on the sheet."
++        :after #("rest-bowl") :pattern "smooth the edge with ?thing")
++
++      (Beat "separate-end" "separate-end" eva.id
++        "Eva smiles at the space between the bowl and the sheet. ‘We can leave them here for a moment while I talk with Ott,’ she says. Ott points out a particularly long piece of hay without picking it up. The bowl stays on the board and the hay stays on the sheet; Eva will take her bowl back afterward."
++        "Eva accepted the separate outdoor arrangement."
++        :after #("smooth-sheet") :pattern "finish the separate plan with ?thing")
++
++      (Beat "choose-filled" "choose-filled" eva.id
++        "You suggest gathering the hay into the bowl and offering it back to Eva. ‘Yes,’ she says. ‘I can carry it indoors when we have finished here.’ Ott asks to watch the long strands go in together. Eva agrees and waits. The choice itself has not moved the hay or transferred the bowl to her."
++        "The filled plan was chosen without moving the bowl or hay."
++        :after #("lend-bowl") :carry #(bowl.id) :group "hay-plan"
++        :pattern "choose the filled plan with ?thing")
++
++      (Beat "gather-hay" "gather-hay" bowl.id
++        "Holding the bowl, you gather the fallen hay from the sheet into it. The dry strands whisper against the clay; a long end bends over the round rim. Ott watches the last few pieces leave the sheet. Eva holds out her hand but does not take the bowl yet. The sheet remains on the board."
++        "You moved the hay from the sheet into the bowl."
++        :after #("choose-filled") :carry #(bowl.id)
++        :reveal #(#(hay bowl.id)) :pattern "gather hay into ?thing")
++
++      (Beat "offer-bowl" "offer-bowl" eva.id
++        "You offer the filled bowl to Eva. She takes it in both hands, keeping its edge clear of the sheet. ‘Thank you. I have it,’ she says. Ott watches the long end of hay move with the bowl. Eva holds it close while they stand outside; the visitor no longer carries the bowl."
++        "Eva accepted the bowl with the hay inside."
++        :after #("gather-hay") :carry #(bowl.id)
++        :reveal #(#(bowl.id eva.id)) :pattern "offer the bowl to ?thing")
++
++      (Beat "filled-end" "filled-end" ott.id
++        "Ott gives the empty sheet a last look. ‘The long one stayed with the others,’ he says. Eva holds the bowl with its hay and tells him he can walk beside her when she takes it indoors. For now they remain on Whitepath. The sheet stays on the board, and the bowl stays in Eva's hands."
++        "Ott saw the gathered hay leave the sheet with Eva's bowl."
++        :after #("offer-bowl") :pattern "finish the filled plan with ?thing")
++
++      (Beat "ask-routine" "ask-routine" eva.id
++        "Eva explains that Jelly's bowl is kept at home on the feeding mat. She brought it outside for this short pause and was holding it when the hay slipped. ‘I knew it was light,’ she says, ‘but I did not feel the fold soon enough.’ She glances toward the closed home, where Jelly remains indoors."
++        "Eva described the usual place of the bowl and the outdoor slip."
++        :pattern "ask ?thing about the routine")
++
++      (Beat "ask-observation" "ask-observation" ott.id
++        "‘I saw the edge go up first,’ Ott says, lifting one finger. ‘Then the bowl went this way.’ He tips his other hand without touching anything. He is describing the moment of the spill, not saying that the bowl is still in that position. Eva thanks him for showing her the order of the two movements."
++        "Ott described the order he saw during the spill."
++        :after #("notice-fold") :pattern "ask ?thing what he saw")
++
++      (Beat "ask-breeze" "ask-breeze" eva.id
++        "Eva lets out a breath. ‘I said breeze because the hay moved so quickly. Ott saw the sheet lift the edge of the bowl, and that fits what I felt in my hand.’ A strand of her gray hair shifts in the air. She smiles at it. ‘There is a breeze, but that was not the whole story.’"
++        "Eva corrected her first guess about the slip."
++        :after #("notice-fold") :pattern "ask ?thing about the breeze")
++
++      (Beat "ask-hay" "ask-hay" ott.id
++        "Ott holds his hands apart to show the length of his favorite strand. ‘That one is nearly as long as my hand,’ he says. He liked seeing the pieces stay together on the sheet after the spill. He is telling you what he noticed then; he does not claim the hay must stay there forever."
++        "Ott described the hay he noticed after the spill."
++        :after #("notice-fold") :pattern "ask ?thing about the long strand")
++
++      (Beat "ask-bowl" "ask-bowl" eva.id
++        "‘The bowl is clay, and its edge is round,’ Eva says. ‘It is mine to lend, so I wanted to ask for it back when we finish.’ She traces a little oval in the air rather than reaching for it. Ott traces a larger one, then puts his hands behind his back and looks pleased."
++        "Eva described her bowl and her plan to have it returned."
++        :after #("lend-bowl") :pattern "ask ?thing about the bowl")
++
++      (Beat "ask-jelly" "ask-jelly" ott.id
++        "‘Jelly is inside,’ Ott says, looking toward home. ‘It likes hay.’ Eva adds that she brought the bowl out for this pause; neither of them asks you to go inside or fetch the animal. Ott makes a tiny squeak and laughs at his own sound. Eva's answer is a much quieter, rather uneven squeak."
++        "Ott and Eva spoke about Jelly, which remains indoors."
++        :pattern "ask ?thing about jelly")
++      )
++    :rooms [street.id home.id]
++    :closed [home.id]
++    :cast {eva.id street.id ott.id street.id}
++    :props {bowl.id eva.id board street.id sheet board hay sheet}
++    :local {board (Entity "feature" "the low board" #("board")
++                    "A level board outside on Whitepath, with a clear space beside the sheet.")
++            sheet (Entity "feature" "the hay sheet" #("sheet")
++                    "A sheet on the board. One edge was folded when the bowl caught it.")
++            hay (Entity "feature" "the fallen hay" #("hay")
++                  "A small gathering of dry hay, including one long strand Ott noticed.")}
++    :fixtures [board sheet hay]
++    :open-holders {board "on" sheet "on" bowl.id "in"}
++    :aliases {eva.id #("eva") ott.id #("ott") bowl.id #("bowl" "hay bowl")}
++    :answers {"where is jellys hay bowl" bowl-place
++              "where is the hay" hay-place
++              "what happened to the hay" spill-story
++              "what did the fold show" fold-story
++              "what has eva allowed" permission-story
++              "what is the plan" plan-story
++              "what does ott want" ott-wish
++              "what does eva want" eva-wish
++              "where is jelly" jelly-place
++              "what is on the board" board-story
++              "what is on the sheet" sheet-story
++              "what is special about the bowl" bowl-history
++              "what did ott see" sight-story
++              "what can happen next" next-story}
++    :village v))
++
++(setv common #("notice the fold with ott"
++               "consider the plans with eva"
++               "ask eva to lend the bowl"
++               "take bowl")
++      separate-route #("choose the separate plan with eva"
++                       "rest the bowl on board"
++                       "smooth the edge with ott"
++                       "finish the separate plan with eva")
++      filled-route #("choose the filled plan with eva"
++                     "gather hay into bowl"
++                     "offer the bowl to eva"
++                     "finish the filled plan with ott")
++      walkthroughs {"separate-end" (+ common separate-route)
++                    "filled-end" (+ common filled-route)}
++      optional-walkthroughs
++        {"separate-end"
++          (+ #("ask eva about the routine"
++               "ask ott about jelly"
++               "notice the fold with ott"
++               "ask ott what he saw"
++               "ask eva about the breeze"
++               "ask ott about the long strand"
++               "consider the plans with eva"
++               "ask eva to lend the bowl"
++               "ask eva about the bowl"
++               "take bowl")
++             separate-route)
++         "filled-end"
++          (+ #("ask ott about jelly"
++               "ask eva about the routine"
++               "notice the fold with ott"
++               "consider the plans with eva"
++               "ask eva to lend the bowl"
++               "take bowl"
++               "choose the filled plan with eva"
++               "gather hay into bowl"
++               "offer the bowl to eva"
++               "ask ott what he saw"
++               "ask eva about the breeze"
++               "ask ott about the long strand"
++               "ask eva about the bowl")
++             #("finish the filled plan with ott"))})
++
++(when (= __name__ "__main__")
++  (when (in "--play" sys.argv)
++    (play-connected story-type)))
+--- a/storylisps/village/worlds/index.hy
++++ b/storylisps/village/worlds/index.hy
+@@ -690,4 +690,14 @@
+         "birchfield-crate-room-space" (StoryEntry "One Crate, Two Places" "lime-fold" "orchard-press-crate-room")
+         "alderbank-patch-room-to-play" (StoryEntry "Room for Patch" "alder-close" "alderbank-patch")
+         "dovecote-ivo-cup-story" (StoryEntry "Ivo Starts with a Cup" "church-spinney" "ivo-daw")
+-        "eastgate-frog-string-space" (StoryEntry "Frog Makes Room" "east-avenue" "eastgate-frog")})
++        "eastgate-frog-string-space" (StoryEntry "Frog Makes Room" "east-avenue" "eastgate-frog")
++        "primrose-abel-nunn-pocket-ruler" (StoryEntry "Three Lengths on a Two-Length Strip" "primrose-road" "abel-nunn-pocket-ruler")
++        "hazelcross-aki-kish-jump-rope" (StoryEntry "The Landing and the Catch" "long-paddock" "aki-kish-jump-rope")
++        "fernwick-lake-flint-toy-boat" (StoryEntry "The Boat That Turned" "cress-lane" "lake-flint-toy-boat")
++        "birchfield-reading-room" (StoryEntry "The Afternoon by the Window" "birch-walk" "birchfield-reading-room")
++        "kingfisher-bird-hide-low-window-desk-bell" (StoryEntry "A Sound Before the Words" "leat-road" "kingfisher-bird-hide-low-window-desk-bell")
++        "eastgate-gravel-bus-shelter-kit-route-card" (StoryEntry "The Oval Between Turns" "gravel-cross" "gravel-bus-shelter-kit-route-card")
++        "maplefold-lise-clay-caliper" (StoryEntry "The Width of a First Try" "acorn-row" "lise-clay-caliper")
++        "dovecote-alda-daw" (StoryEntry "The Mayor's Unsteady Hat" "church-spinney" "alda-daw")
++        "coppermead-jay-north-pocket-tin" (StoryEntry "A Little Room for a Surprise" "nettle-end" "jay-north-pocket-tin")
++        "gorsewell-jelly-hay-bowl" (StoryEntry "The Fold Under Jelly's Bowl" "whitepath" "gorsewell-jelly-hay-bowl")})

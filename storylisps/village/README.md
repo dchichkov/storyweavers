@@ -52,6 +52,149 @@ Use `:open-holders {"shelf" "on"}` when visitors can examine or pick up an item 
 
 The [replay helper](checks/replay.hy) can verify the actual ending and post-ending questions for every branch, and print their walkthroughs in Markdown.
 
+## Authoring a batch through the API
+
+[The batch runner](api_batch.py) prepares ten unclaimed primary facts by default.
+It reads the real Hy catalog and resolves local people, objects, streets, access
+and permissions before each assignment. The shared [authoring brief](api_brief.txt),
+runtime, example and vocabulary form one cached prefix. Each request receives
+its own premise, earlier titles and fact packet. The first story warms the
+prefix. Up to ten requests run at once after that.
+
+From the repository root, use the Python environment with the OpenAI SDK and
+`hy` on PATH. The offline code runner uses macOS `sandbox-exec`. It runs the
+returned Hy in a temporary copy with networking and access to the working
+tree blocked. The API client reads `OPENAI_API_KEY` or the local `.API_KEY`.
+
+```sh
+.venv/bin/python -m storylisps.village.api_batch prepare village-001 -n 10 --budget 1 --seed 32
+.venv/bin/python -m storylisps.village.api_batch run village-001 --concurrency 3
+.venv/bin/python -m storylisps.village.api_batch summary village-001
+```
+
+`prepare` is offline. It skips primary facts assigned to other batches and
+facts mentioned in unregistered local drafts. Pass
+`--focus ID ID ...` to specify the assignments instead of using `-n`.
+The default reference is the published vocabulary for the current registry
+size. When missing, make a fresh one and pass its path to `prepare --against`.
+
+```sh
+hy -m storylisps.village.edition_audit --word-list /tmp/village-words.txt
+```
+
+`run` uses Terra medium on Flex. It runs `generate`, `check`, one round of
+`repair` on failed drafts and another `check`. Each phase can also run separately.
+Only `generate`, `repair`, `run` and the optional `wording` phase can spend money. No standard-tier fallback.
+A separate `repair` after another failed check allows one more round. The runner
+keeps completed responses, and reserves estimated spend for uncertain requests
+instead of automatically repeating them. It retries explicit Flex capacity
+rejections. The per-batch USD limit applies to both drafts and repairs. Review
+the dated rates in the script before future runs. The estimate uses API token
+usage, without billing adjustments.
+
+Look in `storylisps/.samples/village/api/village-001/` for the frozen manifest,
+prompt, each attempt, diagnostics and summary. Each passing story has 24 sampled
+plays and a command replay of its endings from the roads. The check also tries a
+premature finish, records answers and placements at each step, tests return visits
+and memory, and checks the combined dictionary against 7,000 forms. Source size
+outside 15–25 KB is advisory. Read `stories.txt` and `replays.json` for story
+quality, `tours.json` for multi-story journeys, and `combined.json` for the joint
+audit. Cross-story item handoffs still need their own design and tests.
+
+`check` builds `village.patch` containing just the passing modules and their
+index entries. It leaves the live village alone. Review the Hy and both endings
+before applying the patch. Run the full edition audit after integration. A
+later batch needs a fresh reference vocabulary when the registry changes.
+
+For an optional vocabulary pass, run `wording village-001` after `check`.
+Terra sees selected prose containing new forms. The runner accepts only edits
+that shrink a passage's set of unfamiliar forms and checks the main walkthroughs
+for identical commands and positions. It also compares stops, endings and events
+on the same sampled journeys. It writes a separate review bundle in `wording/`.
+Read it before choosing a version. An edit can still change a nuance of dialogue.
+
+For prompt trials, `prepare --brief compare` splits the jobs between the common
+brief alone and one extra replay instruction. After changing the common brief,
+`prepare village-001 --rebrief` freezes the same assignments under the new
+prefix. Use `--rebrief` on the later phases too. Both passes share the original
+budget and keep separate evidence.
+
+## Populating the full edition
+
+[Production](production.py) freezes one job per unclaimed primary record, reserving
+local drafts and balancing the district counts. [The queue](production_queue.py)
+shares at most ten request slots and a single spending ledger across new writing, up to two
+gameplay corrections and a prose pass. Only `send` contacts Terra. A larger file
+alone never schedules a repair. The current run allows $49.35 for production,
+leaving room for the earlier $0.562 pilot under $50. Keep the campaign directory
+when resuming. Recreating it would lose the record of prior spend.
+
+The 1,728 slots are filled. The following commands document the production run.
+For an incomplete edition, plan once, then run the next three
+processes concurrently. The two offline processes need macOS permission to start
+`sandbox-exec`. Without `--install` the release command only stages a patch.
+
+```sh
+.venv/bin/python -m storylisps.village.production plan
+.venv/bin/python -m storylisps.village.production_review --idle 1200
+.venv/bin/python -m storylisps.village.production send --concurrency 8
+.venv/bin/python -m storylisps.village.production_release --count 40 --watch --install
+```
+
+Run `.venv/bin/python -m storylisps.village.production_metrics` to inspect progress.
+The ledger, raw responses, checks, text-only stories and release patches live in
+`storylisps/.samples/village/api/village-production/`. A file called `drain` in
+that directory stops new dispatches after the current calls finish. Move the file
+aside to resume. Use `stop-groups` and `end-release` to stop the offline watchers.
+For the last partial group, run the release command once without `--watch`.
+
+After the first 296 drafts we reduced concurrency from ten to eight. The sender
+waits when live requests and unchecked drafts together reach twelve. The reviewer
+checks groups in disposable copies and reports errors for each draft separately.
+After an API timeout, `send --recover-timeouts` may repeat the identical request
+with the original idempotency key. Both attempts retain their budget reservations
+until reported usage is available. A pending request cannot be reissued this way.
+
+Each release screens the Hy forms, checks the source hashes, replays the group
+against the latest published vocabulary and samples journeys among its members.
+The checks compare the remembered solutions with the original replies. They do
+not judge whether a line sounds like the speaker. Read both endings in
+`releases/COUNT/stories.txt` when reviewing a batch. Save a full edition audit
+after changing handoffs and at the district checkpoints in [the plan](worlds/PLAN.md).
+
+## New playable stories
+
+All 12 districts have 144 stories. Each of the 1,728 fact records has one
+story of its own. [Production results](../../research/storylisps_production/report-1728.json)
+cover the last 1,024 assignments, the earlier pilot cost, and the final registry.
+For a short linked example, read [the two birds](../../research/storylisps_production/birds.txt)
+or inspect [each turn and its object positions](../../research/storylisps_production/birds.json).
+The [full audit](../../research/storylisps_production/audit-1728.json) records the
+endings, commands, questions and entrances for each story. The [final dictionary](../../research/storylisps_production/vocabulary-1728.txt)
+contains 5,899 forms. [Linked samples](../../research/storylisps_production/circuit-1728.json)
+cover the 70 declared item handoffs. The roads connect all stories.
+
+The new collection has its own [1,728-story plan](worlds/PLAN.md). Enter the village roads at Wren Lane, or start at a published story's opening. Each story has a public entrance and leads back to the same point on the map. The roads connect to the Street, which also leads to Puddles, the Library, and Pirates.
+
+```sh
+hy -m storylisps.village.edition --list
+hy -m storylisps --world village-roads --offline
+hy -m storylisps.village.edition --world alderbank-boat --offline
+hy -m storylisps.village.edition --sample 24 --summary
+hy -m storylisps.village.edition --sample 10 --linked --stops 3 --summary
+hy -m storylisps.village.edition_audit
+```
+
+From the Street crossing in linked play, type `GO TO THE VILLAGE ROADS`. Try `HOW DO I GET TO THE TASTE IN THE CUP?` for the next step, then enter the named story at its public entrance. You can take carried items across the map and return to a story after leaving it. `WHAT SOLVED THE PROBLEM IN THE TASTE IN THE CUP?` uses the memory of that episode. To let Luna learn alternate wording during play, use `--api-key-file` or set `OPENAI_API_KEY`.
+
+The collection audit walks from the Street to each entrance, checks that the command rules recognize every authored action, replays authored and sampled endings, and tests that stories keep their state when revisited. It combines the frozen vocabulary with authored descriptions and replies, including imported objects and descriptions that change during play. Replay and sampler replies join the same list. The audit fails above 7,000 word forms.
+
+Linked sampling makes one journey per sample. It walks the roads between stops, plays them in the same session, and asks about earlier stops as it goes. It can seek out an item when a later stop could use it, gives that stop more weight once the item is in the pack, and tries the resulting action when it arrives. When the selection has more stories than stops, one in four journeys can reserve two stops for a handoff. The sampler rotates through the handoffs available within the selection, chooses other stops as it goes, and chooses each move from the live story state. Use `--district` to list or sample a district. Use `--world` more than once to pick specific stories. Omit `--summary` to read the dialogue and commands.
+
+Both samplers can vary a step when a story declares several legal actions that advance it. In One More Way to Play, either card can be inspected with the single permitted look.
+
+On the village roads, ask `Where can I use what I'm carrying?` to find story entrances where an item in your pack can help.
+
 ## Playable checks
 
 ### Alderbank

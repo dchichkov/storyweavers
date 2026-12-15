@@ -35,7 +35,26 @@
     (setv (get weights finish) (+ 1.1 (.get weights finish 0))))
   (if weights (get (rng.choices (list weights) :weights (list (.values weights))) 0) finish))
 
-(defn sample-one [world-type rng propose premise [max-actions None]]
+(defn episode-detour [world rng visits finish]
+  (setv weights (dfor beat world.beats
+    :if (and (not beat.group) (not (in beat.id world.episode.outcomes)) (not (world.beat-blocker beat)))
+    :setv command (world.toward-beat beat.id)
+    :if command command (if (world.accessible? beat.item) 1.5
+                        (/ 1 (+ 1 (get visits (world.target-room beat.item)))))))
+  (when finish (setv (get weights finish) 1.5))
+  (when weights (get (rng.choices (list weights) :weights (list (.values weights))) 0)))
+
+(defn episode-step [world rng planned-command]
+  ;; A story may declare several actions that all advance the same step.
+  (for [alternatives (getattr world "sample_alternatives" #())]
+    (setv commands (lfor beat world.beats
+      :if (and (in beat.id alternatives) (world.accessible? beat.item) (not (world.beat-blocker beat)))
+      (world.beat-command beat)))
+    (when (and (> (len commands) 1) (in planned-command commands))
+      (return (rng.choice commands))))
+  planned-command)
+
+(defn sample-one [world-type rng propose premise [max-actions None] [explore-episodes False]]
   (setv session (AdventureSession (world-type) :propose propose)
         world session.world)
   (world.start-episode premise)
@@ -60,17 +79,23 @@
       (.add asked question)
       (.append questions {"question" question "answer" (turn question) "turn" (len turns)})))
 
-  (for [step (range (if (is max-actions None) (+ explore-for 24) max-actions))]
+  (setv action-limit (if (is max-actions None) (+ explore-for 24) max-actions))
+  (for [step (range action-limit)]
     (setv world session.world)
     (when world.ending (break))
     (when (in step question-at) (ask (when (and goal (= step 0)) "What am I trying to do?")))
-    (setv exploring (< step explore-for)
-          command (if goal
-            (or (world.toward-beat goal)
-                (next (gfor action (.values (world.episode-plans)) :if action action) None))
-            (do
-              (setv finish (world.finish-command))
-              (if exploring (roaming-command world rng visits action-weight finish) finish))))
+    (setv exploring (if (and goal explore-episodes)
+                      (and (< step (- action-limit 20)) (< (rng.random) 0.4))
+                      (< step explore-for))
+          finish (if goal
+            (episode-step world rng
+              (or (world.toward-beat goal)
+                  (next (gfor action (.values (world.episode-plans)) :if action action) None)))
+            (world.finish-command))
+          command (cond
+            (and exploring goal explore-episodes) (episode-detour world rng visits finish)
+            (and exploring (not goal)) (roaming-command world rng visits action-weight finish)
+            True finish))
     (when (not command) (break))
 
     (setv novel (when (and propose (not novel-turns)) (.get novel-commands command)))
@@ -83,7 +108,7 @@
     (when (!= session.world.location world.location)
       (+= (get visits session.world.location) 1))
     ;; A failed closing action would be selected again from the same state.
-    (when (and (>= step explore-for) (is world session.world)) (break)))
+    (when (and (not exploring) (is world session.world)) (break)))
 
   (ask (when goal "What solved the problem?"))
   (setv key (story-key session.world))
@@ -96,7 +121,7 @@
    "questions" questions "luna_turns" novel-turns
    "learned_rules" (lfor rule session.rules rule.source)})
 
-(defn playthroughs [worlds count seed [proposer-for None] [premise None] [max-actions None]]
+(defn playthroughs [worlds count seed [proposer-for None] [premise None] [max-actions None] [explore-episodes False]]
   (for [[world-name world-type] (.items worlds)]
     ;; Each world gets the same sequence whether or not the other is selected.
     (setv rng (random.Random (+ (str seed) "/" world-name))
@@ -110,7 +135,7 @@
         (.shuffle schedule deck))
       (yield (| {"world" world-name "sample" index "seed" seed}
                 (sample-one world-type (random.Random (.getrandbits rng 64)) propose (.pop deck)
-                            :max-actions max-actions))))))
+                            :max-actions max-actions :explore-episodes explore-episodes))))))
 
 (defn print-sample [sample json-lines]
   (if json-lines
@@ -126,13 +151,14 @@
         (print "This sample did not reach an ending.")))))
 
 (defn emit-samples [worlds count seed json-lines [proposer-for None] [summary False]
-                    [unique False] [unique-plot False] [premise None] [max-actions None]]
+                    [unique False] [unique-plot False] [premise None] [max-actions None] [explore-episodes False]]
   (setv counts (dfor name worlds name (Counter))
         seen (dfor name worlds name (set))
         covered (dfor name worlds name (set))
         endings (dfor name worlds name (Counter))
         plots (dfor name worlds name {}))
-  (for [sample (playthroughs worlds count seed :proposer-for proposer-for :premise premise :max-actions max-actions)]
+  (for [sample (playthroughs worlds count seed :proposer-for proposer-for :premise premise
+                              :max-actions max-actions :explore-episodes explore-episodes)]
     (setv name (get sample "world") route (get sample "route") stats (get counts name)
           first-time (and route (not (in route (get seen name))))
           resolutions (.setdefault (get plots name) (get sample "premise") (Counter))

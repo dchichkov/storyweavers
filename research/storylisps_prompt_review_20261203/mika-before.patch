@@ -1,0 +1,8 @@
+--- mika.hy
++++ mika.hy
+@@ -14 +14 @@
+-(defn plan [w] (cond (in "mika-read" w.story) "Ren moved near and Mika read the whole short page aloud." (in "ren-read" w.story) "Mika gave Ren a separate copy, and Ren read it from the far place with Mika's agreement." (in "mika-choice" w.story) "Mika chose to read with Ren nearby." (in "ren-choice" w.story) "Mika chose to let Ren read a separate copy from the far place." True "Mika has not yet chosen how to share the page."))
++(defn plan [w] (cond (in "mika-end" w.story) "Ren moved near and Mika read the whole short page aloud." (in "ren-end" w.story) "Mika gave Ren a separate copy, and Ren read it from the far place with Mika's agreement." (in "mika-choice" w.story) "Mika chose to read with Ren nearby." (in "ren-choice" w.story) "Mika chose to let Ren read a separate copy from the far place." True "Mika has not yet chosen how to share the page."))
+@@ -67 +67 @@
+- (Beat "detail-seats" "detail-seats" ren.id "Ren points to the two seats. They tried the line from the far seat first and then the near seat. The plan for Mika's reading uses the near seat; the plan for Ren's turn uses the far seat. The seats stay in their places; Ren is the one who moves." "Ren described the seats." :after #("ask-plans") :pattern "ask ?thing about the seats")
++ (Beat "detail-seats" "detail-seats" ren.id "Ren points to the two seats. They tried the line from the far seat first and then the near seat. Ren can stay near for Mika's reading or move back to the far seat for their own turn. The seats stay in their places; Ren is the one who moves." "Ren described the seats." :after #("ask-plans") :pattern "ask ?thing about the seats")

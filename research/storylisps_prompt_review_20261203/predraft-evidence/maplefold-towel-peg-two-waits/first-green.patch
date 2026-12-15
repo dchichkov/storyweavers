@@ -1,0 +1,64 @@
+--- maplefold_towel_peg_two_waits.hy
++++ maplefold_towel_peg_two_waits.hy
+@@ -8,7 +8,7 @@
+ (assert (= "public" (get room.fields "access"))) (assert (= "public" (get peg.fields "access"))) (assert (room.allowed? "manage" sami.id)) (assert (= room.id (marker.one "owner"))) (assert (= peg.id (get (v.initial-placement marker.id) 0)))
+ (defn places-answer [w] (cond (in "hang-ron" w.story) "Ron’s towel is on the peg and Erin’s folded towel is on the tray." (in "choose-ron" w.story) "Erin’s folded towel is on the tray; Ron’s towel is still at its waiting place." (in "bag-ron" w.story) "Erin’s folded towel is on the peg and Ron’s towel is in his own bag." (in "choose-erin" w.story) "Erin’s folded towel is on the peg; Ron’s towel is still at its waiting place." (in "prepare" w.story) "Each towel is at its own waiting place; the peg and tray are free." True "The two towel places have not yet been set out."))
+ (defn private-answer [w] "Erin keeps the named side of her own towel folded inside; nobody needs to read it for this plan.")
+-(defn plan-answer [w] (cond (in "hang-ron" w.story) "The plan card says Ron's towel at the peg and Erin's towel at the tray." (in "bag-ron" w.story) "The plan card says Erin's towel at the peg and Ron's towel in his bag." True "No final towel plan card has been written."))
++(defn plan-answer [w] (cond (in "hang-ron" w.story) "The plan card says Ron at peg and Erin at tray." (in "bag-ron" w.story) "The plan card says Erin at peg and Ron in his bag." True "No final towel plan card has been written."))
+ (setv base (connected-story "Two Towels Waiting" road.id
+  "Erin and Ron each brought a personal towel while they wait at the public room. Sami offers one peg and a separate tray. Erin wants the name on her own towel kept folded inside, and Ron can use the peg or his own bag."
+  "Let Erin and Ron agree where their actual towels wait, and record the places without revealing Erin's name."
+@@ -24,25 +24,25 @@
+   "Ron says he wants to be able to pick up his own towel when his visit begins. He can hang it on the peg, or keep it in his own bag while Erin uses the peg. He asks Sami to keep the two personal towels apart. Erin agrees that both plans can leave her name folded inside."
+   "Ron says he wants to be able to pick up his own towel when his visit begins." :pattern "ask ?thing about his towel" :after #("ask-erin"))
+  (Beat "visit" "visit" sami.id
+-  "Sami invites the group to the public Towel Peg inside the room. The room location marker stays in its usual place. Erin and Ron keep their own towels; this is a plan for their things while they wait, not a care work. The group will leave the way to the room clear."
++  "Sami invites the group to the public Towel Peg inside the room. The room location marker stays in its usual place. Erin and Ron keep their own towels; this is a plan for their belongings while they wait, not a medical procedure. The group will leave the way to the room clear."
+   "Sami invites the group to the public Towel Peg inside the room." :pattern "visit the towel peg with ?thing" :after #("ask-ron") :reveal #(#(sami.id peg.id) #(erin.id peg.id) #(ron.id peg.id)))
+  (Beat "prepare" "prepare" sami.id
+   "Sami points to one peg and puts a separate clean tray on a low table. Erin sets her own towel on a marked waiting place with the named side folded inside. Ron puts his own towel at a second waiting place beside his bag. Neither towel is on the peg or tray yet; the room marker remains in place."
+   "Sami points to one peg and puts a separate clean tray on a low table." :pattern "set out the towel places with ?thing" :after #("visit") :reveal #(#(e-place peg.id) #(r-place peg.id) #(hook peg.id) #(tray peg.id) #(bag r-place) #(e-towel e-place) #(r-towel r-place)))
+  (Beat "check-peg" "check-peg" sami.id
+-  "Sami points to the actual peg, which is free for one personal towel in this plan. Ron says he can reach his towel there. Erin says she can place hers there without opening the side with her name. They are discussing these actual towels and this wait, not promising that a peg is right for everyone."
++  "Sami points to the actual peg, which is free for one personal towel in this plan. Ron says he can reach his towel there. Erin says she can place hers there without unfolding the side with her name. They are discussing these actual towels and this wait, not promising that a peg is right for everyone."
+   "Sami points to the actual peg, which is free for one personal towel in this plan." :pattern "check the towel peg with ?thing" :after #("prepare"))
+  (Beat "check-tray" "check-tray" erin.id
+   "Erin sets her folded towel briefly on the separate clean tray, keeping the named side inside. She can see which towel is hers without showing the name. She returns it to her waiting place before deciding. Ron's towel stays at its own place and the peg is still free."
+   "Erin sets her folded towel briefly on the separate clean tray, keeping the named side inside." :pattern "check the clean tray with ?thing" :after #("check-peg"))
+  (Beat "check-bag" "check-bag" ron.id
+-  "Ron opens his own bag and sets his own towel inside, then takes it back out. He says he can get it himself from the bag while waiting. The towel is now back at its waiting place; the bag is his, not owned by the room. Erin's folded towel remains separate."
++  "Ron opens his own bag and sets his own towel inside, then takes it back out. He says he can retrieve it himself from the bag while waiting. The towel is now back at its waiting place; the bag is his, not room property. Erin's folded towel remains separate."
+   "Ron opens his own bag and sets his own towel inside, then takes it back out." :pattern "check the towel bag with ?thing" :after #("check-tray"))
+  (Beat "discuss" "discuss" sami.id
+-  "Sami repeats the two agreed plans. Ron can hang his towel on the peg while Erin keeps hers folded on the tray. Or Ron can put his towel in his bag while Erin hangs hers folded at the peg. Both can reach their own things, and neither plan requires the named side of Erin's towel to be shown."
++  "Sami repeats the two agreed plans. Ron can hang his towel on the peg while Erin keeps hers folded on the tray. Or Ron can put his towel in his bag while Erin hangs hers folded at the peg. Both can reach their own belongings, and neither plan requires the named side of Erin's towel to be shown."
+   "Sami repeats the two agreed plans." :pattern "discuss the two towel plans with ?thing" :after #("check-bag"))
+  (Beat "hear-erin" "hear-erin" erin.id
+-  "Erin says the name is still folded inside her towel after the tray check. She is happy with the tray or the peg as long as the fold stays closed. She wants to place her towel herself. Ron agrees not to open it, and Sami says the plan card can name places without recording the private name."
++  "Erin says the name is still folded inside her towel after the tray check. She is content with the tray or the peg as long as the fold stays closed. She wants to place her towel herself. Ron agrees not to open it, and Sami says the plan card can name places without recording the private name."
+   "Erin says the name is still folded inside her towel after the tray check." :pattern "ask ?thing about her folded name" :after #("discuss"))
+  (Beat "hear-ron" "hear-ron" ron.id
+   "Ron says he can use either the peg or his own bag. He prefers the peg because he can see the towel there, but accepts the bag if Erin chooses the peg. Sami says both people can change the arrangement later by asking; the group needs one clear plan for the present wait."
+@@ -51,10 +51,10 @@
+   "Erin chooses the tray for her folded towel and agrees that Ron can use the peg. Ron agrees. She moves her actual towel from its waiting place to the tray without opening the named side. Ron still has to hang his towel; choosing the plan has not moved his towel yet."
+   "Erin chooses the tray for her folded towel and agrees that Ron can use the peg." :pattern "choose rons peg and erins tray with ?thing" :after #("hear-ron") :group "choice" :reveal #(#(e-towel tray)))
+  (Beat "hang-ron" "hang-ron" ron.id
+-  "Ron hangs his actual towel on the peg. Erin's folded towel remains on the separate tray with the named side inside. Sami writes a small plan card: Ron's towel at peg; Erin's towel at tray. Ron's bag remains beside the second waiting place, and neither person has taken the other's towel."
++  "Ron hangs his actual towel on the peg. Erin's folded towel remains on the separate tray with the named side inside. Sami writes a small plan card: Ron at peg, Erin at tray. Ron's bag remains beside the second waiting place, and neither person has taken the other's towel."
+   "Ron hangs his actual towel on the peg." :pattern "hang rons towel with ?thing" :after #("choose-ron") :reveal #(#(r-towel hook) #(card peg.id)))
+  (Beat "check-ron" "check-ron" sami.id
+-  "Sami points to Ron's towel on the peg and Erin's folded towel on the tray. Each person confirms their own item without opening Erin's private side. The plan card names the places, not the hidden name. The room location marker remains in its usual place."
++  "Sami points to Ron's towel on the peg and Erin's folded towel on the tray. Each person confirms their own item without unfolding Erin's private side. The plan card names the places, not the hidden name. The room location marker remains in its usual place."
+   "Sami points to Ron's towel on the peg and Erin's folded towel on the tray." :pattern "check rons peg plan with ?thing" :after #("hang-ron"))
+  (Beat "finish-ron" "finish-ron" ron.id
+   "Ron can see his own towel on the peg, while Erin's towel stays folded on the tray. The plan card records those actual places. Erin keeps the named side private. Sami has not taken either towel, and the room marker stays where it belongs."
+@@ -63,7 +63,7 @@
+   "Erin chooses the peg for her own folded towel. Ron agrees to keep his towel in his bag. Erin hangs her actual towel on the peg with the named side still inside. Ron has not yet put his towel into his bag; the second waiting place still holds it."
+   "Erin chooses the peg for her own folded towel." :pattern "choose erins peg and rons bag with ?thing" :after #("hear-ron") :group "choice" :reveal #(#(e-towel hook)))
+  (Beat "bag-ron" "bag-ron" ron.id
+-  "Ron puts his actual towel into his own bag and keeps the bag at his waiting place. Erin's folded towel remains on the peg with its named side inside. Sami writes a small plan card: Erin's towel at peg; Ron's towel in his bag. Neither person has taken the other's towel."
++  "Ron puts his actual towel into his own bag and keeps the bag at his waiting place. Erin's folded towel remains on the peg with its named side inside. Sami writes a small plan card: Erin at peg, Ron in his bag. Neither person has taken the other's towel."
+   "Ron puts his actual towel into his own bag and keeps the bag at his waiting place." :pattern "put rons towel in his bag with ?thing" :after #("choose-erin") :reveal #(#(r-towel bag) #(card peg.id)))
+  (Beat "check-erin" "check-erin" sami.id
+   "Sami points to Erin's folded towel on the peg and asks Ron to confirm his towel is in his own bag. Ron checks it without handing the bag over. Erin keeps the named side inside. The plan card names the places, not her private name, and the room marker remains in place."

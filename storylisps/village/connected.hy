@@ -25,7 +25,7 @@
     (if (in record.kind room-kinds) (room-entry record description) (or description record.name))))
 
 (defclass ConnectedStory [Adventure]
-  (setv actions {} predicates {} seed-rules #())
+  (setv actions {} predicates {} seed-rules #() holder-covers {})
 
   (defn __init__ [self]
     (.__init__ (super) self.start self.starting-positions))
@@ -40,11 +40,15 @@
     (.take (super) item))
 
   (defn open-position [self item]
-    (setv position (.get self.positions item) visited #{item})
+    (setv child item position (.get self.positions item) visited #{item})
     (while (in position self.open-holders)
       (when (in position visited) (return None))
+      (setv cover (.get self.holder-covers position))
+      ;; A cover resting on a holder is visible from outside it.
+      (when (and cover (!= child cover) (= (.get self.positions cover) position))
+        (return None))
       (.add visited position)
-      (setv position (.get self.positions position)))
+      (setv child position position (.get self.positions position)))
     position)
 
   (defn here? [self item]
@@ -73,7 +77,7 @@
   (defn finish-command [self]
     (self.toward-beat (next (iter (. (get self.episodes "story") outcomes)))))
 
-  (defn questions [self] (+ (.questions (super)) (list self.answers)))
+  (defn questions [self] (+ (.questions (super)) (lfor question self.answers (+ (.capitalize question) "?"))))
 
   (defn query [self command]
     (setv answer (.get self.answers command))
@@ -82,7 +86,8 @@
 (defn connected-story [title start opening goal endings beats
                       rooms [cast None] [props None] [local None]
                       [details None] [aliases None] [fixtures #()]
-                      [closed #()] [answers None] [village None] [open-holders None]]
+                      [closed #()] [answers None] [village None] [open-holders None]
+                      [holder-covers None]]
   "Make a small Adventure with canonical rooms and scene-local cast and props."
   (setv village (or village (Village))
         places (tuple (dict.fromkeys rooms))
@@ -103,6 +108,7 @@
         closed-rooms (set closed)
         fixtures (set fixtures)
         open-holders (dict (or open-holders {}))
+        holder-covers (dict (or holder-covers {}))
         beat-ids (set (gfor beat beats beat.id))
         verbs-by-pattern {})
   (when (or (not (in start exits)) (in start closed-rooms) (not (<= closed-rooms (set places))))
@@ -114,6 +120,10 @@
               (not (in (. (get entities id) kind) #("item" "feature")))
               (not (in preposition #("in" "on"))))
       (raise (ValueError (+ title " has an invalid open holder " id)))))
+  (for [[holder cover] (.items holder-covers)]
+    (when (or (not (in holder open-holders)) (= cover holder)
+              (not (in cover positions)) (not (in (. (get entities cover) kind) #("item" "feature"))))
+      (raise (ValueError (+ title " has an invalid cover for " holder)))))
   (when (!= (len beats) (len beat-ids))
     (raise (ValueError (+ title " repeats a beat ID"))))
   (when (or (not endings) (not (<= (set endings) beat-ids)))
@@ -131,14 +141,16 @@
       (raise (ValueError (+ title " has invalid prerequisites or entities at " beat.id))))
     (for [[item position] beat.reveal]
       (when (or (not (in item entities))
-                (not (or (in position entities) (in position #("here" "pack")))))
+                (not (or (is position None) (in position entities) (in position #("here" "pack")))))
         (raise (ValueError (+ title " has an invalid move at " beat.id))))))
   (.prepare (TopologicalSorter (dfor beat beats beat.id beat.after)))
   (type (+ "Connected " title) #(ConnectedStory)
     {"title" title "start" start "classic_goal" goal "classic_finish" "The story is complete."
      "help" "Ask WHAT CAN I DO? to see actions nearby. You can also examine people and things."
      "entities" entities "exits" exits "starting_positions" positions "closed_rooms" closed-rooms
-     "fixtures" fixtures "open_holders" open-holders "beats" (tuple beats) "answers" (or answers {})
+     "fixtures" fixtures "open_holders" open-holders "holder_covers" holder-covers
+     "beats" (tuple beats) "answers" (or answers {})
+     "backstory_ids" (frozenset village.loaded)
      "episodes" {"story" (Episode title start opening goal endings)}}))
 
 (defn at-item [world id [plural False]]
@@ -151,6 +163,8 @@
   (cond
     (= place "pack") (+ "You're carrying " name ".")
     (is place None) (+ "You haven't found " name " yet.")
+    (in place world.offstage) (get world.offstage place)
+    (= place "away") (+ subject verb "no longer here.")
     (= (world.kind place) "person") (+ (world.name place) " has " name ".")
     (= (world.kind place) "room") (+ subject verb "at " (world.name place) ".")
     preposition (+ subject verb preposition " " (world.name place) ".")

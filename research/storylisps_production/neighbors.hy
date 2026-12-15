@@ -1,0 +1,55 @@
+"Pair neighbors from every street, with a closer look at similar actions."
+(import json random re sys)
+(import collections [defaultdict Counter])
+(import itertools [combinations])
+(import pathlib [Path])
+(import storylisps.village.edition [entries load-story sample-tour road-distances])
+(import storylisps.adventures.runtime [beat-pattern])
+
+(setv n (int (get sys.argv 1)) selected (cut (list entries) 0 n)
+      rng (random.Random n) rooms (defaultdict list) patterns {} verbs {}
+      scores [] samples [] seen (set) solutions (set) repeated (Counter) memories 0)
+(assert (= (len selected) n))
+(for [slug selected]
+  (.append (get rooms (. (get entries slug) room)) slug)
+  (setv beats (. (load-story slug) story-type beats)
+        (get patterns slug) (set (gfor beat beats (beat-pattern beat)))
+        (get verbs slug) (set (gfor beat beats (get (.split (beat-pattern beat)) 0)))))
+(defn similarity [a b] (/ (len (& a b)) (len (| a b))))
+(defn score [a b] #((similarity (get patterns a) (get patterns b))
+                     (similarity (get verbs a) (get verbs b)) a b))
+(for [[room group] (.items rooms)]
+  (setv pairs (lfor [a b] (combinations group 2) (score a b)))
+  (.extend scores pairs)
+  (.shuffle rng group)
+  (when (= (len group) 1)
+    (setv distances (road-distances room)
+          neighbor (min (gfor other rooms :if (!= other room) other)
+                     :key (fn [other] (get distances other))))
+    (setv group [(get group 0) (rng.choice (get rooms neighbor))]))
+  (when (% (len group) 2) (.append group (get group 0)))
+  (for [[a b] (zip (cut group 0 None 2) (cut group 1 None 2))]
+    (.append samples (score a b))))
+(setv top (cut (sorted scores :reverse True) 0 12) detail [])
+(for [[i [same verbs-shared a b]] (enumerate (+ top samples))]
+  (assert (!= a b))
+  (setv row (sample-tour [a b] 2 rng n i) answers [] actions (defaultdict list))
+  (for [turn (get row "turns")]
+    (setv cmd (get turn "command") slug (get turn "world"))
+    (when (.startswith cmd "What solved the problem") (.append answers (get turn "reply")))
+    (when (and (in slug [a b]) (not (.endswith cmd "?")) (not-in "entered" turn))
+      (.append (get actions slug) cmd)))
+  (assert (= 3 (len answers)))
+  (assert (= (get answers 0) (get answers 1)))
+  (+= memories 1)
+  (for [[slug [ending events]] (get row "stops")]
+    (.add seen slug)
+    (.add solutions #(slug ending)))
+  (+= (get repeated (str (len (& (set (get actions a)) (set (get actions b)))))) 1)
+  (when (< i (len top))
+    (.append detail {"a" a "b" b "shared_patterns" (sorted (& (get patterns a) (get patterns b)))
+      "overlap" same "actions" actions "stops" (get row "stops")})))
+(print (json.dumps {"stories" n "visited" (len seen) "entries" (len rooms)
+  "neighbor_pairs" (len scores) "pairs_sharing_no_pattern" (sum (gfor [s #* _] scores (= s 0)))
+  "tours" memories "matching_memories" memories "exact_actions_in_common" repeated
+  "most_similar" detail} :indent 2))

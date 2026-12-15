@@ -1,0 +1,28 @@
+--- alderbank_rafi_two_stories.hy
++++ alderbank_rafi_two_stories.hy
+@@ -8,7 +8,7 @@
+ (assert (= jules.id (rafi.one "parent"))) (assert (= "family" (get home.fields "access")))
+ (defn order [w] (cond (in "choose-drop" w.story) "The drop picture is first and the umbrella picture is next." (in "choose-umbrella" w.story) "The umbrella picture is first and the drop picture is next." (in "try-umbrella" w.story) "The umbrella is first and the drop is next for the second trial; Rafi has not chosen a final story." (in "reset" w.story) "Both pictures are on the tray; the story places are empty." (in "try-drop" w.story) "The drop is first and the umbrella is next for the first trial; Rafi has not chosen a final story." True "No picture order has yet been tried."))
+ (defn telling [w] (cond (in "tell-drop" w.story) "Rafi told the drop-first story: the drop fell before the umbrella opened." (in "tell-umbrella" w.story) "Rafi told the umbrella-first story: the umbrella opened before the drop fell." True "Rafi has not yet told a chosen final story."))
+-(defn owner [w] (if (in "try-drop" w.story) "Rafi owns both picture cards. He allowed Jules to move them for the trials; he did not give them away." "Rafi owns both picture cards and has not yet let Jules move them for a trial."))
++(defn owner [w] "Rafi owns both picture cards. He allowed Jules to move them for the trials; he did not give them away.")
+ (setv base (connected-story "Rafi Tells the Order" road.id
+  "Rafi has drawn a drop and an opening umbrella. He and Jules try both picture orders, then Rafi chooses and tells the story he wants. Elin records only the chosen telling."
+  "Try the actual pictures in both orders, then let Rafi tell and leave his chosen story."
+@@ -36,7 +36,7 @@
+   "With Rafi's permission Jules puts the actual drop card at the first place and the umbrella card at the next place. Rafi says, ‘Drop, then open.’ Jules repeats that in this version the person feels the first drop before opening the umbrella. They have tried one order; it is not yet the final story."
+   "With Rafi's permission Jules puts the actual drop card at the first place and the umbrella card at the next place." :pattern "try the drop first with ?thing" :after #("look-umbrella") :reveal #(#(drop first) #(umbrella next)))
+  (Beat "reset" "reset" rafi.id
+-  "Rafi moves both actual picture cards back to the waiting tray. The two story places are empty again. Elin says returning the cards lets them try the other order without saying the first story never happened. Rafi still owns both pictures and can choose which order to tell."
++  "Rafi moves both actual picture cards back to the waiting tray. The two story places are empty again. Elin says resetting lets them try the other order without saying the first story never happened. Rafi still owns both pictures and can choose which order to tell."
+   "Rafi moves both actual picture cards back to the waiting tray." :pattern "return the pictures to the tray with ?thing" :after #("try-drop") :reveal #(#(drop tray) #(umbrella tray)))
+  (Beat "try-umbrella" "try-umbrella" jules.id
+   "With Rafi's permission Jules puts the actual umbrella card at the first place and the drop card at the next place. Rafi says, ‘Open, then drop.’ Jules repeats that in this version the umbrella opens before the first drop. They have now tried both orders with the same two real pictures."
+@@ -80,7 +80,6 @@
+ (defclass RafiOrder [base]
+  (defn beat-blocker [self beat] (or (when (and (= beat.id "tell-drop") (not (in "choose-drop" self.story))) "Rafi has not chosen the drop-first story yet.") (.beat-blocker (super) beat)))
+  (defn play-beat [self beat] (cond
+-  (and (= beat.id "ask-owner") (not (in "try-drop" self.story))) (.play-beat (super) (beat._replace :reply (owner self)))
+   (and (= beat.id "ask-owner") (or (in "choose-drop" self.story) (in "choose-umbrella" self.story))) (.play-beat (super) (beat._replace :reply (+ (owner self) " " (order self))))
+   (and (= beat.id "ask-first") (in "reset" self.story)) (.play-beat (super) (beat._replace :reply (+ "Jules says the earlier trial put the drop first. " (order self))))
+   True (.play-beat (super) beat)))

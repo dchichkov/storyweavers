@@ -1,12 +1,12 @@
 "World travel, persistent local scenes, and memories shared across a journey."
 
 (import collections [deque namedtuple])
-(import .runtime [AdventureSession noun])
-(import ..blocks [normalize])
+(import .runtime [AdventureSession normalize-adventure noun])
 (import ..rules [RuleError])
 
 (setv TravelItem (namedtuple "TravelItem" ["key" "entity" "worn"])
       ItemView (namedtuple "ItemView" ["id" "entity"])
+      DeferredWorld (namedtuple "DeferredWorld" ["make" "entry" "title" "gateways"])
       Crossing (namedtuple "Crossing" ["destination" "world" "cargo"])
       Passage (namedtuple "Passage" ["source" "from_room" "destination" "to_room" "cargo"])
       Memory (namedtuple "Memory" ["world" "event" "gained"]))
@@ -40,24 +40,42 @@
   local)
 
 (defclass LinkedSession []
-  (defn __init__ [self worlds start [premises None] [proposer-for None] [log-for None]]
-    (when (not (in start worlds)) (raise (ValueError (+ "Unknown starting world " start "."))))
-    (setv self.active start self.visited [start] self.memory [] self.passages [] self.sessions {})
-    (for [[name world] (.items worlds)]
-      (for [[id gate] (.items world.gateways)]
-        (when (or (in id world.entities) (not (in gate.room world.exits))
-                  (= name gate.world) (not (in gate.world worlds))
-                  (not (in gate.arrival (. (get worlds gate.world) exits))))
+  (defn __init__ [self worlds start [premises None] [proposer-for None] [log-for None] [deferred None]]
+    (setv self.deferred (or deferred {})
+          self.routes (| (dfor [name world] (.items worlds) name world.gateways)
+                         (dfor [name spec] (.items self.deferred) name spec.gateways))
+          self.premises (or premises {}) self.proposer-for proposer-for self.log-for log-for
+          self.active start self.visited [start] self.memory [] self.passages [] self.sessions {})
+    (when (or (not (in start self.routes)) (& (set worlds) (set self.deferred)))
+      (raise (ValueError (+ "Invalid linked worlds for " start "."))))
+    (setv arrivals (| (dfor [name world] (.items worlds) name world.exits)
+                      (dfor [name spec] (.items self.deferred) name #(spec.entry))))
+    (for [[name gates] (.items self.routes)]
+      (for [[id gate] (.items gates)]
+        (when (or (= name gate.world) (not (in gate.room (get arrivals name)))
+                  (not (in gate.arrival (.get arrivals gate.world #()))))
           (raise (ValueError (+ "Invalid world exit " name "/" id "."))))))
     (for [[name world] (.items worlds)]
-      (world.enable-links)
-      (world.start-episode (.get (or premises {}) name "classic"))
-      (setv (get self.sessions name) (AdventureSession world
-        :network self
-        :propose (when proposer-for (proposer-for (type world)))
-        :rule-log (when log-for (log-for name))))))
+      (self.add-session name world))
+    (self.session start)
+    None)
 
-  (defn session [self [name None]] (get self.sessions (or name self.active)))
+  (defn add-session [self name world]
+    (setv spec (.get self.deferred name))
+    (when (or (& (set world.gateways) (set world.entities))
+              (and spec (or (!= world.gateways spec.gateways) (not (in spec.entry world.exits)))))
+      (raise (ValueError (+ "Invalid gateway declaration in " name "."))))
+    (world.enable-links)
+    (world.start-episode (.get self.premises name "classic"))
+    (setv (get self.sessions name) (AdventureSession world
+      :network self
+      :propose (when self.proposer-for (self.proposer-for (type world)))
+      :rule-log (when self.log-for (self.log-for name))))
+    (get self.sessions name))
+
+  (defn session [self [name None]]
+    (setv name (or name self.active))
+    (or (.get self.sessions name) (self.add-session name ((. (get self.deferred name) make)))))
   (defn world [self [name None]] (. (self.session name) world))
   (defn look [self] ((. (self.session) look)))
   (defn turn [self line] ((. (self.session) turn) line))
@@ -100,17 +118,24 @@
         (.append self.visited self.active))))
 
   (defn toward-world [self destination]
+    (setv world (self.world)
+          direct (next (gfor [id gate] (.items world.gateways) :if (= gate.world destination) id) None))
+    (when direct
+      (setv step (world.toward-gateway direct))
+      (when step (return step)))
     (setv queue (deque)
           visited #{self.active})
-    (for [[id gate] (.items (. (self.world) gateways))]
-      (setv command ((. (self.world) toward-gateway) id))
+    (for [[id gate] (.items world.gateways)
+          :if (or (= gate.world destination) (any (gfor next-gate (.values (get self.routes gate.world))
+                                                (!= next-gate.world self.active))))]
+      (setv command (world.toward-gateway id))
       (when command (.append queue #(gate.world command))))
     (while queue
       (setv [name command] (.popleft queue))
       (when (= name destination) (return command))
       (when (not (in name visited))
         (.add visited name)
-        (for [gate (.values (. (self.world name) gateways))]
+        (for [gate (.values (get self.routes name))]
           (.append queue #(gate.world command))))))
 
   (defn where-happened [self name room]
@@ -124,7 +149,7 @@
                         :setv world (self.world name)
                         item ((. (self.session name) select-items) phrase)
                         :setv key (object-key name world item)
-                        :if (in key known) #(key (= (noun phrase) (noun (normalize (world.name item))))))
+                        :if (in key known) #(key (= (noun phrase) (noun (normalize-adventure (world.name item))))))
           exact (lfor [key exact-name] matches :if exact-name key)
           candidates (list (dict.fromkeys (or exact (lfor [key _] matches key)))))
     (when (= (len candidates) 1) (get candidates 0)))
@@ -155,7 +180,14 @@
 
   (defn named-world [self phrase]
     (setv wanted (noun phrase))
-    (next (gfor name self.sessions :if (in wanted (+ #(name) (. (self.world name) world-aliases))) name) None))
+    (next (gfor name self.routes
+      :setv spec (.get self.deferred name)
+      :if (in wanted (+ #(name) (if spec #((noun (normalize-adventure spec.title))) (. (self.world name) world-aliases))))
+      name) None))
+
+  (defn world-title [self name]
+    (setv spec (.get self.deferred name))
+    (if spec spec.title (. (self.world name) place-name)))
 
   (defn answer [self session command]
     (cond
@@ -173,7 +205,7 @@
           (setv name (self.named-world (cut command (len "what solved the problem in ") None)))
           (when name
             (if (in name self.visited) ((. (self.world name) problem-answer))
-              (+ "You haven't visited " (. (self.world name) place-name) " yet."))))
+              (+ "You haven't visited " (self.world-title name) " yet."))))
       (.startswith command "how do i get to ")
         (do
           (setv name (self.named-world (cut command 16 None)))
@@ -185,4 +217,4 @@
           (when name
             (setv event (next (gfor memory (reversed self.memory) :if (and (= name memory.world)
                                 (not (in memory.event.verb #("go" "look-at")))) memory.event) None))
-            (if event event.reply (+ "You haven't done anything in " (. (self.world name) place-name) " yet.")))))))
+            (if event event.reply (+ "You haven't done anything in " (self.world-title name) " yet.")))))))

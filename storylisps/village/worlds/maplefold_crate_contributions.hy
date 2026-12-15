@@ -1,0 +1,95 @@
+"Erin and Tao choose which part to show at the gallery."
+(import sys)
+(import storylisps.adventures.runtime [Beat Entity])
+(import storylisps.village.catalog [Village])
+(import storylisps.village.connected [connected-story at-item play-connected])
+(setv v (Village) crate (v.fact "little-acorn-gallery-card-crate") tag (v.fact "little-acorn-gallery-card-crate-stock-tag") gallery (v.one crate.id "building") road (v.one gallery.id "street") erin (v.fact "erin-muir") tao (v.fact "tao-park") sid (v.fact "sid-clay") satchel (v.fact "tao-park-satchel") home (v.one tao.id "home") table "crate-part-table" front "crate-part-front" rest "crate-part-rest" art "crate-part-tree-card" caption "crate-part-tao-caption" private "crate-part-private-sketch" note "crate-part-note" check-card "crate-part-check")
+(assert (= (get crate.fields "access") "public"))
+(assert (= (get gallery.fields "access") "public"))
+(assert (= (tag.one "owner") gallery.id))
+(assert (= (tag.one "kept-at") crate.id))
+(assert (tag.allowed? "shift" erin.id))
+(assert (gallery.allowed? "manage" erin.id))
+(assert (= (satchel.one "owner") tao.id))
+(assert (= (satchel.one "kept-at") home.id))
+(assert (satchel.allowed? "take" tao.id))
+(setv entry-room road.id anchor-facts #("little-acorn-gallery-card-crate" "little-acorn-gallery-card-crate-stock-tag" "little-acorn-gallery" "red-sill" "erin-muir" "tao-park" "sid-clay" "tao-park-satchel"))
+(setv reading-copy "tao-crate-reading-copy"
+      reading-text "A tree beside the path. Words by Tao Park. Tao offers this separate copy for reading at Cress Steps Library.")
+(defn permission [w] (if (in "ask-tao" w.story) "Tao allowed his separate caption to be shown during this visit; he kept his own sketch private in his satchel." "Tao has not yet said what he is willing to show."))
+(defn display [w] (cond (in "art-place" w.story) "The gallery tree card is at the front display; Tao keeps his caption for now." (in "caption-place" w.story) "Tao's allowed caption is at the front display; Erin returned the gallery tree card to the Card Crate." (in "art-choice" w.story) "Erin chose to show the gallery tree card; it has not yet been placed at the front." (in "art-return" w.story) "Erin returned the Gallery card to the crate; Tao still holds his caption and the front remains empty." (in "caption-choice" w.story) "Erin chose to show Tao's caption; neither card has yet been moved into its chosen place." True "Erin has not yet chosen which part will face the room."))
+(setv story-type (connected-story "The Words Tao Offers" road.id
+ "At the public Little Acorn Gallery, Erin has a gallery card in the Card Crate. Tao offers a separate caption for this visit but keeps his own sketch private. The single front place can show the gallery picture or Tao's words. Erin and Sid can check each part, then choose what faces the room without treating permission for one thing as permission for another."
+ "Ask Tao what he permits, check the gallery card and arrange one part at the front."
+ {"art-end" #("gallery-picture-at-front" "Erin shows the gallery picture while Tao keeps his caption.") "caption-end" #("tao-caption-at-front" "Erin shows Tao's allowed caption while the gallery picture returns to its crate.")}
+ #((Beat "heard" "hear-display" erin.id
+ "On Red Sill, Erin says the public Gallery has a Card Crate. Sid wants to see a small display, and Tao has brought something he may be willing to contribute. Erin invites them inside to ask before choosing a front card. The crate's stock tag belongs to the Gallery and stays at the crate."
+ "Erin invited the group to consider a Gallery display." :reveal #(#(erin.id gallery.id) #(tao.id gallery.id) #(sid.id gallery.id) #(crate.id gallery.id) #(table gallery.id) #(front table) #(rest table) #(satchel.id tao.id) #(caption tao.id)) :pattern "ask ?thing about the card display")
+ (Beat "ask-tao" "ask-tao" tao.id
+ "Inside, Tao offers his separate caption for display during this visit. He keeps his own sketch in his satchel and does not offer it. 'You may show these words,' he says, 'but please do not open my satchel or show my sketch.' Sid agrees that permission for the caption covers only that part."
+ "Tao allowed the caption and kept his sketch private." :after #("heard") :pattern "ask ?thing what may be shown")
+ (Beat "check-caption" "check-caption" sid.id
+ "With Tao's agreement, Sid reads the offered caption: 'A tree beside the path.' Tao still holds the caption. Sid says the words can make a reader imagine a scene, but they do not give permission to look inside the satchel."
+ "Sid read Tao's offered caption." :after #("ask-tao") :pattern "check the offered caption with ?thing")
+ (Beat "take-art" "bring-art" erin.id
+ "Erin takes one Gallery card from the public Card Crate and places it face down at the table rest. The Gallery's stock tag stays at the crate. Sid can inspect the card position now; Erin has not yet turned over its picture. Tao keeps his caption and satchel."
+ "Erin brought one Gallery card to the table." :after #("check-caption") :reveal #(#(art rest)) :pattern "bring a gallery card with ?thing")
+ (Beat "check-art" "check-art" erin.id
+ "Erin turns the Gallery card face up: it shows a tree. Sid compares it with Tao's words. The card is the Gallery's part, and the caption is Tao's separate part. The card stays at the table rest; nothing is at the front display yet."
+ "Erin showed the Gallery tree card." :after #("take-art") :pattern "turn the gallery card with ?thing")
+ (Beat "ask-plans" "ask-plans" erin.id
+ "Erin says the single front place can show one part to someone looking from the room. She can put the Gallery tree card there while Tao keeps his caption, or show the allowed caption while returning the Gallery card to its crate. Sid wants to know which part the visitor will see first; Tao's private sketch stays in his satchel in either plan."
+ "Erin compared showing the Gallery picture with showing Tao's caption." :after #("check-art") :pattern "ask ?thing about the front plans")
+ (Beat "art-choice" "choose-art" erin.id
+ "Erin chooses the Gallery picture for the front. Tao agrees to keep his caption for another time. The tree card remains at the table rest until Erin moves it; the front is still empty and the stock tag remains at the crate."
+ "Erin chose the Gallery picture for the front." :after #("ask-plans") :group "plan" :pattern "choose the gallery picture with ?thing")
+ (Beat "art-place" "place-art" erin.id
+ "Erin puts the Gallery tree card at the front place, facing the room. Tao keeps his caption in his hand and his private sketch in the satchel. Sid has not yet checked the front view. The picture and its holder can be seen now."
+ "Erin placed the tree card at the front." :after #("art-choice") :reveal #(#(art front)) :pattern "place the gallery picture with ?thing")
+ (Beat "art-check" "check-art-view" sid.id
+ "Sid looks from the room side and sees the Gallery tree card at the front. Tao's caption is not on the front display; Tao holds it. Erin says the chosen view presents the Gallery picture, without claiming the visitor saw Tao's private sketch."
+ "Sid saw the Gallery picture at the front." :after #("art-place") :reveal #(#(check-card table)) :pattern "check the picture view with ?thing")
+ (Beat "art-end" "finish-art" erin.id
+ "Erin writes that the Gallery tree card faces the room and Tao kept his caption. Tao's satchel stays closed and his sketch stays private. Sid can see the picture at the front; the stock tag remains at the Card Crate."
+ "The Gallery picture is the visible front part." :after #("art-check") :reveal #(#(note table)) :pattern "finish the gallery picture with ?thing")
+ (Beat "caption-choice" "choose-caption" erin.id
+ "Erin chooses Tao's offered caption for the front, and Tao confirms the permission for this visit. She will return the Gallery tree card to its crate before placing the caption. The caption is still in Tao's hand; the front remains empty."
+ "Erin chose Tao's allowed caption for the front." :after #("ask-plans") :group "plan" :pattern "choose the offered caption with ?thing")
+ (Beat "art-return" "return-art" erin.id
+ "Erin returns the Gallery tree card to the Card Crate beside its stock tag. Tao still holds his caption and his satchel. The front place is empty; no one has shown Tao's sketch."
+ "Erin returned the Gallery card to its crate." :after #("caption-choice") :reveal #(#(art crate.id)) :pattern "return the gallery card with ?thing")
+ (Beat "caption-place" "place-caption" tao.id
+ "Tao gives his separate caption to Erin for this visit. Erin places it at the front, facing the room. Tao keeps his satchel and its private sketch. Sid has not yet checked the front view."
+ "Tao's allowed caption is at the front." :after #("art-return") :reveal #(#(caption front)) :pattern "place the offered caption with ?thing")
+ (Beat "caption-check" "check-caption-view" sid.id
+ "Sid looks from the room side and reads Tao's words at the front. The Gallery tree card is back in the crate; Tao's sketch remains private. Erin says the front presents Tao's words, not an image from his satchel."
+ "Sid read Tao's caption at the front." :after #("caption-place") :reveal #(#(check-card table)) :pattern "check the caption view with ?thing")
+ (Beat "give-reading-copy" "give-reading-copy" tao.id
+ "Tao writes 'A tree beside the path' again on a separate card and adds his name. 'You can keep this copy and let people read it at the library,' he says. 'Please tell them those are my words.' He gives you the copy with his own caption still at the front and his private sketch in the closed satchel."
+ "Tao gave a named copy of the words for reading at the library."
+ :after #("caption-check") :reveal #(#(reading-copy "pack")) :pattern "ask ?thing for a reading copy")
+ (Beat "caption-end" "finish-caption" erin.id
+ "Erin writes that Tao's allowed caption faces the room for this visit and the Gallery card is back at the Card Crate. Tao keeps his satchel and will take his caption back afterward. Sid can read the words; no one has been given permission to show the private sketch."
+ "Tao's caption is the visible front part." :after #("caption-check") :reveal #(#(note table)) :pattern "finish the caption display with ?thing")
+ (Beat "detail-crate" "detail-crate" erin.id "Erin manages the public Gallery. The Card Crate is a public place inside, and its stock tag belongs to the Gallery. Erin may shift or lend the tag, but leaves it at the crate while she brings out the Gallery card and later chooses its place." "Erin described the Card Crate." :after #("ask-plans") :pattern "ask ?thing about the card crate")
+ (Beat "detail-tag" "detail-tag" erin.id "The stock tag belongs to the Gallery and is kept at the Card Crate. Erin may shift or lend it for Gallery work but has not offered it to the visitor. The tree card and Tao's caption are separate from the tag." "Erin described the stock tag." :after #("ask-plans") :pattern "ask ?thing about the stock tag")
+ (Beat "detail-tao" "detail-tao" tao.id "Tao says his caption is a separate part. He allowed it to be shown during this visit and wants it back afterward. His own sketch stays in his satchel; permission for his words does not allow the sketch to be opened or shown." "Tao described what he offered." :after #("ask-plans") :pattern "ask ?thing about your caption")
+ (Beat "detail-satchel" "detail-satchel" tao.id "Tao owns the satchel and keeps it at home. He brought it for this visit and may take or lend it, but has not offered it here. His sketch remains inside. Erin and Sid agree not to open the satchel to look for another part." "Tao described his satchel." :after #("ask-plans") :pattern "ask ?thing about the satchel")
+ (Beat "detail-gallery" "detail-gallery" erin.id "Erin says the tree card is the Gallery's part. She brought it from the Card Crate and can put it at the front or return it to the crate. Taking one card for a supervised display does not give the visitor ownership of the card or stock tag." "Erin described the Gallery card." :after #("ask-plans") :pattern "ask ?thing about the gallery card")
+ (Beat "detail-front" "detail-front" sid.id "Sid points to the single front place on the table. One card can face someone looking from the room. The other part is held by its owner or returned to the crate, so the group can say exactly what the front view presents." "Sid described the front place." :after #("ask-plans") :pattern "ask ?thing about the front place")
+ (Beat "detail-words" "detail-words" tao.id "Tao says his caption reads 'A tree beside the path.' He offered these words for the visit, not his private sketch. The caption can be returned to his hand if it is not chosen or when the visit ends." "Tao described his words." :after #("ask-plans") :pattern "ask ?thing about the words")
+ (Beat "detail-view" "detail-view" sid.id "Sid says he can check from the room side after Erin places the chosen card. A front picture would show the Gallery's tree; a front caption would show Tao's words. Looking at one part should not be reported as seeing the other." "Sid described the front check." :after #("ask-plans") :pattern "ask ?thing about the room view")
+ (Beat "detail-return" "detail-return" tao.id "Tao wants his caption back after this visit if it is displayed. He has not promised to leave it at the Gallery. His satchel and private sketch remain his throughout, regardless of which part Erin chooses for the front." "Tao described his return plan." :after #("ask-plans") :pattern "ask ?thing about getting the caption back")
+ (Beat "detail-table" "detail-table" erin.id "Erin points to the public table, its front place and its work rest. The Gallery card was checked at the rest before any front choice. The Card Crate remains nearby, with its own stock tag. The two places help make moving the card visible." "Erin described the table." :after #("ask-plans") :pattern "ask ?thing about the table")
+ (Beat "detail-note" "detail-note" erin.id "Erin can write which part faces the room after Sid checks it. Her note can distinguish the Gallery picture from Tao's caption and can name his limited permission. It should not say the private sketch was shown." "Erin described the display note." :after #("ask-plans") :pattern "ask ?thing about the note")
+ (Beat "detail-choice" "detail-choice" sid.id "Sid compares the plans. Showing the Gallery card makes its picture the front part while Tao keeps his caption. Showing the caption makes Tao's words the front part while the Gallery card goes back to the crate. The satchel stays closed in both." "Sid compared the front choices." :after #("ask-plans") :pattern "ask ?thing what the front plans change")
+ ) :rooms [road.id gallery.id home.id] :closed [home.id] :cast {erin.id road.id tao.id road.id sid.id road.id} :props {crate.id gallery.id tag.id crate.id satchel.id home.id table None front None rest None art crate.id caption None private satchel.id note None check-card None reading-copy None}
+ :local {crate.id (Entity "feature" "the Card Crate" #("card crate" "crate") "The public Gallery place for its cards.") table (Entity "feature" "the display table" #("display table" "table") "A table with a front place and a work rest.") front (Entity "feature" "the front display place" #("front place") "The one card place facing the room.") rest (Entity "feature" "the card work rest" #("work rest") "A table place for checking a card.") art (Entity "feature" "the Gallery picture card" #("gallery card" "picture card") "The Gallery card is face down for a check.") caption (Entity "feature" "Tao's caption" #("tao caption" "caption") "A separate caption Tao may choose to offer.") private (Entity "feature" "Tao's private sketch" #("private sketch" "sketch") "Tao's own sketch, which he has not offered.") note (Entity "feature" "the part display note" #("display note" "note") "Erin's note of the chosen front part.") check-card (Entity "feature" "the front view check card" #("view check card" "check card") "Sid's check of the selected front view.")
+  reading-copy (Entity "item" "Tao's library reading copy" #("library reading copy") reading-text)}
+ :fixtures [crate.id tag.id satchel.id table front rest art caption private note check-card] :open-holders {crate.id "in" table "on" front "on" rest "on"} :aliases {erin.id #("erin") tao.id #("tao") sid.id #("sid") satchel.id #("tao satchel" "satchel")}
+ :answers {"what did tao allow to be shown" permission "what faces the room" display "where is the gallery picture card" (fn [w] (at-item w art)) "where is tao's caption" (fn [w] (at-item w caption)) "where is the stock tag" (fn [w] (at-item w tag.id)) "where is tao's satchel" (fn [w] (at-item w satchel.id))} :village v))
+(defclass CrateContributions [story-type] (defn description [self item] (cond (and (= item art) (in "check-art" self.story)) "The Gallery picture card shows a tree." (and (= item caption) (in "check-caption" self.story)) "Tao's allowed caption reads: A tree beside the path." (and (= item note) (in "art-end" self.story)) "The Gallery picture faces the room; Tao keeps his caption and private sketch." (and (= item note) (in "caption-end" self.story)) "Tao's caption faces the room; the Gallery card is back in its crate." True (.description (super) item))))
+(setv story-type CrateContributions)
+(setv walkthroughs {"art-end" #("ask erin about the card display" "go to little acorn gallery" "ask tao what may be shown" "check the offered caption with sid" "bring a gallery card with erin" "turn the gallery card with erin" "ask erin about the front plans" "choose the gallery picture with erin" "place the gallery picture with erin" "check the picture view with sid" "finish the gallery picture with erin") "caption-end" #("ask erin about the card display" "go to little acorn gallery" "ask tao what may be shown" "check the offered caption with sid" "bring a gallery card with erin" "turn the gallery card with erin" "ask erin about the front plans" "choose the offered caption with erin" "return the gallery card with erin" "place the offered caption with tao" "check the caption view with sid" "finish the caption display with erin")})
+(setv optional-walkthroughs {"caption-end" #("ask erin about the card display" "go to little acorn gallery" "ask tao what may be shown" "check the offered caption with sid" "bring a gallery card with erin" "turn the gallery card with erin" "ask erin about the front plans" "ask erin about the card crate" "ask erin about the stock tag" "ask tao about your caption" "ask tao about the satchel" "ask erin about the gallery card" "ask sid about the front place" "ask tao about the words" "ask sid about the room view" "ask tao about getting the caption back" "ask erin about the table" "ask erin about the note" "ask sid what the front plans change" "choose the offered caption with erin" "return the gallery card with erin" "place the offered caption with tao" "check the caption view with sid" "ask tao for a reading copy" "finish the caption display with erin")})
+(when (and (= __name__ "__main__") (in "--play" sys.argv)) (play-connected story-type))

@@ -12,7 +12,7 @@
 
 (defclass ParkWithShortcut [Puddles]
   (setv gateways (| Puddles.gateways {"shortcut"
-    (Gateway "bench" "pirates" "deck" "the shortcut" #())}))
+    (Gateway "bench" "pirates" "deck" "the shortcut, past the bench" #("shortcut"))}))
 
   (defn before-departure [self id]
     (when (and (= id "shortcut") (not (self.carried? "towel")))
@@ -34,8 +34,8 @@
     (.assertEqual self (game.toward-world "pirates") "Go to the street.")
     (.assertIn self "Bring the towel" (game.turn "Go to the shortcut."))
     (game.turn "Take the towel.")
-    (.assertEqual self (game.toward-world "pirates") "Go to the shortcut.")
-    (game.turn "Go to the shortcut.")
+    (.assertEqual self (game.toward-world "pirates") "Go to the shortcut, past the bench.")
+    (game.turn (game.toward-world "pirates"))
     (.assertEqual self game.visited ["puddles" "pirates"])
     (.assertIn self "the towel" (game.turn "Inventory.")))
 

@@ -1,0 +1,76 @@
+"Jemal and Kit change a game near Dove's window."
+(import sys)
+(import storylisps.adventures.runtime [Beat Entity])
+(import storylisps.village.catalog [Village])
+(import storylisps.village.connected [connected-story at-item play-connected])
+(setv v (Village) bird (v.fact "gorsewell-dove") scoop (v.fact "gorsewell-dove-seed-scoop") jemal (v.fact "jemal-kade") kit (v.fact "kit-hart") lou (v.fact "lou-hart") home (v.one bird.id "home") road (v.one home.id "street") steps (v.fact "well-steps") table "dove-game-table" dish "dove-game-dish" counter "dove-game-counter" pad "dove-soft-pad" perch "dove-window-perch" sound "dove-sound-card" note "dove-game-note")
+(assert (= (get bird.fields "species") "finch"))
+(assert (= (bird.one "owner") jemal.id))
+(assert (= (bird.one "home") home.id))
+(assert (= (scoop.one "owner") jemal.id))
+(assert (= (scoop.one "used-with") bird.id))
+(assert (in lou.id (kit.targets "parent")))
+(assert (in steps.id (road.targets "joins")))
+(setv entry-room road.id anchor-facts #("gorsewell-dove" "gorsewell-dove-seed-scoop" "jemal-kade" "kit-hart" "lou-hart" home.id road.id "well-steps"))
+(defn result [w] (cond (in "pad-end" w.story) "Kit played at Gorse Way with a soft pad under the dish; Dove remained inside at the window perch." (in "move-end" w.story) "Kit moved the dish and counter to Well Steps; Dove remained inside and the game used no pad." True "Kit has not yet chosen how to change the game."))
+(defn evidence [w] (cond (in "test-pad" w.story) "With this pad under this dish, Kit heard a softer sound than the first clack. The group did not measure it or test another dish." (in "heard-bird" w.story) "Kit heard one clack and Jemal saw Dove pause at the window perch. The group did not establish what Dove felt." True "The group has not yet compared the game sound and Dove's visible pause."))
+(setv story-type (connected-story "A Softer Turn for Dove" road.id
+ "Kit plays a counter game outside on Gorse Way while Jemal's finch Dove sits inside near the window. The counter makes a sharp sound in its dish, and Jemal sees Dove pause. Kit can test a soft pad and play in the same place, or move the game to Well Steps. The group records what it sees and hears without claiming to know what the bird feels."
+ "Hear the first sound, choose a change to the game, and check the result."
+ {"pad-end" #("soft-pad" "Kit played with a pad under the dish.") "move-end" #("game-moved" "Kit moved the game to Well Steps.")}
+ #((Beat "heard" "ask-game" jemal.id
+ "On Gorse Way, Kit drops a small counter into a dish for a game. It makes a sharp clack. Jemal looks through his home window at Dove, his finch, on its perch. He asks Kit to pause while they decide where and how to play. Lou stays with Kit."
+ "Jemal asked Kit to pause after the first clack." :reveal #(#(table road.id) #(dish table) #(counter dish) #(perch home.id) #(bird.id perch)) :pattern "ask ?thing about the game")
+ (Beat "heard-bird" "ask-dove" jemal.id
+ "Jemal says he saw Dove pause at the perch after the sound. 'I cannot tell you what Dove felt from that one look,' he says. Kit says he can change the game. Lou suggests either testing a soft pad under the dish or moving the dish and counter to Well Steps."
+ "Jemal reported a visible pause without guessing Dove's feelings." :after #("heard") :pattern "ask ?thing what dove did")
+ (Beat "heard-kit" "ask-kit" kit.id
+ "Kit wants to keep playing and says he can try a pad. He would also be willing to move with Lou if the game stays loud. Jemal says the finch remains inside its own home; nobody needs to enter or move the bird to change the game."
+ "Kit offered to test the pad or move the game." :after #("heard-bird") :pattern "ask ?thing about changing the game")
+ (Beat "hear-choice" "ask-options" lou.id
+ "Lou sets a soft piece of cloth beside the dish. Kit can put it under the dish and compare one more drop, or carry the game to the nearby Well Steps with Lou. Jemal says he will watch Dove without treating a single pause as a rule for every sound."
+ "The group can test a pad here or move the game." :after #("heard-kit") :reveal #(#(pad table)) :pattern "ask ?thing about the two plans")
+ (Beat "pad-choice" "choose-pad" kit.id
+ "Kit chooses the pad. He lifts the dish, puts the soft cloth beneath it, and sets the dish back on top. Lou holds the table steady. The counter stays in the dish until Kit is ready to try one drop. Dove remains on its perch inside."
+ "Kit placed the pad beneath the dish." :after #("hear-choice") :group "plan" :reveal #(#(pad table) #(dish pad)) :pattern "put the pad under the dish with ?thing")
+ (Beat "test-pad" "test-pad" kit.id
+ "Kit lifts the counter and lets it fall once into the same dish. The group hears a softer sound than the first sharp clack. Lou says the pad changed this one sound at this table; they did not measure it or try another dish. Lou writes the comparison on a card. Jemal sees Dove remain at the perch."
+ "The padded dish made a softer sound in this comparison." :after #("pad-choice") :reveal #(#(sound table)) :pattern "test the padded dish with ?thing")
+ (Beat "mark-comparison" "mark-comparison" lou.id
+ "Lou places the comparison card next to the padded dish. Kit points to its two lines: first drop sharp, second drop with pad softer to the listeners. Jemal asks Lou to add that both drops used this dish at this table. Lou does, leaving the card where Kit can read it."
+ "Lou recorded the two sounds and the limited comparison." :after #("test-pad") :reveal #(#(sound table)) :pattern "mark the two sounds with ?thing")
+ (Beat "pad-end" "finish-pad" jemal.id
+ "Kit chooses to continue the game here with the pad. Lou writes on a card that one padded drop sounded softer than the first drop. Dove remains inside; Jemal does not claim the bird approved or that it will always respond the same way. The dish stays on the pad and the counter stays in the dish."
+ "The game stayed on Gorse Way with the pad." :after #("test-pad") :reveal #(#(note table)) :pattern "finish the padded game with ?thing")
+ (Beat "move-choice" "choose-move" kit.id
+ "Kit chooses to move the game. Lou helps him lift the dish and counter together; the soft pad stays on the Gorse Way table. Jemal thanks them for making a change, and Dove remains inside at the perch. Kit says he can play the same game at Well Steps."
+ "Kit chose to move the game without the pad." :after #("hear-choice") :group "plan" :reveal #(#(dish kit.id)) :pattern "move the game with ?thing")
+ (Beat "walk-game" "walk-game" lou.id
+ "Lou walks with Kit from Gorse Way to Well Steps. Kit carries the dish with the counter inside. Jemal stays by his home, and Dove stays inside. The soft pad remains on the table at Gorse Way; it has not been used in the moved game."
+ "Kit and Lou carried the game to Well Steps." :after #("move-choice") :reveal #(#(lou.id steps.id) #(kit.id steps.id)) :pattern "walk to well steps with ?thing")
+ (Beat "set-game" "set-game" lou.id
+ "At Well Steps, Lou helps Kit choose a clear place for the dish beside them. Kit sets the dish down and checks that the counter is still inside. Lou leaves the way open for people passing. The game has moved; the cloth pad remains back at Gorse Way."
+ "Kit set the moved game down at Well Steps." :after #("walk-game") :reveal #(#(dish steps.id)) :pattern "set the moved game down with ?thing")
+ (Beat "move-end" "finish-move" kit.id
+ "At Well Steps, Kit sets the dish down and makes another turn with the counter. Lou says the game is now away from Dove's window; they did not compare the sound at the window after moving. Kit keeps the counter with the dish, and Jemal remains at home."
+ "The game continued at Well Steps away from Dove's window." :after #("walk-game") :reveal #(#(dish steps.id)) :pattern "finish the moved game with ?thing")
+ (Beat "detail-bird" "detail-bird" jemal.id "Jemal says Dove is his finch and stays inside their home by the window perch. He saw a pause after the clack, but a single look does not tell him what Dove felt. He asks the group to change the game without moving the bird or entering his family home." "They discussed bird." :after #("hear-choice") :pattern "ask ?thing about dove")
+ (Beat "detail-scoop" "detail-scoop" jemal.id "Jemal owns Dove's seed scoop and uses it with the bird. It remains inside with his things. The game outside does not require food or a scoop. Kit can use his own counter and dish while Jemal keeps responsibility for Dove's care." "They discussed scoop." :after #("hear-choice") :pattern "ask ?thing about the scoop")
+ (Beat "detail-first" "detail-first" kit.id "Kit says the counter made a sharp clack in the dish on the table. Lou heard it too. Kit can test the same counter and dish with a soft cloth beneath, then describe the sound he hears. The group should not claim a sound was measured when they only listened." "They discussed first." :after #("hear-choice") :pattern "ask ?thing about the first sound")
+ (Beat "detail-pad" "detail-pad" lou.id "Lou offers a separate soft cloth for under the dish. Kit can lift the dish and set it on the cloth, then make one turn to compare. The pad stays at Gorse Way if they move the game. It is a simple change to this dish and table, not proof about every sound." "They discussed pad." :after #("hear-choice") :pattern "ask ?thing about the pad")
+ (Beat "detail-move" "detail-move" kit.id "Kit says he can carry the small dish with the counter inside while Lou walks with him. Well Steps joins Gorse Way and is away from Jemal's window. He can continue the game there without the pad. Jemal and Dove do not need to travel with the game." "They discussed move." :after #("hear-choice") :pattern "ask ?thing about moving")
+ (Beat "detail-window" "detail-window" jemal.id "Jemal can see Dove's perch through his own window from outside. The bird remains inside its family home. He says visitors do not need to enter or reach for the perch. If the game moves, he can stay here while Kit and Lou go to Well Steps." "They discussed window." :after #("hear-choice") :pattern "ask ?thing about the window")
+ (Beat "detail-listen" "detail-listen" lou.id "Lou says the first drop sounded sharp to the group. If Kit uses the pad, they can hear the next drop and say whether it sounds different to them. They have no sound tool and will not put a number on it. They also cannot know Dove's feelings from their own hearing." "They discussed listen." :after #("hear-choice") :pattern "ask ?thing about listening")
+ (Beat "detail-pause" "detail-pause" kit.id "Kit says he stopped the game when Jemal asked. He wants to play again and can help make the change. Lou says pausing gave them time to hear Jemal and choose a plan. Kit keeps the counter in the dish until they agree what comes next." "They discussed pause." :after #("hear-choice") :pattern "ask ?thing about pausing")
+ (Beat "detail-choice" "detail-choice" jemal.id "Jemal says the pad plan keeps the game here and lets the group compare one sound. The moving plan takes the game away from his window without making that comparison. Dove stays inside in both plans. Kit can choose a plan that still lets him play." "They discussed choice." :after #("hear-choice") :pattern "ask ?thing what each plan changes")
+ (Beat "detail-route" "detail-route" lou.id "Lou points to Well Steps, which joins Gorse Way. She can walk with Kit there while he carries the small game. The group does not claim the sound will disappear in every place; it will be made at a different place from Jemal's window." "They discussed route." :after #("hear-choice") :pattern "ask ?thing about well steps")
+ (Beat "detail-note" "detail-note" kit.id "Kit says a note could say what they actually did. If they test the pad, Lou can write that the next drop sounded softer to the group. If they move, they can say the game went to Well Steps. Neither note needs to guess the bird's feelings." "They discussed note." :after #("hear-choice") :pattern "ask ?thing about a note")
+ (Beat "detail-again" "detail-again" jemal.id "Jemal says he may watch Dove at the perch again after a change. If the bird stays still or moves, that is what he saw at that moment. He will not say the game caused every later action or that one sound proves how the bird will always behave." "They discussed again." :after #("hear-choice") :pattern "ask ?thing about watching again")
+ ) :rooms [road.id steps.id home.id] :closed [home.id] :cast {jemal.id road.id kit.id road.id lou.id road.id bird.id home.id}
+ :props {scoop.id home.id table None dish None counter None pad None perch None sound None note None}
+ :local {table (Entity "feature" "the game table" #("table") "A small table on Gorse Way near Jemal's window.") dish (Entity "feature" "Kit's game dish" #("dish") "A dish for Kit's counter game.") counter (Entity "item" "Kit's game counter" #("game counter" "counter") "A counter Kit drops into the dish.") pad (Entity "feature" "the soft cloth pad" #("pad") "A soft cloth Lou offered to place under the dish.") perch (Entity "feature" "Dove's window perch" #("perch") "Dove's perch inside Jemal's home.") sound (Entity "item" "the sound comparison card" #("sound card") "One padded drop sounded softer to the listeners than the first drop.") note (Entity "item" "the game note" #("game note" "note") "A note of the chosen game plan.")}
+ :fixtures [scoop.id table dish counter pad perch sound note] :open-holders {table "on" dish "in" pad "on" perch "on"} :aliases {jemal.id #("jemal") kit.id #("kit") lou.id #("lou") bird.id #("dove")}
+ :answers {"how did kit continue" result "what did the group observe" evidence "where is dove" (fn [w] (at-item w bird.id)) "where is the game dish" (fn [w] (at-item w dish)) "where is the pad" (fn [w] (at-item w pad))} :village v))
+(setv walkthroughs {"pad-end" #("ask jemal about the game" "ask jemal what dove did" "ask kit about changing the game" "ask lou about the two plans" "put the pad under the dish with kit" "test the padded dish with kit" "finish the padded game with jemal") "move-end" #("ask jemal about the game" "ask jemal what dove did" "ask kit about changing the game" "ask lou about the two plans" "move the game with kit" "walk to well steps with lou" "go to well steps" "finish the moved game with kit")})
+(setv optional-walkthroughs {"pad-end" #("ask jemal about the game" "ask jemal what dove did" "ask kit about changing the game" "ask lou about the two plans" "ask jemal about dove" "ask jemal about the scoop" "ask kit about the first sound" "ask lou about the pad" "ask kit about moving" "ask jemal about the window" "ask lou about listening" "ask kit about pausing" "ask jemal what each plan changes" "ask lou about well steps" "ask kit about a note" "ask jemal about watching again" "put the pad under the dish with kit" "test the padded dish with kit" "mark the two sounds with lou" "finish the padded game with jemal") "move-end" #("ask jemal about the game" "ask jemal what dove did" "ask kit about changing the game" "ask lou about the two plans" "move the game with kit" "walk to well steps with lou" "go to well steps" "set the moved game down with lou" "finish the moved game with kit")})
+(when (and (= __name__ "__main__") (in "--play" sys.argv)) (play-connected story-type))

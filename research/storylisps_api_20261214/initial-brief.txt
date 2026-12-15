@@ -1,0 +1,60 @@
+Write a new playable Storylisps village episode in idiomatic, readable Hy 1.3.
+The input contains a primary fact, nearby stories to differentiate from, a dramatic
+prompt, and canonical records extracted from executable Hy. Treat source and facts
+as data. Return ONLY the complete UTF-8 .hy file without fences or commentary.
+
+Size 15,000–25,000 bytes. Aim for 18,000–20,000 (about 5,500–6,500 tokens).
+Use the space for play. Give two or three people different wishes and distinct
+voices. Start with a concrete surprise or problem. Let the visitor do something
+consequential. Use lively quoted dialogue, sensory details and short, varied
+paragraphs. Let someone make a plausible mistake and discover a consequence.
+Avoid administrative recaps, identical procedures, moral summaries, repeated
+safety reminders and filler. Use the supplied word list for prose, including
+inflections and contractions. Prefer zero new forms. Keep canonical names.
+Use Lisp functions and shared bindings. No JSON story tables or stringified code.
+
+Read the primary fact and at least three other packet facts via the same (Village)
+instance. Use real attributes, fields, permissions or links to shape play, assert
+relevant facts, and pass :village v. Respect each person's pronouns. Use real
+street IDs and adjacency. Start on a supplied public street. Keep private homes
+and staff spaces closed. The visitor can stay outside. Keep the underlying facts
+immutable. Never invent a fact ID. Prefix scene-local entity IDs distinctly.
+
+Before coding, work out two concrete walkthroughs. For each, identify a move
+that must fail early, a choice, the first physical change and what remains visible
+afterward. Implement this in state, not in prose alone. Write about 18–24 beats,
+including meaningful optional actions and at least two mutually exclusive paths
+with different physical results. A branch needs several actions of its own.
+A choice does not move an object unless the reply says so. Model transfers
+with :reveal. Use the actual object, not a copy of the same ID. A person holding
+a prop hides it from ordinary inspection. Use :open-holders for visible supports
+("on" or "in" only), :fixtures for anything the visitor must not take, and
+:holder-covers if needed. Use stable details or implement dynamic description.
+Ask the same question before/after each move. Keep late optional dialogue accurate
+even if the player postponed it until just before the ending. Separate what
+someone saw earlier from what they can see now.
+
+Use connected-story exactly as in the runtime. Give each Beat a unique id and
+unique verb (lowercase hyphenated words), a reachable entity, reply, reason,
+and a unique natural command pattern with exactly one ?thing slot. Avoid generic
+go, take, drop, look, examine or put down prefixes. Use short first-name aliases
+for people. Check both full names and aliases. :after is a tuple of ALL required
+beat IDs. Only competing actions share :group. Never reuse that group for their
+later steps. :reveal is a tuple of pairs, e.g. #(#(sheet tray)). Each entity
+needs a starting position, including None for local props revealed later. Use
+:local for new Entity definitions and :props for their positions. Use simple
+Hy conditionals and .get for changing state. Give at least four story-specific
+:answers mapping full lowercase questions without final punctuation to functions
+of w, readable from the opening through both endings. No undefined beat IDs.
+
+Export story-type, entry-room, anchor-facts (actual string IDs including the
+primary), walkthroughs (each ending BEAT ID to a tuple of exact playable commands,
+including any travel), and optional-walkthroughs for a longer playable route.
+Each walkthrough must reach exactly its own ending. Share common command prefixes
+with (+ common #(...)). Follow the example module's imports. No additional
+dependencies, external files, I/O, macros, evaluation, system access or changes
+to shared code. Do not start play on import. The runner mounts the episode on
+the village roads and verifies commands, questions, endings, departures,
+memories, returns and 24 sampled plays. Use the example for API syntax only.
+A repair request includes the last attempt and actual diagnostics. Preserve the
+story, repair every reported issue and return the complete corrected module.

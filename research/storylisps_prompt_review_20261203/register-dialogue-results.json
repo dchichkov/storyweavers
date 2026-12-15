@@ -1,0 +1,71 @@
+{
+  "world": "fernwick-register-three-turns",
+  "author_probe": "Asked Tom about Mara after both routes in a classic-mode session. Both authored routes and 24 straight samples passed.",
+  "additional_probe": "With the story episode active, ask Hal about the existing count, clearing, and the later counters before the choice and after Mara arranges the new counters, just before closing. Inspect the page in the same sessions and verify both closing commands reach their intended ending.",
+  "issues": [
+    "After either arrangement Hal still said that the group was choosing what to write on a blank page.",
+    "After either arrangement Hal still said Mara would use separate counters."
+  ],
+  "initial_source_sha256": "83543d40231bbdad6d430b4ef27928c2c7ea86b8843e23bee923b179b101a08b",
+  "revised_source_sha256": "95d694f72ccb6db6841904eabc78b959b724229c72350ca029a786c6e47c3fc7",
+  "replies_before_repair": {
+    "total-end": {
+      "before choice": {
+        "ask hal about the existing count": "Hal says the register has an existing count of three items. That existing count is not a hidden record of this new game. The group played three new turns and is choosing what to write on a separate blank practice page.",
+        "ask hal about clearing": "Hal says he returns the original pieces to the bowl after writing. That makes the chosen page the thing Mara reads. The group remembers what it played, but a short page and what someone remembers are different kinds of account.",
+        "ask hal about the later counters": "Hal says Mara will use separate counters for her later arrangement. The original counters will stay in the bowl. That makes it possible to inspect what she makes without calling the new pieces the ones the children moved.",
+        "look at practice page": "The practice page is blank."
+      },
+      "after the new arrangement": {
+        "ask hal about the existing count": "Hal says the register has an existing count of three items. That existing count is not a hidden record of this new game. The group played three new turns and is choosing what to write on a separate blank practice page.",
+        "ask hal about clearing": "Hal says he returns the original pieces to the bowl after writing. That makes the chosen page the thing Mara reads. The group remembers what it played, but a short page and what someone remembers are different kinds of account.",
+        "ask hal about the later counters": "Hal says Mara will use separate counters for her later arrangement. The original counters will stay in the bowl. That makes it possible to inspect what she makes without calling the new pieces the ones the children moved.",
+        "look at practice page": "The practice page says THREE TURNS and gives no color order."
+      }
+    },
+    "order-end": {
+      "before choice": {
+        "ask hal about the existing count": "Hal says the register has an existing count of three items. That existing count is not a hidden record of this new game. The group played three new turns and is choosing what to write on a separate blank practice page.",
+        "ask hal about clearing": "Hal says he returns the original pieces to the bowl after writing. That makes the chosen page the thing Mara reads. The group remembers what it played, but a short page and what someone remembers are different kinds of account.",
+        "ask hal about the later counters": "Hal says Mara will use separate counters for her later arrangement. The original counters will stay in the bowl. That makes it possible to inspect what she makes without calling the new pieces the ones the children moved.",
+        "look at practice page": "The practice page is blank."
+      },
+      "after the new arrangement": {
+        "ask hal about the existing count": "Hal says the register has an existing count of three items. That existing count is not a hidden record of this new game. The group played three new turns and is choosing what to write on a separate blank practice page.",
+        "ask hal about clearing": "Hal says he returns the original pieces to the bowl after writing. That makes the chosen page the thing Mara reads. The group remembers what it played, but a short page and what someone remembers are different kinds of account.",
+        "ask hal about the later counters": "Hal says Mara will use separate counters for her later arrangement. The original counters will stay in the bowl. That makes it possible to inspect what she makes without calling the new pieces the ones the children moved.",
+        "look at practice page": "The practice page says RED, BLUE, GREEN in order."
+      }
+    }
+  },
+  "replies_after_repair": {
+    "total-end": {
+      "before choice": {
+        "ask hal about the existing count": "Hal says the register has an existing count of three items. That existing count is not a hidden record of this new game. The group played three new turns and is choosing what to write on a separate blank practice page.",
+        "ask hal about clearing": "Hal says he returns the original pieces to the bowl after writing. That makes the chosen page the thing Mara reads. The group remembers what it played, but a short page and what someone remembers are different kinds of account.",
+        "ask hal about the later counters": "Hal says Mara will use separate counters for her later arrangement. The original counters will stay in the bowl. That makes it possible to inspect what she makes without calling the new pieces the ones the children moved.",
+        "look at practice page": "The practice page is blank."
+      },
+      "after the new arrangement": {
+        "ask hal about the existing count": "Hal says the register's existing count of three items is separate from the practice page. Hal recorded that three turns were played, without recording their order.",
+        "ask hal about clearing": "Hal points to the bowl. The original pieces are back inside, so Mara can read the page without seeing the earlier arrangement.",
+        "ask hal about the later counters": "Hal points to Mara's separate counters. The original three are in the bowl. Mara chose blue first for a new arrangement. The total alone did not tell her the earlier order.",
+        "look at practice page": "The practice page says THREE TURNS and gives no color order."
+      }
+    },
+    "order-end": {
+      "before choice": {
+        "ask hal about the existing count": "Hal says the register has an existing count of three items. That existing count is not a hidden record of this new game. The group played three new turns and is choosing what to write on a separate blank practice page.",
+        "ask hal about clearing": "Hal says he returns the original pieces to the bowl after writing. That makes the chosen page the thing Mara reads. The group remembers what it played, but a short page and what someone remembers are different kinds of account.",
+        "ask hal about the later counters": "Hal says Mara will use separate counters for her later arrangement. The original counters will stay in the bowl. That makes it possible to inspect what she makes without calling the new pieces the ones the children moved.",
+        "look at practice page": "The practice page is blank."
+      },
+      "after the new arrangement": {
+        "ask hal about the existing count": "Hal says the register's existing count of three items is separate from the practice page. Hal recorded three turns in their actual order: red, blue, green.",
+        "ask hal about clearing": "Hal points to the bowl. The original pieces are back inside, so Mara can read the page without seeing the earlier arrangement.",
+        "ask hal about the later counters": "Hal points to Mara's separate counters. The original three are in the bowl. Mara followed the recorded order: red first, blue second, green third.",
+        "look at practice page": "The practice page says RED, BLUE, GREEN in order."
+      }
+    }
+  }
+}

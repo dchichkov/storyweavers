@@ -1,0 +1,27 @@
+--- alderbank_mill_court_place.hy
++++ alderbank_mill_court_place.hy
+@@ -1,7 +1,6 @@
+ "Ada checks a real place before arranging a handover."
+ (import sys)
+ (import storylisps.adventures.runtime [Beat Entity])
+-(import storylisps.rules [RuleError])
+ (import storylisps.village.catalog [Village])
+ (import storylisps.village.connected [connected-story at-item play-connected])
+ (setv v (Village) court (v.fact "wren-weigh-house-mill-court") house (v.one court.id "building") road (v.one court.id "street") ada (v.fact "ada-firth") jules (v.fact "jules-penn") marker (v.fact "wren-weigh-house-mill-court-location-marker") start "mill-place-start" side "mill-place-side" back "mill-place-back" line "mill-place-line" box "mill-place-box" packet "mill-place-packet" card "mill-place-card" note "mill-place-note")
+@@ -46,15 +45,7 @@
+  :local {start (Entity "feature" "the box starting place" #("starting place") "The marked starting place for the empty practice box.") side (Entity "feature" "the court side place" #("side place") "The place used for the passing check.") back (Entity "feature" "the court back place" #("back place") "The clear back place for the empty box.") line (Entity "feature" "the separate work line" #("work line") "A place for Ada's packet away from the box test.") box (Entity "feature" "the empty practice box" #("box" "practice box") "Ada's empty box for checking a position.") packet (Entity "feature" "Ada's small packet" #("packet") "The small packet Ada intends for Jules.") card (Entity "feature" "the passing check card" #("check card" "card") "Ada's card for the passing check.") note (Entity "feature" "the handover note" #("handover note" "note") "A note of the completed handover.")}
+  :fixtures [marker.id start side back line box packet card note] :open-holders {start "on" side "on" back "on" line "on"} :aliases {ada.id #("ada") jules.id #("jules") marker.id #("location marker" "marker")}
+  :answers {"where is the box" box-answer "what passing space was checked" test-answer "where did the handover happen" handover-answer "where is the packet" (fn [w] (at-item w packet)) "where is the marker" (fn [w] (at-item w marker.id))} :village v))
+-(defclass MillCourtPlace [story-type]
+- (defn before-travel [self room]
+-  (when (and (= room house.id) (= self.location road.id))
+-   (when (not (in "invite" self.story))
+-    (raise (RuleError "Ask Ada before entering the staff house.")))
+-   (when (in house.id self.visited)
+-    (raise (RuleError "The visit ended when you went back to Alder Close."))))
+-  (.before-travel (super) room))
+- (defn description [self item] (cond (and (= item card) (in "checked" self.story)) "SIDE CHECKED: one person passed beside the box at the side place, taking turns." (and (= item note) (in "court-end" self.story)) "Ada gave Jules the packet in court after moving the box back." (and (= item note) (in "street-end" self.story)) "Ada gave Jules the packet on Alder Close; the box stayed at the side." True (.description (super) item))))
++(defclass MillCourtPlace [story-type] (defn description [self item] (cond (and (= item card) (in "checked" self.story)) "SIDE CHECKED: one person passed beside the box at the side place, taking turns." (and (= item note) (in "court-end" self.story)) "Ada gave Jules the packet in court after moving the box back." (and (= item note) (in "street-end" self.story)) "Ada gave Jules the packet on Alder Close; the box stayed at the side." True (.description (super) item))))
+ (setv story-type MillCourtPlace)
+ (setv walkthroughs {"court-end" #("ask ada about the court handover" "ask jules where to meet" "ask ada to invite us into the court" "go to wren weigh house" "go to mill court" "set out the court places with ada" "put the box at the court side with ada" "check the passing space with ada" "ask jules about the two meeting places" "move the box to the back with ada" "give jules the packet in court with ada" "finish the court handover with jules") "street-end" #("ask ada about the court handover" "ask jules where to meet" "ask ada to invite us into the court" "go to wren weigh house" "go to mill court" "set out the court places with ada" "put the box at the court side with ada" "check the passing space with ada" "ask jules about the two meeting places" "choose the street meeting with jules" "go to wren weigh house" "go to alder close" "give jules the packet on the street with ada" "finish the street handover with jules")})
+ (setv optional-walkthroughs {"court-end" #("ask ada about the court handover" "ask jules where to meet" "ask ada to invite us into the court" "go to wren weigh house" "go to mill court" "set out the court places with ada" "put the box at the court side with ada" "check the passing space with ada" "ask jules about the two meeting places" "ask ada about court access" "ask ada about the marker" "ask jules about the box" "ask ada about the packet" "ask ada about the passing check" "ask jules about the meeting" "ask ada about the back place" "ask jules about the street" "ask ada about the check card" "ask jules what the choice changes" "move the box to the back with ada" "give jules the packet in court with ada" "finish the court handover with jules")})

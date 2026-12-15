@@ -1,0 +1,53 @@
+--- storylisps/village/worlds/maplefold_offcuts_peg_tag.hy
++++ storylisps/village/worlds/maplefold_offcuts_peg_tag.hy
+@@ -6,8 +6,8 @@
+ (setv v (Village) peg (v.fact "acorn-woodshop-short-offcuts-rack-rack-peg") rack (v.one peg.id "kept-at") shop (v.one peg.id "owner") road (v.one rack.id "street") mina (v.one shop.id "stewards") lise (v.one shop.id "workers") erin (v.fact "erin-muir") stand "offcut-peg-stand" table "offcut-peg-table" one "offcut-peg-first" two "offcut-peg-second" tag "offcut-peg-lise-tag" tray "offcut-peg-tray" note "offcut-peg-record")
+ (assert (= "staff" (get shop.fields "access"))) (assert (= "staff" (get rack.fields "access"))) (assert (= shop.id (rack.one "building"))) (assert (shop.allowed? "manage" mina.id)) (assert (peg.allowed? "take" mina.id)) (assert (not (peg.allowed? "take" lise.id))) (assert (= #(rack.id "shelf") (v.initial-placement peg.id)))
+ (defn peg-answer [w] (cond (= (.get w.positions peg.id) stand) "Mina's shop peg is on the outside demonstration stand." (= (.get w.positions peg.id) rack.id) (if (or (in "return-tag" w.story) (in "return-pieces" w.story)) "Mina returned the shop peg to the staff Short Offcuts Rack." "The shop peg is at the staff Short Offcuts Rack.") True "The shop peg has not been set out."))
+-(defn tag-answer [w] (cond (= (.get w.positions tag) peg.id) "Lise's tag hangs on the peg beside the first offcut." (= (.get w.positions tag) tray) "Lise's tag is on the separate tray." (= (.get w.positions tag) table) "Lise's tag is on the public table." True "Lise has not set out the tag."))
+-(defn offcut-answer [w] (cond (= (.get w.positions two) peg.id) "The second shop offcut hangs on the peg." (= (.get w.positions two) tray) "The second shop offcut is on the separate tray." True "The second shop offcut has not been set out."))
++(defn tag-answer [w] (+ (cond (= (.get w.positions tag) peg.id) "Lise's tag hangs on the peg beside the first offcut." (= (.get w.positions tag) tray) "Lise's tag is on the separate tray." (= (.get w.positions tag) table) "Lise's tag is on the public table." True "Lise has not set out the tag.") (if (or (in "return-tag" w.story) (in "return-pieces" w.story)) " The peg and tray are at the staff rack." "")))
++(defn offcut-answer [w] (+ (cond (= (.get w.positions two) peg.id) "The second shop offcut hangs on the peg." (= (.get w.positions two) tray) "The second shop offcut is on the separate tray." True "The second shop offcut has not been set out.") (if (or (in "return-tag" w.story) (in "return-pieces" w.story)) " The peg and tray are at the staff rack." "")))
+ (defn note-answer [w] (cond (in "record-tag" w.story) "The record says FIRST OFFCUT AND TAG ON PEG; SECOND IN TRAY." (in "record-pieces" w.story) "The record says TWO OFFCUTS ON PEG; TAG IN TRAY." (in "bring" w.story) "The record is blank." True "The record has not been set out."))
+ (setv base (connected-story "Two Loops and a Tag" road.id
+  "Mina brings the shop's Short Offcuts Rack peg outside with two looped offcuts. Lise wants room for her work tag. The group can keep the tag on the peg and one offcut in a tray, or hang both offcuts and keep the tag on the tray. Mina returns both holders to the staff rack."
+@@ -33,10 +33,10 @@
+   "Mina shows that the second offcut also hangs on the short peg. With those two particular loops in place, the end of the peg has no clear space for Lise’s tag loop. Mina will test that at the table rather than say every possible object would fit or fail."
+   "Mina shows that the second offcut also hangs on the short peg." :pattern "check the second hanging offcut with ?thing" :after #("check-one"))
+  (Beat "try-tag" "try-tag" lise.id
+-  "Lise brings the actual tag loop to the occupied end. With the two offcut loops already there, she cannot seat it on the peg without displacing one of them. She puts the tag back on the table. Both offcuts remain on the peg; the test did not hang the tag."
++  "Lise brings the actual tag loop to the occupied end. With the two offcut loops already there, she cannot seat it on the peg without moving one of them. She puts the tag back on the table. Both offcuts remain on the peg; the test did not hang the tag."
+   "Lise brings the actual tag loop to the occupied end." :pattern "try the tag loop with ?thing" :after #("check-two") :reveal #(#(tag table)))
+  (Beat "ask-space" "ask-space" erin.id
+-  "Erin suggests putting one shop offcut in the empty rack tray, then trying Lise’s tag in its place. Mina agrees to move the second offcut for a real test. She will keep the first on the peg, and the second stays shop property even when it is on the tray."
++  "Erin suggests putting one shop offcut in the empty rack tray, then trying Lise’s tag in its place. Mina agrees to move the second offcut for a real test. She will keep the first on the peg, and the second stays owned by the shop even when it is on the tray."
+   "Erin suggests putting one shop offcut in the empty rack tray, then trying Lise’s tag in its place." :pattern "ask ?thing about making space" :after #("try-tag"))
+  (Beat "move-two" "move-two" mina.id
+   "Mina lifts the actual second offcut and its loop off the peg and puts it on the separate tray. The first offcut still hangs on the peg. Lise’s tag remains on the table, and Mina has not yet tested it in the cleared place."
+@@ -45,7 +45,7 @@
+   "Lise puts her actual tag loop on the cleared part of the peg beside the first offcut. Mina checks that both loops are seated. The second offcut remains on the tray. This check establishes this arrangement only; the group has not returned the peg to the staff rack."
+   "Lise puts her actual tag loop on the cleared part of the peg beside the first offcut." :pattern "hang the tag beside the first offcut with ?thing" :after #("move-two") :reveal #(#(tag peg.id)))
+  (Beat "discuss" "discuss" mina.id
+-  "Mina asks Lise whether the work tag should stay on the peg with the first offcut, or whether both offcuts should hang there and the tag wait on the tray. In either arrangement the peg and both shop offcuts will return to the staff rack, and Lise can read the separate record outside. No piece is discarded."
++  "Mina asks Lise whether the work tag should stay on the peg with the first offcut, or whether both offcuts should hang there and the tag wait on the tray. In either arrangement the peg and both shop offcuts will return to the staff rack, and Lise can read the separate record outside. Both pieces stay with the shop."
+   "Mina asks Lise whether the work tag should stay on the peg with the first offcut, or whether both offcuts should hang there and the tag wait on the tray." :pattern "discuss the rack arrangement with ?thing" :after #("hang-tag"))
+  (Beat "choose-tag" "choose-tag" lise.id
+   "Lise chooses to leave her tag hanging beside the first offcut. Mina agrees to keep the second offcut in the rack tray. The pieces are still on the public demonstration table until Mina actually takes the setup back inside."
+@@ -57,7 +57,7 @@
+   "Mina takes the actual peg and separate tray back to the staff Short Offcuts Rack, then comes outside. The first offcut and Lise’s tag remain on the peg; the second offcut remains in the tray at the rack. Erin keeps the record at the public table. No visitor entered the staff shop."
+   "Mina takes the actual peg and separate tray back to the staff Short Offcuts Rack, then comes outside." :pattern "return the tagged setup with ?thing" :after #("record-tag") :reveal #(#(peg.id rack.id) #(tray rack.id)))
+  (Beat "finish-tag" "finish-tag" lise.id
+-  "Lise reads the record outside: the first offcut and her tag hang on the peg; the second offcut is in the tray at the staff rack. Mina has returned the shop peg. Neither offcut was discarded, and Lise has not taken the peg."
++  "Lise reads the record outside: the first offcut and her tag hang on the peg; the second offcut is in the tray at the staff rack. Mina has returned the shop peg. Both offcuts remain with the shop, and Lise has not taken the peg."
+   "Lise reads the record outside: the first offcut and her tag hang on the peg; the second offcut is in the tray at the staff rack." :pattern "finish the hanging tag plan with ?thing" :after #("return-tag") :group "ending")
+  (Beat "choose-pieces" "choose-pieces" lise.id
+   "Lise chooses to keep both offcuts hanging and leave her work tag on the tray. Mina agrees. The tag still hangs beside the first offcut until Lise actually removes it; the second offcut is still on the tray."
+@@ -72,7 +72,7 @@
+   "Mina takes the actual peg and the separate tray back to the staff Short Offcuts Rack, then comes outside. Both offcuts remain on the peg and Lise’s tag remains on the tray at the rack. Erin keeps the record on the public table. No visitor entered the staff shop."
+   "Mina takes the actual peg and the separate tray back to the staff Short Offcuts Rack, then comes outside." :pattern "return the two offcuts with ?thing" :after #("record-pieces") :reveal #(#(peg.id rack.id) #(tray rack.id)))
+  (Beat "finish-pieces" "finish-pieces" lise.id
+-  "Lise reads the record outside: both shop offcuts hang on the peg and her tag waits on the rack tray. Mina has returned the shop peg. Neither offcut was discarded, and Lise has not taken the peg."
++  "Lise reads the record outside: both shop offcuts hang on the peg and her tag waits on the rack tray. Mina has returned the shop peg. Both offcuts remain with the shop, and Lise has not taken the peg."
+   "Lise reads the record outside: both shop offcuts hang on the peg and her tag waits on the rack tray." :pattern "finish the two offcut plan with ?thing" :after #("return-pieces") :group "ending")
+  (Beat "ask-peg" "ask-peg" mina.id
+   "Mina says the peg is on the outside stand."

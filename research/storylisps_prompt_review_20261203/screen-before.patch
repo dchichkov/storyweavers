@@ -1,0 +1,8 @@
+--- screen.hy
++++ screen.hy
+@@ -92,5 +91,0 @@
+-(defclass ScreenSignal [story-type]
+- (defn here? [self id]
+-  (if (and (= id card) (in "set-screen" self.story) (not (or (in "reveal-call" self.story) (in "open-screen" self.story)))) False
+-    (.here? (super) id))))
+-(setv story-type ScreenSignal)
