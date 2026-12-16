@@ -1,0 +1,11 @@
+(relay "dovecote-pear-row-frame-shop-hanging-rail-spring-clip" "eastgate-parcel-room-kit-price-holder"
+  :via "front-end"
+  :item "the knot loop"
+  :detail "A cord loop has one knot on one side and two close knots on the other."
+  :offer "On Dove Street, Billy knots a fresh cord into a loop, making one knot on one side and two close together on the other. ‘One for my first turn with the clip, two for Anna's turn afterward,’ he says. Anna feels the knots. ‘You can tell them apart without looking.’ Billy offers the loop for choosing turns elsewhere. You hold your pack open, and he drops it inside."
+  :use "‘Faris and Enzo both helped check the point,’ Reem says. ‘I'll let one of them choose the next card color, though I want red.’ You show her the knot loop and tell her how Billy and Anna took turns with the clip. ‘One knot for Faris, two for Enzo. Close your eyes and pick a side.’ You pinch two knots. ‘Blue,’ Enzo says. ‘I was sure I'd get red,’ Reem says, taking the loop you offer her."
+  :result "Reem gave up her choice of the next test card's color, and Enzo chose blue."
+  :question "Who chose the next test card's color after Reem gave up her turn?"
+  :before "Reem had not given up her turn to choose the next test card's color."
+  :after "Enzo chose blue after the knot loop gave him the turn."
+  :leave "reem-moss")

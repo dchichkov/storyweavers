@@ -1,0 +1,11 @@
+(relay "maplefold-mina-soto-gloves" "maplefold-29-maple-drive"
+  :via "long-end"
+  :item "the two-door block"
+  :detail "A small wooden block has a dark door with a square window on one side and a dark door with a round window on the other."
+  :offer "Ray draws a dark door with a square window on one side of a fresh wooden block and a dark door with a round window on the other. Tom turns it over. ‘I put the paper glove on home when Mina was thinking of the woodshop,’ he says. ‘Perhaps this could give someone else a turn at guessing.’ You hold your pack open, and Ray slips the block inside."
+  :use "As the banner settles, you show Sami and Lise the block. You tell them how Tom guessed home when Mina meant the woodshop, and that the square window is home and the round one is the woodshop. Sami asks Lise, ‘Which door do I mean?’ ‘Home?’ she says. ‘I meant the woodshop.’ Lise laughs. ‘Next time I'll name both doors before I guess. Or you could just tell me!’ ‘I'll set the challenge before our next measurement,’ Sami says. You give him the block."
+  :result "Sami and Lise agreed to try the two-door challenge before their next measurement."
+  :question "What did Sami and Lise agree to do before their next measurement?"
+  :before "Sami and Lise had not agreed to try the two-door challenge before their next measurement."
+  :after "Sami agreed to set the two-door challenge, and Lise agreed to name both doors before guessing."
+  :leave "sami-park")

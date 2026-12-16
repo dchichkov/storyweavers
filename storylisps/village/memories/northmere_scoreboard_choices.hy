@@ -1,0 +1,3 @@
+(remember "northmere-bryn-lake-pocket-ruler" "northmere-scoreboard-choices" "bea-cruz"
+  (when-ending "path-end" "show-shared" "show-shared" "‘Nell moved her boat herself, then asked me to be the next boat,’ Bea says. ‘I wouldn't want someone to say I moved it for her. Celia, the label makes it clear who played this round.’")
+  (when-ending "arch-end" "keep-private" "keep-private" "‘Nell wanted to move her boat herself when I offered to make the whole thing,’ Bea says. ‘She left it in the arch and asked for a quiet boat sound. Luka, it's your note. I'll let you decide when to tell anyone more.’"))

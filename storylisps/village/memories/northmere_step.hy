@@ -1,0 +1,3 @@
+(remember "northmere-asha-finn-pencil" "northmere-step" "asha-finn"
+  (when-ending "card-end" "green-end" "green-vote" "‘Bryn heard me explain the boat, then read the card,’ Asha says. ‘They still hadn't seen it. I wanted to tell them myself, even if the boat had to wait. My rabbit could reach its friend without waiting.’")
+  (when-ending "gift-end" "blue-end" "blue-vote" "Asha taps the edge of the board. ‘I was glad I listened when Bryn saw the boat. They found the little white marks and said Nell would count them twice to see if any had sailed away. Maybe the rabbit will hear something good if it waits.’"))

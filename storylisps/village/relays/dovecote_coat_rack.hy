@@ -1,0 +1,11 @@
+(relay "dovecote-coat-rack" "dovecote-nell-holder"
+  :via "holder-end"
+  :item "the low-peg loop"
+  :detail "The low-peg loop is a small, fixed loop tied in a length of cord."
+  :offer "Back on Dove Street, you tie a small fixed loop in a length of your own cord. At the hall, Jo offered to wait for Edna to finish with the low peg; the loop has room for one fingertip, so someone else could try taking turns too. You tuck it in your pocket."
+  :use "As Em finishes writing, Jo says, ‘At the hall I offered to wait for Edna. I think Nell and I can fit both our fingertips in that loop.’ They try, but only one fingertip fits. ‘One at a time, then,’ Nell says. She puts a finger in and reads the price. Jo takes a turn and checks the drawing. ‘A two-turn display game,’ Jo says. ‘Yes,’ Nell says. You give Jo the loop."
+  :result "Jo and Nell tried the low-peg loop and agreed on a two-turn display game."
+  :question "What happened when Jo guessed that two fingertips would fit in the low-peg loop?"
+  :before "Jo had not yet guessed that two fingertips would fit."
+  :after "Jo and Nell tried together, but only one fingertip fit at a time."
+  :leave "jo-reed")

@@ -1,0 +1,3 @@
+(remember "kingfisher-willow-fuel-shed-dry-bin" "kingfisher-willow-fuel-shed" "mo-aster"
+  (when-ending "willow-end" "water-end" "choose-water" "‘Mo, will you interrupt this one too?’ Liv asks. ‘Only the captain,’ Mo says. ‘On Willow Run, Beni began describing a turn and I interrupted with a better one.’ They turn to you. ‘You choose this time. I want to hear which ending you like.’")
+  (when-ending "leat-end" "hill-end" "choose-hill" "‘Does the captain need a turn, Mo?’ Liv asks. ‘Beni had one,’ Mo says. ‘On Leat Road, he asked if the next stop could be around the bend, and we made up the next part together.’ They ask you, ‘Which way would you give the captain?’"))

@@ -1,0 +1,11 @@
+(relay "fernwick-bike-shed-winter-rack-rack-peg" "primrose-cake-shop-window-shelf-stock-slip"
+  :via "outside-end"
+  :item "gray corner box"
+  :detail "A small wooden model of the shed has a viewing hole, a folded gray cloth corner at its door, and a small model peg on a high shelf hidden from the hole."
+  :offer "Ewan holds a small wooden model of the shed. A fold of gray cloth is tied at its door, and a small model peg sits on a high shelf inside. ‘Look through the hole,’ he says. ‘It shows how little I could see from the pavement. Will you carry it to Primrose?’ He puts the gray corner box in your pack."
+  :use "You give Blythe the gray corner box and show them its viewing hole. The gray corner is visible, but the high shelf is hidden. ‘Ewan says he saw the corner when Sam came out, not the peg. He was wrong to say he saw Sam take it.’ ‘So he didn't see the peg then?’ Tari asks. ‘No,’ you say. Blythe holds the model. ‘I'll display this in the shop, so people can see why he had to correct his story.’"
+  :result "Blythe decided to display Ewan's gray corner box to correct the story about Sam."
+  :question "What did Blythe decide to display to correct the story about Sam?"
+  :before "Blythe had not decided to display anything to correct the story about Sam."
+  :after "Blythe decided to display Ewan's gray corner box in the shop."
+  :leave "blythe-pope")

@@ -1,0 +1,3 @@
+(remember "birchfield-kite-field-pavilion-wind-post-location-marker" "birchfield-kite-field-pavilion-kit-score-peg" "danny-bell"
+  (when-ending "old-end" "score-end" "choose-score" "‘Two taps, then a wait,’ Danny says. ‘We left the old ending alone because Edna didn't know it. If the peg is on a number when we're not keeping score, someone could think we have one.’")
+  (when-ending "new-end" "arrow-end" "choose-arrow" "Danny taps once on the board. ‘In our new game, one tap meant the tag went on the mat. Here a peg on a number means a score, Lee. Someone could start counting when all you want is a place for me to stand.’"))

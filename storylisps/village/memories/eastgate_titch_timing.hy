@@ -1,0 +1,3 @@
+(remember "eastgate-titch-seed-scoop" "eastgate-titch-timing" "jem-nash"
+  (when-ending "bench-end" "finish-now" "choose-now" "Bina tells Ned, ‘The tray was on the bench, so I could watch the leaves without holding it. Can we watch Titch from here without getting in Jem's way?’ Jem says, ‘Yes. If you both stay still, I can watch Titch and stop if it moves.’")
+  (when-ending "hands-end" "finish-wait" "choose-wait" "Bina tells Ned, ‘When I held the tray under the canvas, my hands hid the leaves from view. Would it help if we moved away so Jem has more room to watch Titch?’ Jem says, ‘Yes. I want to see if Titch moves so I can stop.’"))

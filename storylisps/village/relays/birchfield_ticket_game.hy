@@ -1,0 +1,11 @@
+(relay "birchfield-ticket-game" "birchfield-27-orchard-bank"
+  :via "noel-first-end"
+  :item "the light-test cloth"
+  :detail "Two folded cloth patches are joined together, with a circle inside the thick patch and a line inside the thin one."
+  :offer "Back on Orchard Bank, you think of Naji's light test: the circle stayed hidden, but the line showed through. Would a different pair hide both marks, or would one show again? From your own cloth and thread, you make two joined patches, folding a stitched circle inside the thick one and a line inside the thin one. The light-test cloth folds small enough for your pack."
+  :use "Beside Ari's bird, you show Ari and Noel the cloth. ‘Naji tested two folded tickets: the circle stayed hidden, but the line showed through. What about these?’ ‘The circle will show, and the line will stay hidden,’ Ari says. Noel says, ‘I think it's the other way round. Whoever is wrong flaps backward like a bird.’ You hold the patches up to the same light. The circle stays hidden and the line shows. Ari laughs and flaps backward. You give Ari the cloth, and they take it."
+  :result "Ari's light-test prediction was wrong, and they made a backward bird flap."
+  :question "What did Ari do after their light-test prediction was wrong?"
+  :before "Ari had not made a light-test prediction."
+  :after "Ari made a backward bird flap after the line showed through and the circle stayed hidden."
+  :leave "ari-kim")

@@ -1,0 +1,3 @@
+(remember "northmere-nipkin-feed-scoop" "northmere-nipkin-scratch" "orla-finn"
+  (when-ending "tray-end" "finish-scratch" "choose-scratch" "Orla tells Bryn, ‘Last time Asha spotted a dark edge and we left that grain to air instead of feeding it to Nipkin. We didn't get to see what she'd do with it. With today's extra grain, we can watch whether she uses the tray. What do you think, Asha?’")
+  (when-ending "fold-end" "finish-pause" "choose-pause" "Asha says, ‘Last time I wanted to see the grain, but I agreed to wait until you were inside with it.’ Orla says, ‘You can wait to see what Nipkin does with this tray too. We haven't tested it yet. What would you like the note to say?’"))

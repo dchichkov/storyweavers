@@ -1,0 +1,11 @@
+(relay "dovecote-tim-dean-water-bottle" "maplefold-erin-muir-gloves"
+  :via "boat-end"
+  :item "the ferry route cord"
+  :detail "A knot divides the cord into a short length and a long length."
+  :offer "Cora ties a knot in a new cord, leaving one short length and one long length. ‘The short way went over the bridge and its roof,’ she says. ‘The long way went around to the bank.’ Tim traces the long length with a finger. ‘A journey that fits in a hand,’ he says. Cora offers it for another story, and you hold your pack open while she tucks it inside."
+  :use "After the hat sits beside the goose, you show Sami the ferry route cord from your pack. ‘Cora showed me a short way over a roof and a long way around. A bottle on the roof could press it flat.’ Sami takes the cord and traces the long length. ‘The hat might fall on this roof. I'll send it around.’ Tao makes a bell sound for the hat. ‘Now the goose can hear you leave!’"
+  :result "Tao gave the hat a bell sound after Sami chose the long route around the roof."
+  :question "What sound did Tao give the hat when Sami chose its route away from the roof?"
+  :before "Tao had not given the hat a bell sound as it left the roof."
+  :after "Tao gave the hat a bell sound as it left the roof."
+  :leave "sami-park")

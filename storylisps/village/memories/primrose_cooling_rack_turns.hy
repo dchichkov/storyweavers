@@ -1,0 +1,3 @@
+(remember "primrose-abel-nunn" "primrose-cooling-rack-turns" "tari-day"
+  (when-ending "write-end" "finish-change" "choose-change" "Tari taps the turn card. ‘On Primrose Road, I left a closing claim on the board with a correction below it. You helped me write what I actually knew. Sacha, let's not mark the second turn before it happens; the next worker might think it is done.’")
+  (when-ending "remove-end" "finish-wait" "choose-wait" "‘I thought the potting house was closing after I heard Abel say shut it,’ Tari says. ‘You helped me take the notice off the board and put it under a weight. I should have asked before I made that guess. Sacha, do you need the first tray to stay at the rack?’"))

@@ -1,0 +1,3 @@
+(remember "dovecote-hall-booking" "dovecote-pear-row-frame-shop-hanging-rail-spring-clip" "billy-dean"
+  (when-ending "keep-end" "tray-end" "choose-tray" "‘At the hall I had to plan a short display so I could put the boards away before leaving,’ Billy Dean says. ‘I don't want my drawing to hold up your display too, Anna. I can keep it here while you turn the tray.’")
+  (when-ending "swap-end" "board-end" "choose-board" "‘Em and I changed turns at the hall, but my helper still needs to hear the new time,’ Billy Dean says. ‘I don't want to leave you guessing about my board, Anna. Let's see if there's room for your cloth beside my drawing.’"))

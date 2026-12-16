@@ -1,0 +1,11 @@
+(relay "northmere-potting-two-stones" "northmere-celia-cruz-pencil"
+  :via "flat-end"
+  :item "stone-and-soil rattle"
+  :detail "A small sealed wooden tube holds one pebble and dry grains that clack and hiss when shaken."
+  :offer "You return to Northmere Lane. Pavel lifted the first stone with loose soil in his scoop; the loose soil stayed on the tray when he lifted the second stone by hand. You find a small hollow twig and close one end with a piece of wood. You put a roadside pebble and dry grains of soil inside, close the other end, and shake it. You hear a clack and a hiss. You put the sealed wooden tube in your pack."
+  :use "Beside the board, you shake the stone-and-soil rattle. ‘A stone?’ Bea guesses. ‘And soil,’ you say. ‘Like the scoop pass,’ Celia says. Bea grins. ‘I can hear when someone is ready to play! They can shake it and call stop while someone else draws in the air. No drawing for the person with the rattle.’ You give Celia the rattle. ‘I'll call stop,’ she says. Bea draws in the air. Celia shakes the rattle, then says ‘Stop.’ Bea stops."
+  :result "Bea made a rule letting the person with the rattle join the air-line game by calling stop, and Celia received the rattle."
+  :question "What rule did Bea make for the stone-and-soil rattle in the air-line game?"
+  :before "Bea had not made a rule for the stone-and-soil rattle in the air-line game."
+  :after "Bea made a rule letting the person with the rattle join the air-line game by calling stop instead of drawing."
+  :leave "celia-cruz")

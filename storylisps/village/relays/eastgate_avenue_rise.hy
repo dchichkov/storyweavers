@@ -1,0 +1,11 @@
+(relay "eastgate-avenue-rise" "dovecote-21-dove-street-doormat"
+  :via "scrape-end"
+  :item "the rise bead"
+  :detail "A bead can roll inside a clear covered groove on a small wooden rise, striking a stop at the low end."
+  :offer "On East Avenue, Enzo makes a small wooden rise with a bead in a covered groove. He tips the bead to the high end, then holds the rise level; the bead rolls quietly down and clicks against the low stop. ‘Like our empty model cart, but small enough to carry,’ he says. ‘Someone might hear the stop and miss the movement.’ You ask to keep it, and Enzo slips the rise bead into your pack."
+  :use "After Jo traces the scrape in the air, you set the rise bead on your palm and tip its bead to the high end. Nell closes her eyes to listen; Jo watches as you hold the rise level. A click follows. ‘It started at the bottom,’ Nell guesses. ‘I saw it roll down,’ Jo says. Nell opens her eyes and sees the groove. ‘I only heard the stop.’ You give the rise bead to Jo, who holds it level."
+  :result "Jo saw the bead roll down while Nell heard only its stop, and Jo received the rise bead."
+  :question "What did Nell and Jo notice differently when the bead rolled?"
+  :before "Nell and Jo had not yet tried the rise bead."
+  :after "Jo saw the bead roll down, while Nell heard only its stop."
+  :leave "jo-reed")

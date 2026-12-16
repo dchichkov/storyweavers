@@ -1,0 +1,3 @@
+(remember "primrose-violet-watchmaker-pickup-case-location-marker" "primrose-violet-watchmaker" "abel-nunn"
+  (when-ending "repair-end" "draw-end" "choose-draw" "‘When I put the band on the clip, it covered the rough spots,’ Abel says. ‘I couldn't see them for a proper look. Zo, a blank on the card would show where my line stops being clear, so nobody takes the blur for one of my marks.’")
+  (when-ending "evidence-end" "blot-end" "choose-blot" "Abel keeps his hands away from the papers. ‘We left the clip and its piece apart so I could see the rough spots. Dian, if we keep this strip, you can see the five clear strokes and the blur together, without anyone guessing at the last mark.’"))

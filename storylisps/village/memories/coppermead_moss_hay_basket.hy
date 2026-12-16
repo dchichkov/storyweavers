@@ -1,0 +1,3 @@
+(remember "coppermead-pinboard-reading" "coppermead-moss-hay-basket" "ula-dunn"
+  (when-ending "post-end" "hand-end" "choose-hand" "‘I put the 12 May water reading on the Pinboard so nobody would take it for a new look,’ Ula says. ‘I don't want to promise the hay will stay in the basket when I can't know yet. Which way do you think we should try?’")
+  (when-ending "question-end" "tray-end" "choose-tray" "‘At the Pinboard, I left the old water report on the table rather than use it as a new answer,’ Ula says. ‘Ren can steady the tray, but I can't promise the hay will stay inside. Which way would you try?’"))

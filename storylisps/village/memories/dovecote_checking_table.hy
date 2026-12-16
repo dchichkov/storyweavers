@@ -1,0 +1,3 @@
+(remember "dovecote-pantry-service-door-location-marker" "dovecote-checking-table" "cora-yu"
+  (when-ending "old-end" "hold-end" "hold-choice" "‘That time I took the fold for the end, I nearly told Billy he had won,’ Cora says. ‘I don't want to call this done while the other name is still a question. Anna, if both wait, can you keep them separate?’")
+  (when-ending "new-end" "give-end" "give-choice" "‘I tried my outside turn while Billy's old middle stayed uncertain,’ Cora says. ‘We didn't have to settle it to play. Anna, if I take the named one, will you still ask about the other? I don't want its question lost.’"))

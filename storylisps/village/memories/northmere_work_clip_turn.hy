@@ -1,0 +1,3 @@
+(remember "northmere-step" "northmere-work-clip-turn" "orla-finn"
+  (when-ending "blue-end" "finish-clip" "choose-clip" "‘In my story the rabbit came when it was ready,’ Orla says. ‘The flap wasn't ready to be pulled; its edge had caught under the board. Bryn, I want time to check where the clip will go, so my cloth doesn't catch too.’")
+  (when-ending "green-end" "finish-hand" "choose-hand" "‘That rabbit didn't wait!’ Asha says. Orla laughs. ‘Your sleeve was quick too. Bryn, it caught our story flap, and the edge ended up under the board. We left it rather than risk a tear. I want to feel where my cloth moves as I turn it.’"))

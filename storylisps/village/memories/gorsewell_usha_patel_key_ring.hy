@@ -1,0 +1,3 @@
+(remember "gorsewell-kiran-patel-notebook" "gorsewell-usha-patel-key-ring" "usha-patel"
+  (when-ending "crate-end" "cup-end" "choose-return" "‘When you smoothed the curled end of the welcome for Lou, the last letters came into view,’ Usha says. ‘This edge could hide the words too. The dry cup might hold it, and I could take my ring home.’ Meera says, ‘I'd rather not put another mark on the paper.’")
+  (when-ending "rail-end" "clip-end" "request-time" "Meera presses the board steady. Usha says, ‘You smoothed the folds in the welcome on the rail so Lou could read the last letters. I don't want this sign to slide away before anyone reads it.’ Meera says, ‘And I don't want to write it all again. A little more time with the ring might help.’"))

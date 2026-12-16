@@ -1,0 +1,11 @@
+(relay "fernwick-ava-watt-pencil" "birchfield-peep-seed-scoop"
+  :via "tray-finish"
+  :item "the two-place fan"
+  :detail "A small paper fan has KIOSK OR CORNER written across three folds."
+  :offer "On Fern Road, Beth makes a small paper fan with KIOSK OR CORNER written across three folds. She closes it until only CORNER shows. ‘That's all I thought I heard,’ she says. Opening it, she reveals both places. ‘A word can survive when half the question doesn't. Take it; someone else might need that reminder.’ The closed fan goes into your pack."
+  :use "Beside the tray, you show Noel the closed fan. He reads CORNER. ‘Was that the whole question?’ you ask. ‘Corner?’ he guesses. You spread the fan to reveal KIOSK OR CORNER and explain Beth's mistake. Anwar frowns. ‘If I can't come round the cart next time, calling again might lose a choice.’ He decides to ask a passerby to carry both choices and bring Noel's answer back. Anwar takes the fan from you and opens it wide."
+  :result "Anwar chose a fallback for carrying both choices and received the two-place fan."
+  :question "What fallback did Anwar choose if he could not come round the cart?"
+  :before "Anwar had not chosen a fallback for carrying both choices."
+  :after "Anwar chose to ask a passerby to carry both choices and bring Noel's answer back."
+  :leave "anwar-hess")

@@ -1,0 +1,11 @@
+(relay "northmere-dibber" "northmere-gita-sen-needle-case"
+  :via "mat-end"
+  :item "the depth-notch stick"
+  :detail "A small wooden stick has a notch matching the depth line on Pavel's dibber."
+  :offer "On Northmere Lane, Pavel holds the point of his dibber level with the end of a small wooden stick. Bea cuts a notch on the stick at the dibber’s depth line. ‘A longer shadow might make someone guess a deeper hole, even when the notch stays put. Will you try it?’ She gives you the stick. Pavel keeps his dibber."
+  :use "Beside the mat, you bring out Bea’s depth-notch stick and tell Kim about her prediction. Kim takes the stick and holds it upright in the sun. ‘A longer shadow would make me guess a deeper hole,’ they say. They lean the stick a little away from the sun; its shadow stretches across the pavement. ‘But the notch hasn’t moved! I’ll copy it onto another stick for Bea’s challenge.’"
+  :result "Kim found that a longer shadow did not mean a deeper hole and promised to copy the depth notch onto another stick for Bea’s challenge."
+  :question "What did Kim promise after trying Bea's depth-notch stick?"
+  :before "Kim had not tried Bea's stick or promised to copy its notch."
+  :after "Kim promised to copy its depth notch onto another stick for Bea's shadow challenge."
+  :leave "kim-ross")

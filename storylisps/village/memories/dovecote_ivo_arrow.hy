@@ -1,0 +1,3 @@
+(remember "dovecote-cora-page" "dovecote-ivo-arrow" "ivo-daw"
+  (when-ending "flat-end" "finish-book" "choose-book" "Em asks, ‘Would you let someone turn the book after that folded page?’ Ivo says, ‘Cora held it steady while I pressed the corner. It lay flatter, though the crease stayed. I can ask for a careful turn and the book back afterward.’")
+  (when-ending "protect-end" "finish-copy" "choose-copy" "‘What about the folded corner?’ Em asks. Ivo says, ‘I left it folded and put a divider beside it rather than press it. A loose copy would give the next reader something to turn without handling my book.’"))

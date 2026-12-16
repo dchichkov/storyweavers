@@ -1,0 +1,11 @@
+(relay "hazelcross-cross-piece-cafe-tea-tray-sorting-scoop" "hazelcross-cross-piece"
+  :via "arrow-end"
+  :item "blue and gold tilt box"
+  :detail "A small wooden box has a narrow slot and two pieces on strings: a large flat blue square and a smaller thick gold block."
+  :offer "On Cross Piece, Oded makes a little box from his own spare wood and string. He fits a narrow slot near its bottom. ‘I thought the blue pieces were too big to fall when I tipped my box,’ he says. ‘They slid over the edge.’ He tips the new box; its blue square slips through the slot, but its gold block cannot. ‘Not a copy of my box, just a surprise to share.’ He tucks it into your pack."
+  :use "At Cross Piece, you tip the blue and gold tilt box over your palm. ‘The larger one will stay in,’ Hana predicts. The blue square slips through the slot on its string; the gold block bumps against the slot. ‘Look at the thickness, not just the size,’ Oded says. Hana puts the square back and tries. ‘Like your first guess about the way! Next time, let's have people guess which piece will pass through before we check a join,’ she says. You give her the box, and she takes it."
+  :result "Hana chose a guessing game with the tilt box before checking a join and received the box."
+  :question "What game did Hana decide to play before checking a join?"
+  :before "Hana had not decided on a guessing game with the tilt box."
+  :after "Hana decided to have people guess which piece would pass through the slot in the tilt box."
+  :leave "hana-kish")

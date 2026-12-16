@@ -1,0 +1,3 @@
+(remember "gorsewell-enid-pike-gloves" "gorsewell-hook-two-jobs" "enid-pike"
+  (when-ending "open-end" "brush-end" "hang-brush" "‘Lou could compare the edges when I put my gloves beside the scrap on the tray,’ Enid says. ‘I'd like room for both cards too.’ ‘The brush can stay clear on the table,’ Jemal says. ‘It can,’ Enid says, ‘but that's less room to work.’")
+  (when-ending "quiet-end" "bag-end" "hang-bag" "Enid brings the bag handles together. ‘After Lou held the scrap, I put my gloves away and had my hands free. I'd like both hands for the cards too.’ ‘That leaves the brush on the table,’ Jemal says. ‘Away from the card places, though,’ Enid says."))

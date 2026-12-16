@@ -1,0 +1,11 @@
+(relay "kingfisher-niall-price-pencil" "coppermead-selma-kaur-water-bottle"
+  :via "support-end"
+  :item "the red ribbon stick"
+  :detail "A red ribbon is tied to a short oval wooden stick."
+  :offer "Niall offers you a new short oval wooden stick with a red ribbon tied to it. ‘The breeze lifted our paper before we chose where to work,’ he says. ‘This might help someone check the air without lifting a sheet.’ He turns the stick and the ribbon flicks. ‘Hold it still to see what the air does,’ Zora says. Niall hands you the stick, and you put it in your pack."
+  :use "Beside the board, you turn the red ribbon stick. ‘The breeze again?’ Mira asks. ‘That was my hand,’ you say. ‘On Kingfisher Way, a breeze lifted the paper while Niall and Zora were preparing a writing try. Niall gave me this to check the air.’ Selma says, ‘Let’s hold it still before we decide when to move the picture.’ You give Selma the stick. She holds it beside the board and watches the ribbon."
+  :result "Selma chose to check the ribbon on the still stick before deciding when to move the picture."
+  :question "What test did Selma choose before deciding when to move the picture?"
+  :before "Selma had not chosen a ribbon test before deciding when to move the picture."
+  :after "Selma chose to check the ribbon with the stick held still for a breeze."
+  :leave "selma-kaur")

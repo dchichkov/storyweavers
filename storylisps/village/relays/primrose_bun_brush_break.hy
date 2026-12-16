@@ -1,0 +1,11 @@
+(relay "primrose-bun-brush-break" "eastgate-jem-nash-pocket-ruler"
+  :via "bridge-end"
+  :item "the Bun block"
+  :detail "A small wooden block has a cat face on one side and a round bread bun on the other."
+  :offer "On Rose Bend, Will draws a cat face on one side of a new wooden block and a bread bun on the other. ‘Two Buns,’ he says, turning it over. ‘Our Bun watched the tray, but looking wasn't a request for the brush.’ He offers it as a reminder not to guess which Bun someone means. You hold your pack open, and Will slips the block inside."
+  :use "‘Bun stopped and watched Will's paint tray,’ you say. ‘Tari waited rather than call Bun past it.’ ‘The king?’ Bina asks. You show her the cat face on the block. ‘Ah, another Bun.’ Nia says, ‘Before I offer either Bun a brush or a chair, I'll ask one thing. Ears or crust?’ You give Nia the block, and she holds it up."
+  :result "Nia decided to ask ‘Ears or crust?’ before offering either Bun a brush or a chair, and received the Bun block."
+  :question "What did Nia decide to ask before offering either Bun a brush or a chair?"
+  :before "Nia had not decided to ask a question to distinguish the two Buns."
+  :after "Nia decided to ask ‘Ears or crust?’ before offering either Bun a brush or a chair."
+  :leave "nia-gray")

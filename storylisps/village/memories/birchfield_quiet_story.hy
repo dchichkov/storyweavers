@@ -1,0 +1,3 @@
+(remember "birchfield-pavilion" "birchfield-quiet-story" "oona-bell"
+  (when-ending "shared-flight" "finish-silent" "choose-silent" "‘Lee, when we shared the kite line, we both had a turn in one flight,’ Oona says. ‘We can both have a part here without leaving the table if we keep the story silent. I’ll move the wave; you can turn the boat.’")
+  (when-ending "two-tests" "finish-voice" "choose-voice" "Oona holds the wave still. ‘Lee, you’re still waiting for your longer kite test. I had my short turn first, but we can both have a part in the story now. You describe the wave and I’ll say ‘turn back’. We can speak outside.’"))

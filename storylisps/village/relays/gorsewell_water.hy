@@ -1,0 +1,11 @@
+(relay "gorsewell-water" "gorsewell-pickup-bell-witness"
+  :via "finish-near"
+  :item "the dry pour tube"
+  :detail "A sealed glass tube holds one pea, with a cloth pad at one end and a wooden cap at the other."
+  :offer "Kit tipped an empty cup above the seed row to test how far a pour might reach. At Well Steps, you make a sealed glass tube from your own supplies, with one pea, a cloth pad at one end and a wooden cap at the other. It gives someone a way to make and test a prediction without using water. You put the dry pour tube in your pack."
+  :use "At the near place, you cover the tube with your hand and tip it each way. A soft tap, then a sharp tick! ‘I think there are two peas,’ Sena says. You uncover the glass and tip it again: one pea lands on cloth, then wood. Eva laughs. ‘Two sounds, one pea.’ You give Sena the dry pour tube; she holds it up and tries the sounds herself."
+  :result "Sena discovered that one pea made two sounds in the dry pour tube."
+  :question "What did Sena discover made the two sounds after Eva wrote her witness note?"
+  :before "Sena had not yet heard the dry pour tube or discovered what made its two sounds."
+  :after "Sena discovered that one pea made the two sounds by landing on cloth and wood."
+  :leave "sena-yildiz")

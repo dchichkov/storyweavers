@@ -1,0 +1,3 @@
+(remember "eastgate-dairy-missing" "eastgate-lia-kent-key-ring" "lia-kent"
+  (when-ending "finish-crate" "land-end" "choose-land" "‘At the dairy, the tag said four when only three bottles were in the crate,’ Lia says. ‘Once Bina chose to leave the fourth for the crate, we could count four there. That test counter landed inside but rolled out. Which result do you want to count?’")
+  (when-ending "finish-reserve" "stay-end" "choose-stay" "Lia folds down one finger. ‘At the dairy, three bottles stayed in the crate and one was reserved separately for Bina. Four found, but only three in the crate. That test counter landed inside and stopped outside. Which result do you want to count?’"))

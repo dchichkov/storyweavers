@@ -1,0 +1,11 @@
+(relay "birchfield-iona-bell-cloth-bag" "eastgate-market-box-office-kit-inventory-board"
+  :via "box-end"
+  :item "folded paper wind flag"
+  :detail "A new paper flag has a wide foot and a red line across its top."
+  :offer "‘How will you know if your wind gets away?’ Oona asks. On Birch Walk, Lee folds a fresh scrap into a little flag with a wide foot. Oona names the price. ‘One more good word.’ You say, ‘Flying!’ Lee draws a red line across the top and gives you the flag. You tuck it into your pack."
+  :use "On Market Walk, Jem asks, ‘Could I uncover the list now without the air catching it?’ You set the shop flag loose on the ground beside the table. A breeze pushes it across a crack in the paving. ‘The wind you bought is still at work,’ Bina says. Jem decides to keep the list covered for now. They pick up the flag and take it, smiling. The box stays shut and the board stays on the table."
+  :result "The breeze moved the shop flag, and Jem decided to keep the list covered for now."
+  :question "What did Jem decide after the breeze moved the shop flag?"
+  :before "Jem hasn't yet used the shop flag to decide whether to uncover the list."
+  :after "Jem decided to keep the list covered for now after the breeze moved the flag."
+  :leave "jem-nash")

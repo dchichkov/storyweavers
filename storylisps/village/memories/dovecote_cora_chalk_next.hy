@@ -1,0 +1,3 @@
+(remember "dovecote-25-blocks" "dovecote-cora-chalk-next" "anna-yu"
+  (when-ending "keep-end" "finish-turn" "choose-loan" "‘Cora, does a helper need the whole box?’ Anna asks. ‘When Billy helped lift your arch, you agreed to the lift, and I carried it whole to the family shelf. A single stroke can have its own limit; the chalk box stays yours.’")
+  (when-ending "play-end" "finish-straight" "choose-point" "‘Billy asked where the top block should go, and you left it on the tray for another turn,’ Anna says. ‘If you want more time to choose where to draw here, Ivo can point first without taking your chalk. What do you think, Cora?’"))

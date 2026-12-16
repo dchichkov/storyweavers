@@ -1,0 +1,11 @@
+(relay "eastgate-mel-kent-rain-hat" "gorsewell-tap-catch"
+  :via "catch-end"
+  :item "the brim view frame"
+  :detail "The small wooden frame has one narrow opening and one wide opening."
+  :offer "On Milk Row, Lia brings out a new wooden frame with two openings. She looks through the narrow one. ‘I can see the pale middle, but I'd miss the wet edge again,’ she says. Through the wider opening she can see both. ‘Perhaps someone else could use it to check what they're leaving out.’ You say you'd like to try it. Lia slips the frame into your pack."
+  :use "At the Tap Stand, you hold the frame so its narrow opening shows the cup but hides the first drop on the tray. Through the wide opening, Lou and Dev can see both. ‘I was going to tell the catch first,’ Lou says. ‘I'd start with the miss,’ Dev says. Lou offers their next turn at telling the results. You choose Dev; Lou waits while he tells both results, starting with the tray. You give Dev the frame, and he holds it up."
+  :result "Lou gave up their next turn, and Dev told both results starting with the miss."
+  :question "Who told the next account of the drop check, and which result came first?"
+  :before "Lou and Dev had not chosen who would tell the next account of the drop check."
+  :after "Dev told the next account, starting with the drop that missed the cup."
+  :leave "dev-patel")

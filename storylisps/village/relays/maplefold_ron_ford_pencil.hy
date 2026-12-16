@@ -1,0 +1,11 @@
+(relay "maplefold-ron-ford-pencil" "maplefold-gallery-slate-turns"
+  :via "finish-shared"
+  :item "soft escape arrow"
+  :detail "A broad arrow stitched from soft red cloth points wherever its holder turns it."
+  :offer "On Red Sill, Erin stitches a broad arrow from a fresh scrap of soft red cloth. ‘My paper arrow said the pencil had got away, but the sheet traveled instead,’ she says. Ron laughs. ‘This one might actually get away.’ Erin offers it to you: someone else might enjoy an arrow that points away. She tucks the soft escape arrow into your pack, leaving the board and its contents untouched."
+  :use "You bring out the soft escape arrow and tell Sid and Tao how Ron reached for a paper arrow and his sleeve sent the sheet to the ground. ‘Will visitors think they have to go away?’ Sid asks. ‘They might,’ says Tao. ‘Let’s tell them they can point it away when they want to look quietly, without questions.’ Sid agrees and says he will still use the spoken turn cue. You give Tao the arrow, and he holds it pointing away."
+  :result "Sid and Tao agreed to let visitors use the soft escape arrow to ask for quiet looking."
+  :question "What did Sid and Tao agree visitors could use to ask for quiet looking?"
+  :before "Sid and Tao had not agreed on an object visitors could use to ask for quiet looking."
+  :after "Sid and Tao agreed visitors could point the soft escape arrow away to ask for quiet looking."
+  :leave "tao-park")

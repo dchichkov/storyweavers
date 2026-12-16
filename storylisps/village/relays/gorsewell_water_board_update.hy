@@ -1,0 +1,11 @@
+(relay "gorsewell-water-board-update" "gorsewell-well-steps-joinery-dowel-tin-location-marker"
+  :via "showing-end"
+  :item "one-corner sponge"
+  :detail "A new sponge has red yarn tied around one corner."
+  :offer "On the Gravel Forecourt, Kit ties red yarn around one corner of a new sponge. ‘I thought the ground near the stone might all be wet,’ Kit says. Lou shakes their head. ‘Dev's note named one stone. We checked the other place separately.’ Kit offers you the sponge as a reminder of the difference. At your invitation, Kit tucks it into your pack."
+  :use "On Haw Lane, you lift the one-corner sponge from your pack. ‘The whole wet forecourt,’ you joke. Dev says, ‘My note named one wet stone at the Gravel Forecourt. The red corner stands for that stone.’ You offer Kiran the sponge, and they take it. ‘After that arrow, I'll draw one stone on another card, not the whole forecourt,’ Kiran says. ‘Jemal's note can stay on the board.’"
+  :result "Kiran received the one-corner sponge and decided to draw the single wet stone."
+  :question "What did Kiran decide to draw after seeing the one-corner sponge?"
+  :before "Kiran had not yet seen the sponge or decided to draw the wet stone."
+  :after "Kiran decided to draw the single wet stone rather than the whole forecourt."
+  :leave "kiran-patel")

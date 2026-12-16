@@ -1,0 +1,11 @@
+(relay "dovecote-anna-yu-pencil" "dovecote-tari-okoro-pencil"
+  :via "flat-end"
+  :item "the woven turn sample"
+  :detail "A green cotton thread passes over, under and over three pale threads in a small woven square."
+  :offer "Anna brings out green and pale cotton thread and makes a small woven square. ‘This turn gave me trouble this morning,’ she says, showing you the green thread. Cora peers at it. ‘It goes under in the middle!’ Anna hands you the square. ‘Give it to someone who would like to try the turn.’ You pass it to Cora, who tucks it into your pack."
+  :use "Beside the finished arrow, you show Tari the woven turn sample and tell her Anna had trouble with the turn that morning. ‘All three are over?’ Tari asks. You bend the green thread gently so she can see it pass under the middle pale thread. ‘I would have missed that,’ she says. ‘I'll try that turn in clay at the kiln.’ You give her the sample, and she holds it up to follow the crossing again."
+  :result "Tari decided to try Anna's over-under-over turn in clay and received the woven turn sample."
+  :question "What weaving turn did Tari decide to try in clay after seeing Anna's sample?"
+  :before "Tari had not seen Anna's sample or decided to try its turn in clay."
+  :after "Tari decided to try the over-under-over turn in clay."
+  :leave "tari-okoro")

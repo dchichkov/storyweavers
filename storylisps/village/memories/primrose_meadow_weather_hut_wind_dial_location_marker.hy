@@ -1,0 +1,3 @@
+(remember "primrose-meadow-weather-hut-reading-step-grip-mat" "primrose-meadow-weather-hut-wind-dial-location-marker" "will-day"
+  (when-ending "will-end" "marker-end" "choose-marker" "Will says, ‘Abel, I was sure the blue ribbon had a knot, but you showed me it didn't. I kept it so Tari can ask for it while we wait to know whose it is. You can see the shape of the marker for yourself, instead of taking my word for it.’")
+  (when-ending "tari-end" "sketch-end" "choose-sketch" "‘I was sure a blue ribbon had a knot,’ Will tells Abel. ‘When we checked, there wasn't one. Tari is keeping the ribbon until we know whose it is. That blue square is on the sketch, but we still can't say what it is. No guessing from the color this time.’"))

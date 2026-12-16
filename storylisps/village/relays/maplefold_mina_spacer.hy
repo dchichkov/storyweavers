@@ -1,0 +1,11 @@
+(relay "maplefold-mina-spacer" "kingfisher-ruler-fit"
+  :via "finish-box"
+  :item "the two-gap fork"
+  :detail "A small smooth wooden fork has two slots, one narrower than the other, each wide enough for a fingertip."
+  :offer "On Red Sill, Mina offers you a small wooden fork with two slots of different widths. ‘The paper folds showed a possible gap, but they weren't finished spacers,’ she says. ‘This can show two different gaps by touch.’ Lise closes her eyes and tries the slots, then checks them again. ‘One is wider,’ she says. Mina gives you the fork to carry for another comparison."
+  :use "You show Rami the two-gap fork. ‘I'll leave the box closed,’ he tells Fia. ‘May I show you these two widths by touch?’ ‘Yes,’ says Fia. You give Rami the fork, and he guides her fingers into the wider slot, then the narrower one. ‘The ruler gave us the actual widths,’ he says. Fia tries both slots again. Rami keeps the fork."
+  :result "Rami used the two-gap fork to show Fia a width difference without opening the box."
+  :question "How did Rami show Fia a width difference without opening the box?"
+  :before "Rami had not shown Fia a width difference with the two-gap fork."
+  :after "Rami used the two slots of the two-gap fork to show Fia a width difference by touch."
+  :leave "rami-saab")

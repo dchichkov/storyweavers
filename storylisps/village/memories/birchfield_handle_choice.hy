@@ -1,0 +1,3 @@
+(remember "birchfield-birch-tool-loan-handle-wall-location-marker" "birchfield-handle-choice" "edna-marsh"
+  (when-ending "sample-end" "finish-assisted" "choose-assisted" "‘When I heard handle before, I thought you meant the door,’ Edna says. ‘The arrow helped with the sample, but I still had to ask about the wall. I don't want to guess what your help means either.’ ‘You fit the sleeve,’ Tess says. ‘I hold it steady.’")
+  (when-ending "door-end" "finish-wide" "choose-wide" "‘That card told me to ask you about the wall,’ Edna says. ‘Before that, I thought you meant the door handle. I want to be clear this time: the wide handle is the one I tried without a sleeve?’ ‘Yes,’ Tess says. ‘It needs no fitting help.’"))

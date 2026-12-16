@@ -1,0 +1,11 @@
+(relay "coppermead-25-pond-walk-doormat" "primrose-farah-bakr-rain-hat"
+  :via "ferry-end"
+  :item "blue coir oval"
+  :detail "A small wooden oval has a blue face and a coir back."
+  :offer "On Pond Walk, Safa holds out a small wooden oval with a blue face and a coir back. ‘Our story mat is paper, but this one feels more like the real mat at home,’ she says. Zaki turns it over. ‘And we can carry this one away without moving the real mat!’ Safa slips the oval into your pack. ‘For another story,’ she says."
+  :use "Tariq says, ‘The next crossing must wait for six real drops.’ You show him the blue coir oval. ‘Safa gave me this after her story. She and Zaki had a paper mat in it, not the real mat at home.’ Farah says, ‘If their mat could be paper, our rain can be drawn. Will you take the six drops as fare?’ ‘Six drawn drops it is,’ Tariq says. Farah agrees, and you give him the oval."
+  :result "Tariq and Farah agreed that the drawn drops on the ticket would be fare enough for the next crossing."
+  :question "What fare did Tariq and Farah agree on for the next crossing?"
+  :before "They had not agreed on a fare for the next crossing."
+  :after "They agreed that the six drawn drops on the ticket would be fare enough, without waiting for real rain."
+  :leave "tariq-bakr")

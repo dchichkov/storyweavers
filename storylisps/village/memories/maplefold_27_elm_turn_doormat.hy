@@ -1,0 +1,3 @@
+(remember "maplefold-sami-park-pencil" "maplefold-27-elm-turn-doormat" "tao-park"
+  (when-ending "mat-end" "rail-end" "choose-rail" "‘Sami waited to collect his pencil when I wanted another moment with the card,’ Tao tells Lise. ‘I wanted to see the line and the pad together. I'd like another good look at my own writing, but I don't want the blue edge rubbing on anything.’")
+  (when-ending "tray-end" "cloth-end" "choose-cloth" "‘You gave Sami his pencil back after marking the card for my tray plan,’ Tao tells Lise. ‘I'd want my writing back too, once the cup is away from it. I don't want that wet base near the blue again.’"))

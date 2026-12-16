@@ -1,0 +1,3 @@
+(remember "coppermead-ula-dunn" "coppermead-skip-hay-bowl" "selma-kaur"
+  (when-ending "repair-end" "display-end" "choose-display" "‘I wanted another look at the split, but Ula chose to cover part of it so her sign could stand that day,’ Selma says. ‘June, I would like people to see your bowl too, but it is yours to take home.’")
+  (when-ending "keep-end" "outline-end" "choose-outline" "‘Ula had to let her notice wait so we could keep the split edge visible for another look,’ Selma says. ‘June, I don't want you to have to leave your bowl here just so people can see its shape. I can help with the picture.’"))

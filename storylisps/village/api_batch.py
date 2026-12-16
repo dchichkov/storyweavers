@@ -222,15 +222,19 @@ async def dispatch(client, out, directory, body, budget, *, recover_timeout=Fals
         raise RuntimeError("Previous dispatch unresolved or rejected. No automatic reissue.")
     for retry in range(3):
         amount = reservation(body)
-        if budget_used(out) + amount > budget:
-            raise RuntimeError("Batch budget exhausted, including outstanding reservations")
-        log = directory / f"attempt-{len(attempts) + retry:03d}.json"
-        row = dict(request_sha256=fingerprint, started=time.time(), reserved_usd=amount,
-                   status="pending", request_id=str(uuid.uuid4()))
-        if recover:
-            # Keep the old reservation even if the provider deduplicates the request.
-            row.update(request_id=previous["request_id"], recovery_of=attempts[-1].name)
-        save(log, row)
+        # Reserve atomically when several village families share one campaign.
+        ledger = out.parent if out.name == "rebrief" else out
+        with (ledger / ".budget.lock").open("a") as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            if budget_used(out) + amount > budget:
+                raise RuntimeError("Batch budget exhausted, including outstanding reservations")
+            log = directory / f"attempt-{len(attempts) + retry:03d}.json"
+            row = dict(request_sha256=fingerprint, started=time.time(), reserved_usd=amount,
+                       status="pending", request_id=str(uuid.uuid4()))
+            if recover:
+                # Keep the old reservation even if the provider deduplicates the request.
+                row.update(request_id=previous["request_id"], recovery_of=attempts[-1].name)
+            save(log, row)
         try:
             result = await client.responses.create(**sdk_kwargs(body),
                 extra_headers={"Idempotency-Key": row["request_id"]})

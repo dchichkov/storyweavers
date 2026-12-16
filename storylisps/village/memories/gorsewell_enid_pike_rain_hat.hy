@@ -1,0 +1,3 @@
+(remember "gorsewell-usha-patel-cloth-bag" "gorsewell-enid-pike-rain-hat" "lou-hart"
+  (when-ending "sound-end" "sign-end" "choose-sign" "Lou taps the board. ‘At Meera's rehearsal I missed a word when a knock came over it. Then we tried one knock before her quiet word, and I heard it. Enid, a sign could give an early arrival the welcome even if we're talking.’")
+  (when-ending "quiet-end" "tent-end" "choose-tent" "‘When Meera tried her line with the tin wrapped, I heard her soft last word with no knock over it,’ Lou says. ‘Enid, if we welcome people aloud, let's leave room to hear their answers too. No one should have to wonder if they can join us.’"))

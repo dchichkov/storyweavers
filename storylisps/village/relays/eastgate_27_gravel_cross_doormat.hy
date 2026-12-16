@@ -1,0 +1,11 @@
+(relay "eastgate-27-gravel-cross-doormat" "northmere-kim-ross-notebook"
+  :via "flat-end"
+  :item "the gap stick"
+  :detail "The wooden stick has raised short marks with a wider gap near one end."
+  :offer "At Gravel Cross, Bina holds out a new wooden stick with raised short marks. ‘I made this to show the wider gap I remember near one end of the mat mark.’ ‘This one won't vanish under my pencil,’ Nia says. ‘Could it go with you?’ Bina hands you the stick, and you put it in your pack."
+  :use "Beside the ledge, you tell Kim, Aled and Gita about the mat mark Nia covered and Bina's record. ‘Was the wider gap in the middle?’ Aled asks. Gita guesses it was near an end. You bring out the gap stick. Aled feels the raised marks. ‘Near the end!’ Kim says, ‘Bina's record kept a detail after the mark was covered. I'll tell people where that gap was, as well as why I moved my circle.’ You give Kim the stick."
+  :result "Kim decided to include Bina's remembered gap in the spoken show and received the gap stick."
+  :question "Where did Bina's record place the wider gap in the mat mark?"
+  :before "Kim and the neighbors had not yet used Bina's record to settle where the wider gap was."
+  :after "Bina's record placed the wider gap near one end of the mark."
+  :leave "kim-ross")

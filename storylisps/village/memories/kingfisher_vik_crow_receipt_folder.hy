@@ -1,0 +1,3 @@
+(remember "kingfisher-tara-crow-water-bottle" "kingfisher-vik-crow-receipt-folder" "vik-crow"
+  (when-ending "weight-end" "new-end" "new-choice" "‘Liv nearly missed a word on the page Tara's bottle held flat,’ Vik says. ‘We can't see the old arrow from here at all.’ Tara laughs. ‘And I guessed forward without seeing where the button would land.’ Vik says, ‘I like your idea of a turn we can see.’")
+  (when-ending "fold-end" "old-end" "old-choice" "‘Liv managed to fold her page after its little arrow was rubbed out,’ Vik says. ‘But I don't know the middle of this game, and I can't see the old arrow from here. If you want to check it, I'll wait here.’"))

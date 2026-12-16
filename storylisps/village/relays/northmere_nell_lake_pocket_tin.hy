@@ -1,0 +1,11 @@
+(relay "northmere-nell-lake-pocket-tin" "northmere-23-mirror-turn"
+  :via "standing-end"
+  :item "Bea's bend rattle"
+  :detail "A bead inside a small wooden tube clicks against one end and taps softly against the other, which is padded with cloth, when the tube is tipped."
+  :offer "At Mirror Turn, Bea holds a new wooden tube. ‘After that voice sent me the wrong way, I wanted a sound to say come in. This one only clicks and taps.’ She tips it for you. Bryn says, ‘Those sounds could tell someone when to move in a game.’ Bea offers you the rattle and slips it into your pack."
+  :use "Beside the rack, you give Nell Bea's rattle. ‘Bea made this after a voice sent her the wrong way at the bend,’ you tell Pavel. Nell tips it for a click. ‘That is the boat sailing,’ she says. Pavel says, ‘A whale is coming across its path.’ ‘Wait for the soft tap before it crosses, so the boat can get past,’ Nell says. She tips the rattle for a soft tap. ‘All right,’ Pavel says. ‘The whale will wait for that sound.’"
+  :result "Pavel agreed to wait for the soft tap from the rattle before sending his imagined whale across the boat's path, and Nell received the rattle."
+  :question "What did Pavel agree to wait for before sending his imagined whale across the boat's path?"
+  :before "Pavel had not agreed to wait for a sound before sending his imagined whale across the boat's path."
+  :after "Pavel agreed to wait for the soft tap from the rattle."
+  :leave "nell-lake")

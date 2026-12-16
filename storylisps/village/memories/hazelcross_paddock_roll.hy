@@ -1,0 +1,3 @@
+(remember "hazelcross-paddock-lodge-water-trough-location-marker" "hazelcross-paddock-roll" "pio-kish"
+  (when-ending "near-end" "finish-grass" "choose-grass" "Hana says, ‘It stopped early, but I can give it another push.’ Pio answers, ‘I thought Tofu would go to my tag, but Tofu went to Aki’s paper. Even with the tag near the paper, I couldn't tell what interested Tofu. I won't rule out your short pushes before we try them.’")
+  (when-ending "far-end" "finish-paved" "choose-paved" "‘When you moved Aki’s paper away from my tag, Tofu went to the board. I had expected Tofu to go to the tag. I don't want to guess where the ball will stop without help. Hana, you could stop it at the far mark again,’ Pio says."))

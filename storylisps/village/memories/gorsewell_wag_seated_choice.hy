@@ -1,0 +1,3 @@
+(remember "gorsewell-wag-lead" "gorsewell-wag-seated-choice" "osman-yildiz"
+  (when-ending "balance-end" "finish-greeting" "choose-greeting" "Osman says, ‘Sena went before Meera was ready, and Meera rushed her turn. Later, Meera won the balance game when her counter stayed on the ledge.’ Usha says, ‘Could I take my time about a greeting?’ ‘Of course,’ says Osman. ‘I won't call Wag over.’")
+  (when-ending "aim-end" "finish-picture" "choose-picture" "Osman says, ‘Meera rushed her first turn after Sena went before she was ready. Later, you waited for both players to say ready, and your counter landed on the target.’ Usha says, ‘I'm still not ready for a close greeting. The picture sounds good.’ ‘It's your choice,’ says Osman. ‘Wag can stay with me.’"))

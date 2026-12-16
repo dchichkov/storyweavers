@@ -1,0 +1,11 @@
+(relay "kingfisher-niall-price-satchel" "fernwick-bracken-bothy-lost-mittens-hook-loop"
+  :via "hang-end"
+  :item "the catch strip"
+  :detail "A small cloth strip has a raised metal corner at one end and a loose loop of red thread at the other."
+  :offer "Sue makes a small cloth strip with a raised metal corner at one end and a loose loop of red thread at the other. Zora closes her eyes and runs a finger along it. ‘Both catch me,’ she says. ‘I saw the fold catch, but I didn't see the seam open until afterward. This might help someone ask what was seen and what was felt.’ Sue slips the strip into your pack."
+  :use "Beside the hanging mitten, you tell Sam that Zora saw Niall's satchel fold catch, but didn't see the seam open until afterward. Sam closes their eyes and runs a finger along both ends of the catch strip. ‘Both catch me,’ they say. Mara says, ‘I'll ask Tom what he remembers seeing and feeling. Did he see red thread, or only feel a catch?’ You give Sam the strip; they hold it by the middle."
+  :result "Mara decided to ask Tom whether he saw red thread or only felt a catch, and Sam received the catch strip."
+  :question "What did Mara decide to ask Tom about his mitten memory?"
+  :before "Mara planned to ask Tom what he remembered, but had not decided to distinguish seeing red from feeling a catch."
+  :after "Mara decided to ask what Tom remembers seeing and feeling, to find out whether he saw red thread or only felt a catch."
+  :leave "sam-flint")

@@ -1,0 +1,3 @@
+(remember "primrose-meadow-weather-hut-wind-dial-location-marker" "primrose-meadow-weather-hut-rain-scale-check-weight" "will-day"
+  (when-ending "marker-end" "whole-end" "choose-whole" "‘I was just as sure the marker was blue,’ Tari says. ‘Abel left space for what we didn't know. I don't want a point just for being sure.’ ‘Your two ends are real,’ Will says. ‘But it's up to you to choose the question.’")
+  (when-ending "sketch-end" "ends-end" "choose-ends" "‘I thought that blue square was the marker,’ Tari says. ‘Abel chose not to name it, and now I've made the same sort of guess about the seam.’ ‘You did find two ends,’ Will says. ‘Visitor, which question do you choose?’"))

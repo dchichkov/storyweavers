@@ -1,0 +1,3 @@
+(remember "fernwick-miles-knox-pencil" "fernwick-miles-knox-gloves" "miles-knox"
+  (when-ending "end-long" "picture-end" "picture-choice" "‘Ewan thought my pencil would stay,’ Miles says, ‘but it rolled to the block. It stayed when I turned it along the slope. He might look closely at the hand before he guesses this time. A small wave could give him less to see.’")
+  (when-ending "end-open" "voice-end" "voice-choice" "Miles lowers his voice. ‘Ewan thought my pencil would stay, but it rolled to the block. Beth opened the stop, and it went into the low tray on the next try. He might look past his first answer this time. We could have another one waiting in the box.’"))

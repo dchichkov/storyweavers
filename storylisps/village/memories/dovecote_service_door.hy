@@ -1,0 +1,3 @@
+(remember "dovecote-pantry-boxes" "dovecote-service-door" "cora-yu"
+  (when-ending "finish-stack" "finish-covered" "choose-covered" "‘I lifted the boxes so Em could see the lower lids,’ Cora says. ‘This cover hides my writing, but Anna, you can open it just as I lifted the boxes. If I give you the page, I need to set a limit on my separate note.’")
+  (when-ending "finish-row" "finish-spoken" "choose-spoken" "‘At the board, Em could see every lid when I set the boxes in a row,’ Cora says. ‘If I hand over this page, Anna could see both sides too. I can keep my separate note by speaking, though someone outside might hear the request.’"))

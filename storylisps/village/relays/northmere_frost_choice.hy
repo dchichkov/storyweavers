@@ -1,0 +1,11 @@
+(relay "northmere-frost-choice" "birchfield-basil-two-places"
+  :via "finish-quiet"
+  :item "the look and step stamp"
+  :detail "A small wooden stamp has a raised eye at one end and a raised paw at the other."
+  :offer "Nell offers you a new wooden stamp. ‘I made the eye by mistake when I meant to make two paws,’ she says. ‘But Frost raised its head and looked before it moved to the edge. Could you use both?’ She presses each end against her palm, leaving brief marks. Bryn slips the stamp into your open pack, away from Frost's clear path."
+  :use "You press the eye on your palm. ‘Did Basil go into the box?’ Oona asks. ‘Not yet. That is the look toward it,’ you say. ‘Nell gave me this after Frost looked up and moved to the edge of a box.’ You press the paw for Basil entering. ‘Let’s play a guessing game with separate marks for looks and steps,’ Oona says. ‘I’ll play,’ Iona replies. You hand Oona the stamp, and she tries both ends on her palm."
+  :result "Oona and Iona agreed to a guessing game using the look and step stamp."
+  :question "What did Oona and Iona agree to mark separately in their new guessing game?"
+  :before "Oona and Iona had not agreed to a new guessing game."
+  :after "They agreed to mark looks and steps separately with the stamp."
+  :leave "oona-bell")

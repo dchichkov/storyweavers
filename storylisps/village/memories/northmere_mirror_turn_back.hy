@@ -1,0 +1,3 @@
+(remember "northmere-chair-turn" "northmere-mirror-turn-back" "aled-pond"
+  (when-ending "finish-chair" "walk-dock" "walk-dock" "‘At the shop, Kim was outside while Irma used the chair,’ Aled says. ‘I promised to call Irma and let Kim know when their turn was near. I need to get back to the shop, so I can't walk to Dock Leaf with you. Asha, Orla can go with you.’")
+  (when-ending "finish-call" "walk-apart" "walk-apart" "‘Kim was in the chair at the shop while Irma was outside,’ Aled says. ‘I called Irma by name and she answered. Asha, Orla, say where and when you will meet before you go, so neither of you waits in the wrong place.’"))

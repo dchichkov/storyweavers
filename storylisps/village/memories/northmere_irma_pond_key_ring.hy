@@ -1,0 +1,3 @@
+(remember "northmere-irma-pond-water-bottle" "northmere-irma-pond-key-ring" "irma-pond"
+  (when-ending "sight-end" "close-end" "choose-close" "‘Would a line be enough, Irma?’ Kim asks. ‘When you propped the white card behind my bottle, Luka could see the red oval,’ Irma says. ‘I want to see the shape of my ring that clearly too. A close line could show it.’")
+  (when-ending "sound-end" "wide-end" "choose-wide" "‘When I tapped twice for Luka, I waited for his answer,’ Irma says. ‘If we play again, I want to pick up my ring without picking at it while I wait. Would the wide one leave room for my fingers, Kim?’"))

@@ -1,0 +1,11 @@
+(relay "birchfield-naji-hess-cloth-bag" "kingfisher-leat-road-lifeguard-shed-practice-step-grip-mat"
+  :via "hand-end"
+  :item "the dark edge flap"
+  :detail "A small wooden sign has a dark stripe along its edge and a hinged flap that can cover the words ‘Meet here at noon.’"
+  :offer "On Lime Fold, Mae shows you a small wooden sign with a hinged flap and a dark stripe along one edge. ‘The damp edge didn't hide the words on my paper sign,’ she says. She folds the flap over the words on the wooden one. Naji laughs. ‘That flap hides more than the damp edge did.’ Mae gives you the sign for someone else to try."
+  :use "At the counter, you show Zora the dark edge flap. ‘Mae's paper sign had a damp edge, but its words were clear,’ you say. Zora points to the stripe. ‘Are these words clear too?’ You fold the flap over them. ‘Oh! Like my sign over the invitation,’ she says. ‘Next time I hang a joke sign, I'll ask Vik to check its words and what's underneath before anyone waits there.’ Vik agrees. You give the flap to Zora, who holds it open."
+  :result "Zora agreed to ask Vik to check a joke sign and what it covers."
+  :question "What check did Zora agree to ask Vik to make after she hangs a joke?"
+  :before "Zora had not agreed to ask Vik to check a joke sign and what it covers."
+  :after "Zora agreed to ask Vik to check the joke sign's words and what is underneath before anyone waits there."
+  :leave "zora-fay")

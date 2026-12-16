@@ -1,0 +1,11 @@
+(relay "maplefold-tom-soto-gloves" "coppermead-awning-story"
+  :via "tell-outside"
+  :item "crate-door shelter"
+  :detail "A small wooden model of a shelter has a hinged crate at its entrance that folds in or out."
+  :offer "Tom folds the crate of a new little wooden shelter model across its entrance. ‘I thought a box under the roof meant more room,’ he says. He tries to put a finger through and bumps the crate. ‘It was a door made out of a box.’ He offers you the model as a reminder to check the way in, then tucks it into your pack."
+  :use "At the side awning, you show Nila and Mira the crate-door shelter. ‘Tom pushed a crate across his shelter entrance and blocked the way in,’ you say. Nila folds the crate across the model’s entrance. ‘What if we get in the cafe route during another story? Could either of us raise a hand?’ ‘Yes, then we can move,’ Mira says. Nila says, ‘I’ll stop at the end of the sentence until the route is clear.’ You give Nila the model, and she folds its crate out."
+  :result "Mira and Nila agreed either could signal if they blocked the cafe route, and Nila received the crate-door shelter."
+  :question "What did Mira and Nila add to their pause agreement?"
+  :before "They had not added a blocked cafe route to their pause agreement."
+  :after "Either sister could raise a hand if they blocked the cafe route, and Nila would pause at the end of the sentence until the route was clear."
+  :leave "nila-kaur")

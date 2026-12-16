@@ -1,0 +1,11 @@
+(relay "hazelcross-clock-room-timing-stool-location-marker" "birchfield-reading-room-reading-steps-location-marker"
+  :via "counter-end"
+  :item "Ruth's sun and moon toy"
+  :detail "A yellow wooden sun and a plain brown wooden oval are joined by a short cord."
+  :offer "On Clock Lane, Ruth paints a new wooden sun yellow and ties it to a plain brown wooden oval. She sets the oval beside the sun. ‘That's my wooden moon, holding the welcome down,’ she says. Huw smiles. ‘And the sun was on the welcome, not the marker.’ Ruth offers you the toy. ‘Show someone how my moon helped.’ You open your pack, and she tucks it inside."
+  :use "Beside the counter, you tell Danny how Ruth called the Clock Room marker a wooden moon. ‘Was the sun painted on the marker?’ he asks. You bring out Ruth's toy and set its brown oval beside the yellow sun. ‘The sun was on the welcome. The plain marker held the sheet down.’ Danny laughs. ‘Our marker hid behind books. That one held a welcome down! I'll show someone Ruth's moon.’ He takes the toy."
+  :result "Danny learned that Ruth's sun was on the welcome, not on the marker, and kept her toy to show someone else."
+  :question "How did Danny learn that Ruth's sun was on the welcome rather than on the marker?"
+  :before "Danny had not learned about Ruth's sun and the plain marker."
+  :after "The visitor used Ruth's sun and moon toy to show Danny the difference."
+  :leave "danny-bell")

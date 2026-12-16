@@ -1,0 +1,11 @@
+(relay "primrose-potting-house-kit-bench-key" "coppermead-mika-reading"
+  :via "mika-end"
+  :item "the hinged mayor arch"
+  :detail "Two hinged wooden arms open from a narrow key-sized gap to a wider pot-sized gap."
+  :offer "On Low Meadow, Blythe joins two new wooden arms with a pin. She opens them above the tray, first to a narrow gap, then wider. ‘My arch fitted Abel's key, not my mayor,’ she says. ‘This one can change its mind.’ Abel smiles. ‘Even though the key didn't need a door.’ Blythe offers you the hinged arch for another story. At your invitation, she folds it and slips it into your pack."
+  :use "Beside the cafe table, you show Ren how the hinged mayor arch opens from a narrow gap to a wide one. You tell them how Blythe's pot caught at a paper arch and bumped the crown off the tray. ‘Could I open this wide if I miss a line, so Mika can repeat it?’ Ren asks. ‘Yes,’ Mika says. You hand the arch to Ren, who opens it wide to try the signal. Mika repeats the line."
+  :result "Ren and Mika agreed that the widened arch would signal a missed line in future readings."
+  :question "What signal did Ren and Mika agree to use for a missed line in future readings?"
+  :before "Ren and Mika had not agreed on a signal for a missed line."
+  :after "Ren and Mika agreed that Ren would open the hinged mayor arch wide when they missed a line."
+  :leave "ren-tan")

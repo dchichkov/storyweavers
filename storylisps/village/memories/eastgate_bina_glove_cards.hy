@@ -1,0 +1,3 @@
+(remember "eastgate-nia-gray-rain-hat" "eastgate-bina-glove-cards" "meg-gray"
+  (when-ending "oval-end" "thick-end" "choose-thick" "‘I read eighty at the end of your hat and forgot to check the start,’ Meg says. ‘I don't want to get ahead of the facts again. Bina held the thick card once, and the thin one slipped. Which would you like for your picture?’")
+  (when-ending "strip-end" "thin-end" "choose-thin" "‘You said there was a hat in the boat book now,’ Meg says. ‘Will this picture get a hat too? The thin card slipped when Bina tried it with her gloves; we can ask her about taking them off. No hurry. Which card would you like?’"))

@@ -1,0 +1,3 @@
+(remember "kingfisher-peg-two-sides" "kingfisher-inventory-not-ownership" "zora-fay"
+  (when-ending "finish-hang" "return-tin" "return-tin" "Zora says, ‘The note I wrote said to turn the practice tag to see the other side. That was for the tag, not Sue’s tin. Please give the tin back if Sue wants it; I don’t need to see inside.’")
+  (when-ending "finish-flat" "loan-tin" "loan-tin" "‘Could we wait to write the loan note until Sue chooses?’ Zora asks. ‘The card recorded the red circle we’d seen, not a side we could see then. I don’t want the loan note to sound like permission before Sue gives it.’"))

@@ -1,0 +1,11 @@
+(relay "maplefold-menswear-fitting-step-grip-mat" "maplefold-red-sill-grocer-kit-price-holder"
+  :via "turns-end"
+  :item "the shelf-and-left pointer"
+  :detail "A small wooden pointer has a shelf marked on one face and a left arrow on the other."
+  :offer "Tom brings a new wooden pointer from his pocket. One face has a shelf marked on it; the other has a left arrow. ‘I heard left when you said shelf,’ Moss tells him. ‘I could have used those two sides.’ Tom offers it to you. ‘Someone else might want time to choose which word they mean.’ He slips the pointer into your pack."
+  :use "While Moss holds the apple card, you show Rin the pointer. ‘Moss heard left when Tom said shelf in the traffic,’ you explain. ‘I nearly went the wrong way,’ Moss says. ‘Then let's use the faces when words might get lost,’ Rin says. ‘Shelf means wait. The arrow means a price is left to call. No calling while the shelf shows.’ ‘Agreed,’ says Moss. You give Rin the pointer, and they hold up the shelf face."
+  :result "Rin and Moss agreed to wait to call the apple price again while the shelf face of the pointer shows."
+  :question "What rule did Rin and Moss make for calling the apple price?"
+  :before "Rin and Moss had not made a rule using the shelf-and-left pointer."
+  :after "They agreed not to call the apple price while the shelf face of the pointer shows."
+  :leave "rin-dan")

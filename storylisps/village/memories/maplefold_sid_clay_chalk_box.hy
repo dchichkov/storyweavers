@@ -1,0 +1,3 @@
+(remember "maplefold-sid-help" "maplefold-sid-clay-chalk-box" "sid-clay"
+  (when-ending "tao-end" "game-end" "choose-game" "‘A surprise turn? I might never get to Elm Turn,’ Moss says. Sid says, ‘Tao taught me to cover the torn edge of my label myself, so I could keep my writing. I’d like to keep this line too. The wrong point could make the game fun.’")
+  (when-ending "lise-end" "route-end" "choose-route" "‘Would people know which way to go with two arrows?’ Lise asks. Sid says, ‘I was glad I could save my own writing when you made the new label. I’d like to keep the way back here too, if a second arrow can make the route clear.’"))

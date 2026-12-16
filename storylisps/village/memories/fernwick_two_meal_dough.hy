@@ -1,0 +1,3 @@
+(remember "fernwick-miles-scrape-practice" "fernwick-two-meal-dough" "miles-knox"
+  (when-ending "end-clear" "finish-hold" "choose-hold" "Miles says, ‘Last time I collected the practice paste, Beth got the clear board for her paper. If the later portion goes in the bowl first, I’ll have more board free to work on the early one. What do you think, Ewan?’")
+  (when-ending "end-show" "finish-shape" "choose-shape" "Miles says, ‘Beth had to wait while you checked the line I left on the board. If I make both portions different shapes, you can look at them on their trays and tell them apart without keeping the board in use. What do you think, Ewan?’"))

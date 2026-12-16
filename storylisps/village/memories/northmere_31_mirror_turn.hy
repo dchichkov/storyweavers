@@ -1,0 +1,3 @@
+(remember "northmere-basin-sports-hut-medal-hook-loop" "northmere-31-mirror-turn" "celia-cruz"
+  (when-ending "beat-end" "hand-end" "choose-hand" "‘Not quite yet,’ Celia says. ‘In Bea's beat round, Bryn couldn't hear the quiet loop move, so I told them where it went. I don't want anyone guessing when I'm ready for the parcel, either. I'll say when I can take it.’")
+  (when-ending "word-end" "table-end" "choose-table" "Celia taps the table's edge. ‘Not just anywhere, please. In Bea's word round she said to put the loop beside the counter on the mat. That gave Bryn a place to find it. A clear place here would help me, too.’"))

@@ -1,0 +1,3 @@
+(remember "eastgate-market-repair-shed-brass-tray-sorting-scoop" "eastgate-ned-lloyd-key-ring" "reem-moss"
+  (when-ending "scoop-end" "board-end" "choose-board" "‘I couldn't show Ciro his picture from the corner; the bend hid him,’ Reem says. ‘I asked you to tell him I wanted to show it to him. Faris, we can help get the bird ready, and you can make it go yourself.’")
+  (when-ending "paper-end" "water-end" "choose-water" "‘I folded Ciro's card gently and asked you to tell him I was keeping it,’ Reem says. ‘Your bird is paper too, Faris, and you said water might make it soft. If you try the water, we can set it near you, so you can get it back yourself.’"))

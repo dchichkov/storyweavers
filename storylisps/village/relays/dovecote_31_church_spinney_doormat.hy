@@ -1,0 +1,11 @@
+(relay "dovecote-31-church-spinney-doormat" "dovecote-nell-reed-pocket-tin"
+  :via "jo-end"
+  :item "the hidden sun mat"
+  :detail "A small cloth mat says WIPE on one side and has a stitched sun on the other."
+  :offer "Tari stitches a little cloth mat with WIPE on one side and a sun underneath. ‘Emmett was reaching for sun when I called him,’ she says. ‘My paper mat hid the counter instead.’ Emmett grins. ‘This one could hide a sun.’ Tari offers it to you for a guessing game and slips it into your pack."
+  :use "You lay the mat WIPE side up on your palm and tell Jo and Ivo how Tari hid a counter under a paper mat. ‘What is on the other side?’ you ask. ‘A sun,’ Jo says. ‘Shade,’ says Ivo. They agree that whoever is wrong will pretend to wipe tiny boots. You turn the mat over, showing the stitched sun. ‘Two very small boots,’ Ivo says, pretending to wipe them in the air. You give him the mat."
+  :result "Jo guessed that a sun was on the other side, and Ivo pretended to wipe tiny boots."
+  :question "What did Ivo do after Jo guessed what was on the other side of the mat?"
+  :before "Jo and Ivo had not guessed what was on the other side of the mat."
+  :after "Ivo pretended to wipe tiny boots."
+  :leave "ivo-daw")

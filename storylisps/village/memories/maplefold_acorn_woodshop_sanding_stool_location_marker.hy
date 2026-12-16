@@ -1,0 +1,3 @@
+(remember "maplefold-table-mark" "maplefold-acorn-woodshop-sanding-stool-location-marker" "mina-soto"
+  (when-ending "correct-end" "return-end" "choose-return" "‘I once marked the far line instead of the near one,’ Mina tells you. ‘Lise caught it before any work was done. I do not want her guessing which bit to sand now, either. What else could she use to mark her work?’")
+  (when-ending "turn-end" "extension-end" "choose-extension" "‘I put the right mark on the back of my card after I marked the wrong line,’ Mina tells you. ‘Lise checked it before any work was done. I do not want her guessing which bit to sand now, either. What do you think?’"))

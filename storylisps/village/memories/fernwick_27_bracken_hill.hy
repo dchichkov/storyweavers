@@ -1,0 +1,3 @@
+(remember "fernwick-27-bracken-hill-doormat" "fernwick-27-bracken-hill" "miles-knox"
+  (when-ending "sight-end" "map-end" "choose-map" "Miles laughs. ‘Ewan saw white when the red face was against the board. Even knowing to look for red didn't help. I nearly expected the board to explain itself. If we leave that wrong line showing, the arrow could help a reader find the street instead of our door.’")
+  (when-ending "sound-end" "game-end" "choose-game" "‘Those two taps came back off the stone,’ Miles says. ‘Ewan thought someone else had tapped too, so I added a wave. I'd have given the echo a point for confusing Ewan. Here, he could give a point for finding his wrong turn on purpose.’"))

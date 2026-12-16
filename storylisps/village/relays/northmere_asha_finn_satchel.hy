@@ -1,0 +1,11 @@
+(relay "northmere-asha-finn-satchel" "hazelcross-femi-blake-square"
+  :via "side-end"
+  :item "blue point loop"
+  :detail "A white cloth tab with a blue arrow stitched along its edge hangs from a gray loop by a cord."
+  :offer "On Dock Leaf, Orla stitches a blue arrow along the edge of a white cloth tab and ties it to a gray loop with a cord. ‘I thought the blue was a thread in the satchel,’ she says. Asha checks the point and nods. ‘The arrow was on the slip.’ Orla offers you the loop so her correction can travel too. You agree, and she slips it into your pack."
+  :use "You tell Femi how Orla mistook a blue edge for a thread in Asha's satchel. ‘Was it?’ he asks. ‘No. Asha lifted the bag, and the blue stayed with a slip. It was an arrow.’ You show Orla's blue point loop. Deniz says, ‘Our card has a blue mark from the paint. Someone might think an arrow on it belongs to the sign. I'll make a separate arrow tab for the front edge instruction.’ You give Deniz the loop; they hold it beside Femi's square."
+  :result "Deniz received Orla's loop and decided to make a separate arrow tab for the front edge instruction."
+  :question "What did Deniz decide to make for the front edge instruction after seeing Orla's blue point loop?"
+  :before "Deniz had not decided to make a separate arrow tab for the front edge instruction."
+  :after "Deniz decided to make a separate arrow tab for the front edge instruction."
+  :leave "deniz-lowe")

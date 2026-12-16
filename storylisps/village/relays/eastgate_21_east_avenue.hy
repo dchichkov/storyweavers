@@ -1,0 +1,11 @@
+(relay "eastgate-21-east-avenue" "eastgate-market-box-office"
+  :via "tray-end"
+  :item "the curve swatch"
+  :detail "A soft cloth swatch has a curved line and a straight line stitched across it, with the straight line outside the curve at the far end."
+  :offer "Reem stitches a broad curve and a straight line beside it on a fresh cloth swatch. At the far end, the straight line sits outside the curve. ‘Like the strip and the pencil mark,’ she says. Enzo smiles. ‘That end needs work. This one can travel.’ Reem offers you the swatch; you open your pack, and she slips it inside."
+  :use "Under the low eaves, you unfold the curve swatch beside Bina, keeping it clear of her wet picture. ‘Perhaps your blue needs a straight edge too,’ you joke. Bina frowns. ‘You want me to change it?’ ‘No, sorry. Look: this is Enzo's strip beside his curve. At the far end the strip is outside the line.’ You give her the swatch. She holds it up and smiles. ‘My next picture can be the place where those two lines part.’"
+  :result "Bina received the curve swatch and decided to paint the place where its two lines part."
+  :question "What did Bina decide to paint after seeing the curve swatch?"
+  :before "Bina had not decided to paint the place where the two lines on the swatch part."
+  :after "Bina decided to paint the place where the two lines on the swatch part."
+  :leave "bina-gray")

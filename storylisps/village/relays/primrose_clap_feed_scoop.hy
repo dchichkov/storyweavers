@@ -1,0 +1,11 @@
+(relay "primrose-clap-feed-scoop" "northmere-celia-cruz-satchel"
+  :via "low-end"
+  :item "the stone rattle"
+  :detail "Two little stones are sealed inside a clear tube."
+  :offer "Arno puts two fresh little stones into a clear tube and closes it tight. He shakes it beside his ear. ‘The stones in my tin nearly made Blythe look for Clap,’ he says. ‘This one might fool somebody too, without another grain bag getting tipped.’ Blythe listens and smiles. Arno hands you the new tube, and you put it in your pack."
+  :use "While Bea tries another flap, you shake the stone rattle behind your hand. ‘My seeds again?’ Pavel says, holding his pocket still. You shake it again, then show him the tube and tell him how Arno's stones made Blythe think of Clap. ‘Bea, use it for a pretend spill,’ Pavel says. ‘I'll check my packet before asking for the tray.’ Bea takes the rattle. ‘I might fool you twice,’ she says."
+  :result "Pavel agreed to check his packet when Bea uses the stone rattle for a pretend spill."
+  :question "What did Pavel agree to do when Bea uses the stone rattle for a pretend spill?"
+  :before "Pavel had not agreed to check his packet when Bea uses the stone rattle for a pretend spill."
+  :after "Pavel agreed to check his packet before asking for the tray."
+  :leave "bea-cruz")

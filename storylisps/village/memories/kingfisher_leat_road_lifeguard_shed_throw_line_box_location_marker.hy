@@ -1,0 +1,3 @@
+(remember "kingfisher-leat-road-lifeguard-shed-towel-hook-loop" "kingfisher-leat-road-lifeguard-shed-throw-line-box-location-marker" "eli-fay"
+  (when-ending "remember-end" "tray-end" "choose-tray" "‘Niall caught our game card with his finger and it slid off the tray,’ Eli tells you. ‘This card could go over an edge too. Would the screen keep it on the tray when the breeze comes?’")
+  (when-ending "new-end" "edge-end" "choose-edge" "Eli steps back from the board. ‘In my island game, the card was the boat. It stopped on the tray, where everyone could see it, and the loop stayed on the ledge. Can we make this card easy to see too?’"))

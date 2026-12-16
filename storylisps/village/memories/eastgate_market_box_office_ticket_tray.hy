@@ -1,0 +1,3 @@
+(remember "eastgate-market-box-office-ticket-tray-sorting-scoop" "eastgate-market-box-office-ticket-tray" "jem-nash"
+  (when-ending "map-end" "return-end" "choose-return" "‘Bina nearly rubbed out her drawing before she made it a map,’ Jem says. ‘I nearly rubbed out your width, Enzo. I don't want to rub that faint end away while I sort.’ Enzo says, ‘I'd rather carry the line than risk losing the end.’")
+  (when-ending "game-end" "loan-end" "choose-loan" "Jem says, ‘Bina cut her drawing for a game and found her list was in two pieces. That makes me want both ends of your width on the same piece of paper. I'll leave the strip clear for your copy, Enzo, if you can wait while I sort.’"))

@@ -1,0 +1,11 @@
+(relay "hazelcross-lena-vega-pencil" "northmere-pavel-cruz-water-bottle"
+  :via "end-bea"
+  :item "Lena's folding block"
+  :detail "A hinged wooden block has a dot on one outside face and a row of five circles inside: three large circles between two small ones."
+  :offer "Santi holds up a new hinged wooden block. ‘Can it have a door too?’ he asks. Lena draws a dot on one outside face and copies her row of circles inside. Huw closes it and shows you the blank face. ‘Someone could guess what that hides,’ he says. ‘Take it for another show,’ Lena says. Santi slips the block into your pack."
+  :use "‘Turn the card,’ you answer Bea. You show Pavel the closed block, blank face out, and tell him Lena drew Santi's row of circles on it. ‘I think turning it will bring them back,’ Pavel says. He turns it: a dot appears. He opens it and finds the five circles inside. Bea laughs. ‘I'll ask the audience whether to turn or open it first!’ Pavel hands her the block; she holds it in her free hand, keeping the bottle upright."
+  :result "Pavel guessed wrong, and Bea took the folding block for her show."
+  :question "What did Pavel discover when he tested the blank face of Lena's folding block?"
+  :before "Pavel had not tested the blank face of Lena's folding block."
+  :after "Turning the block showed a dot; opening it revealed the row of circles inside."
+  :leave "bea-cruz")

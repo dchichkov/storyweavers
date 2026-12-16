@@ -1,0 +1,3 @@
+(remember "fernwick-register-three-turns" "fernwick-mara-new-agreement" "tom-gill"
+  (when-ending "order-end" "carry-separately" "carry-separately" "‘When Hal wrote red, blue, green, you followed it just as it was, Mara,’ Tom says. ‘At the door I need my words to be that clear too. I can carry the panel and tell Hal when I’m ready for him to take it.’")
+  (when-ending "total-end" "mara-carries" "mara-carries" "‘Hal wrote only THREE TURNS, so you made a new order, Mara,’ Tom says. ‘We can’t write down now when someone will need the way. I can watch and tell you when to pause while you carry both pieces.’"))

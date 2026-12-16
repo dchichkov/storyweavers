@@ -1,0 +1,3 @@
+(remember "fernwick-two-meal-dough" "fernwick-wool-work" "miles-knox"
+  (when-ending "finish-shape" "finish-fold" "choose-fold" "‘Both dough portions still need baking later,’ Miles says. ‘Let’s collect these scraps now, before the next work. Beth, we can fold the cloth slowly and check inside before I carry it to the tray.’")
+  (when-ending "finish-hold" "finish-sleeve" "choose-sleeve" "Miles says, ‘I still have the later dough to shape, as well as baking to do. Let’s make the sleeve at the far board and leave the scraps until we have time to gather them carefully.’ ‘The scraps would still need collecting,’ Ewan says."))

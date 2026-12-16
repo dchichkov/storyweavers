@@ -1,0 +1,11 @@
+(relay "eastgate-milk-row-meeting" "eastgate-25-milk-row-doormat"
+  :via "folded-end"
+  :item "tree loop"
+  :detail "A soft cord tied into a loop can be shaped into a tree with a narrow trunk and a rounded crown."
+  :offer "Back on Milk Row, you tie a new length of soft cord into a loop and try to make a straight edge with it. The cord bends instead. Thinking of Ned's chosen tree, you pinch the loop into a trunk and round the rest into a crown. ‘That might be worth keeping,’ you say. The tree loses its shape as you lift it, but the loop slips neatly into your pack."
+  :use "Beside Mel's box, you shape the tree loop on the paving and explain that Ned chose to show a tree at the meeting. Your trunk spreads apart. ‘Pinch it closer,’ Mel says, showing you; the crown rounds out. Enzo watches. ‘I'll use that tree shape as a frame for my drawing,’ he says. You offer him the loop, and he slips it over his wrist while holding his board."
+  :result "Mel showed how to shape the tree loop, and Enzo received it for a drawing frame."
+  :question "What shape did Enzo decide to use as a frame for his drawing?"
+  :before "Enzo had not decided to use a tree shape as a frame."
+  :after "Enzo decided to use the tree shape as a frame for his drawing."
+  :leave "enzo-lane")

@@ -1,0 +1,3 @@
+(remember "dovecote-pear-tree-kiln-dust-porch" "dovecote-spinney-seed-house-kit-inventory-board" "tari-okoro"
+  (when-ending "sight-end" "lend-billy" "choose-window" "‘Does the side matter that much?’ Emmett asks. ‘It did on the Dust Porch,’ Tari says. ‘Jo's blue card was only an edge from the path until you and Jo raised it. Billy's place at the window matters too; don't make his view a guess.’")
+  (when-ending "sound-end" "lend-emmett" "choose-note" "‘Why tell Emmett about the note first?’ Billy asks. ‘I mistook Jo's boot for the bell on Church Spinney,’ Tari says. ‘Later, I heard Jo ring it on the Dust Porch. Your note gives Emmett what you wrote when the rain began, not what you guessed later.’"))

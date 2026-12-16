@@ -1,0 +1,11 @@
+(relay "kingfisher-counter-third-cup" "kingfisher-willow-fuel-shed-scoop-shelf-stock-slip"
+  :via "new-end"
+  :item "third-cup loop cord"
+  :detail "The cord has two long loops and two equal short loops; the short loops laid end to end match one long loop."
+  :offer "Back on Dock End, Eli’s words come back to you: ‘Please tell me what we choose before you pour it.’ Salma agreed that no one would add to a cup without its person knowing. She also showed how two equal halves made the whole third portion. From your own cord, you knot two long loops and two equal short loops; together, the short loops match a long one. You put the loop cord in your pack."
+  :use "You line up the short loops against a long one and give the cord to Mo. ‘Four turns?’ Liv asks. You tell them how Salma showed two halves making one portion, and how Eli asked to hear the choice before Salma poured. ‘Could I point twice as one turn before I choose?’ Mo asks. ‘Yes,’ Liv says. ‘Eli wanted to hear the choice first. I reached in too soon, so I’ll wait through both points.’"
+  :result "Liv agreed to let Mo point twice as one turn before asking for a choice, and Mo received the loop cord."
+  :question "What rule did Liv and Mo agree for Mo's next turn?"
+  :before "Liv and Mo had not agreed on a rule for two points before Mo's choice."
+  :after "Mo could point twice as one turn, and Liv would wait through both points before asking for a choice."
+  :leave "mo-aster")

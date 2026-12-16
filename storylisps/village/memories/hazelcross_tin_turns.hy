@@ -1,0 +1,3 @@
+(remember "hazelcross-deniz-lowe-satchel" "hazelcross-tin-turns" "pio-kish"
+  (when-ending "visitor-end" "slow-end" "slow-choice" "‘Oded, you gave me the painted path at Long Paddock, and I had time to study the little boots,’ Pio says. ‘I’d like to give you time in return. I can pause between taps, with the cards in the tray.’")
+  (when-ending "pio-end" "show-end" "show-choice" "‘When you showed me the painted boots at Cross Piece, Oded, you told me which was bigger,’ Pio says. ‘I could see what you meant. I can show a card with each tap, so you can count what you see too.’ ‘One with each tap,’ Deniz says, ‘not afterward.’"))

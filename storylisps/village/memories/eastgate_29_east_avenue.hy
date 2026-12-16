@@ -1,0 +1,3 @@
+(remember "eastgate-titch-timing" "eastgate-29-east-avenue" "bina-gray"
+  (when-ending "finish-now" "near-end" "choose-near" "Bina says, ‘When Jem checked the seed after our quiet wait, Titch stayed on the near perch. That doesn't tell us where Titch will go now.’ Jem says, ‘But a shorter way to the food might help.’")
+  (when-ending "finish-wait" "far-end" "choose-board" "‘Last time I stepped away, Jem had postponed the seed check,’ Bina says. ‘Titch stayed on the near perch, but we didn't see the check. Here, if the places stay apart, we can watch where Titch goes.’ Jem says, ‘And the food may have to wait.’"))

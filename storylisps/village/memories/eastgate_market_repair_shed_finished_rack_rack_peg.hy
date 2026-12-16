@@ -1,0 +1,3 @@
+(remember "eastgate-23-market-walk-doormat" "eastgate-market-repair-shed-finished-rack-rack-peg" "ciro-lane"
+  (when-ending "fold-end" "reset-end" "choose-reset" "‘When you opened Reem's folded card, she got to see both sides, just as I wanted,’ Ciro says. ‘She didn't get to see my move before the wind stopped me. We could put the counter back so she can see it now.’")
+  (when-ending "arrow-end" "stay-end" "choose-stay" "Ciro says, ‘Reem saw the arrow beside her card before I called her, but she still followed it at her own pace. We didn't have to start that return again. We could leave the counter at the rim and play from there too.’"))

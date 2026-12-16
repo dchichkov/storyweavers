@@ -1,0 +1,3 @@
+(remember "primrose-stack-first" "primrose-23-low-meadow" "farah-bakr"
+  (when-ending "finish-stack" "chalk-end" "choose-chalk" "‘At the Board Room, I put the picture tray on top so Blythe could reach her card without moving another tray,’ Farah says. ‘Tariq, could we make a game here without moving your torn paper and still follow your arrows?’")
+  (when-ending "finish-card" "paper-end" "choose-paper" "‘At the Board Room, we lifted the trays instead of pulling the picture card from underneath,’ Farah says. ‘Zo put it on a stand, and I put the trays back. Tariq, what if we lift your paper too, so the edge doesn't tear again?’"))

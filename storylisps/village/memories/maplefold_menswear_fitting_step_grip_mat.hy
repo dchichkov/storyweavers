@@ -1,0 +1,3 @@
+(remember "maplefold-fruit-view" "maplefold-menswear-fitting-step-grip-mat" "moss-dan"
+  (when-ending "finish-shelf" "counter-end" "choose-counter" "‘At the grocer, Tom could see the mark from the customer place after I put the fruit back on the shelf,’ Moss says. ‘The mat must not hide the address or the arrow here. Would a corner hold the card and still leave enough showing?’")
+  (when-ending "finish-tray" "tray-end" "choose-tray" "Tom says, ‘The counter would be easier to reach.’ Moss laughs. ‘At the grocer, you could see the red mark from the customer place with all three fruits in the tray. Could I see the address and the arrow over this edge too?’"))

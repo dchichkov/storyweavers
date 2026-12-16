@@ -1,0 +1,11 @@
+(relay "primrose-queue-rule-turn" "primrose-dandy"
+  :via "arch-end"
+  :item "red-and-blue knot cord"
+  :detail "The cord has a red knot at one end and a blue knot at the other."
+  :offer "On Low Meadow, you remember Blythe saying, ‘Then both get nearer,’ and Zo saying, ‘Then red could reach its end.’ The two proposed rules gave the counters different turns. With yarn from your pack, you tie a red length to a blue one and knot each free end. The little cord could carry both ideas without borrowing the game. One knot catches on the pack as you tuck it inside."
+  :use "Beside the board, you show Tariq the knot cord. ‘Sixty centimetres of game!’ you joke. Tariq squints. ‘That can't be sixty either. Are those spaces to count?’ You explain that Zo and Blythe proposed one move for each counter, or two moves that can both go to one counter. You tap each knot once, then red twice. ‘No measuring this time. Which turn would you play?’ Tariq takes the cord and taps each knot. ‘One move each. Your sixty centimetres can wait its turn.’"
+  :result "Tariq chose one tap for each knot and received the red-and-blue knot cord."
+  :question "Which two-move turn did Tariq choose with the red-and-blue knot cord?"
+  :before "Tariq had not chosen a turn with the cord."
+  :after "Tariq chose one tap for each knot."
+  :leave "tariq-bakr")

@@ -1,0 +1,11 @@
+(relay "eastgate-reem-receipt-marks" "northmere-frame-two-marks"
+  :via "finish-frame"
+  :item "Reem's mark wire"
+  :detail "The wire has a circle at one end and a straight line at the other, showing the two selected receipt marks."
+  :offer "On East Avenue, Reem bends a new piece of wire into a circle with a straight tail. ‘The circle was on my desk receipt; the line was on the separate collection receipt,’ she says. Faris points to the tail. ‘Not proof of collection for the circle parcel.’ Reem offers you the wire as a reminder to compare marks without mixing their meanings. She slips it into your pack."
+  :use "Beside the frame, you show Reem's mark wire and explain that the line marked a collection receipt for a different parcel. ‘Was the line like my two?’ Asha asks. You hold the straight end beside her piece without touching it: one line on the wire, two on the piece. Orla points to her single edge line. Bryn says, ‘I’ll use the wire to show the next learner a line can mark a receipt or a practice piece, but it doesn’t mean the same thing.’ You give Bryn the wire."
+  :result "Bryn received Reem's mark wire and chose a new comparison for the next learner."
+  :question "What comparison did Bryn choose to show the next learner using Reem's mark wire?"
+  :before "Bryn had not chosen a comparison using Reem's mark wire."
+  :after "Bryn chose to show that a single line can mark a receipt or a practice piece."
+  :leave "bryn-lake")

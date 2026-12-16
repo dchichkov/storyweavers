@@ -1,0 +1,11 @@
+(relay "alderbank-wren-weigh-house-grain-hatch-location-marker" "alderbank-wren-weigh-house-kit-inventory-board"
+  :via "turns-end"
+  :item "the five-to-nine stick"
+  :detail "A small wooden stick has five marks labeled five through nine, with four spaces between them."
+  :offer "Morgan makes a new wooden stick with five marks, labeling them five through nine. ‘A pocket version of our strip,’ they say. Ada counts the spaces. ‘Four. A nine wide one might need a bigger pocket.’ Morgan offers it to you. ‘It might settle an argument about an end and a width.’ You open your pack, and they slip the stick inside."
+  :use "‘Nine things on your list,’ you say. ‘I saw a nine.’ Ada laughs. ‘I haven't counted the things. Have you been reading the end again?’ You bring out the five-to-nine stick. ‘This end,’ you say. Ada takes the stick. ‘I'll keep it for our next guess at a count. Check both ends next time.’"
+  :result "Ada received the five-to-nine stick and decided to keep it for the next guess at a count."
+  :question "What did Ada decide to keep for the next guess at a count?"
+  :before "Ada had not decided to keep the five-to-nine stick for the next guess at a count."
+  :after "Ada decided to keep the five-to-nine stick for the next guess at a count."
+  :leave "ada-firth")

@@ -1,0 +1,11 @@
+(relay "kingfisher-31-leat-road" "kingfisher-sue-hale-gloves"
+  :via "folding-end"
+  :item "the uneven cloth strip"
+  :detail "The narrow cloth strip has one end wider than the other."
+  :offer "Sue cuts a new strip of spare cloth by eye, then bends it across so its ends meet. One corner sticks out, just as it did on her test scrap. ‘I thought I could see the difference before folding it,’ she says. ‘Perhaps someone else would like to try.’ You hold your pack open, and Sue slips the uneven cloth strip inside."
+  :use "You give Sue the uneven cloth strip beside the boat in its tray. ‘This isn't the first boat fold,’ she tells Niall. ‘I cut a scrap by eye and its ends didn't match. Watch.’ She folds the strip, matching one corner; the other corners do not meet. She gives Niall the strip. He folds it again. ‘One end is wider. I'll compare the ends after I cut a strip by eye,’ he says, and keeps it."
+  :result "Sue showed Niall how the uneven cloth strip's ends reveal its different widths, and he kept it."
+  :question "What did Sue show Niall by folding the uneven cloth strip?"
+  :before "Sue had not shown Niall what the uneven cloth strip's ends reveal."
+  :after "Sue showed Niall that comparing the ends reveals their different widths."
+  :leave "niall-price")

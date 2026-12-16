@@ -1,0 +1,3 @@
+(remember "birchfield-naji-hess" "birchfield-25-lime-fold-doormat" "anwar-hess"
+  (when-ending "mend-end" "boat-end" "choose-boat" "‘Will you let me show my ending?’ Naji asks. Anwar says, ‘When we bound your kite, you told me not to tie it too tight. I left it a little loose. I can leave you room here, too.’ He keeps his hands at his sides.")
+  (when-ending "keep-end" "voice-end" "choose-voice" "Anwar rubs his thumb along his sleeve. ‘You left the kite's break open and drew the chip and notch. I wanted to tie it at once.’ Naji asks, ‘And my story?’ ‘Your beginning stays,’ Anwar says. ‘I'd like a turn at the end.’"))

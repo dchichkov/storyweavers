@@ -1,0 +1,3 @@
+(remember "alderbank-mina-dari-satchel" "alderbank-close-two-neighbors" "mina-dari"
+  (when-ending "old-end" "finish-row" "choose-wren" "Mina taps twice on the bench. ‘I was sure the stone went to the edge, but Nora didn't recognize it. My sketch helped her remember. If Kit speaks before Mara, I can write his answer before hers gives me ideas about what he might say.’")
+  (when-ending "new-end" "finish-wren" "choose-row" "‘Nora didn't recognize my first try at the old middle, so we made a new one,’ Mina says. ‘If Mara speaks before Kit, I can write her answer before his gives me ideas about what she might say.’"))

@@ -1,0 +1,3 @@
+(remember "gorsewell-jemal-sides" "gorsewell-29-gorse-way-doormat" "jemal-kade"
+  (when-ending "same-end" "line-finish" "choose-line" "Jemal says, ‘Enid came beside me so we could both use left and right for the box. The blocks stayed put.’ He keeps his hand clear of the drawing. ‘Eva shouldn't have to move just so I can see its edge.’ You suggest hanging it where both can see.")
+  (when-ending "color-end" "tray-finish" "choose-tray" "‘Red place, blue place,’ Jemal says. ‘Enid and I named them while we stayed opposite each other. Left alone wasn't enough.’ He keeps his hand off Eva's drawing. You suggest spreading it out, so Eva can show him the crossing lines without either having to change sides."))

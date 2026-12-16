@@ -1,0 +1,11 @@
+(relay "birchfield-marker-clear-view" "hazelcross-costume-pause"
+  :via "finish-tie"
+  :item "the marker loop"
+  :detail "A small string loop has a single knot on one side."
+  :offer "On Birch Walk, you tie a fresh length of string into a small loop with one knot. Ari saw the marker on its shelf before Anwar set the parcel over it, then could no longer see it. The loop can stand for the empty stand, the knot for the marker. You tuck it into your pack."
+  :use "You show Femi the marker loop, covering the knot with your thumb. You tell him Ari could see the empty stand, but still checked the actual marker after the arrangement changed. Femi takes the loop. ‘Before I take the costume inside, I’ll ask Deniz to check the marked edge from outside, not just the hanger.’ ‘I can do that,’ Deniz says."
+  :result "Femi promised to ask Deniz to check the actual marked edge from outside before taking the costume in, and received the marker loop."
+  :question "What did Femi promise to ask Deniz to check before taking the costume inside?"
+  :before "Femi had not made a new promise about checking the marked edge from outside."
+  :after "Femi promised to ask Deniz to check the actual marked edge from outside, not just the hanger."
+  :leave "femi-blake")

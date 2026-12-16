@@ -1,0 +1,3 @@
+(remember "dovecote-tim-dean-tally-beads" "dovecote-pantry-board-alias" "anna-yu"
+  (when-ending "open-end" "finish-link" "choose-link" "‘Billy said he wouldn't add one to his eight just because he liked the answer,’ Anna says. ‘I don't want these two names adding a box to the count either. Cora's link would let us keep both names clear.’")
+  (when-ending "shade-end" "finish-merge" "choose-merge" "‘Billy could see only seven from the near place after Tim chose shade,’ Anna says. ‘He found the eighth from the side. If we keep just one entry here, we can still check the second name and its B mark in the archive.’"))

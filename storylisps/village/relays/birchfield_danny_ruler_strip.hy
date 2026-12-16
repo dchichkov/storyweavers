@@ -1,0 +1,11 @@
+(relay "birchfield-danny-ruler-strip" "birchfield-empty-rack"
+  :via "hold-end"
+  :item "the three-and-five cord"
+  :detail "The cord has nine knots making eight spaces, with the fourth knot larger than the others."
+  :offer "On Birch Walk, Lee ties a new cord with nine knots and tries to count its eight spaces with their eyes closed. ‘Nine!’ they say, then open their eyes. ‘I counted the first knot too.’ They make the fourth knot larger. ‘Three spaces before it, five after, just like Danny's check. Could you show someone how to count them?’ You hold your pack open, and Lee tucks the cord inside."
+  :use "Beside the covered stock box, you offer Noel Lee's cord and ask him to count its spaces with his eyes closed. ‘Nine,’ he says. You guide his finger from the first knot across three spaces to the larger knot, then across five more. ‘Eight! I counted the starting knot,’ he says. ‘I'll offer customers that challenge while they wait for a check.’ You give Noel the cord, and he coils it in his hand."
+  :result "Noel decided to offer waiting customers the counting challenge with the cord."
+  :question "What counting challenge did Noel decide to offer waiting customers?"
+  :before "Noel had not decided to offer waiting customers a cord counting challenge."
+  :after "Noel decided to ask waiting customers to count the spaces on the cord with their eyes closed."
+  :leave "noel-kim")

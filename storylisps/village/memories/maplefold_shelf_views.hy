@@ -1,0 +1,3 @@
+(remember "maplefold-27-elm-turn-doormat" "maplefold-shelf-views" "sami-park"
+  (when-ending "rail-end" "side-end" "side-choice" "‘At Elm Turn, Tao wanted to carry his own writing,’ Sami says. ‘I held the cup so he could show Lise the name. Here, one stack means he can't see both pictures from the front without another change. Two places save that step.’")
+  (when-ending "cloth-end" "swap-end" "swap-choice" "‘At Elm Turn, Tao wanted his writing back once he could put the cup down,’ Sami says. ‘I held it for him so Lise could see the name. Erin, would you let Tao swap the cards so he can see the tree now? We can ask you to show the bird again later.’"))

@@ -1,0 +1,3 @@
+(remember "maplefold-sid-clay-notebook" "maplefold-lise-notebook" "sid-clay"
+  (when-ending "card-arrival" "finish-draw" "choose-draw" "‘I kept my notebook page private and you sent the answer on a card,’ Sid says. ‘If I keep the piece, I can check the edge without asking to see your book, Lise. Would you like the drawing with your records?’")
+  (when-ending "book-end" "finish-piece" "choose-piece" "‘Your correction beside Red let me check my mistake,’ Sid says. ‘I got the edge wrong here too, but the marks let me check it. Could you use the piece, Lise? I can follow the marks on the drawing.’"))

@@ -1,0 +1,11 @@
+(relay "dovecote-pantry-board-alias" "northmere-bea-two-labels"
+  :via "label-both"
+  :item "the two-name handle"
+  :detail "A small red wooden handle has RED BOX B at one end and HANDLE BOX B at the other."
+  :offer "At Stone Arch, Anna makes a small red wooden handle, marking RED BOX B at one end and HANDLE BOX B at the other. ‘I checked B on both slips,’ she says. Em adds, ‘And we saw B on the actual box before it was covered.’ Anna offers the handle as a record of their check, not a count of the pantry. You ask to keep it; she slips it into your pack."
+  :use "‘Two B marks, so two boxes?’ Bea asks when you show her the two-name handle. You explain, ‘Anna checked B on each slip, and Em saw B on the red handle box. Both names describe that one box.’ ‘But Bend and Straight are two plants,’ Bea says. ‘I matched each label to its own stem.’ You hand the handle to Bea, and she keeps it."
+  :result "Bea learned that Anna's two checked names were for one box and compared them with the names of her two plants."
+  :question "What did Bea learn about Anna's two checked names?"
+  :before "Bea had not learned what Anna's two checked names meant."
+  :after "Bea learned that Anna's two checked names were for one box."
+  :leave "bea-cruz")

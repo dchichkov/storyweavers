@@ -1,0 +1,11 @@
+(relay "fernwick-ava-waiting-turns" "maplefold-ami-game"
+  :via "sound-end"
+  :item "Beth's doorway cord"
+  :detail "A short cord has a knot at each end; laid in a curve, it leaves a gap between the knots."
+  :offer "On Cress Lane, Beth ties a knot in each end of a new short cord and lays it in a curve on her palm. She puts a finger across the gap. ‘When we checked the hatch route, I stood in the doorway and you had to stop. I moved aside so you could get through.’ She lifts her finger. ‘This might make a game for someone. May I put it in your pack?’ You agree, and Beth tucks it inside."
+  :use "Beside the low table, you lay Beth's doorway cord in a curve and walk two fingers through its gap. You explain how Beth stood in the hatch doorway while you checked the route, and you had to stop until she moved aside. Rin puts her hand across the gap. ‘Now nobody gets through! What if one player blocks the gap, then opens it for the other player’s fingers?’ Ami, still holding the cue, points at the gap and says, ‘More.’ You give the cord to Rin, who holds it ready."
+  :result "Rin suggested a doorway game and received Beth's cord."
+  :question "What game did Rin suggest after seeing Beth's doorway cord?"
+  :before "Rin had not suggested a game using Beth's doorway cord."
+  :after "Rin suggested a game in which one player blocks the gap in the cord, then opens it for the other player's fingers."
+  :leave "rin-dan")

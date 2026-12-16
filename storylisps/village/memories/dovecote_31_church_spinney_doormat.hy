@@ -1,0 +1,3 @@
+(remember "dovecote-emmett-needle-case" "dovecote-31-church-spinney-doormat" "tari-okoro"
+  (when-ending "finish-sew" "sun-end" "choose-finish" "‘Emmett let me choose who would mend my bag, and he made the stitch I asked for,’ Tari says. ‘I stopped him before he could finish here. I want to give him room now. What do you suggest?’")
+  (when-ending "finish-loan" "shade-end" "choose-fresh" "‘I still have a stitch to try on my bag later, thanks to Emmett lending me his case,’ Tari says. ‘I’d like to start a fresh round and take the first turn before I get on with that. But I did interrupt him. What do you think?’"))

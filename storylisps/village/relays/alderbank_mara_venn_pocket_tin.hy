@@ -1,0 +1,11 @@
+(relay "alderbank-mara-venn-pocket-tin" "eastgate-parcel-room-hatch-queue-location-marker"
+  :via "screen-end"
+  :item "Mina's wire oval"
+  :detail "A stiff wire loop forms an oval wide enough for a hand."
+  :offer "On Miller Row, Mina bends a new length of wire into an oval. ‘Mara lent her tin for my game,’ she says. ‘This could be a target without the tin.’ Salim tries to roll the loop, but it tips flat. Mina grins. ‘Promise you'll find someone to play a rolling game with it anyway.’ You promise. Salim slips the wire oval into your pack, leaving Mina's game undisturbed."
+  :use "You bring out Mina's wire oval and explain your promise. Faris tries rolling it on edge, but it tips flat. ‘And the Parcel Room's oval isn't a circle,’ he says. You curl your thumb and finger into a circle and roll your hand on its edge into the wire target. Faris rolls his hand on its edge into the oval and laughs. ‘I'll keep this game,’ he says. You give him the loop, and he holds it ready for another try."
+  :result "Faris kept Mina's rolling game and received her wire oval."
+  :question "How did Faris play Mina's rolling game when the wire oval would not roll?"
+  :before "Faris had not played Mina's rolling game."
+  :after "Faris rolled his hand on its edge into Mina's wire oval."
+  :leave "faris-moss")

@@ -1,0 +1,3 @@
+(remember "gorsewell-lou-hart-pocket-ruler" "gorsewell-water" "kit-hart"
+  (when-ending "kit-end" "pot-finished" "pot-plan" "‘My bird got a ride and a crumb in my ending,’ Kit says. ‘I wish we could give both plantings water now, too. But the can will be empty after one. Jemal, let's put the waiting row on the card if the pot gets it.’")
+  (when-ending "lou-end" "bed-finished" "bed-plan" "Kit says, ‘Your story gave everyone a piece, Lou. I wanted to share the water too, but in the empty cup test I only got halfway along the row. A half-can might leave some seeds dry.’ ‘And the pot might still need water,’ Lou says."))

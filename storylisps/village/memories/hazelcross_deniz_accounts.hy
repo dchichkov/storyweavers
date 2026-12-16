@@ -1,0 +1,3 @@
+(remember "hazelcross-29-hazel-crescent" "hazelcross-deniz-accounts" "oded-lowe"
+  (when-ending "low-end" "finish-wait" "choose-wait" "‘My boat stopped on the board, but I want another turn later,’ Oded says. ‘Rosa, if we leave the note here, can you wait a little while?’ ‘Yes,’ Rosa says. ‘I can tell anyone asking about the bag to speak with Deniz.’")
+  (when-ending "high-end" "finish-message" "choose-message" "‘My boat knocked the flag off the board. I can make it flat later,’ Oded says. ‘Rosa, could you take the note to someone who may know about the bag? Then I can go back to the flag, and someone can still ask about the bag.’ ‘Yes,’ Rosa says. ‘I'll ask them to contact Deniz.’"))

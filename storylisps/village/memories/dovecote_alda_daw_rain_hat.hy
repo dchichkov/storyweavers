@@ -1,0 +1,3 @@
+(remember "dovecote-midge-hay-bowl" "dovecote-alda-daw-rain-hat" "ivo-daw"
+  (when-ending "finish-display" "mat-end" "choose-mat" "Ivo says, ‘Em read my big welcome, but when I put the stand in the middle of the walk, they had to turn to get past. I didn’t think about their way through. Alda, we can show you both choices and wait for you.’")
+  (when-ending "finish-fold" "hand-end" "choose-hand" "Ivo says, ‘I wanted Em’s welcome to stay big, but Em said it was a surprise after all when they opened it. I nearly missed that surprise by keeping it big. Alda, I don’t want to rush your choice. We can show you both.’"))

@@ -1,0 +1,11 @@
+(relay "eastgate-milk-row-dairy-chill-nook-location-marker" "northmere-dock-leaf-food-store-donation-scale-check-weight"
+  :via "fold-end"
+  :item "the stripe fold"
+  :detail "A small cloth strip folds plain side out, hiding three red stripes inside."
+  :offer "Mel folds a new cloth strip on Milk Row, hiding its three red stripes. ‘Like my paper, but this can travel,’ they say. Lia peers at the plain outside. ‘Will the next audience know what's inside?’ ‘Let one person guess,’ Mel says. ‘You can tell their helper, so they can give a hint without giving away the surprise.’ Mel hands you the stripe fold, and you tuck it into your pack."
+  :use "While Asha looks at the rail, you show Orla the hidden side of the stripe fold. ‘Help her guess, but don't say stripes,’ you whisper, folding it shut. Asha turns back. ‘Blue dots again?’ Orla smiles. ‘Three red marks, longer than dots.’ Asha guesses lines, then opens the cloth and finds the stripes. ‘Close enough!’ she says. You give the stripe fold to Orla, who holds it closed for another guess."
+  :result "Orla helped Asha guess the three red stripes and received the stripe fold."
+  :question "What hint did Orla give Asha about the hidden marks in the stripe fold?"
+  :before "Orla had not given Asha a hint about the stripe fold."
+  :after "Orla said there were three red marks, longer than dots."
+  :leave "orla-finn")

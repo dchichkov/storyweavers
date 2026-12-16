@@ -1,0 +1,3 @@
+(remember "hazelcross-hana-kish-jump-rope" "hazelcross-pio-kish-pocket-ruler" "pio-kish"
+  (when-ending "gift-end" "thumb-end" "thumb-try" "‘Hana tried her rope around my picture, but its ends stopped short,’ Pio says. ‘I carried the board to Clock Lane by its edges instead. You could make a quick guess first, then check it; Aki can see if it falls short.’")
+  (when-ending "set-board" "side-end" "side-try" "‘Ruth said the branch in my picture looked longer from the other side,’ Pio says. ‘Which way you look can make a difference. Try my ruler across the paper first, so Aki can see which way you compare.’"))

@@ -1,0 +1,3 @@
+(remember "birchfield-anwar-hess-notebook" "birchfield-lime-home" "anwar-hess"
+  (when-ending "far-end" "add-end" "add-choice" "Anwar turns the pencil between his fingers. ‘After your long roll, you bowed and said you nearly counted the clicks instead. You looked again before deciding what counted. Would it help to look at the mark again before you choose?’ Naji bends closer to his page.")
+  (when-ending "near-end" "copy-end" "copy-choice" "At the table, Anwar holds the pencil still. ‘Your counter went farther than Mae's, but hers was on the target. We had to look at both places.’ He glances at the page. ‘If you want a copy, you could look at both here, too.’"))

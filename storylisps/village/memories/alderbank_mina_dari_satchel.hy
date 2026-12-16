@@ -1,0 +1,3 @@
+(remember "alderbank-morgan-dill-gloves" "alderbank-mina-dari-satchel" "nora-vale"
+  (when-ending "quiet-end" "old-end" "choose-old" "‘I asked to hear Ada’s line again because I liked the sound, not because I’d missed it,’ Nora says. ‘It made me want to hear the old game again too, Mina, not call a guess the old middle.’")
+  (when-ending "sound-end" "new-end" "choose-new" "‘Ada came in too soon after the tap at first,’ Nora says. ‘Then she left a space and I heard the words. I hadn’t thought I’d want a sound there, Mina. Now I want to try a new sound in our game, since the edge didn’t bring the old one back.’"))

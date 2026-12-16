@@ -1,0 +1,11 @@
+(relay "primrose-23-low-meadow-doormat" "maplefold-elm-two-walks"
+  :via "finish-acorn"
+  :item "the sun egg"
+  :detail "A wooden egg has a sun with one short ray painted on one side and a plain side."
+  :offer "Tariq turns a new wooden egg in his hand on Low Meadow. ‘Farah saw an egg with arms in my sun,’ he says. He paints a sun on one side, making one ray shorter than the others. ‘This ray can hide,’ he says. ‘Now the egg has arms too,’ Farah says. Tariq offers you the egg: ‘Someone else might enjoy finding the sun.’ He puts it in your pack, plain side up."
+  :use "On Acorn Row, you cup the sun egg so only Tao sees its painted side. You whisper that Farah asked if Tariq's sun was an egg with arms. Tao grins and helps you surprise Lise. You show her the plain side. ‘What would you call this?’ Tao asks. ‘An egg,’ Lise says. You turn it. Lise laughs at the short ray. ‘Next time I'll draw an egg with a hiding ray!’ You give her the sun egg, and she holds it up to Tao."
+  :result "Lise received the sun egg and decided to draw an egg with a hiding ray."
+  :question "What did Lise decide to draw after seeing the sun egg?"
+  :before "Lise had not seen the sun egg or decided to draw an egg with a hiding ray."
+  :after "Lise decided to draw an egg with a hiding ray."
+  :leave "lise-clay")

@@ -1,0 +1,3 @@
+(remember "fernwick-dry-marker-smudge" "fernwick-lena-amin-pocket-tin" "ivy-amin"
+  (when-ending "finish-wipe" "edge-end" "choose-edge" "‘I wiped the smudge off the school marker Hal brought out,’ Ivy says. ‘It moved onto the cloth. That time I wanted to change what was there. Here, another throw could send my stone outside, and I like my chance with it on the line.’")
+  (when-ending "finish-wait" "retry-end" "choose-retry" "‘I left the smudge for Hal to handle later,’ Ivy says, ‘and it was still there when he put the marker back. I had my chance to change it and didn't take it. This time I'd like to try for the middle, even if I miss.’"))

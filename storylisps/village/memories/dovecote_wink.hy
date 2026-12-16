@@ -1,0 +1,3 @@
+(remember "dovecote-stone-arch-florist-petal-tray-sorting-scoop" "dovecote-wink" "em-daw"
+  (when-ending "map-end" "tray-end" "choose-tray" "‘My sleeve sent Nell’s drawing off the table at the shop,’ Em says. ‘You held it down with a stone until we could bring it back up. Let’s use the tray for the boots, so the paper doesn’t end up on the paving too.’")
+  (when-ending "game-end" "hand-end" "choose-hand" "Em laughs. ‘You stopped the counter at the gap in our game. I still want a turn from the other end, but the hat can go first. Anna could tell Cora when to open her eyes, so she doesn’t see it too soon.’"))

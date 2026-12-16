@@ -1,0 +1,11 @@
+(relay "hazelcross-inez-vega-cloth-bag" "eastgate-nia-gray-pocket-tin"
+  :via "fold-end"
+  :item "star-turn mitten"
+  :detail "The new mitten has a blue back and a plain palm, like the two sides of Santi's paper star."
+  :offer "‘I had to wait for my surprise,’ Santi says. ‘Could we make a waiting game?’ Lena brings out a new mitten with a blue back and a plain palm. ‘Blue for wait, plain for ready,’ Santi says. ‘For another surprise,’ Lena adds. She offers you the mitten, and you put it in your pack."
+  :use "Bina has asked for the next look. ‘Could I have another too?’ Jem asks. ‘Choose for us,’ Nia says. You put on the star-turn mitten and explain Santi's game: blue means wait, plain means ready. ‘I'll close my eyes through Bina's turn if you choose her,’ Jem offers. You turn the plain palm toward Bina. Jem shuts their eyes while Bina takes her look. You give Bina the mitten; she holds it beside the tray."
+  :result "Bina got the next look, and Jem kept their eyes closed through her turn."
+  :question "Who got the next look at Nia's folded show, and what did Jem give up?"
+  :before "Bina had asked for the next look, but no one had chosen between her and Jem."
+  :after "Bina got the next look, and Jem gave up looking during her turn."
+  :leave "bina-gray")

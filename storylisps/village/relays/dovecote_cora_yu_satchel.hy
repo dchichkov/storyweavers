@@ -1,0 +1,11 @@
+(relay "dovecote-cora-yu-satchel" "maplefold-twill-lead"
+  :via "slide-end"
+  :item "the scuff wedge"
+  :detail "The small chalk wedge has a narrow edge for a streak and a flat end for a spot."
+  :offer "Ivo breaks a fresh piece of chalk into a small wedge. Trying to make a thin streak, he presses too hard and leaves a broad spot. ‘That looks more like where it stopped,’ Cora says. Ivo remembers how his boot smeared the old scuff away. ‘Could you show someone the difference?’ he asks. You hold your pack open, and he slips the wedge inside."
+  :use "Beside the board, you draw a boundary on the pavement with the wedge. You drag its edge across the boundary, then press its flat end outside. ‘Would that spot score?’ Ray asks. You tell them Ivo rubbed away a scuff, and that he wanted a touch to count even if the stone stopped outside. ‘Then for a new chalk game, let's count crossing streaks, not outside spots,’ Moss says. ‘Crossing streaks it is,’ Ray agrees. You give the wedge to Moss, who holds it ready."
+  :result "Ray and Moss chose to count crossing streaks rather than outside spots in a new chalk game."
+  :question "What rule did Ray and Moss choose for their new chalk game?"
+  :before "Ray and Moss had not chosen a rule for a new chalk game."
+  :after "Ray and Moss chose to count crossing streaks rather than outside spots."
+  :leave "moss-dan")

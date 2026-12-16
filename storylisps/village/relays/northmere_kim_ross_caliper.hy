@@ -1,0 +1,11 @@
+(relay "northmere-kim-ross-caliper" "kingfisher-27-dock-end"
+  :via "boat-end"
+  :item "the two-scale stick"
+  :detail "A short wooden stick has twenty close intervals marked as centimetres on one edge and the same intervals correctly marked as millimetres on the other."
+  :offer "On Northmere Lane, Luka marks a fresh wooden stick with the same close intervals as his joke ruler. Kim marks its other edge in millimetres. ‘Twenty on both edges,’ Aled says, ‘but only one is right.’ Luka offers you the stick. ‘Someone might mistake the number for the whole story, like Dad did.’ You agree to carry it, and Luka slips it into your pack."
+  :use "Eli holds his boat as you show him and Zora the two-scale stick. ‘Luka wrote centimetres beside millimetre marks to make his dad read a big number,’ you say. ‘Our ruler was right, but I read forty without checking where we started,’ Eli says. ‘Let's tell people both ends: twenty and forty.’ ‘Agreed,’ says Zora. You hand Eli the stick, and he takes it in his free hand."
+  :result "Zora and Eli agreed to include both ends when telling the story of their measurement."
+  :question "What did Zora and Eli agree to include when telling the story of their measurement?"
+  :before "Zora and Eli had not agreed what to include when telling the story of their measurement."
+  :after "They agreed to include the near end at twenty and the far end at forty."
+  :leave "eli-fay")

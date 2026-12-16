@@ -1,0 +1,3 @@
+(remember "coppermead-zaki-ames-measuring-cup" "coppermead-copper-key-box-kit-bench-key" "safa-ames"
+  (when-ending "boat-end" "bright-end" "bright-choice" "Safa says, ‘When the goose sailed away, Zaki's baker waved his empty spoon and June made the last splash. June, could a sound tell you the boat is here before I start, so you have time for the quiet words?’")
+  (when-ending "bell-end" "soft-end" "soft-choice" "‘June, you made the clink when the goose rang the bell, and my baker came out with his empty spoon,’ Safa says. ‘If this knock sounds like a bell, will you turn away again and miss my last words?’"))

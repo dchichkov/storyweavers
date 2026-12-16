@@ -1,0 +1,11 @@
+(relay "eastgate-lia-kent-water-bottle" "coppermead-ula-dunn-satchel"
+  :via "stool-end"
+  :item "the two-tap flap"
+  :detail "A small wooden handle has a hinged flap with a white face that can be raised and lowered by thumb."
+  :offer "On Milk Row, Enzo makes a new wooden handle with a hinged white flap. He taps it on his palm, raises the flap, then taps again and lowers it. ‘I thought a harder tap would beat the cart,’ he says. ‘It didn't. This gives the gap something to show.’ Mel tries raising it. ‘Someone might make a game of that.’ Enzo offers it to you, and Mel slips it into your open pack."
+  :use "Ren laughs over the satchel as you tap the handle on your palm and raise its white flap. ‘Another delivery already?’ he asks. You explain that a cart covered Lia's two taps, so Enzo made the gap visible. After your second tap, Selma says, ‘Let the lost voice answer in that gap, without calling for help.’ You give Ren the flap. Holding the satchel, he raises its white face between your next two taps. ‘The voice is listening,’ he says."
+  :result "Ren made the lost voice answer silently by raising the white flap between two taps."
+  :question "How did Ren make the lost voice answer between two taps?"
+  :before "Ren had not made the lost voice answer between two taps."
+  :after "Ren raised the white flap between two taps as a silent answer from the lost voice."
+  :leave "ren-tan")

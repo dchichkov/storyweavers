@@ -1,0 +1,3 @@
+(remember "birchfield-lime-fold-shelter-trestle-bay-location-marker" "birchfield-lime-fold-shelter-ticket-box-location-marker" "naji-hess"
+  (when-ending "sight-end" "open-finish" "choose-open" "‘Mae kept the bell quiet when I found the tan marker on the stand,’ Naji says. ‘If the dots stay tucked inside, someone might think they've fallen off before they ever see the line.’")
+  (when-ending "sound-end" "fold-finish" "choose-fold" "Naji holds the folded sheet steady. ‘Mae rang the bell as the cart went past, and I turned the wrong way. She waited until the clatter was faint for the next ring, and I found the stand. A wrong guess can make you want another try, can't it?’"))

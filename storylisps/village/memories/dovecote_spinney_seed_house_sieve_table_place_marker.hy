@@ -1,0 +1,3 @@
+(remember "dovecote-seed-packet" "dovecote-spinney-seed-house-sieve-table-place-marker" "tari-okoro"
+  (when-ending "open-end" "raised-end" "choose-raised" "‘When I opened a damp seed packet, I could see the seeds, but I couldn't call them dry,’ Tari says. ‘One look at this tile isn't enough either, Emmett. Will it go the same way twice if we put the fold back?’")
+  (when-ending "wait-end" "bare-end" "choose-bare" "‘I kept a damp seed packet closed for a later check, so I still don't know if the seeds are wet,’ Tari says. ‘I'd rather not leave this question for later too. Emmett, I want to see what the tile does without the card.’"))

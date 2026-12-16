@@ -1,0 +1,3 @@
+(remember "eastgate-meg-gray-notebook" "eastgate-27-gravel-cross" "bina-gray"
+  (when-ending "public-end" "old-end" "old-choice" "Bina says, ‘I copied more than I meant to for the flower notice, and we had to hide the name. I don't want to add more to the game card than it tells us either. Could we try Jem's way without calling it the old game?’")
+  (when-ending "hand-end" "new-end" "new-choice" "Bina says, ‘Jem, you agreed to hold the flowers until four. Could you wait for Nia's two words too, instead of going straight to the pass? The cup could hold her button while she counts. What do you think?’"))

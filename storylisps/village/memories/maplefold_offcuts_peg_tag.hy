@@ -1,0 +1,3 @@
+(remember "maplefold-23-red-sill" "maplefold-offcuts-peg-tag" "lise-clay"
+  (when-ending "note-end" "finish-tag" "choose-tag" "‘Tom kept my slip to show Ami, and I asked for it back after he shows her,’ Lise says. ‘I want to keep track of this tag too. Could it stay beside the first offcut, where a worker can see the next lesson?’")
+  (when-ending "picture-end" "finish-pieces" "choose-pieces" "Erin asks, ‘Would the record show the difference between the offcuts?’ ‘Not as well as the pieces,’ Lise says. ‘Tom called the red shape in my drawing a patch because I couldn't tell if it was paper or a block. Could both offcuts hang together, so a worker can compare them?’"))

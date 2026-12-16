@@ -1,0 +1,11 @@
+(relay "northmere-orla-finn-pocket-ruler" "dovecote-hamid-reed-pocket-ruler"
+  :via "tray-finish"
+  :item "the blue mast boat"
+  :detail "A small wooden boat has a blue ruler-shaped mast and a cloth sail that wraps around it."
+  :offer "On Dock Leaf, Asha offers you a newly made wooden boat with a blue ruler-shaped mast. She wraps its cloth sail around the mast. ‘I saw Orla put a ruler on the tray, but I didn't watch it every moment after,’ she says. ‘If anyone asks what happened while I looked away, I can't tell them. Maybe the boat can help you explain that.’ She folds the sail back and slips the boat into your pack."
+  :use "You show Nell and Jo the boat and wrap its sail around the mast. ‘Asha saw Orla put a ruler on a tray, but she didn't watch it every moment after.’ Nell asks, ‘So she couldn't say whether it stayed there?’ ‘Not for certain,’ you say, drawing the sail back. Jo says, ‘If I look away, I'll say so. Then nobody will think I saw what I didn't.’ ‘I'll do that too,’ Nell says. You give Jo the boat."
+  :result "Nell and Jo agreed to say when they look away from the ruler, and Jo received the blue mast boat."
+  :question "What did Nell and Jo agree to say while watching the ruler?"
+  :before "Nell and Jo had not agreed to say when they look away."
+  :after "Nell and Jo agreed to say when they look away from the ruler."
+  :leave "jo-reed")

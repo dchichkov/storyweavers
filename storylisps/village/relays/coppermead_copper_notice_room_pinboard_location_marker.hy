@@ -1,0 +1,11 @@
+(relay "coppermead-copper-notice-room-pinboard-location-marker" "coppermead-copper-notice-room-folding-screen-location-marker"
+  :via "board-end"
+  :item "blue chalk ribbon"
+  :detail "The blue ribbon has a white stripe sewn onto one face."
+  :offer "Ren folds a new blue ribbon around a white stripe sewn onto one face. ‘For a call made too quickly,’ he says. ‘The blue stone had chalk underneath, and we couldn't see it until it was turned.’ Ula says, ‘I called it clear before that.’ Ren opens the fold to show the stripe. ‘Perhaps somebody else will want to try a call.’ You hold your pack open, and he tucks the ribbon inside."
+  :use "You fold the blue chalk ribbon so its stripe disappears. ‘The white isn't touching blue inside that fold,’ Ren says. ‘If I'm wrong, Selma chooses who throws first next game.’ You open the fold: the stripe was pressed against blue. ‘I meant that as a joke,’ Ren says. You hand the ribbon to Selma, who takes it. ‘Then I'll choose who throws first and who laughs last,’ she says."
+  :result "Ren was wrong about the fold, so Selma gets to choose who throws first next game."
+  :question "What choice did Ren give Selma after his call about the ribbon?"
+  :before "Ren had not given Selma a choice after a call about the ribbon."
+  :after "Ren gave Selma the choice of who throws first next game after his call about the ribbon."
+  :leave "selma-kaur")

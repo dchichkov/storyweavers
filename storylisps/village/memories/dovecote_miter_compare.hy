@@ -1,0 +1,3 @@
+(remember "dovecote-rail-label" "dovecote-miter-compare" "tari-okoro"
+  (when-ending "hang-end" "finish-tight" "choose-tight" "‘Billy checked my actual title label in a rest before I chose the post,’ Tari says. ‘The first seam stops the paper, but will the practice picture fit? Could Edna check it before we finish, with the second gap left for comparison?’")
+  (when-ending "flat-end" "finish-fixed" "choose-fix" "‘I left my picture flat so Ivo could look closely, rather than have Billy clip it at the post,’ Tari says. ‘This join looked closed from above, but the paper went in. Billy, could you open it so we can see whether anything is between the edges?’"))

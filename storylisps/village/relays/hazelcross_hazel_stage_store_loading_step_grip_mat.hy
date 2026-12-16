@@ -1,0 +1,11 @@
+(relay "hazelcross-hazel-stage-store-loading-step-grip-mat" "hazelcross-lena-vega"
+  :via "tap-end"
+  :item "blue shore strip"
+  :detail "The blue shore strip is a short length of rubber with a gray edge."
+  :offer "Femi brings a new blue rubber strip from home, separate from the store's mat. He rubs a thumb along it, making a squeak. ‘Oded's boat stopped on the blue mat instead of racing across the paving,’ he says. ‘This could make a shore someone can hear.’ Oded asks for a short squeak, then a long one. You open your pack, and Femi slips the strip inside for you to keep."
+  :use "You tell Lena how Oded's boat stopped on the blue grip mat. Holding the shore strip behind your back, you rub it briefly, then along its length. ‘The boat's back!’ you joke. ‘Where? Is it heading for the board?’ Lena asks. You show her the strip and give it to Santi. He rubs it himself. ‘The long squeak can be the shore: that's when guesses stop.’"
+  :result "Santi chose the shore strip's long squeak to end guesses and received the strip."
+  :question "What signal did Santi choose to end guesses in the sound game?"
+  :before "Santi had not chosen a signal to end guesses."
+  :after "Santi chose the blue shore strip's long squeak to end guesses."
+  :leave "santi-vega")

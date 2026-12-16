@@ -1,0 +1,3 @@
+(remember "eastgate-rack-handle" "eastgate-clamp-brush-line" "ned-lloyd"
+  (when-ending "cover-end" "finish-fold" "choose-fold" "‘The handle held, Ciro, but the edge pressed your hand. Checking again showed the soft strip felt better,’ Ned says. ‘We have seen this line, but a fold would show how it guides your paper. Shall we try it?’")
+  (when-ending "body-end" "finish-wait" "choose-wait" "Ned says, ‘When the handle edge pressed your hand, Ciro, you checked a grip on the bag body and carried it that way without adding a strip. A fold would use your sheet. Should I let you try the line now, or leave the sheet flat?’"))

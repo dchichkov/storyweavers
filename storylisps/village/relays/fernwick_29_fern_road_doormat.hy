@@ -1,0 +1,11 @@
+(relay "fernwick-29-fern-road-doormat" "fernwick-school-annex-paper-table"
+  :via "mara-end"
+  :item "double oval frame"
+  :detail "A blue wire oval goes around a smaller gray wire oval, with short ties joining them and the middle left open."
+  :offer "Beth bends two new lengths of wire into ovals and joins them with short ties. ‘The blue one can be Ava's outline; the gray one is my trim idea,’ she says. Ava peers through the open middle. ‘Nothing covers the part I want to see. Could someone else use that?’ You agree to carry the frame, and Ava slips it into your pack."
+  :use "Ivy still holds up her rubbing as you lift the double oval frame from your pack. You tell her about Ava's outline and Beth's trim, then hold the frame over the rubbing so its open middle shows the leaf lines. ‘A road with no arrow?’ Hal asks. ‘A tree,’ Ivy says. She proposes a game: the person without the pencil chooses a leaf line through the oval, and the other follows it in the air. Hal agrees. You give Ivy the frame."
+  :result "Ivy received the double oval frame and agreed a leaf-line game with Hal."
+  :question "What game did Ivy and Hal agree to play with the double oval frame?"
+  :before "Ivy and Hal had not agreed to a game with the double oval frame."
+  :after "They agreed that the person without the pencil would choose a leaf line through the oval for the other to follow in the air."
+  :leave "ivy-amin")

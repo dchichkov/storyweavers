@@ -1,0 +1,3 @@
+(remember "maplefold-acorn-woodshop-sanding-stool-location-marker" "maplefold-acorn-woodshop-shavings-box-location-marker" "mina-soto"
+  (when-ending "return-end" "measure-end" "choose-measure" "Mina says, ‘You set the short offcut beside Lise's strip after I took the Sanding Stool marker back, and she found the rough end again. This is the Shavings Box marker, not that one. Which view of the oval will you show me?’")
+  (when-ending "extension-end" "fold-end" "choose-fold" "Mina says, ‘I was sure my appointment was today until you asked me to check. I don't want to be so sure about the time here. Which view will you show me, Lise's before the rain or Moss's after?’"))

@@ -1,0 +1,11 @@
+(relay "maplefold-little-acorn-gallery-stacking-shelf-stock-slip" "gorsewell-log-steady-block"
+  :via "finish-flat"
+  :item "the fifth-knot cord"
+  :detail "The cord has five knots and a small sewn cloth cuff that can hide the last knot."
+  :offer "On Red Sill, Ron knots a fresh cord five times and tucks the last knot inside its cloth cuff. Erin counts the visible knots and stops at four. ‘Just like the block behind the folded card,’ she says. Ron nods. ‘Someone else might enjoy finding the one that was missed.’ He offers you the cord, and Erin slips it into your open pack."
+  :use "You show Kiran the fifth-knot cord and tell him how you found the fifth block behind a folded card. ‘Meera, I promise I won't show you where the fifth knot is,’ he says. ‘Can you find all five yourself?’ Meera counts four, then opens the cuff. ‘Five!’ ‘I'll begin my picture lesson with that challenge,’ Kiran says. You give him the cord, and he holds it beside his sheet."
+  :result "Kiran chose to begin his picture lesson with the fifth-knot challenge and received the cord."
+  :question "What did Kiran decide to begin his picture lesson with?"
+  :before "Kiran had not decided to begin his picture lesson with the fifth-knot challenge."
+  :after "Kiran decided to begin his picture lesson with the fifth-knot challenge."
+  :leave "kiran-patel")

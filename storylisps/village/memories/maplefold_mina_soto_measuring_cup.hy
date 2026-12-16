@@ -1,0 +1,3 @@
+(remember "maplefold-twill-lead" "maplefold-mina-soto-measuring-cup" "tom-soto"
+  (when-ending "match-end" "hook-end" "choose-hook" "‘Ray counted lines instead of cards in our game, and Moss checked the dots against the lines before they called the match,’ Tom says. ‘I thought Moss could see my paper from the turn, but I didn't check. Mina, how can we check that view?’")
+  (when-ending "slide-end" "loan-end" "choose-loan" "‘Ray asked Moss if he could try the slide another day. Moss said he could ask them,’ Tom says. ‘We should ask Mina before using her cup too. Did you see anything on Red Sill that we could use it for?’"))

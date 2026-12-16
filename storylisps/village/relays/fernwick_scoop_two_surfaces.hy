@@ -1,0 +1,11 @@
+(relay "fernwick-scoop-two-surfaces" "eastgate-milk-row-dairy-price-rail-spring-clip"
+  :via "high-end"
+  :item "cloth edge scoop model"
+  :detail "A tiny wooden scoop is tied to a board the size of a palm, with a cloth patch fixed at one end."
+  :offer "On Bracken Hill, Beth ties a tiny wooden scoop to a new board the size of a palm, with a cloth patch fixed at one end. She slides the scoop over the bare wood, then catches it on the cloth edge. ‘The same scoop, but not the same surface,’ she says. ‘Someone might like to try the difference.’ Sam asks if he may pack the model for you. ‘Please,’ you say, and he slips it into your pack."
+  :use "You slide the tiny scoop across the board and into the cloth edge. It catches. You tell Mel and Lia how Beth’s scoop caught cloth instead of lifting the sample. Mel asks, ‘Could someone miss what caught our paper, too?’ ‘I did,’ Lia says. ‘I heard the tear first.’ Mel says, ‘Let’s tell people I pulled the paper when it caught on the tray, and you heard the tear before you saw the catch. Then they’ll know why a clear edge matters.’ You hand Mel the model; they take it in their free hand."
+  :result "Mel and Lia agreed to include both the pull and the tearing sound when describing the tear, and Mel received the cloth edge scoop model."
+  :question "What two moments did Mel and Lia agree to include when describing the paper tear?"
+  :before "Mel and Lia had not agreed which moments to include when describing the tear."
+  :after "Mel and Lia agreed to include Mel's pull and the sound of the tear."
+  :leave "mel-kent")

@@ -1,0 +1,11 @@
+(relay "gorsewell-enid-pike-rain-hat" "birchfield-naji-hess-water-bottle"
+  :via "box-end"
+  :item "the cap-and-board balance"
+  :detail "A small wooden balance has a green cap shape at one end and a board at the other; pressing either end raises the other."
+  :offer "On Well Steps, Enid shows you a small wooden balance with a green cap shape at one end and a board at the other. She presses the cap down, raising the board. ‘When Jemal said not yet, I thought he meant me. He meant the board. Perhaps this can help someone say what they mean.’ She slips the balance into your open pack."
+  :use "Erin lifts a boot. ‘Not yet,’ she says. ‘Do you want to miss your turn?’ Mae asks. You show them the balance and explain how Enid thought Jemal meant her when he said not yet, but he meant the board. You press the cap down, raising the board. ‘My sound isn't ready; I still want my turn,’ Erin says. ‘Then the raised board can mean your sound needs time,’ Mae says. You give the balance to Erin."
+  :result "Erin and Mae agreed to use the raised board to signal that a sound needs time, and Erin received the balance."
+  :question "What signal did Erin and Mae agree could mean that a sound needs time?"
+  :before "Erin and Mae had not agreed on a signal for a sound that needs time."
+  :after "Erin and Mae agreed that the raised board on the balance could mean a sound needs time."
+  :leave "erin-cole")

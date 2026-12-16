@@ -1,0 +1,11 @@
+(relay "kingfisher-loan-tab-page" "kingfisher-museum-store-sorting-table-place-marker"
+  :via "outside-end"
+  :item "the round-picture tube"
+  :detail "A round bead falls inside a closed wooden tube, making a click at one end and a soft thump against cloth at the other."
+  :offer "‘We could see the round picture only when the booklet was open,’ Zora says. ‘Could we tell if a round thing was inside without looking?’ Sue puts a round bead in a new wooden tube, puts cloth at one end and closes it. ‘Try this,’ she says, handing you the tube. ‘Next time we meet, let’s guess what it will sound like.’"
+  :use "The breeze lifts Sue's free corner. You tip the round-picture tube, and its hidden bead clicks. ‘I think it’ll click at the other end too,’ Sue says. ‘If it doesn’t, I’ll call my fold the quiet click.’ You turn the tube over; the bead gives a soft thump. ‘My fold is the quiet click,’ Sue announces. You give her the tube, and she holds it beside her sheet."
+  :result "Sue named her fold the quiet click after hearing the tube, which she kept."
+  :question "What name did Sue give the fold in her sheet after the tube's test?"
+  :before "Sue had not called her fold the quiet click."
+  :after "Sue called her fold the quiet click."
+  :leave "sue-hale")

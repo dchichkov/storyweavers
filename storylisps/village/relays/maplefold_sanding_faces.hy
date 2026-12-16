@@ -1,0 +1,11 @@
+(relay "maplefold-sanding-faces" "fernwick-stamp-two-returns"
+  :via "both-end"
+  :item "the two-face wooden cat"
+  :detail "The small wooden cat has one smooth flat side and one uneven flat side left as found."
+  :offer "On Red Sill, Mina has a small wooden cat to give you. ‘May I work one side first?’ Lise asks. ‘Yes,’ Mina says. Lise rubs one side with sanding paper, leaving the other as found. Erin checks both sides for splinters. ‘The worked side is smooth; the other is uneven. Someone could guess which changed.’ Mina gives you the cat for the game."
+  :use "At the library counter, you show Hal the cat and quietly tell him Lise worked only one side, leaving the other as found. Ivy closes her eyes and feels both sides. ‘Both were worked,’ she guesses. ‘Only one,’ Hal says. ‘Which one?’ ‘The smooth side.’ ‘Right. The other was left as found.’ You give Hal the cat. ‘I’ll keep it for another game,’ he says."
+  :result "Ivy discovered which side of the wooden cat Lise had worked, and Hal received the cat."
+  :question "What did Ivy discover about the wooden cat's sides at Cress Steps Library?"
+  :before "Ivy had not discovered how the wooden cat's sides were made."
+  :after "Ivy discovered that Lise had worked the smooth side and left the uneven side as found."
+  :leave "hal-amin")

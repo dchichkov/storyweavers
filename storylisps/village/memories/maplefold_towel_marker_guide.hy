@@ -1,0 +1,3 @@
+(remember "maplefold-rin-dan-jump-rope" "maplefold-towel-marker-guide" "lise-clay"
+  (when-ending "cradle-end" "finish-carry" "choose-carry" "‘Rin lent me their rope, but had to wait to skip while it held my bowl on the board,’ Lise says. ‘If I carry your guide, Tao, I could help someone on Maple Drive without sending them here for it. It’s your choice.’")
+  (when-ending "sling-end" "finish-display" "choose-display" "Lise laughs. ‘Rin had to wait for their rope after you and I lifted my bowl onto the shelf. The board was free, but the rope stayed around the bowl. Tao, if your guide stays here, another visitor can read it without waiting for me to bring it back.’"))

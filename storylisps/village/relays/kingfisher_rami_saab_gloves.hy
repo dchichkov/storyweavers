@@ -1,0 +1,11 @@
+(relay "kingfisher-rami-saab-gloves" "primrose-rose-drawing"
+  :via "finish-keep"
+  :item "the two-bead tapper"
+  :detail "Two wooden beads hang on short strings beside a small wooden stick, striking it when the stick is shaken."
+  :offer "Fia holds up a new wooden stick with two beads on short strings. She shakes it once: tap, tap. ‘Like Rami's one card making two sounds,’ she says. She taps each bead against the stick separately. ‘How many moves for two taps? Someone else can try to guess.’ You open your pack, and Fia drops the tapper inside."
+  :use "On Rose Bend, you shake the tapper behind your back, then tap its beads separately. ‘Two movements both times?’ Sacha guesses. You show them the beads and explain how Rami's one card made two taps. Sacha asks Suri, ‘Two taps can mean wait before we plan another visit. Is that good?’ ‘Wait,’ Suri says. ‘Yes, we'll wait,’ Sacha agrees. You give Sacha the tapper, and they hold it out for Suri to try."
+  :result "Suri and Sacha chose two taps on the tapper to mean wait before planning another visit."
+  :question "What did Suri and Sacha choose two taps on the tapper to mean?"
+  :before "Suri and Sacha had not chosen a meaning for two taps on the tapper."
+  :after "They chose two taps to mean wait before planning another visit."
+  :leave "sacha-noel")

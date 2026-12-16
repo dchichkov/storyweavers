@@ -1,0 +1,4 @@
+(remember "kingfisher-step-turn-cloth" "kingfisher-towel-hook-or-bag" "liv-aster"
+  (when-ending "spoken-turns" "finish-hook" "choose-hook" "‘At the step, you waited for my answer before letting go,’ Liv says to Mo. ‘If you need to find my towel and I can't answer, you could see its edge on the hook without looking in my bag.’")
+  (when-ending "visible-turns" "finish-bag" "choose-bag" "‘At the step, Mo and I needed to see each other's hands before passing the cloth,’ Liv says to Zora. ‘But Mo can ask about my towel if it is in my bag. I can take it with me, and your loop stays free.’")
+  (when-ending "rest-and-watch" "finish-hook" "choose-hook" "‘At the step, you could see the cloth from your seat and tell us when to stop,’ Liv says to Mo. ‘If you need to find my towel and I can't answer, you could see its edge on the hook without looking in my bag.’"))

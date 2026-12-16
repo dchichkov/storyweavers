@@ -1,0 +1,3 @@
+(remember "primrose-arno-noel-notebook" "primrose-cake-shop-delivery-nook-location-marker" "arno-noel"
+  (when-ending "cart-end" "turn-end" "choose-turns" "Arno says, ‘I thought the board would fit in the sleeve, but the wing caught. I don't want to make another mistake by calling two lines two turns just because they look like two. Which count do you want us to use?’")
+  (when-ending "visit-end" "line-end" "choose-lines" "‘After the sleeve proved too narrow, Blythe came to see the bird on the trestle,’ Arno says. ‘I thought the board would fit. I don't want another mistake: my two lines took one turn. Which count do you want?’"))

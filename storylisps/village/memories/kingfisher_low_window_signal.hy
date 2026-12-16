@@ -1,0 +1,3 @@
+(remember "kingfisher-rail-clip-middle" "kingfisher-low-window-signal" "salma-saab"
+  (when-ending "finish-loop" "finish-bell" "finish-bell" "Salma says, ‘At Reed Rail I waited until you had tied the loop before I returned the clip, Fia, so your card would stay on. You have asked me for the picture now. What would you like to look at?’")
+  (when-ending "finish-straight" "finish-card" "finish-card" "‘At Reed Rail you kept your cord straight for another use, Fia,’ Salma says. ‘We can keep the request card ready to use again too. Rami, thank you for passing the request on. Fia, shall Rami lower the card now? I’ll bring the picture within reach.’"))

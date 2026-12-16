@@ -1,0 +1,11 @@
+(relay "northmere-23-mirror-turn-doormat" "dovecote-stone-arch-florist-kit-price-holder"
+  :via "clip-end"
+  :item "cream-thread oval"
+  :detail "A small green wooden oval has two round ends and a cream thread tied around one end."
+  :offer "On Mirror Turn, Bryn offers you a new wooden oval with a cream thread tied around one end. ‘The mat has no marked end,’ they say. ‘I used one end to show the way in my drawing, and got it wrong.’ Nell covers both ends with her hands and turns the oval. ‘Now guess which end has the thread!’ she says. Bryn slips the oval into your pack."
+  :use "Beside the stand, you turn the oval behind your back, then hold it out with both ends covered. Em says, ‘Nell, the one who guesses wrong owes the other a bunch. Left for me.’ ‘Right,’ Nell says. You uncover the thread on the right. ‘I'll bring you a bunch,’ Em says. ‘I watched your hands.’ ‘I guessed,’ Nell says. Em laughs. ‘Like when you raised your arms: I saw thanks.’ ‘I was trying to stop you,’ Nell says. You give her the oval, and she closes her hand around it."
+  :result "Em promised Nell a bunch after guessing the wrong end of the cream-thread oval."
+  :question "What did Em promise Nell after guessing which end of the oval was marked?"
+  :before "Em and Nell had not agreed to a guessing game about the oval."
+  :after "Em promised Nell a bunch after guessing the wrong end."
+  :leave "nell-reed")

@@ -1,0 +1,11 @@
+(relay "hazelcross-clock-lane-no-rail" "eastgate-ned-lloyd-pencil"
+  :via "door-end"
+  :item "the crossing cast"
+  :detail "A strip of clay in a small tin holds an impression of a flat stretch of the Clock Lane crossing edge."
+  :offer "Huw opens a small tin of soft clay and presses a strip across the edge of the crossing. He lifts it and puts it back in the tin. ‘I named a rail without looking,’ he says. ‘Now we can see what this bit is like.’ ‘Only that bit,’ Ruth says. ‘Will you carry it?’ Huw closes the tin and hands it to you."
+  :use "Jem looks at the red door. ‘The king needed a step to reach it,’ they say. ‘Did he?’ Ned asks. You tell them about the flat crossing on Clock Lane, then open the crossing cast for them to inspect. Jem squints along the impression. ‘No step in that little stretch, anyway.’ Ned says, ‘Then my king can use a flat way to the door. No step needed.’ You give Ned the tin, and he closes it."
+  :result "The crossing cast settled the question of a step in the small stretch of Clock Lane, and Ned received it."
+  :question "What settled the question of a step in the small stretch of Clock Lane?"
+  :before "Ned and Jem had not seen evidence about a step in the small stretch of the Clock Lane crossing."
+  :after "They looked at the crossing cast and saw a flat impression."
+  :leave "ned-lloyd")

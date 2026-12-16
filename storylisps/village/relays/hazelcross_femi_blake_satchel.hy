@@ -1,0 +1,11 @@
+(relay "hazelcross-femi-blake-satchel" "primrose-abel-nunn-cloth-bag"
+  :via "road-end"
+  :item "the rim and bottom loops"
+  :detail "Two joined, knotted cord loops model a broad rim and a smaller bottom, not their exact measurements."
+  :offer "Back on Hazel Crescent, you knot two joined cord loops, one broad and one small. Femi had said, ‘I measured the bottom, not the top,’ after the broad wooden rim caught at the mouth of his satchel. The loops show the difference; you fold them and carry them along."
+  :use "Abel makes a ring with his fingers. The small loop passes through, but the broad one catches until you fold it. You tell him Femi measured the bottom of a planter, but its wooden rim caught at his satchel. Blythe points to the seed packet on the table. ‘Could you make me a planter with a broad top for those?’ ‘Yes,’ Abel says. ‘I'll carry it in the open, so the rim won't catch in a bag.’ You give Blythe the loops; she holds them up to compare."
+  :result "Abel promised to make Blythe a planter with a broad top for the seeds and carry it in the open."
+  :question "What did Abel promise Blythe about a planter for the seeds after seeing the loops?"
+  :before "Abel had not promised Blythe a planter for the seeds or said how he would carry it."
+  :after "Abel promised to make Blythe a planter with a broad top for the seeds and carry it in the open."
+  :leave "blythe-pope")

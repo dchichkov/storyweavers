@@ -1,0 +1,3 @@
+(remember "gorsewell-osman-yildiz-pencil" "gorsewell-osman-box" "usha-patel"
+  (when-ending "loan-end" "open-end" "open-choice" "‘When you made the mark beside the arrow, we had already turned the sheet,’ Usha says. ‘I nearly sent Osman toward the drain by reading through the back. If the cloth goes in the box, I want to see it before the new band goes on.’")
+  (when-ending "own-end" "separate-end" "separate-choice" "Usha says, ‘Osman made the mark after I nearly sent him toward the drain by reading through the back of the sheet. I won't guess from the outside again. If I keep the old band whole, I can still say where the cloth is: Osman told me the box is empty, and the cloth is here.’"))

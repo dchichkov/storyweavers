@@ -1,0 +1,3 @@
+(remember "birchfield-orchard-press-wash-apron-location-marker" "birchfield-orchard-press-apple-chute-location-marker" "mae-cole"
+  (when-ending "rolling-end" "flat-end" "flat-choice" "‘That plip still makes me laugh, Erin,’ Mae says. ‘The page for our apple story hid my words when it was folded, then fell on the paving. The board could hold this paper open, so I can count all three dots at once.’")
+  (when-ending "resting-end" "tent-end" "tent-choice" "‘The grass would feel funny,’ Mae says. ‘That still makes me laugh, Erin. Our folded story page hid my words and fell on the paving. This stand could hold the paper with the dots outside. I can walk around to count them.’"))

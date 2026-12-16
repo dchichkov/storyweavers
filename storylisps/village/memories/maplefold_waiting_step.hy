@@ -1,0 +1,3 @@
+(remember "maplefold-29-maple-drive-doormat" "maplefold-waiting-step" "ron-ford"
+  (when-ending "ron-end" "outside-end" "outside-choice" "‘Erin, you heard Sami say I was looking at the roof, not the tree,’ Ron says. ‘We can settle that outside without anyone hearing why I came. Sami, please come to the door when you're ready.’")
+  (when-ending "visit-end" "inside-end" "inside-choice" "‘I found the bird in your small picture, Erin,’ Ron says. ‘I wanted to take my time with it before seeing the big board.’ Erin asks, ‘Did Sami point the bird out?’ ‘No, I found it myself. We could talk about the trees while we wait inside, not why I came.’"))

@@ -1,0 +1,3 @@
+(remember "kingfisher-vik-crow-notebook" "kingfisher-willow-fuel-shed-kit-inventory-board" "liv-aster"
+  (when-ending "private-end" "inside-end" "inside-choice" "‘That slip gave me the place to meet Vik, not just the street,’ Liv says. ‘The board needs a clear place too; if it stays outside, someone might think that is where it belongs. Mo can keep the map out so we can still talk about both sides.’")
+  (when-ending "public-end" "outside-end" "outside-choice" "Liv laughs. ‘When you put the stone on the notice, the meeting place stayed clear for anyone passing. If the board goes outside, Vik could write where it belongs afterward, so nobody takes it to the wrong side. We could all have a look first.’"))

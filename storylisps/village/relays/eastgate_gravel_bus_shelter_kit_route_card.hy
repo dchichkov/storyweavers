@@ -1,0 +1,11 @@
+(relay "eastgate-gravel-bus-shelter-kit-route-card" "eastgate-nia-gray-rain-hat"
+  :via "oval-end"
+  :item "turning oval frame"
+  :detail "A blue wire oval turns on thread inside a square wire frame."
+  :offer "Back on Gravel Cross, you remember how Bina drew around a folded scrap, thinking it was the shelter’s blue oval guide. The line was square. You make a small square wire frame with a blue wire oval turning on thread inside it. With its edge facing you, the oval nearly vanishes; turned to face you, it fills the square. You put the frame in your pack."
+  :use "With Nia and Meg beside the tray, you tell them how Bina drew a square around a folded scrap instead of the blue oval guide. ‘Is the hat square too?’ you ask. ‘Only if Bina draws it!’ Meg says. You give Nia the frame. She turns the oval to face her. ‘The square goes around the oval. I can make my shade square around my oval hat!’"
+  :result "Nia received the turning oval frame and decided to make a square shade."
+  :question "What shape did Nia decide to make her shade after trying the turning oval frame?"
+  :before "Nia had not decided to make a square shade."
+  :after "Nia decided to make a square shade."
+  :leave "nia-gray")

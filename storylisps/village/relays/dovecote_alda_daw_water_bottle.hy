@@ -1,0 +1,11 @@
+(relay "dovecote-alda-daw-water-bottle" "primrose-dandy-hay-basket"
+  :via "basket-end"
+  :item "the frame-width cord"
+  :detail "One end of the cord and a knot mark the width of Ivo's empty frame; a tail runs beyond the knot."
+  :offer "At Church Spinney, Em stretches a new cord along the empty frame on the patch and knots it at the far outer corner. ‘Now its width can travel without the frame,’ they say. Ivo grins. ‘Someone may have a wider gift to compare with it.’ Em offers you the cord to take along, then coils it into your pack."
+  :use "Beside the rack on the curb patch, you tell Sacha and Tariq about Ivo's frame and its measured cord. ‘The rack is wider,’ Sacha says. Tariq guesses the frame is wider. ‘Whoever is wrong must make up a song about the swinging handles,’ Sacha says. You stretch the cord from one outer handle toward the other. The knot falls short. ‘I'll sing it when we find a place for the rack,’ Tariq says. You give the cord to Sacha, who coils it in their hands."
+  :result "Tariq promised Sacha a song about the swinging handles after the cord showed the rack was wider than Ivo's frame."
+  :question "What did Tariq promise Sacha after the rack was compared with Ivo's frame?"
+  :before "Tariq had not promised Sacha a song about the swinging handles."
+  :after "Tariq promised to sing a song about the swinging handles when they found a place for the rack."
+  :leave "sacha-noel")

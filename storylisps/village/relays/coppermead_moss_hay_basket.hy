@@ -1,0 +1,11 @@
+(relay "coppermead-moss-hay-basket" "coppermead-drying-yard"
+  :via "share-end"
+  :item "the shadow lamp"
+  :detail "A thin wire on a short arm stands in front of the little lamp's light."
+  :offer "On Bell Green, Ren fits a thin wire on a short arm in front of a new little lamp. He shines it on his palm and moves it; a dark line slips across his hand. ‘The card made a line on the basket, and I called it a split,’ he says. ‘Perhaps this can make someone else look twice.’ With your thanks, he slips the lamp into your open pack."
+  :use "With Jay's permission, you shine the shadow lamp on their hanging cloth. ‘Ren, another split to mend!’ you say. Jay leans close. ‘Is it torn?’ You move the lamp, and the line moves too. Ren explains about the card and Moss's basket. Jay laughs, then takes the lamp you offer. ‘I'll show visitors a split that runs away. Ren, next time you can be the basket.’"
+  :result "Jay took the shadow lamp and decided to show visitors a moving split."
+  :question "What did Jay decide to show washhouse visitors with the shadow lamp?"
+  :before "Jay had not decided to show visitors a moving split."
+  :after "Jay decided to show visitors a split that runs away."
+  :leave "jay-north")

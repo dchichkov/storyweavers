@@ -1,0 +1,11 @@
+(relay "alderbank-alder-boat-store-kit-inventory-board" "eastgate-ned-lloyd-notebook"
+  :via "keep-end"
+  :item "fold-mark cloth"
+  :detail "A small cloth has a dark ink line and a faint transferred line meeting at its fold."
+  :offer "On Wren Lane, Ada marks a fresh cloth with ink, presses its fold against the wet line and opens it. A faint line meets the dark one at the fold. ‘Like the mark on Jules's list,’ Rafi says. ‘Take this,’ Ada says. ‘Someone might want to see how a fold can carry a mark.’ When the ink is dry, Rafi slips the cloth into your pack with your nod."
+  :use "Jem studies the drawing. ‘Must a line on two surfaces have been drawn across both?’ they ask. You unfold the cloth beside the board and show them its meeting marks. ‘Ada pressed wet ink across this fold on Wren Lane, after we found a carried mark on Jules's list.’ Jem looks again. ‘Ink can transfer, then. I'll test pencil on another fold before guessing about Ned's marks.’ You give Jem the cloth, and they hold it open."
+  :result "Jem received the fold-mark cloth and decided to test pencil on another fold."
+  :question "What did Jem decide to test before guessing about Ned's marks?"
+  :before "Jem had not decided to test pencil on another fold."
+  :after "Jem decided to test pencil on another fold."
+  :leave "jem-nash")

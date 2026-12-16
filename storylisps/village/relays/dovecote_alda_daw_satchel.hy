@@ -1,0 +1,11 @@
+(relay "dovecote-alda-daw-satchel" "dovecote-em-watch"
+  :via "short-end"
+  :item "the two-way loop"
+  :detail "A bead and a knot divide a small loop of cord into a short arc and a long arc."
+  :offer "Em ties a new loop of cord with a bead near the knot. ‘I counted time on the wrong side of Nell’s mark,’ they say. ‘Ivo saw the hand was close to it.’ They run a finger along each arc. ‘You can feel the difference without looking. Someone might find another use for it.’ At your nod, Em slips the loop into your pack. ‘It won’t tell the time, though!’"
+  :use "Beside Cora, you draw the loop from your pack and guide her finger along each arc. ‘Em counted time on the wrong side of a clock mark,’ you explain. ‘Ivo saw the hand was closer.’ Em says, ‘I could ask for more time without calling out.’ ‘Pinch the long arc if you want a longer pause,’ Cora says. Ivo starts the ending again. Em pinches the long arc, and Cora waits before her final words. You give Cora the loop; she holds it in her free hand."
+  :result "Cora accepted Em's silent request for a longer pause and received the two-way loop."
+  :question "How did Em request a longer pause in the story practice?"
+  :before "Em had not requested a longer pause using the two-way loop."
+  :after "Em pinched the long arc of the two-way loop to request a longer pause."
+  :leave "cora-yu")

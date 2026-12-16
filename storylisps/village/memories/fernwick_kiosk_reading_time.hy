@@ -1,0 +1,3 @@
+(remember "fernwick-bike-shed-kit-inventory-board" "fernwick-kiosk-reading-time" "beth-knox"
+  (when-ending "cover-end" "ask-direct" "ask-direct" "‘At the Bike Shed, we left the unfinished spare line under a sheet,’ Beth says. ‘I said I'd lift it and show the next person the gap. Ava, if someone asks while you're away, who can explain the pause?’")
+  (when-ending "open-end" "use-long" "use-long" "‘Sam read spare as if the line were finished at the Bike Shed,’ Beth says. ‘We left the gap visible so the next person could see it needed a name. Here, Ewan needed two turns to reach the return message. Ava, how long will you leave the full notice up?’"))

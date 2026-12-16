@@ -1,0 +1,11 @@
+(relay "primrose-21-primrose-road-doormat" "fernwick-two-mittens"
+  :via "finish-take"
+  :item "the early clapper"
+  :detail "Two small wooden sticks joined by a cord make a clack when pressed together."
+  :offer "On Primrose Road, Blythe joins two small wooden sticks with a cord and presses them together. ‘A new clapper,’ she says. ‘At the rehearsal, the tin made a sound before Sacha finished, and Arno said his word too soon. Could someone make a game of a cue that comes too early?’ She offers it to you, then slips it into your pack when you agree."
+  :use "At the hook, you bring out the early clapper. ‘A clack made Arno speak too soon at rehearsal,’ you say. ‘Let's act out your first guesses.’ Mara begins, ‘Two mittens hang together, and the owners are—’ You clack. ‘Both might be mine!’ Tom and Ewan say together, then laugh. Mara finishes, ‘One each, with two still missing. Let's use that early clack for the mistaken claims.’ You give her the clapper, and she tries it."
+  :result "Mara chose the early clack as the cue for the mistaken claims in their mitten story."
+  :question "What cue did Mara choose for the mistaken claims in the mitten story?"
+  :before "Mara had not chosen a cue for acting out the mistaken claims."
+  :after "Mara chose the early clack as the cue for the mistaken claims."
+  :leave "mara-gill")

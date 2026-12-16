@@ -1,0 +1,3 @@
+(remember "alderbank-mara-lesson" "alderbank-mara-venn-dough-card" "mara-venn"
+  (when-ending "practice-end" "touch-end" "choose-touch" "Mara says, ‘At the bakehouse we agreed Elin's one try wasn't the whole lesson. If I hadn't said that, she might have thought the lesson was done. Elin may have said ‘get to the line’, so I'd count Mina's counter.’")
+  (when-ending "later-end" "old-end" "choose-old" "Mara says, ‘At the bakehouse Elin agreed to wait once I named four and a plan if my order ran late. She knew what to expect. Elin thought the whole counter had to pass here; I'd keep that rule for this turn, then make it clear before the next game.’"))

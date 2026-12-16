@@ -1,0 +1,3 @@
+(remember "kingfisher-21-kingfisher-way" "kingfisher-stall-change-four" "salma-saab"
+  (when-ending "tray-end" "together-end" "choose-together" "‘Beni thought the blue on Fia's bird was dry, and the stone left a smear,’ Salma says. ‘I don't want us guessing about these coins. With all four in the dish, Vik can check the whole count in one place.’")
+  (when-ending "board-end" "split-end" "choose-split" "‘When Fia's picture started to slide, Beni held it while you tucked the strip in place,’ Salma says. ‘Two jobs, and each of you knew which was yours. I can check the two in my cup while Vik checks the dish.’"))

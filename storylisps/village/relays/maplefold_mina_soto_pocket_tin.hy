@@ -1,0 +1,11 @@
+(relay "maplefold-mina-soto-pocket-tin" "fernwick-tom-gill-pencil"
+  :via "game-end"
+  :item "the forked rain cord"
+  :detail "A forked cord has a loop on each branch, with a knot before the loop on only one branch."
+  :offer "‘Moss remembers rain still falling when the note came into sight,’ you tell Tom and Mina. Tom ties two pieces of cord together, then makes a loop in each branch. ‘I remember it stopping before then,’ he says, adding a knot before one loop. ‘The loops can be when the note came into sight.’ Mina says, ‘Leave the other branch without a knot.’ Tom puts the forked rain cord in your hand. ‘You can keep both memories.’"
+  :use "Beside the crate, you show Tom Gill and Mara the forked rain cord. ‘Tom Soto remembers the rain stopping before the note came into sight, but Moss remembers it still falling.’ Mara asks, ‘Which is which?’ You trace the knot. ‘This is Tom Soto's. The other branch is Moss's.’ Tom Gill says, ‘Two ways to remember it! At the wrong turn, choose a rain story to tell before you take the return.’ You give the cord to Mara."
+  :result "Tom added a choice of rain stories at the game's wrong turn, and Mara received the forked rain cord."
+  :question "What choice did Tom add at the game's wrong turn?"
+  :before "Tom had not added a choice of rain stories at the wrong turn."
+  :after "Tom added a choice between the two rain stories before the player returns."
+  :leave "mara-gill")

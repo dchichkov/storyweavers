@@ -1,0 +1,3 @@
+(remember "primrose-potting-house-sowing-bench-bench-brush" "primrose-stack-first" "blythe-pope"
+  (when-ending "rest-end" "finish-stack" "choose-stack" "‘The brush stayed on the folded card when I turned the tray so Abel could reach it,’ Blythe says. ‘Moving the tray let me leave the brush on its rest. Here, keeping each card in its own tray would stop the cards getting mixed up before the visit.’")
+  (when-ending "gauge-end" "finish-card" "choose-card" "‘After Abel read thirty eight from the end of his scale, I made a gauge so I could see the actual length,’ Blythe says. ‘Here I want to see the picture itself, not just its tray label. The stand would let me do that without changing the tray order; we'd need to return it afterward.’"))

@@ -1,0 +1,3 @@
+(remember "birchfield-orchard-press-crate-room-stock-tag" "birchfield-mottle-feed" "anwar-hess"
+  (when-ending "paper-end" "finish-call" "choose-call" "‘The folded drawing made the blue look close to the red. When Iona opened it, I nearly missed the gap,’ Anwar says. ‘Naji, if we use the call, I’ll give it once. We can watch Mottle before saying she is coming.’")
+  (when-ending "tag-end" "finish-wait" "choose-wait" "Anwar says, ‘You handed me the tag Mae lent me. Its plain faces could not show what happened yesterday. Naji, let’s watch Mottle now and write down what she does; we may not be able to tell later. If we set the feed down quietly, I’ll give her room.’"))

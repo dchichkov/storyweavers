@@ -1,0 +1,3 @@
+(remember "northmere-lid-slip-wait" "northmere-lids-share" "pavel-cruz"
+  (when-ending "finish-clean" "finish-four" "choose-four" "‘Last time Orla had to clean and check two lids before they could go back on the shelf,’ Pavel says. ‘I don't know when more fitting lids will be ready, Asha, and you can use four now. Two will serve me today, so take four if you like.’")
+  (when-ending "finish-hold" "finish-three" "choose-three" "‘Last time Orla had to hold two dusty lids for another check,’ Pavel says. ‘I can't count on another fitting lid being ready soon. Three would help me today, Asha, though that leaves you a jar waiting too. The share works for me.’"))

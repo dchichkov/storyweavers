@@ -1,0 +1,11 @@
+(relay "northmere-mirror-turn-back" "northmere-bryn-lake-gloves"
+  :via "wave-end"
+  :item "the back arrow with two points"
+  :detail "A small wooden arrow has a red point at one end and a blue point at the other."
+  :offer "Aled holds up a new wooden arrow with a red point at one end and a blue point at the other. ‘Asha meant Dock Leaf when she said back. Orla thought of Northmere Lane. One word, two ways,’ he says. ‘Could you find someone to make a game with this?’ You open your pack, and Aled slips the arrow inside."
+  :use "After Nell answers the glove hello, you show her and Pavel the back arrow with two points. You explain that Asha meant Dock Leaf by back, while Orla thought of Northmere Lane. The red and blue ends stand for their different starts. ‘Must we pick the same end?’ Pavel asks. ‘No,’ Nell says. ‘Back points to whoever says it. We can both say it at once.’ They say ‘back’ together, each pointing an end toward themselves. You give Nell the arrow, and she holds it up for another turn."
+  :result "Nell made a game in which back points to whoever says it, and received the back arrow with two points."
+  :question "What rule did Nell make for the back arrow game?"
+  :before "Nell had not made a rule for the back arrow game."
+  :after "Nell made the rule that back points to whoever says it, and both players can say it at once."
+  :leave "nell-lake")

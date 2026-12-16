@@ -1,0 +1,3 @@
+(remember "fernwick-lobby-return" "fernwick-ivy-amin-cloth-bag" "lena-amin"
+  (when-ending "finish-ivy" "shop-end" "choose-shop" "‘I can't go inside for my paper,’ Lena says. ‘I have to wait for Hal to bring it out of the staff lobby. Here on the road, customers could come straight to the shop. I still like the boat, though.’")
+  (when-ending "finish-lena" "boat-end" "choose-boat" "Lena cups her hands like a boat. ‘I found my leaf outside, but Ivy has to wait for Hal to bring her painting out of the staff lobby. If the shop goes by boat, it can come to people who have to wait. What do you think?’"))

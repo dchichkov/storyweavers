@@ -1,0 +1,3 @@
+(remember "dovecote-arch-view" "dovecote-tim-dean-cloth-bag" "tim-dean"
+  (when-ending "finish-dove" "brace-end" "choose-brace" "‘Jo has my Dove Street drawing, but I haven't drawn the East view,’ Tim says. ‘I could use the bag to carry paper when I draw it another day. If you choose the strip, you can borrow the bag first; please bring it back.’")
+  (when-ending "finish-east" "turn-end" "choose-turn" "‘Will you still lend Anna the bag if we turn it?’ Billy asks. Tim says, ‘Yes. Jo has my East Avenue drawing, but I haven't drawn the Dove view. I'd like the bag back to carry paper when I draw it another day.’"))

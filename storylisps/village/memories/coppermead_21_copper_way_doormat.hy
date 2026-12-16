@@ -1,0 +1,3 @@
+(remember "coppermead-selma-kaur-water-bottle" "coppermead-21-copper-way-doormat" "selma-kaur"
+  (when-ending "turn-end" "hand-end" "choose-hand" "Selma says, ‘When we folded Mira’s picture for June, my bottle rolled off, but our hands kept the paper still. Mira wanted June to open it herself. Could I open this one myself? My hands are ready for a better job than holding paper down.’")
+  (when-ending "support-end" "tray-end" "choose-tray" "Selma says, ‘My bottle rolled off Mira’s picture for June, but the folded strip stopped it rolling again. Even when the breeze lifted a corner, the bottle held the edge down. Is the tray sheltered enough for this card?’"))

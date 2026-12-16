@@ -1,0 +1,3 @@
+(remember "dovecote-stone-arch-florist" "dovecote-cora-yu-satchel" "ivo-daw"
+  (when-ending "flower-end" "line-end" "choose-line" "‘I spotted a pale petal under a red one when Nell was sorting,’ Ivo says. ‘She needed another pair of eyes; I might need yours too, Cora. Will you watch the line with me? If a stone rolls on, I could miss the touch.’")
+  (when-ending "paper-end" "middle-end" "choose-middle" "‘I thought the blue sail on my picture had gone, but it was still there to see,’ Ivo says. ‘If we pick up our first stones too soon, we can't look again to see which was nearer. Em, will you watch where they stop?’"))

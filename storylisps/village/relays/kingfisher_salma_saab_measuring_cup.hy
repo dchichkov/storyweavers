@@ -1,0 +1,11 @@
+(relay "kingfisher-salma-saab-measuring-cup" "kingfisher-rope-shelf-turn"
+  :via "lend-end"
+  :item "the shadow birds"
+  :detail "Two flat wooden birds, one large and one small, are fixed one behind the other on a short stem."
+  :offer "Fia holds up a new pair of wooden birds on a stem. ‘Sue's wide tray has a big bird and a small one,’ she says. ‘I made these so someone else can try to find the little one.’ She turns the stem, and a small shadow appears beside a large one. ‘May I put them in your pack?’ You hold it open, and Fia slips the birds inside."
+  :use "At the rope table, you hold the shadow birds in the light. ‘Two birds have come to borrow the rope,’ you say. Beni frowns. ‘I've just lent it to Fia.’ You turn the stem until the small bird's shadow appears beside the large one. Fia laughs. ‘They'll have to wait. Rami, when I bring the rope back, will you hide the little shadow behind the big one, like the tucked rope end?’ You give him the birds. ‘Yes. The little one's already good at hiding,’ Rami says."
+  :result "Rami received the shadow birds and agreed to hide the small shadow when Fia returns the rope."
+  :question "What did Fia ask Rami to hide when she returns the rope?"
+  :before "Fia had not asked Rami to hide a shadow when she returns the rope."
+  :after "Fia asked Rami to hide the shadow of the small wooden bird when she returns the rope."
+  :leave "rami-saab")

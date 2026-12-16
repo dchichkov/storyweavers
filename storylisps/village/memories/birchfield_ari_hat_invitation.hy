@@ -1,0 +1,3 @@
+(remember "birchfield-bank-game" "birchfield-ari-hat-invitation" "ari-kim"
+  (when-ending "finish-sound" "cloth-end" "choose-help" "Ari taps the table once, then twice. ‘Near, far,’ they say. Noel says, ‘That was Erin’s listening game. I don’t know what those taps mean for your hat. Do you want help with the cloth, or should the visitor watch?’")
+  (when-ending "finish-shape" "tray-end" "choose-watch" "Ari says, ‘Square.’ ‘Do you mean the tray?’ Anwar asks. Noel says, ‘Ari found a square opening in the shape game. The visitor found a round wheel.’ Anwar says, ‘Ah! Ari, do you want the visitor to hold the cloth, or watch while you use the tray?’"))

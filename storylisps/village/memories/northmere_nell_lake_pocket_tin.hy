@@ -1,0 +1,3 @@
+(remember "northmere-nell-lake-cloth-bag" "northmere-nell-lake-pocket-tin" "nell-lake"
+  (when-ending "held-end" "hand-end" "choose-hand" "‘I held my welcome sheet in both hands,’ Nell says. ‘Pavel could see my eyes over it, and he and Bryn called welcome. Bea, you can make the tin welcome someone too, in your own voice. Then no one needs to go away.’")
+  (when-ending "frame-end" "tray-end" "choose-tray" "Nell makes an N in the air. ‘The sheet covered a letter on my welcome card. You folded the edge back and Pavel pressed it, so I could see the whole word. Bea, someone at the bend needs a clear word too, so they won't think they have to go away.’"))

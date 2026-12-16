@@ -1,0 +1,11 @@
+(relay "hazelcross-cafe-cups" "eastgate-mel-beads"
+  :via "finish-even"
+  :item "the two-cup pouch"
+  :detail "A cloth pouch has a cup stitched outside and an upside-down cup stitched inside."
+  :offer "Deniz holds a new cloth pouch with a cup stitched outside and another upside down inside. ‘After two minutes I asked Oded if he wanted his cup,’ they say. ‘You could keep the inside a surprise and ask before showing it.’ You ask to carry the pouch. Deniz closes it and slips it into your pack."
+  :use "While Lia looks toward the second table, you show Mel the cup inside the pouch and tell them how Deniz asked Oded if his cup was ready after two minutes. You close the pouch. ‘Is that a fifth cup?’ Lia asks. ‘Just a cup sewn on cloth,’ Mel says. ‘Deniz asked Oded before serving. Shall I ask you in two minutes if you want to see inside?’ ‘Yes, please,’ Lia says. You give Mel the closed pouch."
+  :result "Mel agreed to ask Lia after two minutes whether she wanted to see inside the two-cup pouch."
+  :question "What did Mel agree to ask Lia after two minutes?"
+  :before "Mel had not agreed to ask Lia about seeing inside the two-cup pouch."
+  :after "Mel agreed to ask whether Lia wanted to see inside the pouch, where an upside-down cup was stitched."
+  :leave "mel-kent")

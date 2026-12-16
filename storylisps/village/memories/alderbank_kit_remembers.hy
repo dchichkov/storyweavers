@@ -1,0 +1,3 @@
+(remember "alderbank-soot-two-rustles" "alderbank-kit-remembers" "mei-vale"
+  (when-ending "finish-sources" "finish-write" "choose-write" "‘Kit, if you write, please say what you said I did,’ Mei says. ‘Your two Soot cards named the hay and the paper Nora rubbed without saying Soot ate. I don't want to guess what your apology is for.’")
+  (when-ending "finish-current" "finish-speak" "choose-speak" "‘What if I get the words wrong?’ Kit asks. Mei says, ‘You guessed Soot was eating from a rustle, and you guessed I took your notebook. If you speak, I can ask right away what you mean, instead of making a guess too.’"))

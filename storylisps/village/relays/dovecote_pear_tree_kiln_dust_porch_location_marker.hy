@@ -1,0 +1,11 @@
+(relay "dovecote-pear-tree-kiln-dust-porch-location-marker" "birchfield-noel-kim-route-pad"
+  :via "finish-guide"
+  :item "the wooden bend model"
+  :detail "A small wooden base holds a post, a screen and a counter with a plain green oval on it."
+  :offer "On Church Spinney, Hamid fits a tiny post, screen and counter onto a small wooden base, with a green oval on the counter. He turns it until the screen hides the counter. ‘The counter was hidden from the bend,’ he says. ‘The oval can stand for the marker. Someone else might need to see the difference a few paces make.’ You ask to carry the model, and Hamid slides it into your pack."
+  :use "Ari points at the three marks. ‘Let's tell people they can see every stop from the road.’ You turn the wooden bend model for Ari: the green oval shows, then vanishes behind the screen. You explain how Hamid found the counter hidden from the bend. ‘We should check each stop from its approach before saying it is visible,’ Noel says. ‘Yes. A mark isn't a view,’ Ari says. You give Noel the model; he holds it beside his closed pad."
+  :result "Noel and Ari agreed to check the view of each stop before telling anyone it was visible, and Noel received the wooden bend model."
+  :question "What did Noel and Ari agree to do before telling anyone a stop was visible?"
+  :before "Noel and Ari had not agreed to check the view of each stop before telling anyone it was visible."
+  :after "Noel and Ari agreed to check each stop from its approach before telling anyone it was visible."
+  :leave "noel-kim")

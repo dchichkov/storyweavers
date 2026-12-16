@@ -1,0 +1,3 @@
+(remember "northmere-vent-followup" "northmere-nell-lake" "pavel-cruz"
+  (when-ending "finish-open" "blue-end" "vote-blue" "‘Bea and I still have to check the plant after I opened the vent,’ Pavel says. ‘Nell has been waiting to tell her ending. I’d like to hear it before I go back, and Bryn can tell theirs another time.’")
+  (when-ending "finish-shade" "gold-end" "vote-gold" "Pavel says, ‘I put the shade beside the pot and left the vent shut. Bea and I still have to check the plant later. Bryn, I’d like to hear where your boat goes before I go back. Nell can tell us how it comes home another time.’"))

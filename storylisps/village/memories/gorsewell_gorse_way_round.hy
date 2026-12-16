@@ -1,0 +1,3 @@
+(remember "gorsewell-kit-hart" "gorsewell-gorse-way-round" "usha-patel"
+  (when-ending "box-end" "meal-end" "meal-choice" "‘Kit tried the ledge before anyone could answer, and I saw rain reach the kite,’ Usha says. ‘You brought it back and put it on the box so Kit and Lou had room. I won't set off before you choose, Osman. Which meeting?’")
+  (when-ending "side-end" "letter-end" "letter-choice" "‘When Kit tried the ledge before anyone could answer, I saw rain on the kite,’ Usha says. ‘You brought it back, then you and Lou shifted the table with the kite still on it. I want an answer before Eva or I set off. Osman, which meeting?’"))

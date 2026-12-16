@@ -1,0 +1,11 @@
+(relay "eastgate-market-repair-shed-finished-rack-rack-peg" "maplefold-spool-feed-scoop"
+  :via "row-end"
+  :item "the blue-tipped turn arrow"
+  :detail "A small wooden arrow has a blue tip."
+  :offer "Enzo offers you a new wooden arrow with a blue tip. ‘The strip showed whose turn it was, not where the counter had got to,’ he says. ‘This could mark a turn in another game.’ Ciro eyes the arrow. ‘Will it stay put in the wind?’ ‘In a hand, yes,’ Enzo says. He tucks the arrow into your pack, leaving the game pieces untouched."
+  :use "‘That was a good hen sound, Moss,’ you say. ‘At Market Walk, a chalk arrow showed whose turn it was. This one is for you, Rin.’ ‘Then we can use it to mark turns for hen sounds! Moss first, then me,’ Rin says. You pass the arrow to Rin, who holds it in their free hand and points it at Moss. Moss gives a low cluck."
+  :result "Rin chose to use the arrow to mark turns for making hen sounds and received it from the visitor."
+  :question "What did Rin choose to use the arrow to mark?"
+  :before "Rin had not chosen to use the arrow to mark turns for making hen sounds."
+  :after "Rin chose to use the arrow to mark turns for making hen sounds, with Moss going first."
+  :leave "rin-dan")

@@ -1,0 +1,3 @@
+(remember "maplefold-21-maple-drive-doormat" "maplefold-mina-witness" "tom-soto"
+  (when-ending "card-end" "history-end" "history-choice" "‘Moss needed the board back, so you and I lifted the sheet onto the paving,’ Tom says. ‘Then Ray moved it onto the card while you held the corners. If I only named the card, Mina, you would miss how it got there. Your report could show both cup moves, too. My short accounts need longer legs.’")
+  (when-ending "board-end" "place-end" "place-choice" "‘Moss agreed to let Ray use the board a little longer,’ Tom says. ‘The sheet was still on it when I left, but the board was due back after. I can say where it was then, not where it is now. Mina, would a note of the cup at this check be enough, with the moves on the cards?’"))

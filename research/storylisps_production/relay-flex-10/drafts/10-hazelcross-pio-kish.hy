@@ -1,0 +1,11 @@
+(relay "hazelcross-pio-kish" "hazelcross-pio-kish-notebook"
+  :via "keep-end"
+  :item "the cart clacker"
+  :detail "The cart clacker has two small wooden slats joined by a cord."
+  :offer "Deniz ties two fresh wooden slats together with a cord and rattles them. ‘A little cart for your pack,’ they say. Pio starts to say ‘street’, but the clatter covers his word. ‘I thought you said seat again,’ Deniz says, then grins. ‘Try it where someone needs reminding to ask for the rest.’ You accept the new clacker and tuck it into your pack."
+  :use "You take out the cart clacker. ‘A cart has come to count the dots!’ you announce, rattling it as Aki begins to speak. Huw looks toward the road; Aki frowns. You stop. ‘Sorry. What were you going to say?’ Aki accepts the clacker from you. ‘Let's use this after visitors have looked, so they can practise asking for the words they missed. And let me finish next time.’"
+  :result "Aki received the cart clacker and chose a new exercise for visitors."
+  :question "What did Aki decide visitors could practise after hearing the cart clacker?"
+  :before "Aki had not chosen a clacker exercise for visitors."
+  :after "Aki chose to have visitors practise asking for words they missed."
+  :leave "aki-kish")

@@ -1,0 +1,3 @@
+(remember "gorsewell-log-wedge-reading" "gorsewell-enid-pike-water-bottle" "jemal-kade"
+  (when-ending "finish-raised" "bottle-end" "choose-bottle" "Jemal keeps his hand over his eyes. ‘Meera wanted to name the mark herself. Kiran waited, and she could see it when I raised the board. She chose to keep it that way. I want to find my surprise myself too, Lou. Enid, if you set your bottle down, I won't look.’")
+  (when-ending "finish-flat" "arrow-end" "choose-arrow" "‘At the hut, Meera chose the side table after we tried the raised board,’ Jemal says. ‘I returned the hut wedge, and Kiran moved the card. I was allowed to move that wedge, but your bottle is yours, Enid. Lou, can your surprise work without moving it?’"))

@@ -1,0 +1,11 @@
+(relay "gorsewell-gorse-pump-house-filter-bench-bench-brush" "primrose-dian-webb-notebook"
+  :via "lend-to-zo"
+  :item "the blue-line cloth boat"
+  :detail "A small cloth boat has a crooked blue line stitched inside."
+  :offer "On Gorse Way, Lou folds a fresh piece of cloth into a little boat and stitches a crooked blue line inside. ‘Like the ticket for the passenger,’ Kit says. Lou offers it to you. ‘The captain can pass it to someone who gets the next turn, but the captain gives up that turn.’ Kit asks whether a captain can change their mind. ‘Yes, before passing it,’ Lou says. They hand you the boat, and you put it in your pack."
+  :use "Zo holds the notebook against their knee as you bring the cloth boat from your pack. You tell them how Kit made you captain and let you choose a way past a stone. ‘Is it a prize?’ Ella asks. You explain the rule and offer Zo the boat. Zo takes it, then gives it to Ella. ‘You waited while I played. You get the next push, and I'll wait.’ Ella smiles."
+  :result "Zo gave Ella the blue-line cloth boat and the next push, giving up their own turn."
+  :question "Who did Zo choose for the next push using the blue-line cloth boat?"
+  :before "Zo had not used the blue-line cloth boat to choose the next player."
+  :after "Zo gave Ella the blue-line cloth boat and chose her for the next push."
+  :leave "ella-webb")

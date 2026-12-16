@@ -1,0 +1,3 @@
+(remember "alderbank-porch-drawing-care" "alderbank-hall-gathering" "kit-vale"
+  (when-ending "finish-nora" "shared-end" "shared-choice" "‘Nora held my drawing for Jules without showing it. I want to talk about my bag without everyone watching too. Ada, could we sit together and do that?’ Kit asks. ‘Yes,’ Ada says. ‘I'll sit beside you, and Ida can help.’")
+  (when-ending "finish-kit" "quiet-end" "quiet-choice" "Kit says, ‘I kept my drawing while Jules worked. I can still choose whether to show it to him later. I want to choose when to talk about my bag too. Ida, can I ask you about the first stitch quietly?’ Ada says, ‘I'll miss the company while I start.’"))

@@ -1,0 +1,11 @@
+(relay "coppermead-25-pond-walk" "coppermead-zaki-two-reports"
+  :via "finish-wet"
+  :item "the slot arrow"
+  :detail "A little wooden arrow slides in a wooden sleeve, with a hinged tab inside that catches at the narrow end."
+  :offer "Zaki offers you a little wooden arrow in a sleeve he has made. ‘That arrow caught when I pulled it. I made this wooden one to catch without tearing. Give it a gentle pull when someone thinks it looks loose.’ Safa asks, ‘Will this one tear too?’ ‘I hope not,’ Zaki says, and slips the new arrow and its sleeve into your pack."
+  :use "As Safa finishes reading the notes, you bring out the slot arrow. ‘My cardboard arrow caught and tore when Zaki pulled it,’ she tells June. ‘I think this wooden tab will slide right out. If it catches, I'll show you the little plant my arrow was meant to point to.’ ‘I'd like to see it!’ June says. You pull gently; the tab catches inside the sleeve. ‘I'll show you that plant,’ Safa says. You give June the toy, and she holds it up to look into the slot."
+  :result "Safa promised to show June her little plant after the slot arrow caught."
+  :question "What did Safa promise June after the slot arrow caught?"
+  :before "Safa had not promised to show June her little plant after the slot arrow caught."
+  :after "Safa promised to show June the little plant her arrow was meant to point to."
+  :leave "june-cope")

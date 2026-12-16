@@ -1,0 +1,3 @@
+(remember "gorsewell-hook-two-jobs" "gorsewell-jemal-kade-satchel" "enid-pike"
+  (when-ending "bag-end" "sample-end" "choose-sample" "‘Jemal let the brush wait on the table while I checked my cards at the hut,’ Enid says. ‘I want to help him get Eva’s sample up in time, but I want the walker to see my warning too. Which should go first?’")
+  (when-ending "brush-end" "notice-end" "choose-notice" "‘Jemal steadied the opening of my bag while I took out my cards at the hut,’ Enid says. ‘With the brush on the loop, he still found a way to help me. If my notice goes first, can he help Eva keep the wet ink off her board? What do you think?’"))

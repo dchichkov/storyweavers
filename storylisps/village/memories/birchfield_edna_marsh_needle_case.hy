@@ -1,0 +1,3 @@
+(remember "birchfield-window-return" "birchfield-edna-marsh-needle-case" "tess-lark"
+  (when-ending "finish-loan" "paper-end" "choose-paper" "‘I lent Mae the drill after one sample hole,’ Tess says, ‘but I couldn't promise it would work on her board. I can't promise paper with ends will hold your case until we try it, Edna. Would you rather see the wood or have a soft sleeve?’")
+  (when-ending "finish-hold" "cloth-end" "choose-cloth" "Tess says, ‘Mae chose to ask again at four, even after the drill made a hole. I'm not going to let the first paper rest decide for you, Edna. We can try paper with ends or sew a soft sleeve. Which would you like?’"))

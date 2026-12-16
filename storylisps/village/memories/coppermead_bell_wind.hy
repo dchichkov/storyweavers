@@ -1,0 +1,4 @@
+(remember "coppermead-june-promise" "coppermead-bell-wind" "ula-dunn"
+  (when-ending "keep-promise" "place-end" "catch-place" "‘Selma brought her own bag to the Notice Room, and June and Lew came to meet her there,’ Ula says. ‘A meeting needs a place, not just a time. Mika, I don't want someone waiting at the wrong room. Ravi can write the time again.’")
+  (when-ending "change-promise" "time-end" "catch-time" "‘June gave Selma her bag back and said four tomorrow aloud. Lew needed a clear time to agree to move their walk. Mika, catch the time for this meeting; I can write the place again. People need to know when to come,’ Ula says.")
+  (when-ending "share-time" "time-end" "catch-time" "‘After the short walk, June told Selma it was only the first part. Lew had agreed because there was a time for the rest tomorrow. Mika, catch the time; people need to know when to come. I can write the place again,’ Ula says."))

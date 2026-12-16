@@ -1,0 +1,3 @@
+(remember "hazelcross-dibber" "hazelcross-rosa-tray" "rosa-dale"
+  (when-ending "shallow-finished" "together-end" "together-choice" "Rosa laughs. ‘Two marks and only one hole! After I smoothed Aki’s shallow hole, Pio’s note kept the result. If we keep these pots in place, we can still see where each started and check Inez’s place card.’")
+  (when-ending "deep-finished" "separate-end" "separate-choice" "‘After Aki checked the deeper hole, I smoothed it and lost my chance to look again,’ Rosa says. ‘I want a good look at each pot while I can. Leaving them separate on the shelf would give me that chance. I do like a second look.’"))

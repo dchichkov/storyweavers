@@ -1,0 +1,11 @@
+(relay "maplefold-ray-soto-chalk-box" "gorsewell-osman-yildiz-cloth-bag"
+  :via "dots-end"
+  :item "the ring-and-dot patch"
+  :detail "A cloth patch has four stitched dots inside one ring and three more rings with one dot in each."
+  :offer "On Maple Drive, Ray stitches a new cloth patch to show the practice marks. Tom studies it. ‘One to three if you count rings.’ Ray points inside the single ring. ‘Four to three if you count dots.’ Tom laughs. ‘Someone else might call the first score as quickly as I did.’ Ray offers you the patch for another counting challenge and tucks it into your pack."
+  :use "You tell Usha and Sena how Tom first called one to three, counting rings, then counted four to three dots. You show them the patch. ‘One ring with four dots,’ Usha says. ‘I can see how he made that call.’ Sena counts the other rings. ‘Three of each.’ ‘I’ll tell both counts when I tell the story,’ Usha says, ‘or someone might think Tom won on dots.’ You give her the patch, and she holds it up to count again."
+  :result "Usha decided to tell both counts from Ray and Tom's practice and received the ring-and-dot patch."
+  :question "What did Usha decide to include when telling the story of Ray and Tom's practice?"
+  :before "Usha had not decided what to include when telling that story."
+  :after "Usha decided to tell both the ring count and the dot count."
+  :leave "usha-patel")

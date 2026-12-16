@@ -1,0 +1,11 @@
+(relay "coppermead-screen-signal" "coppermead-selma-kaur-needle-case"
+  :via "sight-end"
+  :item "the fork arrow"
+  :detail "A little wooden arrow has a forked tail and a notch on one side."
+  :offer "On Bell Green, you find a fallen forked twig and rub its single end to a point against a stone. A small notch marks one side. At the screen, Selma and June had agreed when Selma would learn the move, so she did not have to guess. This separate arrow could help someone agree when to look. You put it in your bag, turning it so the fork does not catch."
+  :use "You show Mira the fork arrow. Selma tells her about the screen game: she could follow June’s call before seeing the card, or see the card before moving. You turn the notch up. ‘Ask before looking at the stitches. Down means Mira shows them first.’ ‘I thought the notch meant look now,’ Mira says. ‘I choose up. Ask me first.’ ‘I will,’ Selma says. You give Mira the arrow, and she holds it notch up."
+  :result "Mira chose to have Selma ask before looking at her stitches, and received the fork arrow."
+  :question "What did Mira and Selma agree about looking at Mira's stitches?"
+  :before "Mira and Selma had not agreed on a rule for looking at Mira's stitches."
+  :after "Mira chose to have Selma ask before looking at her stitches."
+  :leave "mira-kaur")

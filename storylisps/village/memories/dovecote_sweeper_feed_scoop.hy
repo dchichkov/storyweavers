@@ -1,0 +1,3 @@
+(remember "dovecote-anna-yu-cloth-bag" "dovecote-sweeper-feed-scoop" "anna-yu"
+  (when-ending "hand-end" "hand-end" "choose-hand" "‘Cora made room for my bag when I carried the bread,’ Anna Yu says. ‘If you hold her picture, she'll have room to help me at the scoop without the sheet getting in our way. I can wait to see it.’ ‘Keep the edges together,’ Cora says.")
+  (when-ending "stand-end" "panel-end" "choose-panel" "‘Last time, leaving my bag on the stand gave me both hands free,’ Anna Yu says. ‘If the picture goes on the board, Cora can ease the fold without holding the whole sheet. The scoop can stay there too.’ ‘That fold keeps closing on me,’ Cora says."))

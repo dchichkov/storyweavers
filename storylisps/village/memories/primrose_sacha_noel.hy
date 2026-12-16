@@ -1,0 +1,3 @@
+(remember "primrose-paddle-two-needs" "primrose-sacha-noel" "sacha-noel"
+  (when-ending "whole-end" "arno-finish" "arno-choice" "‘Abel hoped for the larger piece to share with a neighbor, but chose the smaller when I offered the plans,’ Sacha says. ‘I can't tell which of these offers suits you just by looking. We'll wait while you choose.’")
+  (when-ending "split-end" "farah-finish" "farah-choice" "Farah keeps her hand open. ‘Blythe wanted enough to save, but chose to share the larger piece with Abel,’ Sacha says. ‘I divided it after they agreed, and the smaller stayed on the tray. I won't guess which offer you prefer here.’"))

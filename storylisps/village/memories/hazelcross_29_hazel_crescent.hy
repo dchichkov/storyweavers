@@ -1,0 +1,3 @@
+(remember "hazelcross-clock-lane-fitting-shop-small-parts-counter-claim-token" "hazelcross-29-hazel-crescent" "femi-blake"
+  (when-ending "award-femi" "low-end" "choose-low" "‘I called myself the winner when my toe touched the chalk, before we had agreed what reaching meant,’ Femi says. ‘Rosa gave me the token under the first call rule. I don't want to call this run finished too soon. Oded, what would you like to see?’")
+  (when-ending "award-inez" "high-end" "choose-high" "‘I stopped at the chalk, but Inez got her whole foot across first,’ Femi says. ‘Rosa gave her the token under the whole foot rule. This time, Oded, is getting all the way to the mat what matters, or do you want to watch the boat go slowly?’"))

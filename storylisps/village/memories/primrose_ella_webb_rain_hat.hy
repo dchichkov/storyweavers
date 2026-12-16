@@ -1,0 +1,3 @@
+(remember "primrose-zo-webb-cloth-bag" "primrose-ella-webb-rain-hat" "zo-webb"
+  (when-ending "pouch-end" "new-end" "new-choice" "Zo says, ‘Farah didn’t notice the damp card among her labels until it was in my bag, and its ink marked the cloth. We could miss a word under the hat too. If you didn’t read the slip, we can make a new middle.’")
+  (when-ending "screen-end" "old-end" "old-choice" "‘Farah spread her labels behind my bag so she could see the blue mark as it dried,’ Zo says. ‘The hat hides these words, but if you read them, you can tell us. I’m better at holding up a bag than holding a turn in my head.’"))

@@ -1,0 +1,3 @@
+(remember "kingfisher-salma-saab-satchel" "kingfisher-bird-hide-spare-stool-location-marker" "rami-saab"
+  (when-ending "fia-end" "road-end" "choose-road" "Rami says, ‘Fia, you called your point before we settled the rule. I was too quick to say the marker was gone. How can we tell someone coming along the road what Salma found before they hear the wrong story?’")
+  (when-ending "rami-end" "counter-end" "choose-counter" "‘Fia, you asked for the rule before our next game. I should have asked Salma to check the shelf before I said the marker was gone. Where can we show someone the wooden marker without them mistaking it for my paper card out here?’ Rami asks."))

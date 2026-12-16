@@ -1,0 +1,3 @@
+(remember "maplefold-measure-rail-consent" "maplefold-drive-sign" "ron-ford"
+  (when-ending "finish-private" "room-end" "room-choice" "Ron says, ‘When I kept the order length for Tom, Ray couldn't read it, so he matched blue instead. If Sami takes the board in, people on the street won't have it to read either. I'll tell anyone who asks where it went, though I can't tell everyone.’")
+  (when-ending "finish-share" "two-end" "two-choice" "‘At the rail, Tom opened my order length and Ray checked the strip,’ Ron says. ‘Sharing it let Ray do that check. A room name on both faces could be read without waiting for me to answer, though I'd still need to check the faces.’"))

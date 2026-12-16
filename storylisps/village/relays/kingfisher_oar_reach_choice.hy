@@ -1,0 +1,11 @@
+(relay "kingfisher-oar-reach-choice" "gorsewell-well-steps-joinery-kit-bench-key"
+  :via "dev-end"
+  :item "the reach gap gauge"
+  :detail "Two short wooden arms joined by a tight cord hinge hold the angle at which they are set."
+  :offer "Back on Kingfisher Way, you remember Fia reaching the lower practice stick without climbing. ‘A check before the actual turn,’ you say. From fresh wood and cord, you make a small hinged gauge that can hold the width of a gap. It might let someone compare a setting before and after a turn. You fold its arms together, and they slip neatly into your pack."
+  :use "Jemal still holds the key as you open the reach gap gauge across the bare strip between board and stop. Its arms stay at the angle of the gap when you lift it clear. ‘I thought we'd have to leave the board wide to remember that,’ Dev says. You explain how Fia reached a practice stick to check the lower place before her oar turn. Dev takes the gauge and agrees to bring it back for comparison after Jemal adjusts the stop."
+  :result "Dev received the reach gap gauge and agreed to bring it back after Jemal adjusts the stop."
+  :question "What did Dev agree to do with the reach gap gauge after Jemal adjusts the stop?"
+  :before "Dev had not agreed to bring the reach gap gauge back for comparison."
+  :after "Dev agreed to bring the reach gap gauge back for comparison after Jemal adjusts the stop."
+  :leave "dev-patel")

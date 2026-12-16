@@ -1,0 +1,3 @@
+(remember "birchfield-birch-tool-loan-marking-bench" "birchfield-tool-loan-brush" "noel-kim"
+  (when-ending "tray-end" "lend-brush" "lend-brush" "‘Edna, Tess nearly said the tile was on the board when my one tap only meant it was in the open,’ Noel says. ‘I didn't want to guess about the key like that. I'll bring the brush back to Tess at the public door at four.’")
+  (when-ending "tin-end" "tess-shows" "tess-shows" "‘Tess guessed where the tile was after my two taps told her it was covered,’ Noel tells Edna. ‘The brush cleared the sample, but I don't want to guess about my board. I'll bring it for Tess to try.’"))

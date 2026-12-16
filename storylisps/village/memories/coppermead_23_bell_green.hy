@@ -1,0 +1,3 @@
+(remember "coppermead-lew-cope-cloth-bag" "coppermead-23-bell-green" "lew-cope"
+  (when-ending "ring-end" "rack-end" "choose-rack" "Lew draws his hand back. ‘When my bag interrupted Mira's turn, I moved red too soon. She put blue in the ring anyway, and I played toward the arc. If the paint runs, perhaps the light will still show my pencil marks.’")
+  (when-ending "tray-end" "cover-end" "choose-cover" "‘Mira set her blue stone aside after my bag fell,’ Lew says. ‘I'd moved red too soon, and she asked me to put it back. She could wait for a fresh round. I can wait for the paint to dry, if it keeps the drips off.’"))

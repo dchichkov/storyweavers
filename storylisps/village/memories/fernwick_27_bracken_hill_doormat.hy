@@ -1,0 +1,3 @@
+(remember "fernwick-pump-holds" "fernwick-27-bracken-hill-doormat" "ewan-knox"
+  (when-ending "finish-ready" "sight-end" "choose-sight" "‘I could see the pump needle stay high and tell Beth it held,’ Ewan says. ‘I want to be that sure here. If the card is to tell me Miles is ready, will I be able to see its red face from where I wait?’")
+  (when-ending "finish-hold" "sound-end" "choose-sound" "‘At the pump, I could say the needle fell, but not what made it fall,’ Ewan says. ‘I missed Miles’s shake and thought he hadn’t come out. I don’t want to guess again. Will a tap reach me where I wait?’"))

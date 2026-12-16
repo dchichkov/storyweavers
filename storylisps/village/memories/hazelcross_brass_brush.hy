@@ -1,0 +1,3 @@
+(remember "hazelcross-counter-gap" "hazelcross-brass-brush" "huw-lang"
+  (when-ending "finish-washer" "start-end" "choose-start" "‘Rosa turned my handle after fitting the thin washer,’ Huw says. ‘I turned it again and felt it move without rubbing. Now I'd like to reach the star, though, not go the long way.’ Ruth says, ‘You got to feel that turn for yourself. I'd like to see your whole move for myself.’")
+  (when-ending "finish-loop" "star-end" "choose-star" "‘After all that work on my drawer, I'd like to get to the star,’ Huw says. ‘The soft loop lets me pull the drawer without turning the handle. Could I finish my move, Ruth, instead of starting again?’ ‘I like the long way,’ Ruth says. ‘But you've waited for me.’"))

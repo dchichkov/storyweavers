@@ -1,0 +1,11 @@
+(relay "coppermead-nettle-end-route" "kingfisher-nettle-ball-wait"
+  :via "end-walk"
+  :item "two-turn cord"
+  :detail "A loop of cord has two large knots opposite each other and a small knot on one of the two paths between them."
+  :offer "On Nettle End, Ren showed Jay that Pond Walk and Copper Way both reach Bell Green. Jay had to choose what could travel. You tie a fresh cord into a loop with two large knots and a small knot on one path. ‘Two turns, one meeting,’ you say, tracing the paths. You tuck the loop into your pack; it could make a quiet game for someone waiting."
+  :use "You show Rami the cord. ‘The small knot marks Copper Way. Both paths reach Bell Green; Jay had to choose whether the plant could travel.’ Rami holds his ball still and feels the knots. ‘I can trace both routes with my eyes closed while I wait for my ball game. Can I keep it?’ You give him the loop, and he slips it over his wrist."
+  :result "Rami chose to trace both routes with his eyes closed before his later ball game."
+  :question "What did Rami choose to do before his later ball game?"
+  :before "Rami had not chosen to trace both routes with his eyes closed."
+  :after "Rami chose to trace both routes on the two-turn cord with his eyes closed."
+  :leave "rami-saab")

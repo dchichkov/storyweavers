@@ -1,0 +1,3 @@
+(remember "hazelcross-ruth-lang-satchel" "hazelcross-price-holder-scope" "inez-vega"
+  (when-ending "mend-end" "finish-base" "choose-base" "‘I held the board while Huw stitched the gap in Ruth’s satchel,’ Inez tells Rosa. ‘She chose the repair so she could carry it, though she could no longer show the thread loose. I want my split closed too, but I don’t need the lining for that.’")
+  (when-ending "evidence-end" "finish-wait" "choose-wait" "‘Ruth kept the gap in her satchel open so she could show it with the loose thread,’ Inez tells Rosa. ‘I helped save the thread for her. She wanted another look before the gap was closed. I want time to think about the repair and lining together.’"))

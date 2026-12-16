@@ -1,0 +1,11 @@
+(relay "northmere-seed-three-places" "birchfield-press"
+  :via "repeated"
+  :item "the covered-seed cloth"
+  :detail "A small cloth square has two visible beads and a cup-shaped flap that can cover a third bead."
+  :offer "On Northmere Lane, you remember Bea saying, ‘Now we can see three, but we don't know how that one got there.’ From your own spare cloth and three new beads, you make a little square with two beads showing and one under a cup-shaped flap. It will let you share the surprise without moving the real seeds. The flap catches on your pack as you tuck the square inside."
+  :use "At Orchard Press, you show Mae two beads, then lift the flap. ‘We found two seeds in a tray and one under a cup. We couldn't tell if the third came from the tray.’ ‘We kept the doubt about our first taste,’ Mae says. ‘I'll show the neighbor two beads, say one place is covered, and ask how many there are. Then I'll lift the flap and explain why you couldn't tell where the seed came from.’ You give Mae the cloth, and she slips it into her pocket."
+  :result "Mae received the covered-seed cloth and decided to offer the neighbor a guessing game."
+  :question "What game did Mae decide to offer the neighbor after the clean-cup test?"
+  :before "Mae had not decided to offer the neighbor a guessing game with the covered-seed cloth."
+  :after "Mae decided to show the neighbor two beads, mention the covered place, ask how many beads there are, and then reveal the third bead."
+  :leave "mae-cole")

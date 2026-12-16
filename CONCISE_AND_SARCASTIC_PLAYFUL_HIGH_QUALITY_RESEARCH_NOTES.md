@@ -619,3 +619,57 @@ Terra medium on Flex passed 919 of the 1,024 first replays. The other 105 needed
 The [production ledger summary](research/storylisps_production/report-1728.json) shows 1,019 of 1,024 initial requests reading cached tokens. The first passing drafts would have added 1,507 word forms. After editing and integration we added 327, bringing the [dictionary](research/storylisps_production/vocabulary-1728.txt) to 5,899. The editor preserved the commands and placements on 2,024 main routes. That still leaves the dialogue to read. Completed calls cost an estimated $27.38 including the pilot. Keeping all eight timed-out requests at their full reservations raises the allowance used to $29.12.
 
 [Twenty-four plays apiece](research/storylisps_production/prose-1728.json) yielded 27,843 distinct combinations of story, ending and event set. After exact paragraph deduplication we had 2,337,677 words of opening and reply prose, up from 880,573 at 650 stories. A sentence can still get counted twice by putting on a different hat.
+
+### Twenty-four chances to put the oar back · 2026-12-15
+
+[Playing every world 24 times](research/storylisps_production/volume-1728.md) produced 49.71 million story tokens. Picking one complete play per ending kept 97.3% of the distinct paragraph tokens in 4.33 million. Those 3,542 plays packed from 17.38 MB to 2.70 MB. In [24 random pairs of endings](research/storylisps_production/ending-check-1728.md), 14 changed the outcome and eight changed the method or presentation. Fia tried a short oar or a long one. The other 22 visits to the oar stand look optional.
+
+### The second telling has a smaller speaking part · 2026-12-15
+
+[Counting just the stories](research/storylisps_production/comparison-1728.md) left 130.79 million tokens in the old Storyworlds training archive. We then let each source offer up to 24 stories and refused a replay if over 35% of its eight-word stretches had already appeared in accepted siblings. Storyworlds kept 2.89 million tokens across 6,505 sources. Storylisps kept 2.14 million across 1,728. The seven hand-written reference generators kept 8.57 tellings apiece against the village’s 1.03. The village tells a longer story. The reference worlds know more ways to tell one.
+
+### The roads work. Bring an appointment. · 2026-12-15
+
+[One full cycle of the linked sampler](research/storylisps_production/connectors-1728.json) sent us on 280 three-stop walks with seed 27. The 70 arranged handoffs all worked. The 210 roaming walks found zero by themselves. All 560 answers about the previous stop still matched. The [70 scheduled routes](storylisps/village/worlds/links.hy) involve 135 of 1,728 stories, in 60 pairs and five groups of three. Of 92 audited arrivals, 51 add an ending unavailable in solo play. The other 41 can change how you get there. The count excludes the separately handled Puddles boat and sketch, and two return messages. [Replay and counting method](research/storylisps_production/connectors.py)
+
+### The wind gets a middle · 2026-12-15
+
+Five Terra agents wrote [five consecutive handoffs](storylisps/village/RELAYS.md). Asking three authors to leave a prop on the ground gave us three things on the ground. Giving the next two a named recipient, then asking the first three to change a decision, produced a shop that now pauses for a spin of the wind wheel between payment and delivery. All ten source-ending replays passed. [Read the six chapters](research/storylisps_production/relay-walk.txt).
+
+The [continuous walk](research/storylisps_production/relay-pilot.json) visited 1,728 stories and remembered all 1,727 previous solutions. Five new handoffs and 65 older ones left 1,657 ordinary walks. The [plan](storylisps/village/relay-plan.tsv) has one outgoing assignment for every world. The ten-request Flex preview stayed offline, so the cache has yet to earn its keep.
+
+### The village takes things out of its pack · 2026-12-15
+
+[Ten Terra Flex connectors](research/storylisps_production/relay-flex-10/README.md) passed all 23 source-ending replays on the first draft. The API reported 8,733 cached tokens on every completion. That puts the ten at 8.4 cents and 1,728 at about $14.54 before edits. [Nine deliveries](research/storylisps_production/relay-flex-10/scenes.txt) use “you take out”. A folding tab makes eight minutes of work fit into seven. Deniz borrows Pio’s memory of mishearing “street”. The runtime noticed neither the literary triumph nor the theft. Read adjacent scenes before publishing.
+
+### The eleven chapters were already in the cupboard · 2026-12-15
+
+[Counting only the new lines](research/storylisps_production/relay-flex-10/README.md#what-does-that-buy-in-story-text) shrank the ten connecting pairs to 2,118 training tokens. All 1,728 would add about 366,000 at the same length. Their projected $14.54 buys 58 million Luna Flex output tokens before inputs and discarded text. The village earns its keep if we use the state changes. The same paddle on its 159th outing is still the same paddle.
+
+### Please return the wind before closing · 2026-12-15
+
+[Two circuits of 1,728 stories](research/storylisps_production/persistence/README.md) recalled all 1,728 earlier solutions. Preferring less visited endings and retiring delivered gifts raised the second circuit's share of words in unseen paragraphs from 19.74% to 34.46%. Only five choices used an authored witness memory. Most of the extra prose was already in the cupboard. In [twenty shorter walks](research/storylisps_production/persistence/visits.json), Oona's loan crossed the circuit boundary twelve times. On nine walks the wind shop reopened without its wheel. [Lee supplied a finger](research/storylisps_production/persistence/scenes.txt).
+
+### The chair has agreed to behave · 2026-12-15
+
+[Three Terra subagents](research/storylisps_production/persistence/agents/PROMPTS.md) wrote seven branches for recurring witnesses. Only Lena's first draft replayed. The other two used ending labels despite being told to use keys. Giving the actual keys got all three through. Asking for different motives produced three consecutive “Lena remembers” openings. Asking for speech and gestures got rid of all three. [Read the published decisions in context](research/storylisps_production/persistence/agents/paired-scenes.txt). The [API driver](storylisps/village/RELAYS.md#persistent-connections-written-by-terra) now supplies a checked menu.
+
+### Everybody looks at the ball · 2026-12-15
+
+[Ten Terra Flex memories](research/storylisps_production/persistence/flex-10/README.md) cost 6.88 cents. Juniper misplaced one choice key. Putting it back got all twenty branches through replay. Earlier events changed 113 of 200 paired endings. In free order, 24 memories crossed the circuit boundary, one after 31 intervening chapters. The village can remember a brush. [Sixteen of twenty scenes](research/storylisps_production/persistence/flex-10/scenes.txt) would also like someone to look at something.
+
+### The queue is not a telegraph · 2026-12-15
+
+[Walking 3,542 endings](research/storylisps_production/persistence/connection_evidence.hy) found enough witnesses to give [all 1,728 destinations](storylisps/village/connection-plan.tsv) a prospective connection while reserving just 432 for gifts. All twelve [trial pairings](storylisps/village/CONNECTIONS.md#first-twelve-witness-briefs) offered a witness two distinct later choices. There are also 144 places where one resident could tell another something on the way. Standing in the same queue remains insufficient evidence that they did.
+
+### I distinctly remember promising to remember · 2026-12-15
+
+[Ten Terra witnesses](research/storylisps_production/persistence/CAMPAIGN.md) forgot one decision ID. Printing the IDs in pairs for the next ten got them to forget three. Giving the job to the compiler made all 191 branches in the 93 remaining owner drafts replayable for 61 cents in generation. In [the new bakehouse test](storylisps/village/test_consequences.hy), Rafi can stand beside Mara through an entire scene and leave without her news. Someone finally has to say it.
+
+### Mara missed the queue by one chapter · 2026-12-15
+
+[The mixed village](research/storylisps_production/persistence/CAMPAIGN.md#the-first-mixed-release) used 143 of 144 connections in two circuits. Mara had gone to the queue one chapter before she got the news. Rafi finally got it at chapter 753. Refusing advice whenever it led to a familiar ending lost 21 payoffs. Refusing only yesterday's identical speech cut [39 immediate repeats to zero](research/storylisps_production/persistence/trial-six.jsonl) and kept all 146 distinct memory branches. The compressor remained unmoved.
+
+### It takes a village, and apparently three laps · 2026-12-15
+
+[All 1,728 connections](storylisps/village/CONNECTIONS.md) ran by chapter 5,147. [Kiran told Jemal](research/storylisps_production/persistence/walk-scenes.txt) about a handoff in chapter 382. Jemal found a use for the news in chapter 3,304. The [paired walks](research/storylisps_production/persistence/CAMPAIGN.md) gained 207,027 story tokens in two laps, while the share of return prose in new paragraphs fell from 34.12% to 32.55%. The compressor noticed very little. [Terra Flex](research/storylisps_production/persistence/campaign-costs.json) came to an estimated $28.58, or $30.42 counting every timeout reservation. The gossip works. It is a poor substitute for another plot.

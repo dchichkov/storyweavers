@@ -1,0 +1,3 @@
+(remember "alderbank-tool-counter" "alderbank-salim-board-support" "salim-dari"
+  (when-ending "mei-end" "end-wait" "choose-wait" "‘Ada agreed to wait while Mei practiced with my trowel,’ Salim says. ‘Her tray still needed work when Mei returned it. Mina, I can leave your board flat and save the marked piece while you think about another repair. That work can wait too.’")
+  (when-ending "salim-end" "end-spare" "choose-spare" "‘I prepared Ada’s tray while Mei made a paper plan,’ Salim says. ‘She still had no turn with the trowel. Mina, we won’t know if the spare holds for your drawing until you try it. I can fit it for a light test.’"))

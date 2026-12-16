@@ -1,0 +1,3 @@
+(remember "alderbank-turn-route" "alderbank-bench-one-washer" "rafi-penn"
+  (when-ending "quick-end" "finish-save" "choose-save" "Rafi says, ‘I still want to see my friend another day, since we took the direct walk. I’d rather have time to arrange that than see the opening now. Jules, could you save the washer for work?’ Elin says, ‘But you wanted to see the opening.’")
+  (when-ending "stop-end" "finish-fit" "choose-fit" "Rafi says, ‘After I gave my friend the drawing on Wren Lane, we had to leave for Birch Walk. I’m glad I saw him before we went. We have to leave here too, so Jules, could we see the opening now?’ Elin says, ‘The peg won’t test a bicycle part.’"))

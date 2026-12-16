@@ -1,0 +1,11 @@
+(relay "dovecote-spinney-seed-house-sorting-tray-sorting-scoop" "coppermead-mika-north-cloth-bag"
+  :via "tray-end"
+  :item "seed cord"
+  :detail "The cord has one large knot followed by two small knots."
+  :offer "Billy takes a fresh length of cord from his pocket and ties one large knot followed by two small ones. ‘The first is my wrong guess: no seed. The others mean there is seed,’ he says. ‘I nearly went home before Tari could tell me.’ Tari feels the knots. ‘Someone might stop at the first one again.’ Billy offers you the cord to try on another guess. You open your pack, and he tucks it inside."
+  :use "‘I still like the point,’ Safa says. You hand Jay the seed cord and tell them how Tari’s false notice sent Billy turning away, until Tari told him there was seed. You explain that the large knot means no seed and the two small ones mean there is seed. Jay traces the knots. ‘The first gives the wrong idea, but the others put it right. Let’s keep the point, and let our next player trace the cord and hear the seed story before guessing.’ ‘Yes!’ says Safa. Jay loops the cord around their fingers."
+  :result "Jay and Safa changed their next trick, and Jay received the seed cord."
+  :question "What did Jay and Safa agree to do for their next bird trick?"
+  :before "Jay and Safa had not yet agreed to keep the pointed beak and use the seed cord."
+  :after "Jay and Safa agreed to keep the pointed beak and let their next player trace the cord and hear the seed story before guessing."
+  :leave "jay-north")

@@ -1,0 +1,3 @@
+(remember "eastgate-jem-nash-key-ring" "eastgate-reem-moss-pocket-tin" "ned-lloyd"
+  (when-ending "peg-end" "new-end" "new-choice" "‘Bina made a paper loop to trick Jem, and I used it for a trick of my own,’ Ned says. ‘Faris can use his paper for something new too. That might be easier than trying to remember how the counter comes back.’")
+  (when-ending "drawing-end" "old-end" "old-choice" "‘You drew the boat inside Bina's folded paper,’ Ned tells you. ‘She opened it and found the sail. Faris, could your other picture show the missing turn? It might save us another guess.’ ‘It's not a boat,’ Faris says."))

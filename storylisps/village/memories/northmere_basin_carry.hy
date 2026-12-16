@@ -1,0 +1,3 @@
+(remember "northmere-stock-check-again" "northmere-basin-carry" "pavel-cruz"
+  (when-ending "finish-new" "finish-together" "choose-together" "Pavel says, ‘After I swapped the red tin for blue, Orla checked the blue bottom separately. If you bring the jars together, I can count all three at the table. We won't have to keep track of one still on the way while I have the others.’")
+  (when-ending "finish-old" "finish-split" "choose-split" "‘I wrote that red was for the lesson and blue wasn't checked,’ Pavel says. ‘If you bring two loads, I'll count the first two at the table and wait for the third. We can keep track of what has arrived and what is still with Orla.’"))

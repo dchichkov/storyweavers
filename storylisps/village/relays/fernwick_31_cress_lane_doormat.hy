@@ -1,0 +1,11 @@
+(relay "fernwick-31-cress-lane-doormat" "northmere-nell-lake-water-bottle"
+  :via "cloth-end"
+  :item "the wooden two-window screen"
+  :detail "The small wooden screen has a viewing hole at each end."
+  :offer "Back on Cress Lane, Ava holds up a new wooden screen. ‘I watched one edge when the sheet slipped and missed the other. Try this.’ She holds the screen close to one eye while you put a finger behind each hole. ‘I can see one. Someone else might like to try it.’ You agree, and Ava slips the screen into your pack."
+  :use "Beside the welcome, you give Pavel the screen and put a finger behind each hole. He holds it close to one eye. ‘One finger. Now the other,’ he says, looking through each hole. ‘Ava missed one edge when her paper slipped,’ you tell him. Pavel says, ‘I tried to catch a corner when our sign fell.’ ‘I was by the tray. I didn't see you reach for it,’ Bryn says. ‘I missed it,’ Pavel says, and gives Bryn the screen."
+  :result "Bryn told Pavel they had not seen him reach for the falling sign."
+  :question "What did Bryn tell Pavel about his attempt to catch the sign?"
+  :before "Bryn and Pavel had not compared what they saw when the sign fell."
+  :after "Bryn had not seen Pavel reach for the sign as it fell."
+  :leave "bryn-lake")

@@ -1,0 +1,11 @@
+(relay "hazelcross-aki-kish-satchel" "hazelcross-aki-meeting"
+  :via "finish-lodge"
+  :item "the loaf sound tube"
+  :detail "A wooden tube holds a loose bead between a blue wooden end that clacks and a gold brass end that makes a clink."
+  :offer "Hana brings out a new loaf sound tube and tips it from end to end. ‘My cat seemed to eat the grass when we told both endings at once. Let's try a sound game to choose who goes first instead.’ Aki grins. ‘Clack for my bird, clink for your loaf?’ ‘And a guess for you,’ Hana says. She offers you the tube and slips it into your pack."
+  :use "At Paddock Lodge, you hold the loaf sound tube blue end down and challenge the sisters to predict its next sound. ‘I think it will clack when you turn it,’ Aki says. ‘Or have I got the ends mixed up? If I'm wrong, Hana chooses who tells her running ending next time.’ You turn the tube gold end down; the bead makes a clink. Hana laughs. ‘Aki, you tell it!’ She takes the tube from you."
+  :result "Aki lost the sound challenge, and Hana chose them to tell her running ending next time."
+  :question "What did Hana choose after Aki lost the sound challenge?"
+  :before "Aki had not yet lost the sound challenge, and Hana had not made that choice."
+  :after "Hana chose Aki to tell her running ending next time."
+  :leave "hana-kish")

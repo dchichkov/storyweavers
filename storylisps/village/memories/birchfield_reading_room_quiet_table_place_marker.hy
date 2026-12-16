@@ -1,0 +1,3 @@
+(remember "birchfield-map-drawer" "birchfield-reading-room-quiet-table-place-marker" "iona-bell"
+  (when-ending "reading-end" "return-island" "choose-island" "‘Edna has the tree map at the table, so I won't put it away until she's finished,’ Iona says. ‘Lee, if you hold the marker, you can give it back after the journey.’ ‘A whole journey,’ Lee says. ‘Oona, no big wind!’")
+  (when-ending "return-end" "lend-island" "choose-quay" "Iona says, ‘Edna was ready for me to put the tree map back, but you're still playing, Oona. If you hold the marker, tell me when you're finished. I don't want to stop your game too soon.’ ‘They'll need a way home, too,’ Oona says."))

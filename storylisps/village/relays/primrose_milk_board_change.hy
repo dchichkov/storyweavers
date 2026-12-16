@@ -1,0 +1,11 @@
+(relay "primrose-milk-board-change" "maplefold-25-acorn-row-doormat"
+  :via "words-end"
+  :item "the two-face block"
+  :detail "A small wooden block has two notches on one face and a smooth opposite face."
+  :offer "At the kiosk entrance, you make a small wooden block with two notches on one face and a smooth other face. At the board, Zo repeated Farah's check: ‘not here yet’ and ‘new time unknown.’ Two had been the earlier expected time, not proof of arrival. You put the block in your pack."
+  :use "You show Moss and Sid the block. ‘Two marks on one face, none on the other. At the Milk Board, two was an earlier expected time. Farah checked: the delivery was not there yet, and no new time was known.’ Sid says, ‘Two didn't mean it had arrived. I said Moss saw the mat taken, but I'd only heard about a tan oval. Moss, will you tell what you carried before I say what I heard?’ ‘Yes,’ Moss says. You hand the block to Moss."
+  :result "Sid and Moss agreed to tell their different parts of the oval story together, and Moss received the two-face block."
+  :question "What did Sid and Moss agree to do when they tell the oval story?"
+  :before "Sid and Moss had not agreed how to tell their different parts of the oval story together."
+  :after "Moss agreed to say what they carried before Sid says what he heard."
+  :leave "moss-dan")

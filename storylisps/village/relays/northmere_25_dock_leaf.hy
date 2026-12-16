@@ -1,0 +1,11 @@
+(relay "northmere-25-dock-leaf" "fernwick-paper-links"
+  :via "finish-linked"
+  :item "the falling drawing toy"
+  :detail "A wooden toy has a hinged flap that tips from a tiny board onto a dry patch cut into its base."
+  :offer "On Dock Leaf, Asha makes a little wooden toy with a flap on a tiny board. She tips the flap onto a dry patch cut into its base. ‘We both thought my drawing would stay put,’ she says. ‘Perhaps someone else could use our mistake in a game.’ You ask to carry it along. Asha folds the flap down and slips the toy into your pack."
+  :use "Beside the shed, you bring the toy from your pack and tip its flap from the tiny board onto the patch. ‘Asha and I thought her drawing would stay on a board,’ you tell Ewan. ‘The breeze caught it and it slid onto a dry patch.’ Ewan grins. ‘I was wrong about my loops too. I'll start my lesson with Asha's wrong guess, then ask what someone thinks will happen when they gently pull the closed loops.’ You hand him the toy, and he takes it."
+  :result "Ewan decided to begin his loop lesson with Asha's wrong guess and received the falling drawing toy."
+  :question "What did Ewan decide to begin his loop lesson with?"
+  :before "Ewan had chosen the linked sample for a lesson, but had not decided to begin with Asha's wrong guess."
+  :after "Ewan decided to begin with Asha's wrong guess about her drawing staying on the board."
+  :leave "ewan-knox")

@@ -1,0 +1,3 @@
+(remember "primrose-cake-shop-order-spike-location-marker" "primrose-21-primrose-road" "suri-noel"
+  (when-ending "tray-end" "map-end" "choose-map" "Suri taps the paving beside the sheet. ‘At the shop I could see the wooden marker on the tray from back there. The cloth was in the basket.’ Sacha says, ‘She could tell which was which. Could someone tell which way to go from this drawing?’")
+  (when-ending "hand-end" "game-end" "choose-game" "Suri holds one hand low. ‘At the shop I showed Sacha the cloth wasn't the marker, and you held the wood low for me to see. I found this wrong turn too!’ Her fingers jump above the blue turn. ‘Can I make it my jump?’"))

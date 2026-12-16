@@ -1,0 +1,3 @@
+(remember "primrose-dust-brush" "primrose-glass-mark" "blythe-pope"
+  (when-ending "door-end" "finish-wipe" "choose-wipe" "Dian asks, ‘Blythe, why test it now?’ Blythe says, ‘I heard that Tari held the door for Abel, but the note couldn't settle when Dust got into the box. Here we can check the wipe and cover rather than guess what came away.’")
+  (when-ending "box-end" "finish-note" "choose-note" "‘Will another look help?’ Abel asks. Blythe says, ‘My joke was that I'd tell an empty box it was very tall. The note left the order open, though. If this line comes away, the next person won't have it to check.’"))

@@ -1,0 +1,3 @@
+(remember "hazelcross-rimmer-food-spoon" "hazelcross-rosa-dale-pocket-tin" "rosa-dale"
+  (when-ending "visitor-end" "old-end" "choose-old" "‘Rosa, will you let us see it?’ Femi asks. ‘Yes. You held my spoon clear of the blocks while I drew my pouch together,’ Rosa tells you. ‘I trust you with the scrap. I'll handle the tin if Inez wants to look.’")
+  (when-ending "inez-end" "new-end" "choose-new" "‘Must we open it now, Rosa?’ Inez asks. ‘No. You waited for me to hand you my spoon, then held it while I drew my pouch together. I can wait to see the scrap, too. You and our visitor can choose.’"))

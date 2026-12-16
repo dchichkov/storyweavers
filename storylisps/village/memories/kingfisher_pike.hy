@@ -1,0 +1,3 @@
+(remember "kingfisher-tara-story-turn" "kingfisher-pike" "tara-crow"
+  (when-ending "move-end" "repair-end" "choose-repair" "‘Eli moved my boat to rest, and I moved it to the end,’ Tara says. ‘I liked finishing the story with my own hands. I want to help get the board up too. If we do, you can fit the wedge and Mo can watch the mark.’ Mo says, ‘I still want another look first.’")
+  (when-ending "draw-ending" "evidence-end" "choose-evidence" "‘My boat stayed at the start while Eli drew the rest place and I told the end,’ Tara says. ‘His drawing showed the rest place, not where my boat really was. Vik, your card can't show every mark on the wedge either. Mo, we could look before we cover the line.’"))

@@ -1,0 +1,3 @@
+(remember "hazelcross-tin-turns" "hazelcross-paint-line" "oded-lowe"
+  (when-ending "slow-end" "finish-coat" "choose-coat" "‘I heard one quick tap at the tin, then two when Pio left a pause,’ Oded tells Femi. ‘Trying again helped me count both. The first coat surprised me too. I could wait and check what another coat does to the line.’")
+  (when-ending "show-end" "finish-tree" "choose-tree" "‘I heard one quick tap at the tin,’ Oded tells Femi. ‘Then Pio showed a card for each tap, and I counted two. I like having something I can see to work with. This line could be the stem, with branches beside it.’"))

@@ -1,0 +1,3 @@
+(remember "hazelcross-29-hazel-crescent-doormat" "hazelcross-costume-clip-stop" "deniz-lowe"
+  (when-ending "finish-stand" "finish-flat" "choose-flat" "‘Femi fitted a strip beside his panel so it would not press on the hidden picture,’ Deniz says. ‘I had already left a scratch on the plain face trying to clean it. Lena, would you rather end the work, or allow one flat check? I can wait.’")
+  (when-ending "finish-paint" "finish-stop" "choose-stop" "Deniz says, ‘I tried to clean the grit off the panel for Femi with my sleeve and left a short scratch. You painted the plain face blue, but it still showed. Lena, I’ll wait for your choice before I make any comparison mark. What would you like to do?’"))

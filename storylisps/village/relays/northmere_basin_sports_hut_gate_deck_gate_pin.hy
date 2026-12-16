@@ -1,0 +1,11 @@
+(relay "northmere-basin-sports-hut-gate-deck-gate-pin" "northmere-pavel-cruz-gloves"
+  :via "compare-end"
+  :item "Bea's covered oval"
+  :detail "A cloth flap covers all but one end of a small brown wooden oval."
+  :offer "On Mirror Turn, Bea ties a cloth flap around a new brown wooden oval, leaving one end showing. ‘There's my circle again,’ she says, then lifts the flap to show the longer shape. ‘Take it. Someone else might like a guess before they see the whole thing.’ She folds the flap back down and slips the covered oval into your pack."
+  :use "Beside the board, you hold up Bea's covered oval with only its brown end showing. ‘Bea's perfect circle,’ you say. Pavel squints. ‘That's a button.’ You lift the flap and explain how Bea saw one end of the hut's pin and thought it was a circle. Bea laughs as you give the oval to Pavel. He takes it and says, ‘I'll keep it for guessing games. This button has a very long middle.’"
+  :result "Pavel received Bea's covered oval and decided to keep it for guessing games."
+  :question "What did Pavel decide to keep for guessing games?"
+  :before "Pavel had not decided to keep Bea's covered oval for guessing games."
+  :after "Pavel decided to keep Bea's covered oval for guessing games."
+  :leave "pavel-cruz")

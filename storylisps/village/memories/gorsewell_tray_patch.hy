@@ -1,0 +1,3 @@
+(remember "gorsewell-soup-promised-turn" "gorsewell-tray-patch" "kiran-patel"
+  (when-ending "finish-reserve" "stay-end" "stay-choice" "‘Meera agreed to wait for my first soup turn, and Usha served her second,’ Kiran says. ‘Waiting worked because we all kept our agreement. Jemal, could you check this patch later if we leave the pot here? The spare would stay free.’")
+  (when-ending "finish-release" "move-end" "move-choice" "‘I gave Meera my first soup turn on the condition that Usha keep the second for me,’ Kiran says. ‘She did. We made sure there was a portion for each of us. Here, the spare won't be free for other work if we use it, but the first patch will be clear to watch.’"))

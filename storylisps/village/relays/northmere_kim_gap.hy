@@ -1,0 +1,11 @@
+(relay "northmere-kim-gap" "alderbank-order-queue"
+  :via "next-end"
+  :item "the two-gap ribbon fork"
+  :detail "A wooden fork has a close gap and a wide gap, with a ribbon fixed to its handle."
+  :offer "On Northmere Lane, Kim cuts a new wooden fork with two gaps and fixes a ribbon to its handle. Gita tries the ribbon flat in the close gap, then folds it and slips it into the wide one. ‘Don't force the fold into the close gap,’ she says. Kim offers you the fork: its two gaps can show why one setting may not suit both uses. You hold your pack open while Kim slips it inside."
+  :use "At the Order Shelf, you show the ribbon fork. ‘Kim said one setting might not hold both cards.’ Mina asks, ‘Could Ida think her place was held as well as her rolls?’ ‘She might,’ says Mara. ‘We passed her place but reserved her rolls. I’ll tell her both when she returns.’ Salim asks, ‘What if you’re busy serving?’ You hand him the fork to remind him to explain both. ‘I’ll tell her if Mara can’t,’ he says."
+  :result "Mara promised to explain both parts of the queue choice to Ida; Salim agreed to tell her if Mara was busy."
+  :question "What did Mara and Salim agree to tell Ida about the queue choice?"
+  :before "Mara and Salim had not made an agreement to explain the queue choice to Ida."
+  :after "Mara promised to tell Ida that her place was passed but her rolls stayed reserved; Salim agreed to tell her if Mara was busy."
+  :leave "salim-dari")

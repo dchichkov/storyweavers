@@ -1,0 +1,3 @@
+(remember "primrose-tari-day-cloth-bag" "primrose-rose-bend-milk-kiosk-kit-change-dish" "tari-day"
+  (when-ending "cord-end" "card-end" "choose-card" "Farah asks, ‘What happened to the arrow that went over the screen?’ Tari says, ‘It came back on the tray with my bag, but we hadn't watched it the whole way. We couldn't tell when it turned. I don't want you guessing when my cue is over too. I'll point to the card and let my hand fall.’")
+  (when-ending "round-end" "soft-end" "choose-soft" "Farah asks, ‘How did you get your bag back?’ Tari says, ‘Your hand showed me which way to go round the screen. I know a hand cue works, but I still want a sound for our cart joke. I'll tap first, then wait for your line.’"))

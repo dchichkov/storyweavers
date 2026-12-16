@@ -1,0 +1,11 @@
+(relay "gorsewell-turn-card" "hazelcross-clock"
+  :via "full-sequence"
+  :item "the door-and-hand disc"
+  :detail "A small wooden disc has a door drawn on one face and a raised hand on the other."
+  :offer "Kit draws a door on one face of a new wooden disc and a raised hand on the other. He holds up the door, then flips the disc. ‘I missed your hand when I was looking at the door,’ he says. ‘Someone else might think a raised hand is always seen.’ He offers you the disc to show them. You put the disc in your pack, door up."
+  :use "As Rosa finishes answering the visitor, you take out Kit's disc and hold its door toward her. ‘Can you see the raised hand?’ you ask. ‘Of course,’ says Pio. Rosa shakes her head, and you flip the disc to show him why. You explain how Kit missed your raised hand while watching the pump door. Pio and Rosa agree that next time, after her final word, he will ask if she is ready and wait for her answer. You give Rosa the disc, and she holds it up to Pio."
+  :result "Rosa and Pio changed their future handoff, and Rosa received the door-and-hand disc."
+  :question "What change did Rosa and Pio agree to make to their handoff after the full sequence?"
+  :before "Rosa and Pio had not agreed to add a question and answer after Rosa's final word."
+  :after "Pio will ask if Rosa is ready after her final word and wait for her answer before beginning."
+  :leave "rosa-dale")

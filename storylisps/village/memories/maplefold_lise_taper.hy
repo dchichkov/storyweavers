@@ -1,0 +1,3 @@
+(remember "maplefold-lise-clay-caliper" "maplefold-lise-taper" "lise-clay"
+  (when-ending "press-end" "finish-stop" "choose-stop" "‘When you pressed my caliper into the clay, it left a dent,’ Lise says. ‘If we force the peg, we could mark the peg or the mouth of the hole. The narrow end went in partway without force. Sid, shall we try it as a stop for the flap?’")
+  (when-ending "draw-end" "finish-full" "choose-full" "‘Your chalk guess was wider than the caliper opening; I would have rubbed mine out before comparing it,’ Lise says. ‘I'm not going to guess that a reduced peg fits this hole either. Sid, shall I reduce the wide end and bring it back for a test?’"))

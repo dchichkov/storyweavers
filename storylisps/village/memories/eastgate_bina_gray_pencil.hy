@@ -1,0 +1,3 @@
+(remember "eastgate-gravel-bus-shelter-queue-line-location-marker" "eastgate-bina-gray-pencil" "nia-gray"
+  (when-ending "near-end" "draw-end" "choose-draw" "Nia says, ‘At the shelter, Jem put my arrow at the curb, and I followed it away from the door. Bina left the marker by the door. If we draw Sprig's turn, I want it to show what Sprig did, not what I wanted.’ Bina says, ‘Sprig needs room to step off first.’")
+  (when-ending "shelf-end" "route-end" "choose-route" "‘My words worked at the shelter,’ Nia says. ‘I asked Jem to wait at the end nearest the door, and Jem went there while the marker stayed on its shelf. But calling Sprig didn't bring Sprig across. Maybe a different way would help.’ Bina says, ‘A line could keep the turn, too.’"))

@@ -1,0 +1,3 @@
+(remember "kingfisher-sue-hale-gloves" "kingfisher-loan-tab-page" "sue-hale"
+  (when-ending "drawing-end" "finish-tab" "choose-tab" "‘You helped me put the boat drawing on the board,’ Sue says to you. ‘The invitation stayed hidden against it. If I fold this page, might I cover part of it?’ ‘You might,’ says Zora. ‘The red tab brought you back without a fold.’")
+  (when-ending "folding-end" "finish-local" "choose-local" "‘The word help was still showing at the edge of our folded boat,’ Sue says. ‘Some words were inside the folds. A little fold on my own paper might keep my place without keeping Niall's tab.’ ‘The tab worked,’ says Niall. ‘It did,’ Sue says, ‘for the test.’"))

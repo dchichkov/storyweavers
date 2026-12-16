@@ -1,0 +1,3 @@
+(remember "fernwick-cress-steps-library-curb-ramp-location-marker" "fernwick-school-brae-kiosk-tin-box" "sam-flint"
+  (when-ending "slip-end" "tray-finish" "choose-tray" "‘It was hard to see what carried the arrow when my first push moved both things,’ Sam says. ‘When you drew Hal's sheet out, I held the marker still. Let's make the call before you move, so you can hear it on its own.’")
+  (when-ending "lift-end" "cup-finish" "choose-cup" "‘My first push took the sheet along,’ Sam says. ‘When I lifted the marker, Hal's arrow stayed on the sheet. Then we could see what carried it.’ Beth says, ‘A clear call before the move, too?’ ‘Yes,’ says Sam. ‘Choose a place and I'll call it first.’"))

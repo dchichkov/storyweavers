@@ -1,0 +1,3 @@
+(remember "dovecote-wink-hay-basket" "dovecote-row" "anna-yu"
+  (when-ending "basket-end" "finish-spinney" "choose-spinney" "‘Cora felt the round edge and saw me move the basket, but we still couldn't say who picked it up,’ Anna says. ‘The shop dot can't tell us what comes first from either end. Let's walk one approach rather than make up a clue.’")
+  (when-ending "picture-end" "finish-arch" "choose-arch" "‘Your leaf pictures showed us the basket on its side and upright, Cora, but not who lifted it,’ Anna says. ‘That dot won't tell us what comes before the shop. We can check one approach and leave the other until we know.’"))

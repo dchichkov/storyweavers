@@ -1,0 +1,11 @@
+(relay "dovecote-jo-reed-pencil" "northmere-29-northmere-lane-doormat"
+  :via "hand-end"
+  :item "blue fork cord"
+  :detail "A short blue thread is tied to a bend in a length of cord."
+  :offer "On Dove Street, Jo bends a new length of cord and ties a short blue thread at the bend. ‘The cord goes the way we walked,’ they say. ‘The thread is the extra line my pencil made.’ Em follows the thread with a finger. ‘I thought that was another street.’ Jo offers you the cord to show someone how the mistake began. You hold your pack open, and they tuck it inside."
+  :use "Aled looks toward Kim. ‘Should I show the eye when I tell the story?’ Kim says, ‘I'd rather keep it folded for now.’ You show Aled the blue fork cord and tell him how Jo's pencil slip made Em think there was another street. ‘Em took a line for a street, and I took paper for a mat,’ Aled says. ‘I'll trace the cord for what I saw and the thread for my guess. And I'll say it was paper.’ You give him the cord, and he traces it with a finger."
+  :result "Aled chose to use the blue fork cord when telling the story without showing Kim's eye."
+  :question "How did Aled decide to tell the eye story without showing the eye?"
+  :before "Aled had not decided how to use the blue fork cord to tell the eye story."
+  :after "Aled decided to trace the cord for what he saw and the blue thread for his guess."
+  :leave "aled-pond")

@@ -1,0 +1,11 @@
+(relay "gorsewell-dev-patel-pocket-ruler" "gorsewell-dowel-tin-two-checks"
+  :via "finish-mark"
+  :item "the breath clapper"
+  :detail "The small wooden clapper has two hinged jaws that click when pressed together."
+  :offer "Meera offers you a new wooden clapper. She presses its hinged jaws together, making a small click. ‘The tin caught my last word. This one can wait until after it.’ She says, ‘The water is coming,’ and clicks the clapper after ‘coming.’ ‘Take it; someone might need an answer that knows when to wait.’ She tucks it into your pack."
+  :use "At Dowel Tin, you bring the clapper from your pack and point its jaws at the aligned marked pair. ‘A new inspector: it approves every mark!’ You press it. Jemal looks from the short mark to the clapper. ‘Then the inspector is wrong.’ You explain how the tin caught Meera’s last word and click after saying ‘coming.’ Jemal takes the clapper. ‘I’ll set aside a turn for the next learner to click it after they say how the marks differ. This inspector needs practice listening.’"
+  :result "Jemal received the breath clapper and set aside a turn for the next learner to click it after saying how the marks differ."
+  :question "What turn did Jemal set aside for the next learner with the breath clapper?"
+  :before "Jemal had not set aside a turn for the next learner with the breath clapper."
+  :after "Jemal set aside a turn for the next learner to click the breath clapper after saying how the marks differ."
+  :leave "jemal-kade")

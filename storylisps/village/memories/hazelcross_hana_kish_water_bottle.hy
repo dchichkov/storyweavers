@@ -1,0 +1,3 @@
+(remember "hazelcross-pio-kish-notebook" "hazelcross-hana-kish-water-bottle" "aki-kish"
+  (when-ending "slide-end" "tray-end" "choose-tray" "‘After I shifted the near dot card for Pio, we checked the side view but not the first one again,’ Aki says. ‘I don't want to leave another check out. Hana, could we test the tray before your bottle goes on? It might slide toward the rim again.’")
+  (when-ending "keep-end" "hand-end" "choose-hand" "Aki says, ‘Pio asked me not to tell the next visitor where the second dot is until they've had a chance to look. I said I'd try. I'd like to go back and see if someone comes to look. Hana, if you carry the bottle, could we walk there together when you're ready?’"))

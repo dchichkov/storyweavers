@@ -1,0 +1,3 @@
+(remember "alderbank-ada-pot-count" "alderbank-bed-leaf-choice" "mei-vale"
+  (when-ending "finish-pairs" "finish-soil" "choose-soil" "‘Salim, I put counters three and four back in the middle pot for the next learner,’ Mei says. ‘They were practice pieces, not seeds, and we planted nothing then. I still need space for my bed plan. Ada, will this handful fit inside the strip?’ ‘It will,’ says Ada.")
+  (when-ending "finish-triples" "finish-tray" "choose-tray" "‘Salim, we left two groups of three practice counters for the next learner, with the middle pot empty,’ Mei says. ‘We planted nothing then, and I have not made my bed plan yet. Could the leaves wait until I do?’ ‘The tray would keep them off the path,’ says Ada."))

@@ -1,0 +1,4 @@
+(remember "kingfisher-aster-morning" "kingfisher-liv-aster-pocket-ruler" "liv-aster"
+  (when-ending "picture-order" "tray-end" "choose-tray" "Liv holds her hands still. ‘I nearly called out shoes before you'd finished moving the bag card when we practiced. You gave me a signal before the door check, Mo. I'll wait for your choice here too.’")
+  (when-ending "spoken-order" "clip-end" "choose-clip" "‘I can give you those choices again,’ Liv says. ‘When you asked me to repeat shoes, I didn't add the door check. I can wait for your answer here, too.’")
+  (when-ending "prepare-tonight" "tray-end" "choose-tray" "‘When we packed the bag, Mo, I put it beside the path so the door could open. I don't want the wet stone to give your picture another line. Which place do you want?’ Liv keeps her ruler on the tray."))

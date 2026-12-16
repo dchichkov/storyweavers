@@ -1,0 +1,3 @@
+(remember "northmere-orla-finn-notebook" "northmere-orla-finn" "orla-finn"
+  (when-ending "lend-asha" "orla-end" "choose-orla" "‘You chose Asha to hold my notebook, and she followed the words and pointed to the gap,’ Orla says. ‘That let her show you what she saw. Now you can choose which of us gets to tell an ending. I hope it's mine!’")
+  (when-ending "lend-visitor" "asha-end" "choose-asha" "‘You chose to hold my notebook while Asha showed you the gap,’ Orla says. ‘That left her free to point to the marks. You made the choice then, and you can make this one too. My boat is ready to come home!’"))

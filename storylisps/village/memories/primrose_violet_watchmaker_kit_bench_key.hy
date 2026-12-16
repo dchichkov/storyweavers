@@ -1,0 +1,3 @@
+(remember "primrose-dian-pencil-correction" "primrose-violet-watchmaker-kit-bench-key" "ella-webb"
+  (when-ending "finish-change" "new-end" "new-choice" "‘Zo told me they and Dian found four pieces, not the three on the note,’ Ella tells you. ‘Zo changed the note to match. I know the old middle has two taps now, so we can make a new one without mistaking my one tap for the old game.’")
+  (when-ending "finish-addendum" "old-end" "old-choice" "Ella says, ‘Zo told me they and Dian found four pieces, not the three on the note. Zo kept the first note and wrote a separate correction, so we didn't lose what it said. I don't want to lose our old game just because I missed a tap.’"))

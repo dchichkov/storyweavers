@@ -1,0 +1,11 @@
+(relay "alderbank-close-two-neighbors" "alderbank-scales-room-two-places"
+  :via "end-stack"
+  :item "the close knot"
+  :detail "Three lengths of cord meet at one knot, with a long stem and two short branches."
+  :offer "Back on Alder Close, you knot three fresh lengths of cord together. The knot stands for the close, and the short branches stand for Wren Lane and Miller Row. You trace the branches: the group returned through the close between visits, whichever neighbor came first. You tuck the close knot into your pack."
+  :use "You show Nora how the knot stands for Alder Close and the branches for the two joined streets. ‘We came back through the close between visits,’ you say. ‘Ada had to come back too,’ Nora says. ‘I thought she could carry the lower box in one move. Instead she had to move the upper one first. I’ll stand still as a box for a minute for getting it wrong!’ You give Nora the close knot. She holds it and stands still for a minute."
+  :result "Nora stood still as a box for a minute after being wrong about Ada’s box moves."
+  :question "What did Nora do after she was wrong about Ada’s box moves?"
+  :before "Nora had not stood still as a box for a minute after being wrong about Ada’s box moves."
+  :after "Nora stood still as a box for a minute."
+  :leave "nora-vale")

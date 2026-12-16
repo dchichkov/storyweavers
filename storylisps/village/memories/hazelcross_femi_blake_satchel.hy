@@ -1,0 +1,3 @@
+(remember "hazelcross-femi-blake-pencil" "hazelcross-femi-blake-satchel" "femi-blake"
+  (when-ending "rings-end" "lane-end" "choose-femi" "‘Femi, would you need me at the bench first?’ Rosa asks. ‘Yes. After the ring count, Deniz waited for the tile to be slid onto their mat rather than reach across the drawing. If you clear the bench, we won't have to reach across it with the planter.’")
+  (when-ending "dots-end" "handoff-end" "choose-rosa" "‘Will your satchel be in my way?’ Rosa asks. ‘I can keep it clear,’ Femi tells her. He turns to you. ‘Deniz held the sheet flat while you slid the tile to me. If Rosa carries the planter, Deniz can help keep it steady when they take it from her.’"))

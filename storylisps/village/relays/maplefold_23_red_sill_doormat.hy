@@ -1,0 +1,11 @@
+(relay "maplefold-23-red-sill-doormat" "alderbank-pebble"
+  :via "box-finished"
+  :item "round-pebble impression"
+  :detail "A dried clay pad has a hollow made by the rounded top of the Red Sill pebble."
+  :offer "Moss holds a fresh clay pad over the pebble in Tom's tray. ‘Rin, may I press this on top without moving the pebble?’ Rin agrees. Moss presses the clay gently against it, leaving the pebble in place. ‘Someone might mistake the stone for an arrow too,’ Tom says. Once the pad has dried, Moss slips the impression into your open pack."
+  :use "You tell Mara and Elin how Tom mistook Rin's paper arrow for a mark on a mat. A pebble held the paper down. ‘Pebble? My cat?’ Mara asks. ‘A stone,’ you say, showing them the clay impression. Elin runs a finger around its hollow. ‘I'll draw the stone with a rounded top holding the arrow paper, so people can see what Tom got wrong.’ You give Elin the impression; she holds it up to the light."
+  :result "Elin decided to draw the pebble's rounded top and received the impression."
+  :question "What did Elin decide to draw after examining the Red Sill pebble impression?"
+  :before "Elin had not seen the impression or decided what to draw from it."
+  :after "Elin decided to draw the pebble's rounded top in a new picture."
+  :leave "elin-venn")

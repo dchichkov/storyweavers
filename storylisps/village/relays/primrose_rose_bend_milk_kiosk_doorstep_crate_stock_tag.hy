@@ -1,0 +1,11 @@
+(relay "primrose-rose-bend-milk-kiosk-doorstep-crate-stock-tag" "kingfisher-bird-hide-sighting-desk-location-marker"
+  :via "marker-end"
+  :item "the quiet bell model"
+  :detail "A tiny bell with a padded piece inside hangs from a hook fixed to a little wooden tray."
+  :offer "Farah fixes a little hook to a wooden tray and hangs a tiny bell from it, with a padded piece inside. She taps the bell off the hook, and it lands in the tray with a clack. ‘Tari knocked my bell onto the street tray. We heard that, but no chime,’ she says. ‘Take this, so someone else can hear the difference.’ She puts the model in your hands."
+  :use "At the hide, you describe Tari’s knock. Fia asks, ‘Was the clack the bell?’ Beni says, ‘Or was it the tray?’ You tap the model bell off its hook. It lands in the tray with a clack. ‘The cloth inside Farah’s bell kept it from ringing,’ you explain. Fia says, ‘We had to hear the tin again, too. I’ll add a line: The bell was silent; the tray made a clack.’ You give her the model, and she holds it beside her sheet."
+  :result "Fia added a line about Farah's silent bell and received the quiet bell model."
+  :question "What line about Farah's bell did Fia add to her reading?"
+  :before "Fia had not added a line about Farah's bell."
+  :after "Fia added: ‘The bell was silent; the tray made a clack.’"
+  :leave "fia-saab")

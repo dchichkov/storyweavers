@@ -1,0 +1,3 @@
+(remember "fernwick-sam-flint" "fernwick-lake-flint-notebook" "lake-flint"
+  (when-ending "frame-end" "crate-end" "choose-crate" "‘Not open on the crate,’ Lake says. ‘The breeze lifted the welcome on the frame until you set the stone on its edge. Hal could still see the closed cover, without the pages lifting or the rest being read.’")
+  (when-ending "table-end" "satchel-end" "choose-satchel" "‘I showed Sam the little spokes when we looked close at the folded welcome,’ Lake says. ‘If we look for more little clues in the notebook, we could end up reading the rest of the page. The satchel would keep it private while Hal and I think.’"))

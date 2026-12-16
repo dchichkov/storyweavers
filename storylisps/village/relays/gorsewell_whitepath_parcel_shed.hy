@@ -1,0 +1,11 @@
+(relay "gorsewell-whitepath-parcel-shed" "gorsewell-whitepath-parcel-shed-pickup-bell-location-marker"
+  :via "evidence-end"
+  :item "the red clapper"
+  :detail "A red cloth flap is fixed to one arm of a small wooden clapper."
+  :offer "On Whitepath, Eva makes a small wooden clapper and fixes a new red cloth flap to one arm. ‘Sena couldn't pick out one tap when the cart rattled past,’ she says. She taps twice with a pause, then raises the red flap. ‘Someone else might want a choice of cues too.’ Eva hands it to Sena, who tries it and offers it to you. You agree to carry it, and Sena puts it in your pack."
+  :use "Beside the board, you bring out the red clapper and give two taps with a pause, then raise its flap. ‘Like our ideas for the bend,’ Osman says. ‘What does red mean here?’ Sena studies the flap. ‘For my display, I want people to guess where the split starts. Two taps invite guesses. Red means stop guessing, and I don't have to say why.’ She asks for the clapper, and you hand it to her."
+  :result "Sena chose two taps to invite guesses and red to stop them without explanation."
+  :question "What signals did Sena choose for inviting and stopping guesses at the split?"
+  :before "Sena had not chosen signals for inviting and stopping guesses at the split."
+  :after "Sena chose two taps to invite guesses and raised red to stop them without explanation."
+  :leave "sena-yildiz")

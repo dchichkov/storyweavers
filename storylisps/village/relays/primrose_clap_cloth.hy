@@ -1,0 +1,11 @@
+(relay "primrose-clap-cloth" "primrose-arno-noel-pocket-tin"
+  :via "crate-end"
+  :item "two-place cord"
+  :detail "A short cord has a small loop at one end and a broad loop at the other."
+  :offer "On Primrose Road, Sacha knots a new cord into two loops. ‘A quiet call can invite Clap to the rest side,’ they say, ‘but Clap can stay on the cloth side.’ Arno puts a finger in each loop. ‘Two places for a game,’ he says. Sacha offers you the cord so someone else can try choosing between them. You hold your pack open, and Arno tucks it inside."
+  :use "Under the eaves, you hold out the two-place cord and put a finger in its small loop. ‘The loops are Clap's two places,’ you tell Arno and Sacha. ‘On a call, change loops or stay; either is a turn.’ ‘Even staying?’ Arno asks. He joins you at the small loop. Sacha holds the broad one and calls; Arno stays, grinning. You give him the cord, and he holds both loops ready for another turn."
+  :result "Arno joined the cord game and took a turn by staying in his loop."
+  :question "How did Arno take his first turn in the cord game?"
+  :before "Arno had not yet taken a turn in the cord game."
+  :after "Arno took his first turn by staying in the small loop."
+  :leave "arno-noel")

@@ -1,0 +1,3 @@
+(remember "alderbank-27-alder-close" "alderbank-morgan-dill-key-ring" "morgan-dill"
+  (when-ending "flat-end" "sound-end" "choose-sound" "‘That button turned when you pressed the corner of the board on the tray, though it stayed on the board,’ Morgan says. ‘I don't want to think the click maker will work just because it's in place. I want to try it with my own finger.’")
+  (when-ending "upright-end" "sight-end" "choose-sight" "Morgan holds a hand up. ‘Ada could see the button from the path when it was on the tray beside my board in the frame. If I pass a cue without noticing it, I might leave without checking my pouch.’"))

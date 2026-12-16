@@ -1,0 +1,11 @@
+(relay "maplefold-tom-soto-rain-hat" "fernwick-type-reverse"
+  :via "finish-guide"
+  :item "the wool rain cap"
+  :detail "The little blue wool cap makes a hollow boat upside down and a roof the other way up."
+  :offer "On Maple Drive, Tom brings out a separate little blue wool cap. He turns it over to show a hollow boat, then turns it back into a roof. ‘Like the rain hat in the snail story,’ Ray says. ‘Someone else might need both endings for a game,’ Tom says. He gives you the wool cap. ‘You can keep this one.’ ‘Mind the rain doesn't write to it,’ Ray says."
+  :use "Ewan points to the checked hand-drawn F. You show him the wool rain cap Tom gave you and tell him about the snail, the soup, and the choice of a boat or a roof. ‘I could sail the F,’ Ewan says, ‘but Beth checked it, so she can have the next turn and give it a roof.’ You give Beth the cap. She turns it roof up and holds it above her hand. ‘The F shelters the snail's soup,’ she says."
+  :result "Ewan gave up his boat turn so Beth could give the reading F a roof."
+  :question "Who got the next story turn about the reading F, and what did Ewan give up?"
+  :before "No one had chosen a next story turn about the reading F with the wool rain cap."
+  :after "Beth got the next turn, and Ewan gave up his boat turn."
+  :leave "beth-knox")

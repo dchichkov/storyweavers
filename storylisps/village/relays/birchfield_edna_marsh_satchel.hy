@@ -1,0 +1,11 @@
+(relay "birchfield-edna-marsh-satchel" "maplefold-31-red-sill-doormat"
+  :via "tray-end"
+  :item "the corner ribbon"
+  :detail "Two cloth strips, one green and one shorter gray, are knotted together at one end; when their free corners meet, the green strip bows."
+  :offer "On Kite Rise, Tess knots two fresh cloth strips together. ‘These look even from this end,’ she says, holding up the knot. Edna brings the free corners together, and the longer green strip bows. ‘That's why I look at corners before pressing the middle.’ Tess offers you the corner ribbon. ‘It might help when two people think they see the same thing.’ She tucks it into your pack."
+  :use "You draw the corner ribbon from your pack and bring its free corners together. The green strip bows. Erin says, ‘May I have my brush next? I want to move it away before I look at the ribbon. Its bristles caught my sign.’ Ron says, ‘I was hoping to use it on my other boots, but you can have the next turn. I’ll wait.’ You give Erin the ribbon."
+  :result "Ron gave Erin the next turn with her brush and agreed to wait for his other boots."
+  :question "Who did Ron give the next turn with the brush, and what did he agree to do?"
+  :before "Ron had not given Erin the next turn or agreed to wait for his other boots."
+  :after "Ron gave Erin the next turn with the brush and agreed to wait for his other boots."
+  :leave "erin-muir")

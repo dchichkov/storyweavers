@@ -1,0 +1,11 @@
+(relay "eastgate-watch" "eastgate-label-marker-sight"
+  :via "finish-screen"
+  :item "dark-patch spoon"
+  :detail "The small wooden spoon has a dry dark patch painted on one face and a bare face on the other."
+  :offer "On Milk Row, Mel shows you a new wooden spoon with a dark patch painted on one face. ‘The wet paper had a dark patch and the dry paper had none,’ she says, turning the spoon over. Bina laughs. ‘But those two faces can't tell you what happened after a minute.’ Mel offers you the spoon to play a trick with. You agree, and she slips it into your pack."
+  :use "Beside the Lost Label Box, you show Faris the dark face of the spoon, then turn its bare face toward his waiting place. ‘The mark has gone!’ you announce. Faris looks at the green marker. ‘No, it hasn't!’ You explain about the wet and dry paper on Milk Row and turn the spoon back. He takes it from you. ‘I'll keep the mark that gets lost without going anywhere,’ he says."
+  :result "Faris kept the dark-patch spoon as a mark that can seem to disappear."
+  :question "What did Faris keep as a mark that can seem to disappear?"
+  :before "Faris had not been shown the dark-patch spoon."
+  :after "Faris kept the dark-patch spoon as a mark that can seem to disappear."
+  :leave "faris-moss")

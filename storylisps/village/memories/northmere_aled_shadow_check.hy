@@ -1,0 +1,3 @@
+(remember "northmere-aled-pond-pencil" "northmere-aled-shadow-check" "aled-pond"
+  (when-ending "long-end" "finish-small" "choose-small" "‘Where will you put your name?’ Aled asks. ‘Under a fold so you have to read it for me again?’ Luka laughs. He measures a space with two fingers beside the larger shadow. ‘I'd like more room than that.’")
+  (when-ending "separate-end" "finish-large" "choose-large" "‘Leave room for my name,’ Luka says. ‘All that space for four letters?’ Aled asks. Luka laughs. ‘You kept your two notes apart so we could read both. I can put my name on another piece. How big can I make the picture then?’"))

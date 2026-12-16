@@ -1,0 +1,3 @@
+(remember "alderbank-wren-weigh-house-scales-room-location-marker" "alderbank-sack-note-choice" "morgan-dill"
+  (when-ending "tray-end" "finish-spare" "choose-spare" "Morgan says, ‘Ada put the marker on the tray, and I read her directions aloud. Ada wanted people to see those words, Salim, but your note is private. With the house spare, you can keep it inside your sack, away from the folding.’")
+  (when-ending "hand-end" "finish-loan" "choose-loan" "‘Ada lent me the house marker just while we showed the directions,’ Morgan says. ‘I held it as she asked. Salim, I can watch the fold and see that the sack comes back to you. You can keep your note.’"))

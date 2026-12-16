@@ -1,0 +1,11 @@
+(relay "coppermead-bell-wind" "alderbank-mei-vale-puzzle-book"
+  :via "private-end"
+  :item "wind-loop cord"
+  :detail "A cord has two loops and a short fresh thread tied around one loop."
+  :offer "On Bell Green, Mika ties two loops in a new cord, then knots a short fresh thread around one. ‘The person who wrote the missing strip confirmed the words and made a fresh one,’ Mika says. ‘But the first is still high up. This thread can remind someone the fresh strip isn't the first one.’ Ula says, ‘Even if the words are the same.’ Mika hands you the cord, and you put it in your pack."
+  :use "As Kit turns back, you show him the cord. ‘Mika asked who wrote the missing strip; that person confirmed the words and wrote a fresh one. The first strip is still high up.’ ‘Then ask the person who knows,’ Kit says. ‘Mei, if you're away when I'm ready, could Ida carry my request to you?’ ‘Yes,’ Mei says, ‘but she must ask me before lending you the book.’ ‘I'll carry it,’ Ida says. You hand Kit the cord."
+  :result "Mei agreed that Ida could carry Kit's request, and Kit received the wind-loop cord."
+  :question "What did Mei agree Ida could do if Kit was ready while Mei was away?"
+  :before "Mei had not agreed that Ida could carry Kit's request."
+  :after "Mei agreed that Ida could carry Kit's request, but not lend the book without asking her."
+  :leave "kit-vale")

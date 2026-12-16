@@ -1,0 +1,11 @@
+(relay "eastgate-enzo-lane" "primrose-abel-nunn"
+  :via "remove-end"
+  :item "wide-wing listening band"
+  :detail "A soft cloth band has two wide wings that can be held over the ears."
+  :offer "Ciro holds up a new cloth band. ‘I checked the wings on my bird after the bottom fold was opened,’ Faris says. ‘Can these fold?’ ‘Yes, and you can hold them over your ears,’ Ciro says. ‘Would you like the band for listening games?’ You hold your pack open, and Ciro slips the band inside."
+  :use "You tell Tari how Faris checked the wings on his bird after the bottom fold was opened. You hold the cloth wings over your ears. Tari says, ‘Will you shut it?’ You lift the wings in time to hear ‘shut it.’ ‘That’s all I heard when Abel spoke,’ Tari says. Abel says, ‘Next time my hands are full, I’ll name the seed packet.’ You give Abel the band, and he holds it by the wings."
+  :result "Abel decided to name the seed packet when asking someone to shut it with his hands full, and received the wide-wing listening band."
+  :question "What did Abel decide to name when asking someone to shut it with his hands full?"
+  :before "Abel had not made that decision."
+  :after "Abel decided to name the seed packet."
+  :leave "abel-nunn")

@@ -1,0 +1,3 @@
+(remember "primrose-farah-offers" "primrose-holly-seed-cup" "farah-bakr"
+  (when-ending "finish-loop" "ledge-end" "choose-ledge" "‘When Dian tested the loop on her bag, it held for that lift,’ Farah tells Tariq. ‘We couldn't say it would hold every bag. Holly gave the strip a peck in the shade, but we can't tell from that whether it will come to the ledge with the strip still there.’")
+  (when-ending "finish-carry" "strip-end" "choose-strip" "‘The ledge is such a short hop!’ Tariq says. Farah answers, ‘I thought Dian might want me to carry her bag home, but she asked me to carry it only to the rest place. I won't guess what Holly wants either. Taking away the strip would let us see what it does.’"))

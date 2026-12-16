@@ -1,0 +1,3 @@
+(remember "alderbank-ada-firth-rain-hat" "alderbank-alder-boat-store-dry-rack-rack-peg" "jules-penn"
+  (when-ending "hand-end" "turn-end" "choose-turn" "‘Ada had her hat in her hand, Rafi, but my card said it was lost,’ Jules says. ‘I was wrong to say that. We can't tell what the peg's other side will do just by looking at this one.’ He asks you, ‘Which test would you like to try?’")
+  (when-ending "show-end" "load-end" "choose-load" "‘Ada left her hat on display, Rafi, but my card still said it was lost. I was wrong,’ Jules says. ‘I don't want to jump to another answer. The stone might roll off the peg, so we'd need to watch it.’ He asks you, ‘Which test would you like to try?’"))

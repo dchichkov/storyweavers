@@ -1,0 +1,3 @@
+(remember "northmere-aled-pond-gloves" "northmere-irma-loop" "luka-pond"
+  (when-ending "give-aled" "finish-loop" "choose-loop" "‘When I pressed the glove seam, it came apart again,’ Luka says. ‘Irma sewed it shut, but I want to take my card free. Can the buttoned loop hold it without sewing the card?’ ‘If the slot fits,’ Aled says. ‘The pocket carries flat.’")
+  (when-ending "give-luka" "finish-pocket" "choose-pocket" "‘When I pulled at the wool, the seam opened,’ Luka says. ‘The drawing you made helped me show Aled the catch without pulling the wool again. I like that the pocket lets me slide my game card out without passing a loop through its slot.’ ‘It won’t hang, though,’ Irma says."))

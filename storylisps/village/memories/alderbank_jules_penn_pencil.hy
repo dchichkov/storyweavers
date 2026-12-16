@@ -1,0 +1,3 @@
+(remember "alderbank-jules-penn-pedal-spanner" "alderbank-jules-penn-pencil" "rafi-penn"
+  (when-ending "roll-end" "weight-end" "choose-weight" "‘You put my ribbon on the cart, and I pushed it into the chalk ring myself,’ Rafi says. ‘I liked choosing my own game. Mara, I want to choose when you see this, too. It won't be a surprise if we open it now.’")
+  (when-ending "fan-end" "open-end" "choose-open" "‘Dad, you made the fan nut less tight, and I could press the pedal myself,’ Rafi says. ‘I liked doing that bit. Mara, I want to help mend this, too. If we pull at the split while it's shut, it might get longer.’"))

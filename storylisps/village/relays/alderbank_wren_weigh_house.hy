@@ -1,0 +1,11 @@
+(relay "alderbank-wren-weigh-house" "dovecote-emmett-reed-pocket-tin"
+  :via "measure-end"
+  :item "Sack Step angle"
+  :detail "Two wooden sticks are bound at the angle between the Weigh House door and Wren Lane, as seen from the Sack Step; the door stick has a notch."
+  :offer "Ada stands on the public Sack Step and points first toward the door, then toward Wren Lane. Morgan lines up two fresh wooden sticks, the one with a notch toward the door and the other toward Wren Lane, and ties them tightly together. ‘The end with the notch is the door,’ they say. ‘Someone could compare the two without drawing on my sheet.’ Ada offers you the new angle for another curious person, and Morgan slips it into your pack, notch first."
+  :use "You tell Emmett and Nell that Morgan's arrow pointed at the Weigh House door instead of along the street. ‘Really?’ Emmett asks. You show them the Sack Step angle, tracing the stick with the notch and then the other. Nell takes it from you. ‘Our tin turned on the first slide, but the arrow only pointed the wrong way. Let's use this to ask someone to guess where Morgan's arrow pointed, then compare that with the tin's turn.’"
+  :result "Nell received the Sack Step angle and decided to use it to compare Morgan's wrong turn with the tin's turn."
+  :question "What did Nell decide to use for a comparison of Morgan's wrong turn and the tin's turn?"
+  :before "Nell had not decided to use anything for that comparison."
+  :after "Nell decided to use the Sack Step angle to invite a guess about Morgan's wrong turn before comparing it with the tin's turn."
+  :leave "nell-reed")

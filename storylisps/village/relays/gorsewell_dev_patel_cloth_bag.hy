@@ -1,0 +1,11 @@
+(relay "gorsewell-dev-patel-cloth-bag" "alderbank-ada-bag-space"
+  :via "flat-end"
+  :item "Kiran's pebble rattle"
+  :detail "A small wooden box holds a loose pebble that rattles when the box is shaken."
+  :offer "On Well Steps, Kiran puts a different pebble into a small wooden box and closes it. They shake it, then make a growl. ‘The pebble rattled in Dad's bag, but the growl was me,’ they say. ‘Take this; perhaps someone else will guess what's making the noise.’ You hold your pack open, and Kiran slips the new rattle inside."
+  :use "On Alder Close, you shake Kiran's pebble rattle beside Ada's closed bag. ‘Is the pot moving?’ Morgan asks. You move the rattle away and shake it again. ‘Kiran put a pebble in their dad's bag. He shook it to hear the rattle, and the seam opened,’ you say. Ada says, ‘Let's use this to ask me to check my bag, not to say what's wrong.’ ‘Agreed,’ says Morgan. You give Morgan the rattle, and they shake it once to try it."
+  :result "Ada and Morgan agreed that Kiran's pebble rattle would ask Ada to check her bag, and Morgan received it."
+  :question "What did Ada and Morgan agree Kiran's pebble rattle would mean?"
+  :before "Ada and Morgan had not agreed on a meaning for Kiran's pebble rattle."
+  :after "Ada and Morgan agreed that Kiran's pebble rattle would ask Ada to check her bag, not say what was wrong."
+  :leave "morgan-dill")

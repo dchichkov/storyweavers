@@ -1,0 +1,11 @@
+(relay "fernwick-pump-turn" "gorsewell-turn-card"
+  :via "finish-card"
+  :item "three-loop bead bar"
+  :detail "Three beads slide on separate loops fixed to a small wooden bar; the middle bead is striped."
+  :offer "Sam ties three loops to a small wooden bar and threads a bead onto each. The middle bead is striped. ‘That one went wrong,’ he says, sliding it only halfway. Ewan laughs. ‘Like my second push: the pump shifted, so I stopped, put my foot back and restarted that movement, not all three.’ Sam offers you the new bar. ‘Someone else might need to see the difference.’ You accept it and put it in your pack."
+  :use "With Dev still holding the arrow and Kit watching the doorway, you take out the bead bar. You slide the first bead to the end of its loop and the striped bead halfway. ‘Did Ewan start all over?’ Kit asks. You slide only the striped bead back and explain the shifted pump. Dev decides that if he points the arrow too soon, he will preserve earlier turns and ask who was next rather than restart the order. You give Kit the bar; he holds it while watching the door."
+  :result "Dev decided how to correct an early arrow without restarting the waiting order, and Kit received the bead bar."
+  :question "What did Dev decide to do if he pointed the arrow too soon?"
+  :before "Dev had not decided how to correct an early arrow without restarting the waiting order."
+  :after "Dev decided to preserve earlier turns and ask who was next rather than restart the order."
+  :leave "kit-hart")

@@ -1,0 +1,11 @@
+(relay "birchfield-danny-bell" "alderbank-25-wren-lane"
+  :via "seed-end"
+  :item "the torn-corner flag"
+  :detail "A small cloth flag has a torn corner opposite a yellow stitched edge."
+  :offer "On Birch Walk, Iona tears a corner of a small cloth flag and stitches the opposite edge yellow. ‘I should have asked before I reached for your drawing, Lee. This corner can mean ask before touching.’ Lee says, ‘The yellow edge can mean ready. You could try it with someone else.’ Iona folds the flag and tucks it into your pack."
+  :use "You call Jules back as he starts toward the boat store. You unfold the flag and tell Ada how Lee's drawing tore when Iona reached for it and Lee pulled it back. ‘Jules moved my packet by mistake,’ Ada says. ‘Could the torn corner mean ask before moving a parcel?’ ‘Yes,’ Jules says. ‘Yellow can mean ready to move.’ You hand Ada the flag. She holds up the torn corner. ‘May I move your pouch?’ ‘Not yet,’ Jules says. The pouch stays on the tray."
+  :result "Ada and Jules made the torn corner a signal to ask before moving a parcel."
+  :question "What signal did Ada and Jules choose for asking before moving a parcel?"
+  :before "Ada and Jules had not chosen a signal for asking before moving a parcel."
+  :after "Ada and Jules chose the torn corner of the flag as their signal to ask before moving a parcel."
+  :leave "ada-firth")

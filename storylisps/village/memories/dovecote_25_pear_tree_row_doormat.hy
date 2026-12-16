@@ -1,0 +1,3 @@
+(remember "dovecote-cora-yu-cloth-bag" "dovecote-25-pear-tree-row-doormat" "cora-yu"
+  (when-ending "crate-end" "oval-end" "choose-oval" "Cora laughs. ‘I sent the crate into the rain and gave my bag a wash too. I had to bring it in and wipe it. My arch stayed standing on the ledge, but you weren't there, Anna. This time I can show you the shape I mean.’")
+  (when-ending "board-end" "stand-end" "choose-stand" "‘Em and I fit under the awning after the board went out in the rain,’ Cora says. ‘I left my paper arch on the ledge. I wanted you to see how it stood.’ She bends her fingers into an arch. ‘My hands make a very wonky one.’"))

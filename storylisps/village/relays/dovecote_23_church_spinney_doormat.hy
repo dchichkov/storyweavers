@@ -1,0 +1,11 @@
+(relay "dovecote-23-church-spinney-doormat" "gorsewell-27-whitepath-doormat"
+  :via "hand-end"
+  :item "cream mat model"
+  :detail "The small woven coir oval is cream with a gray edge."
+  :offer "On Church Spinney, Ivo makes a small woven coir oval, cream with a gray edge. ‘Our mat looks like this, but much bigger,’ he says. Nell studies the little oval. ‘Someone might mistake it for another mat.’ Ivo grins. ‘Then they can compare them.’ He offers you the model, and you hold your pack open while he slips it inside."
+  :use "Eva still holds the folded cloth as Ott says, ‘I think our mat is cream.’ Eva looks through the open door. ‘I'd call it tan.’ You show them Ivo's cream mat model and hold it beside the view of their mat. Both have gray edges, but the mat inside is darker. ‘Tan, then,’ Ott says. You give him the model, and he holds it up for another look."
+  :result "Eva and Ott compared the cream model with their tan mat, and Ott received the model."
+  :question "What difference did Eva and Ott find between the two mats?"
+  :before "Eva and Ott had not compared the two mats."
+  :after "Ivo's mat was cream, while Eva and Ott's mat was tan."
+  :leave "ott-piper")

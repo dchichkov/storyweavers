@@ -1,0 +1,3 @@
+(remember "kingfisher-mo-boundary-game" "kingfisher-practice-box" "vik-crow"
+  (when-ending "finish-one" "finish-tie" "choose-tie" "‘At Mo’s game, red went inside and blue waited,’ Vik says. ‘I wrote that, not a second visit. Eli, your card names the box, but it won’t tell you what’s under the lid. Would you check both markers first?’")
+  (when-ending "finish-turn" "finish-open" "choose-open" "Vik taps the table. ‘Mo put red back in the tray before blue went inside. My card said blue was inside then.’ He says to Eli, ‘If you want to count your markers again, keeping them visible saves opening the lid.’"))

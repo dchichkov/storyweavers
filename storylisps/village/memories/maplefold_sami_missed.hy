@@ -1,0 +1,3 @@
+(remember "maplefold-tao-park-cloth-bag" "maplefold-sami-missed" "lise-clay"
+  (when-ending "hand-end" "now-end" "now-choice" "‘Tao took his bag along and left the loose thread for later,’ Lise says. ‘He could get on with his shopping even with work left to do. Sami, a few minutes now could give me a real start on my opening, even if the rest has to wait.’")
+  (when-ending "shelf-end" "later-end" "later-choice" "‘You marked the loose thread so Tao could find it again,’ Lise says. ‘Sami, I want the time written down too, and your promise to tell me before four if you know you can't make it. That makes waiting for the longer practice easier.’"))

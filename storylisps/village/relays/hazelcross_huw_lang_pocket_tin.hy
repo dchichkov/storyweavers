@@ -1,0 +1,11 @@
+(relay "hazelcross-huw-lang-pocket-tin" "eastgate-ciro-lane-pencil"
+  :via "beat-end"
+  :item "the hidden edge block"
+  :detail "A cloth flap tied to a small wooden block covers the blank edge beyond a set of drawn lines."
+  :offer "Huw draws short lines on a wooden offcut and ties a cloth flap over its blank edge. ‘I thought there was room for only one ending because my finger covered the page edge,’ he says. ‘Ruth showed me another line could fit.’ He offers you the block. ‘It might help someone who thinks there isn't room.’ You hold your pack open, and Huw puts it inside."
+  :use "You bring the block from your pack and lift its flap. ‘Huw thought there was room for only one ending until Ruth showed him the edge his finger had hidden.’ Ciro says, ‘I thought two taps would give everyone enough time. Reem, would they always give you time?’ ‘Not always,’ Reem says. ‘Could you wait longer if I ask?’ ‘Yes,’ Ciro says. ‘I'll wait longer whenever a listener asks.’ You give Reem the block; she holds the flap open."
+  :result "Ciro agreed to wait longer after the taps when a listener asks, and Reem received the hidden edge block."
+  :question "What did Ciro agree to do when a listener asks for more time after the taps?"
+  :before "Ciro had not agreed to wait longer when a listener asks."
+  :after "Ciro agreed to wait longer after the taps when a listener asks."
+  :leave "reem-moss")

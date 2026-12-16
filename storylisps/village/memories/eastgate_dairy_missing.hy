@@ -1,0 +1,3 @@
+(remember "eastgate-flake-view" "eastgate-dairy-missing" "mel-kent"
+  (when-ending "finish-front" "finish-crate" "choose-crate" "‘Bina, when I couldn't see Flake from the front, I thought Flake might still be in the tunnel,’ Mel says. ‘The side view showed Flake at the opening. I don't want the first count to make anyone think a bottle was taken. Lia, could the note say where we found it?’")
+  (when-ending "finish-side" "finish-reserve" "choose-reserve" "Mel says, ‘Bina, my side drawing showed only part of Flake's bowl. I wrote that the front showed the whole bowl, so a reader wouldn't think the rest was gone. Lia, if Bina reserves the bottle, could the note say where it is? Then three in the crate won't sound like three found altogether.’"))

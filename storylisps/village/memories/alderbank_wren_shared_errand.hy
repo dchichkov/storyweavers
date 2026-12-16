@@ -1,0 +1,3 @@
+(remember "alderbank-nora-vale-gloves" "alderbank-wren-shared-errand" "nora-vale"
+  (when-ending "tray-end" "board-end" "board-choice" "‘When Kit thought Salim had taken my gloves, I went home to fetch them so he could see the pair on the tray,’ Nora tells Ida. ‘I could wait this time and let Sacha come to me. They can see my cloth when we meet.’")
+  (when-ending "hand-end" "kiosk-end" "kiosk-choice" "‘I went home for my gloves, then held them beside the cloth Salim had so Kit could see the difference,’ Nora tells Ida. ‘I could bring this cloth to Sacha, too. Then they could see it for themselves.’"))

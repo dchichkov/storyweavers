@@ -1,0 +1,11 @@
+(relay "maplefold-map-case-turn" "birchfield-return-map"
+  :via "return-end"
+  :item "the shelter-knot wire"
+  :detail "A short bent wire has a cord knot at one end for the shelter and a bend for the turn onto Maple Drive."
+  :offer "At Elm Turn Shelter, Sid remembers pointing to the wrong road while facing back toward the shelter. Lise bends a new short wire and knots cord around its shelter end. ‘The bend can stay still while the reader turns,’ she says. Sid offers it to you: someone else might want to try the same puzzle. Lise slips the wire into your pack, leaving the map and marker untouched."
+  :use "At the Returns Desk, you tell Edna and Oona how Sid pointed to the wrong road while facing the shelter. You lay down the shelter-knot wire. ‘The bend stays on the same side either way,’ Edna says. ‘If it changes, Oona, you can have my next turn to ask about the page.’ Oona says it changes. You face along the wire, then turn to face back. The bend is on the other side. ‘Your turn, Oona. I’ll wait,’ Edna says. You give Oona the wire."
+  :result "Edna gave Oona her next turn to ask about the loose page and agreed to wait."
+  :question "Who gave up the next turn to ask about the loose page, and to whom?"
+  :before "Nobody had given up a turn to ask about the loose page."
+  :after "Edna gave her next turn to Oona and agreed to wait."
+  :leave "oona-bell")

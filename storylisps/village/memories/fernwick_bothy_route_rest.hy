@@ -1,0 +1,3 @@
+(remember "fernwick-library-tab-star" "fernwick-bothy-route-rest" "ivy-amin"
+  (when-ending "finish-copy" "finish-rest" "place-card" "Ivy tells Mara, ‘At the library, Hal copied only my star, so people needed my original to see the whole picture. Here, your sign can lead people from the hook to the actual route card, and they can sit and read the whole card.’")
+  (when-ending "finish-display" "finish-hook" "return-card" "‘At the library, my picture covered the tab until I put it on display, with no copy,’ Ivy tells Mara. ‘I don't want people at the door to miss the route card too. They can see it on the hook, and my direction can help at the bench.’"))

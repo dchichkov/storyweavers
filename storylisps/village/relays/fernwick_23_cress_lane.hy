@@ -1,0 +1,11 @@
+(relay "fernwick-23-cress-lane" "northmere-bea-cruz"
+  :via "stool-end"
+  :item "the hidden-smile wheel"
+  :detail "A small wooden wheel has three spokes, tiny boots and a hinged cover over its crooked smile."
+  :offer "Lake holds up a new wooden wheel with three spokes, tiny boots and a hinged cover over its crooked smile. ‘Sam saw the blank back before I showed the welcome,’ they say. ‘This has something to see before the surprise too.’ Sam lifts the cover and laughs at the smile. Lake offers you the wheel for someone who might enjoy a hidden welcome, then slips it into your pack."
+  :use "While Bryn reads the welcome again, you hold the wheel low for Pavel to see and quietly explain Lake's drawing and Sam's surprise. You lift the cover to show the smile, then close it, leaving the boots visible. ‘I thought those were handles,’ Pavel whispers. ‘I'll draw Bryn a leaf with a smile under a cover, and boots to show where to lift it.’ You give him the wheel; he holds it behind his back."
+  :result "Pavel decided to make Bryn a leaf with a hidden smile, and received the hidden-smile wheel."
+  :question "What surprise did Pavel decide to make for Bryn?"
+  :before "Pavel had not decided to make Bryn a leaf with a hidden smile."
+  :after "Pavel decided to draw Bryn a leaf with a smile under a cover and boots showing where to lift it."
+  :leave "pavel-cruz")

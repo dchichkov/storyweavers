@@ -1,0 +1,3 @@
+(remember "alderbank-wren-shared-errand" "alderbank-ida-water-choice" "nora-vale"
+  (when-ending "board-end" "drink-end" "choose-drink" "‘Sacha has the cloth I handed over at the Wren Lane board,’ Nora says. ‘If it needs a wash when it comes back tomorrow, we'll need more water anyway. Ida, would you rather drink now and leave the slate until then?’")
+  (when-ending "kiosk-end" "wipe-end" "choose-wipe" "‘Sacha has the cloth I carried to the Rose Bend kiosk,’ Nora says. ‘If it needs a wash when it comes back tomorrow, we'll need more water anyway. Ida, could your drink wait until then?’ Ada says, ‘If you choose that, I'll wipe only the practice slate.’"))

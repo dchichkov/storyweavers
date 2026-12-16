@@ -1,0 +1,11 @@
+(relay "primrose-sand-sort" "gorsewell-peg-rules"
+  :via "shape-end"
+  :item "the cross-pair strip"
+  :detail "The cloth strip has a rough round end and a smooth square end."
+  :offer "On Low Meadow, Blythe sews a new cloth strip with a rough round end and a smooth square end. ‘Our four pieces had one rough and one smooth face for each shape,’ she says. ‘These two ends name pieces that would never share a group in either sort. Could someone find the pair without seeing the strip?’ You offer your pack for the challenge, and Blythe slips the strip inside."
+  :use "As Eva finishes the note, you show Enid the strip out of Ott's sight. You whisper, ‘Its ends name the rough round and smooth square pieces.’ Ott guesses, ‘Both round?’ Enid says, ‘One from each group; the round one is rough.’ He points to the pair without moving them. Enid says, ‘Next game, let's keep the strip secret and give someone else clues to find its pair.’ You give her the strip, and she folds it out of Ott's sight."
+  :result "Enid suggested a secret cross-pair challenge and received the strip."
+  :question "What secret challenge did Enid suggest after the sorting game?"
+  :before "Enid had not suggested a secret cross-pair challenge."
+  :after "Enid suggested a secret cross-pair challenge for their next game."
+  :leave "enid-pike")

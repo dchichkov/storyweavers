@@ -1,0 +1,3 @@
+(remember "birchfield-return-map" "birchfield-lee-bell-notebook" "oona-bell"
+  (when-ending "return-end" "flat-end" "choose-open" "‘I checked the map in the drawer and the loose page at the desk,’ Oona says. ‘The map had a label; the page had no mark to say it belonged with the map. I don't want to call paper lost without checking, either. Shall we open blue and see?’")
+  (when-ending "hold-end" "fold-end" "choose-fold" "‘At the desk, I checked that Iona had left the map in its tray and the loose page in its own holder while she asks about it,’ Oona says. ‘We couldn't tell if they belonged together. Could we make two sets of steps and leave the flat lengths a question too? My steps aren't very good at answering.’"))

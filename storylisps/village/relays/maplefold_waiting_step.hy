@@ -1,0 +1,11 @@
+(relay "maplefold-waiting-step" "primrose-snow"
+  :via "low-end"
+  :item "the waiting knots"
+  :detail "A short cord has one knot at one end and two close knots at the other."
+  :offer "On Maple Drive, you remember Ron saying, ‘Please ask me where I'd like to wait.’ He had two choices, and Sami had a way to come to either place without calling out his private reason. You knot a fresh length of cord once at one end and twice at the other. ‘Two choices someone can feel without looking,’ you say. The new waiting knots curl into your pack as you close it."
+  :use "Sacha agrees to another surprise. ‘I don't want Sacha to hear where I'll wait,’ Arno says. You tell Blythe how Sami planned to find Ron without calling out his private reason. You give Blythe the waiting knots. She whispers to Arno, ‘One knot for the screen side, two for the post.’ Arno presses one end into her hand without showing Sacha. ‘I'll come to your chosen place and call softly,’ Blythe promises, keeping the cord."
+  :result "Blythe promised to come to Arno's chosen waiting place and call softly, and received the waiting knots."
+  :question "How did Blythe promise to call Arno for the next surprise?"
+  :before "Blythe had not yet made a plan to call Arno for the next surprise."
+  :after "Blythe promised to come to Arno's chosen waiting place and call softly."
+  :leave "blythe-pope")

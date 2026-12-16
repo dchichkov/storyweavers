@@ -1,0 +1,3 @@
+(remember "eastgate-check-weight-return" "eastgate-boat" "faris-moss"
+  (when-ending "finish-again" "lower-finished" "lower-choice" "‘At the scale, Reem had to check the empty pointer after the weight matched,’ Faris says. ‘I don't want another job that needs doing again if the bridge moves. Ciro, will you watch the flag if I fold it? The bridge could stay at its first height.’")
+  (when-ending "finish-wait" "raise-finished" "raise-choice" "‘At the scale, Reem left the weight check for later,’ Faris says. ‘I don't want to leave the bridge check waiting too. Ciro, if Reem uses feet, will you check both ends before I put the boat on the water? I want to keep my flag upright.’"))

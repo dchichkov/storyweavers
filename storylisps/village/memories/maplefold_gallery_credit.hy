@@ -1,0 +1,3 @@
+(remember "maplefold-sid-clay-chalk-box" "maplefold-gallery-credit" "sid-clay"
+  (when-ending "route-end" "sid-end" "sid-choice" "Sid tells Erin how you drew the second arrow while he held the sheet, and Moss read both directions. ‘We each had a part. I want to say what Tao did here too, so no one thinks he drew the picture.’")
+  (when-ending "game-end" "erin-end" "erin-choice" "Sid tells Erin how you folded the game squares while he held the sheet, and how the arrow sent Moss back to the start. ‘We made that together. I need help here too. Could I check your sentence before you speak to the room?’"))

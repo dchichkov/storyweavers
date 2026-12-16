@@ -1,0 +1,3 @@
+(remember "hazelcross-cover" "hazelcross-pages" "lena-vega"
+  (when-ending "cut-finished" "four-pages" "four-pages" "‘When I cut the extra strip from the cover for Inez, we could not have the whole sheet back,’ Lena says. ‘Will two squares still be free for Santi, Ruth? I'd make the book with four, so he can draw his own endings.’")
+  (when-ending "fold-finished" "six-pages" "six-pages" "‘Huw folded the cover for Inez, and the paper stayed whole but the crease stayed,’ Lena says. ‘I want us to be just as sure about what we give up here. Ruth, six pages leave no clean squares for Santi, but give the fox a whole page to listen.’"))

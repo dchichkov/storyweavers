@@ -1,0 +1,3 @@
+(remember "alderbank-mill-court-place" "alderbank-dibber" "ada-firth"
+  (when-ending "court-end" "soil-finished" "soil-choice" "Ada says, ‘At Mill Court I walked beside the box and found the passing space was narrow. If I hadn't walked there, I wouldn't have known how it felt to pass. Mina, would you like to try the dibber in soil? Salim can smooth the tray afterward.’")
+  (when-ending "street-end" "paper-finished" "paper-choice" "‘At Mill Court I left the box at the side and gave Jules his packet on Alder Close,’ Ada says. ‘My card still tells me which place I checked there. Mina, would you like marks you can count again, even if you won't feel the dibber in soil?’"))

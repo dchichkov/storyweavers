@@ -1,0 +1,11 @@
+(relay "fernwick-mara-gill-key-ring" "fernwick-rinse-cup-work-brush"
+  :via "finish-dry"
+  :item "the boot shadow stick"
+  :detail "A boot-shaped wood offcut is fixed to a short stick."
+  :offer "Lake holds a boot-shaped wood offcut fixed to a short stick in the light. ‘I thought that dark mark was water,’ Mara says. Lake moves the stick and its shadow follows. ‘The king needs a ship with feet for that sea. Show someone how to tell a shadow from water.’ They hand you the boot shadow stick."
+  :use "Beside the dry tray, you hold the boot shadow stick in the light. ‘What is that for?’ Sam asks. You move the stick, and its shadow moves with it. You tell Sam how Lake spotted the shadow at the gutter when the paper boat tipped onto a dry patch. ‘Tom, watch this,’ Sam says, taking the stick from you. They move it again and ask Tom what follows. ‘The shadow!’ he says."
+  :result "Sam used the boot shadow stick to show Tom how a shadow follows its object."
+  :question "What did Sam use to show Tom how a shadow follows its object?"
+  :before "Sam had not used the boot shadow stick to show Tom how a shadow follows its object."
+  :after "Sam used the boot shadow stick to show Tom how a shadow follows its object."
+  :leave "sam-flint")

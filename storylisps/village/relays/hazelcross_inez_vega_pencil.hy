@@ -1,0 +1,11 @@
+(relay "hazelcross-inez-vega-pencil" "hazelcross-oded-lowe-chalk-box"
+  :via "loan-end"
+  :item "the brown-knot loop"
+  :detail "The cloth loop has a blue half and a brown half, with a knot in the brown."
+  :offer "Inez ties fresh brown and blue cloth into a little loop, then knots the brown half. ‘Huw heard blue when I called brown over the wheels,’ she says. She folds the brown behind the blue, then opens the loop again. ‘Perhaps this can play the same trick on someone else.’ She slips the new loop into your pack."
+  :use "At the edge of the patch, you fold the brown half of the loop behind the blue. ‘A cart came round the bend and turned brown into blue,’ you joke. ‘Inez called brown, but Huw heard blue over the wheels.’ You unfold the loop. ‘Both colors, then,’ Oded says. ‘The cart can't get my door wrong. And I'll use the loop for its handle.’ He takes the loop from you."
+  :result "Oded chose a brown-and-blue door with the loop for its handle."
+  :question "What did Oded choose for the door of his circle after seeing the loop?"
+  :before "Oded had not chosen colors or a handle for the door."
+  :after "Oded chose brown and blue for the door and the brown-knot loop for its handle."
+  :leave "oded-lowe")

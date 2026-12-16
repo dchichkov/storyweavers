@@ -1,0 +1,3 @@
+(remember "gorsewell-kit-rope" "gorsewell-pecan-brush" "kit-hart"
+  (when-ending "finish-turn" "map-end" "choose-map" "‘Lou, we wrote READY, ONE TURN, STOP after Ott's three moving turns,’ Kit says. ‘If we make your route, a clear start might save you having to explain which way it goes each time. I still like the hiding place.’")
+  (when-ending "finish-ground" "game-end" "choose-game" "‘After Ott crossed my still rope, a passer came by,’ Kit says. ‘Lou asked us to wait, and I moved one end. With a finger game, Lou, we can stop for someone and keep our place on the line.’ ‘I still like the arrow,’ Lou says."))

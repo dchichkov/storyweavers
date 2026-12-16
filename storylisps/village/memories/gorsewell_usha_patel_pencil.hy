@@ -1,0 +1,3 @@
+(remember "gorsewell-whisk" "gorsewell-usha-patel-pencil" "usha-patel"
+  (when-ending "home-end" "board-end" "choose-board" "‘Usha, why should the words face out?’ Lou asks. ‘Two doors,’ Usha says. ‘I said to leave a tin by the door, and Kiran could hear either one. If your words stay hidden, someone might not know when you'll be back. Facing the path would help.’")
+  (when-ending "lunch-end" "tray-end" "choose-tray" "Lou asks, ‘Usha, can flat be trusted?’ ‘Not a step,’ Usha says. ‘Kiran set Whisk's tin on the lunch room step thinking it was flat. It tipped, and grain spilled.’ She holds her pencil still. ‘We'll need to get both curled ends under the tabs, not just count on them staying down.’"))

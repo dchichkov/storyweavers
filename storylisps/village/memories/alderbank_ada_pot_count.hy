@@ -1,0 +1,3 @@
+(remember "alderbank-mina-rope-shape" "alderbank-ada-pot-count" "mei-vale"
+  (when-ending "end-loop" "finish-pairs" "choose-pairs" "Jules asks, ‘Would going back help the next learner?’ Mei says, ‘I went around Mina's loop and came back to the start. If we put the pairs back, the next learner can begin with three occupied pots and see the count change when the middle pieces move.’")
+  (when-ending "end-open" "finish-triples" "choose-triples" "Ada asks Mei, ‘Must we put the pieces back?’ Mei says, ‘Mina agreed I could start at the far end of her line next time. Here, the next learner could start with the empty middle pot and see why Jules counted two occupied pots, not three.’"))

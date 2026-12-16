@@ -1,0 +1,3 @@
+(remember "hazelcross-paint-line" "hazelcross-hazel-stage-store-loading-step-grip-mat" "deniz-lowe"
+  (when-ending "finish-coat" "floor-end" "choose-floor" "‘How much room will Oded need?’ Femi asks. Deniz says, ‘The first coat hid the line wet, but it showed when dry. The second hid it dry. Let's leave Oded room to test the boat himself, without guessing how far it'll go.’")
+  (when-ending "finish-tree" "counter-end" "choose-counter" "‘Deniz, where should my sea be?’ Oded asks. ‘You chose to make the line a tree and added the branches yourself,’ Deniz says. ‘Where would you like your sea and boat? I don't want to choose for you.’"))

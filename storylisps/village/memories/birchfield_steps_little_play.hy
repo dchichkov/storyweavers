@@ -1,0 +1,3 @@
+(remember "birchfield-reading-room-returns-desk-location-marker" "birchfield-steps-little-play" "lee-bell"
+  (when-ending "sight-end" "finish-oona" "choose-oona" "‘Must the sun be high?’ Oona asks. ‘I could see the Returns Desk marker once the board was raised outside,’ Lee says. ‘I like the sun where the audience can see it too. I can take the rain.’")
+  (when-ending "sound-end" "finish-lee" "choose-lee" "Lee asks, ‘Does the first line have to be loud? The tap at the Reading Room made me drop my book. The small tap I asked for was enough. I’d like to start with a small voice, so nobody jumps.’ ‘Even the sun can be quiet, then,’ Oona says. ‘You could take that part.’"))

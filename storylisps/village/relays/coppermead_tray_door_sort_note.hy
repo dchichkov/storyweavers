@@ -1,0 +1,11 @@
+(relay "coppermead-tray-door-sort-note" "northmere-basin-sports-hut"
+  :via "stand-finish"
+  :item "the fan-and-weight twig"
+  :detail "Two leaves hang from string loops on a twig, and a small pebble is tied to one leaf."
+  :offer "On Copper Way, you remember Mika saying, ‘I need both hands,’ and the loose note shifting in the light fan. You tie two leaves to a twig with string loops, adding a pebble to one leaf. A gentle fan moves the loose leaf but leaves the weighted one still. ‘Someone could answer without speaking,’ you say. The little twig catches on your sleeve before you tuck it into your pack."
+  :use "Beside the screen, you hold the twig between Bea and Celia. ‘At the Tray Door, a light fan moved a loose note, but not under a weight. Could this leaf show who gives the next call?’ Celia says, ‘After my unclear call, Bea can have my next turn.’ Bea sends a light fan from the side nearest Celia. The loose leaf swings toward Bea; the weighted leaf stays still. ‘I’ll give the next call,’ Bea says. ‘I’ll wait until you finish,’ Celia replies. You give Bea the twig."
+  :result "Bea chose herself for the next call, and Celia gave up her turn."
+  :question "Who chose the next caller at Basin Sports Hut, and what did Celia give up?"
+  :before "No one had chosen the next caller with the fan-and-weight twig, and Celia had not given up her turn."
+  :after "Bea chose herself for the next call, and Celia gave up her turn and agreed to wait until Bea finished."
+  :leave "bea-cruz")

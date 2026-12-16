@@ -1,0 +1,11 @@
+(relay "hazelcross-chickpea" "fernwick-lena-amin-pencil"
+  :via "whole-end"
+  :item "the rattle tapper"
+  :detail "A wooden tapper has a loose bead inside that rattles after a tap."
+  :offer "On Hazel Crescent, Deniz offers you a new wooden tapper with a loose bead inside. They tap the paving: tap, rattle. ‘Oded counted the tin's rattle as another tap,’ they say. ‘This can make that mistake again without opening Femi's tin.’ Oded shakes the tapper and hears the bead alone. ‘Take it somewhere that counting matters,’ he says, and slips it into your pack."
+  :use "Beside the board, you tap the paving with the rattle tapper. ‘Two taps?’ Ivy asks. You shake it, then tell her how Oded mistook Femi's tap and the tin's rattle for two taps. ‘Could we tap once for each stroke next time?’ Ivy asks. ‘Yes,’ Lena says. ‘We'll still score lines without gaps, and the rattle won't count as a tap.’ You give the tapper to Ivy, who holds it ready."
+  :result "Lena and Ivy agreed to signal strokes with the rattle tapper without counting its rattle."
+  :question "What did Lena and Ivy agree to use to signal pencil strokes?"
+  :before "Lena and Ivy had not agreed to use anything to signal pencil strokes."
+  :after "Lena and Ivy agreed to use the rattle tapper, counting each tap but not the rattle."
+  :leave "ivy-amin")

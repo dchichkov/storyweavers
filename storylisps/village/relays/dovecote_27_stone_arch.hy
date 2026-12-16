@@ -1,0 +1,11 @@
+(relay "dovecote-27-stone-arch" "dovecote-tim-dean-tally-beads"
+  :via "open-end"
+  :item "the blue gap loop"
+  :detail "A small blue cord loop has two knots close together with a gap between them."
+  :offer "At Stone Arch, Tim ties a new blue cord into a loop and makes two knots close together. ‘Like the two cuts Dad took for a B,’ he says. He holds the loop up so one knot hides the other, then turns it to show the gap. ‘Try making someone see one where there are two.’ He drops the loop into your pack, grinning."
+  :use "Billy straightens from his bow. You lift the blue gap loop from your pack and hold it at his eye level, with one knot hiding the other. ‘Two more beads for your count!’ you say. Billy frowns. ‘Only one. Have I missed another?’ You turn the loop, showing both knots and the gap. Billy holds out his hand; you give him the loop. ‘I'll count these two before I count Tim's eight, not add them!’"
+  :result "Billy received the blue gap loop and decided to count its knots before counting Tim's beads."
+  :question "What did Billy decide to count before Tim's beads after the visitor's joke?"
+  :before "Billy had not decided to count the knots before Tim's beads."
+  :after "Billy decided to count the two knots on the blue gap loop."
+  :leave "billy-dean")

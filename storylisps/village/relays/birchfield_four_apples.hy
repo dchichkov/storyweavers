@@ -1,0 +1,11 @@
+(relay "birchfield-four-apples" "birchfield-orchard-press-wash-apron-location-marker"
+  :via "rolling-end"
+  :item "four-patch apple ball"
+  :detail "The soft cloth ball has two red patches and two green patches."
+  :offer "On Lime Fold, Edna brings out a new soft cloth ball with two red patches and two green patches. ‘One for each apple we counted at the chute,’ she says. Erin rolls it between her palms. ‘It can roll twice without being two apples.’ Edna offers it to you as a reminder of the count. With your thanks, she slips the ball into your pack."
+  :use "As Erin grins, you roll the four-patch apple ball between your palms. ‘Four apples, all the way to the water!’ Erin frowns. ‘Did you put three more in my story?’ You explain the patches stand for the two red and two green apples counted at the chute. ‘My joke went wrong,’ you admit, giving her the ball. Erin holds it up. ‘For the next bit, the child can fish this out, and the apple can watch!’"
+  :result "Erin received the four-patch apple ball and chose to have the child fish it out while the apple watches."
+  :question "What did Erin choose for the next bit after the rolling ending?"
+  :before "Erin had not chosen what would happen next with the four-patch apple ball."
+  :after "Erin chose to have the child fish out the four-patch apple ball while the apple watches."
+  :leave "erin-cole")

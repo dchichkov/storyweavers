@@ -1,0 +1,11 @@
+(relay "northmere-asha-clue" "eastgate-lia-kent"
+  :via "shallow-end"
+  :item "the two-tip fork"
+  :detail "Two short wooden sticks are joined with cord so their free tips can be spread apart."
+  :offer "At Dock Leaf, Asha ties two short wooden sticks together with cord and spreads their free tips. ‘Which one?’ Bryn asks. ‘Both. When you pointed beside the first practice card, I checked before lifting it. This can show two places at once, but it can't choose between them,’ Asha says. ‘Would you like it?’ You say yes, and Asha folds the fork and puts it in your pack."
+  :use "The second block is on the tray, and Mel still holds a finger at the old level. You open the two-tip fork Asha gave you beside the frame, with one tip level with Mel's finger and the other level with the paper under the first block. ‘Which level is which?’ Lia asks. Mel takes the fork and lifts their finger. ‘The top is where the paper was before either block. The lower one is where it is now.’"
+  :result "Mel used the two-tip fork to keep both bridge levels visible after lifting their finger."
+  :question "How did Mel keep the old and dipped bridge levels visible after lifting their finger?"
+  :before "Mel had not kept both levels visible after lifting their finger."
+  :after "Mel held the two-tip fork with one tip at each level."
+  :leave "mel-kent")

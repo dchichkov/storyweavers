@@ -1,0 +1,11 @@
+(relay "coppermead-safa-ames-pocket-tin" "coppermead-rice-seed-scoop"
+  :via "visit-end"
+  :item "the mat pendulum"
+  :detail "The mat pendulum is a wooden bead on a knotted cord."
+  :offer "June knots a wooden bead onto a cord and gives it a push. It swings past her hand. ‘Just like my first guess with the pebble,’ she says. ‘I thought it should roll, and it went right past the mat.’ She tries a smaller push and catches the bead gently. ‘Maybe someone else would like to try.’ She drops the mat pendulum into your open pack, and you thank her."
+  :use "Safa says, ‘I’ll show you how much. How will you pour it?’ You give June the mat pendulum. She holds the cord and turns her wrist over her palm. ‘No more things running past the mat. Or the plants.’ She shows Safa how a smaller wrist movement keeps the bead from swinging so far. ‘I’ll practise this first,’ June says."
+  :result "June showed Safa how to practise a gentle pouring motion with the mat pendulum."
+  :question "What did June show Safa using the mat pendulum?"
+  :before "June had not shown Safa how to practise a pouring motion with the mat pendulum."
+  :after "June showed Safa how a smaller wrist movement kept the bead from swinging so far."
+  :leave "june-cope")

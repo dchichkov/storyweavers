@@ -1,0 +1,3 @@
+(remember "alderbank-clove-play" "alderbank-alder-boat-store-boat-porch-location-marker" "jules-penn"
+  (when-ending "rest-end" "counter-end" "predict-counter" "‘Could hoping it goes farther make it go?’ Rafi asks Jules. ‘I hoped Ada's cat Clove would play longer,’ Jules says, ‘but it touched the string once and went back to its box. I won't say the boat will go far just because I hope it does. What's your guess?’")
+  (when-ending "wait-end" "stone-end" "predict-stone" "‘Can you tell if it'll get there?’ Rafi asks Jules. ‘At Ada's, I hoped her cat Clove would come out again. We waited, and it did, but I couldn't know that before the wait. I can't know where the boat will stop. What's your guess?’"))

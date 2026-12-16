@@ -1,0 +1,11 @@
+(relay "primrose-tari-card-loan" "dovecote-pear-tree-kiln-tile-shelf"
+  :via "tray-end"
+  :item "the angle sticks"
+  :detail "Two short wooden sticks are tied together so that one can turn against the other."
+  :offer "Back on Rose Bend, you tie two new wooden sticks together with a short cord from your own supplies. One stick turns against the other, showing an upright angle and a shallow one. At the cake shop, Tari Day used those two angles with the same card: one pushed the dough into a ridge, the other lifted a strip. You slip the sticks into your pack to show someone the difference."
+  :use "As Jo looks along the tray rim, you show them the angle sticks. While Hamid watches the tile, you whisper how Tari Day used an upright card to push dough into a ridge and a shallow edge to lift a strip. You hand Jo the sticks. Jo turns to Hamid. ‘Which angle lifted the dough, upright or shallow?’ ‘Upright?’ he guesses. ‘Shallow,’ Jo says, turning the sticks to show him. Hamid laughs. Jo keeps the sticks for another question."
+  :result "Jo used the angle sticks to surprise Hamid with the result of the dough test."
+  :question "What did Hamid guess about the dough test?"
+  :before "Hamid had not been asked to guess the result of the dough test."
+  :after "Hamid guessed that the upright edge lifted the dough; Jo showed him the shallow angle instead."
+  :leave "jo-reed")

@@ -1,0 +1,11 @@
+(relay "eastgate-market-repair-shed-kit-bench-key" "fernwick-bracken-bothy-west-bench-bench-brush"
+  :via "clear-end"
+  :item "three-tap clay pad"
+  :detail "A small clay pad has one deep dent and two separate shallow dents."
+  :offer "On Market Walk, Enzo shapes a fresh clay pad. Ciro presses one spot three times; Reem presses two separate spots once each. ‘That's my three taps and her two tiles from the first round,’ Ciro says. Reem looks at the deep dent. ‘Someone might think you touched three places.’ Enzo offers you the pad so you can show the difference elsewhere. Ciro slips it into the top of your pack, dents upward."
+  :use "While Mara holds the brush, you press the deep dent three times, then each shallow dent once. You explain Ciro's three taps on one tile and Reem's two different tiles. ‘Five places?’ Tom guesses. ‘Three places, but five presses,’ Sam says. Tom grins. ‘Like my three touches and your two leaves.’ ‘Let's use it to tell the story of your trial,’ Sam says. ‘Three touches didn't mean three leaves.’ You give the pad to Sam, who holds it carefully."
+  :result "Sam received the clay pad and agreed to use it with Tom when telling the story of his trial."
+  :question "What did Sam agree to use with Tom when telling the story of his trial?"
+  :before "Sam had not agreed to use the three-tap clay pad with Tom when telling the story of his trial."
+  :after "Sam agreed to use the three-tap clay pad with Tom when telling the story of his trial."
+  :leave "sam-flint")

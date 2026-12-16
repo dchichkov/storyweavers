@@ -1,0 +1,11 @@
+(relay "eastgate-faris-signal" "eastgate-reem-moss"
+  :via "sheet-end"
+  :item "hinged wooden hand"
+  :detail "A small wooden hand is pinned to a stick so it can stand upright or lie flat."
+  :offer "On East Avenue, Faris pins a new wooden hand to a stick. He lifts it upright, then lets it lie flat. ‘Rana asked me to wait before moving the boat,’ he says. ‘This could give someone else time to decide. Up means wait.’ He gives you the hinged wooden hand to carry."
+  :use "Beside the tray, you give Reem the hinged wooden hand. Faris says, ‘Up means wait, like Rana asked me to do before moving the boat. Not yes.’ Reem lets it lie flat. ‘Have I said yes now?’ ‘Not yet,’ Faris says. She raises it. ‘Your point nearly sent me the wrong way. Wait until I am ready before your next joke.’ ‘I will,’ he says."
+  :result "Reem received the hinged wooden hand and asked Faris to wait before his next joke."
+  :question "What did Reem use to ask Faris to wait before his next joke?"
+  :before "Reem had not used anything to ask Faris to wait before his next joke."
+  :after "Reem raised the hinged wooden hand to ask Faris to wait before his next joke."
+  :leave "reem-moss")

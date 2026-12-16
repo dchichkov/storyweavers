@@ -1,0 +1,11 @@
+(relay "dovecote-midge-visit" "dovecote-hamid-impressions"
+  :via "finish-paper"
+  :item "the tunnel-and-nose cord"
+  :detail "A single cord is knotted into a large loop for a tunnel and a small loop for a nose."
+  :offer "Back on Church Spinney, you knot a cord into a large loop and a small one. Em said Midge might not appear and nobody would pull it out. The loops can show a tunnel and a nose in different positions, but they cannot show where Midge is now. You put the cord in your pack for someone else to use."
+  :use "Outside the kiln, you show Jo and Hamid the cord. ‘Midge is a guinea pig. This large loop is its tunnel, and the small one is its nose,’ you say, moving the small loop to the edge. ‘Did Midge come out?’ Hamid asks. ‘The cord can't tell us,’ Jo says. They move the small loop inside and back. ‘I'll show both positions without saying either happened.’ You give Jo the cord, and they hold it up for Hamid."
+  :result "Jo received the cord and decided to show both loop positions without claiming either happened."
+  :question "How did Jo decide to use the tunnel-and-nose cord when showing Midge's possible positions?"
+  :before "Jo had not decided how to use the tunnel-and-nose cord."
+  :after "Jo decided to show both loop positions without claiming either happened."
+  :leave "jo-reed")

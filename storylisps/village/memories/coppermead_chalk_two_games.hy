@@ -1,0 +1,3 @@
+(remember "coppermead-29-copper-way" "coppermead-chalk-two-games" "ren-tan"
+  (when-ending "board-end" "finish-same" "choose-same" "‘From the bend I could only see a corner of my welcome,’ Ren says. ‘When you and Mika put the words facing out, I could read them. The counters still show the last turn. June, would playing the two circles again make the change clear to someone passing?’")
+  (when-ending "hand-end" "finish-different" "choose-different" "Ren says, ‘You gave me my welcome folded, and I opened it to read the words. Those words were for me. But the counters are for anyone looking. June, if we replay the circle and line, how can we show it’s a fresh turn, not the one Lew played?’"))

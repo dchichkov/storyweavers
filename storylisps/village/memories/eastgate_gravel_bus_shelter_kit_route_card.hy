@@ -1,0 +1,3 @@
+(remember "eastgate-gravel-two-meetings" "eastgate-gravel-bus-shelter-kit-route-card" "lia-kent"
+  (when-ending "finish-lia" "hook-end" "choose-hook" "Lia says, ‘Bina agreed to keep her note for another time so Ned and I could talk. Jem has agreed to wait until I have had my turn. Can we leave room on the counter for both papers, so Jem doesn't have to wait for space too?’")
+  (when-ending "finish-note" "counter-end" "choose-counter" "Lia turns to Bina. ‘Reem brought your folded note straight to me at the corner; she didn't leave it there for someone else. With the card, can we make clear who passes it on, even if it rests where everyone can reach it?’"))

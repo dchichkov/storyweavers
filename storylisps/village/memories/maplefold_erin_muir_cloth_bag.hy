@@ -1,0 +1,3 @@
+(remember "maplefold-maple-first-aid-room" "maplefold-erin-muir-cloth-bag" "sami-park"
+  (when-ending "turns-end" "blank-end" "choose-blank" "‘Would people wait for a second look?’ Erin asks. ‘Lise could see the arrow, but you and I saw it point away from the room. You turned it,’ Sami says. ‘A first look can fool you. Maybe people will enjoy finding what the white side hides.’")
+  (when-ending "support-end" "star-end" "choose-stars" "‘Sami, does the long view matter that much?’ Erin asks. ‘I could read the room's name from the street when the board stood on its folded support,’ he says. ‘I'd like people to have a chance to see these stars before they pass, too.’"))

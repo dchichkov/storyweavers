@@ -1,0 +1,11 @@
+(relay "dovecote-sieve-catches" "dovecote-em-tin-agreement"
+  :via "finish-game"
+  :item "two-catch pouch"
+  :detail "A cloth pouch has two sewn-shut pockets: one holds a small smooth wooden bead and creased cloth, the other a larger bead and creased cloth."
+  :offer "At Church Spinney, Emmett offers you a new two-catch pouch he made to remember his prediction. ‘I said only seed would fall, but the small husk fell too. Both catches had seed and husk.’ He presses each pocket so you can feel the different sizes. ‘Perhaps someone else would like to check without looking.’ You ask him to pack it for you, and he slips it into your pack."
+  :use "After Nell reads the game note, you show Ivo the two-catch pouch. You explain Emmett predicted only seed below, but both first catches held seed and husk. The beads stand for seeds; the cloth stands for husks. ‘What was below, Em?’ Ivo asks. ‘Only seed?’ Em says. Ivo guides their fingers over both pockets. ‘The small pair fell; the larger pair stayed above. Both had seed and husk. Shall we feel both pockets before guessing next round?’ Em agrees, and you give Ivo the pouch."
+  :result "Ivo showed Em that both catches were mixed and received the two-catch pouch for another round."
+  :question "What did Ivo show Em about the two catches using the pouch?"
+  :before "Ivo had not shown Em what the bead and cloth in each pocket stand for."
+  :after "Ivo showed Em that both catches contained seed and husk, using the bead and cloth in each pocket."
+  :leave "ivo-daw")

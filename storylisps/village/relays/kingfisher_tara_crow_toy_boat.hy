@@ -1,0 +1,11 @@
+(relay "kingfisher-tara-crow-toy-boat" "birchfield-iona-bell-cloth-bag"
+  :via "tray-end"
+  :item "the blue wind wheel"
+  :detail "A little blue paper wheel turns on a stick fixed to a small wooden stand."
+  :offer "On Willow Run, Tara folds fresh blue paper into a little wheel and fixes it to a stick on a small wooden stand. ‘Liv knew the start and the end, but the middle got lost,’ she says. ‘This can mark the middle of a game.’ Liv gives it a puff, and the wheel spins. Tara offers you the new wheel to keep. You thank her and slip it into your pack."
+  :use "As Lee's empty hand drops, you take out the blue wind wheel and tell Oona how Liv lost the middle of a game. You set the wheel turning with a puff. ‘We could have a middle too,’ Oona says. She and Lee agree that from now on, the shop will pause for a wind spin between the customer's good word and passing over the wind. You give the wheel to Oona, who holds its little stand beside the tray."
+  :result "Oona and Lee agreed to pause for a wind spin in the middle of a sale, and Oona received the blue wind wheel."
+  :question "What did Oona and Lee agree to do in the middle of a sale?"
+  :before "Oona and Lee had not agreed to pause for a wind spin in the middle of a sale."
+  :after "Oona and Lee agreed to pause for a wind spin between the customer's good word and passing over the wind."
+  :leave "oona-bell")

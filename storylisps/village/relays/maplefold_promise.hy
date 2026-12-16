@@ -1,0 +1,11 @@
+(relay "maplefold-promise" "kingfisher-willow-wait-plan"
+  :via "meet-at-bend"
+  :item "the bark boat"
+  :detail "A small piece of bark is shaped like a boat, with a hand marked on one side."
+  :offer "At Elm Turn, you make a small boat from fallen bark and mark a hand on one side with a twig. At the shelter, Rin drew a hand on a card and said, ‘When I turn this over, Tao can start his part.’ A touch meant a pause. The little boat catches on your sleeve, then slips into your pack."
+  :use "You tell Liv, Vik and Tara how Rin touched a card to ask Tao to wait and turned it to let him begin. ‘We had to know whether to stay or go, too,’ Vik says. Tara touches the hand on the bark boat. ‘For our next plan, a touch could mean wait, and a turn could mean go.’ ‘If we agree where first,’ Liv says. ‘Yes,’ Tara says. ‘Let’s use it.’ You give her the boat."
+  :result "Tara received the bark boat, and the group chose to use it when making their next plan."
+  :question "What did the group choose to use when making their next plan?"
+  :before "The group had not chosen anything to use when making their next plan."
+  :after "The group chose to use the bark boat when making their next plan."
+  :leave "tara-crow")

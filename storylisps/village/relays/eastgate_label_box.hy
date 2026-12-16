@@ -1,0 +1,11 @@
+(relay "eastgate-label-box" "eastgate-bell-story-turn"
+  :via "separate-end"
+  :item "sleeve loop"
+  :detail "A ribbon loop has a small sleeve on its outside and a short attached tongue that slides in and out without opening the loop."
+  :offer "On East Avenue, Faris's words come back: ‘That is one fewer piece.’ In the other test, he slid the card out of the sleeve without lifting the band. You stitch a new ribbon loop with its own sleeve and tongue. ‘Will it stay through a turn?’ you ask yourself. It does, and the tongue still slides out. You tuck the loop into your pack."
+  :use "At the Cloth Window, you show Nia and Bina the loop. ‘Faris slid a card out of a sleeve without lifting its band. Could this tongue show when watching stops?’ Bina asks, ‘Must I stop drawing when it slides out?’ ‘No,’ Nia says. ‘I didn't want the bell to stop me in a line. I'll watch your next picture; if I slide it out, keep drawing. I'll watch again between lines.’ Bina agrees. You hand Nia the loop, and she tucks the tongue in."
+  :result "Nia and Bina agreed on a quiet watching rule, and Nia received the sleeve loop."
+  :question "What rule did Nia and Bina agree for Nia's watching turn?"
+  :before "Nia and Bina had not agreed on a watching rule using the sleeve loop."
+  :after "Nia could slide the tongue out when she stopped watching; Bina would keep drawing, and Nia could start watching again between lines."
+  :leave "nia-gray")

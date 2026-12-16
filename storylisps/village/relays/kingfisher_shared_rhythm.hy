@@ -1,0 +1,11 @@
+(relay "kingfisher-shared-rhythm" "kingfisher-museum-store"
+  :via "flat-end"
+  :item "the swing twig"
+  :detail "A short twig swings on a loose cord loop held in the hand."
+  :offer "At Dock End, Salma said ‘pause’ when a customer approached with a cup, and Mo lifted the mat before they continued. You tie a short twig to a loose loop of your own cord. It swings when you turn your hand: a quiet way to signal a pause. You tuck the swing twig into your pocket."
+  :use "Sue points along her tracing. ‘Want to copy the line?’ ‘Not today,’ Zora says. You show them the swing twig and tell them how Salma called a pause so Mo could clear the way for a customer. ‘Could a swing mean pause?’ Zora asks. ‘Yes, if I can resume where I stopped,’ Sue says. You give Zora the swing twig. Sue traces the line in the air; Zora swings the twig, and Sue pauses halfway, then continues."
+  :result "Sue and Zora made a long-line game with a swinging pause cue, and Zora received the swing twig."
+  :question "What pause rule did Sue and Zora make for their long-line game?"
+  :before "Sue and Zora had not made a pause rule for a long-line game."
+  :after "Zora could swing the twig to pause Sue, who would resume the line where she stopped."
+  :leave "zora-fay")

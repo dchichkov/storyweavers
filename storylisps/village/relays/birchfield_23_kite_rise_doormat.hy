@@ -1,0 +1,11 @@
+(relay "birchfield-23-kite-rise-doormat" "maplefold-ron-ford-satchel"
+  :via "hidden-end"
+  :item "the van rattle"
+  :detail "A small wooden box holds beads that clatter when it is shaken."
+  :offer "On Kite Rise, Iona fills a new little wooden box with beads and closes its lid. She shakes it, making a clatter. ‘That van took my yes,’ Mae says. ‘I thought you said no,’ Erin replies. Iona offers you the box. ‘Perhaps someone else can try hearing a yes through that noise.’ You open your pack, and she tucks the van rattle inside."
+  :use "With Ron still holding his satchel, you tell him and Erin Muir how Mae Cole said yes just as a van went by on Kite Rise. Erin Cole thought she heard no. You shake the van rattle close to Ron and say ‘Yes’ toward Erin. ‘You didn’t say anything,’ Ron says. ‘I heard yes,’ Erin replies. Ron grins. ‘Like when I meant the card and Erin thought I meant the bag.’ You give the rattle to Erin, who shakes it beside her ear."
+  :result "Ron and Erin recalled different sounds from the same rattle demonstration, and Erin received the van rattle."
+  :question "What did Ron and Erin hear when you said yes under the van rattle?"
+  :before "The rattle demonstration on Red Sill had not happened."
+  :after "Ron heard the rattle but not the yes; Erin heard the yes."
+  :leave "erin-muir")

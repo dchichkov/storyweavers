@@ -1,0 +1,11 @@
+(relay "gorsewell-haw-lane-lunch-room-corner-table-place-marker" "birchfield-lee-bell-satchel"
+  :via "board-end"
+  :item "the green-and-gray ribbon"
+  :detail "The ribbon has a green side and a gray side."
+  :offer "Kiran holds up a new ribbon, green on one side and gray on the other. ‘We had two answers at Well Steps,’ they say. ‘Green tile meant Meera wanted the Corner Table marked. The folded card meant leave the marker inside.’ Meera turns the ribbon over. ‘Gray could mean wait for an answer.’ ‘Ask before you read it,’ Kiran says, handing it to you. You put it in your pack."
+  :use "Beside the board, you show the green side of the ribbon and tell Lee and Oona that at Well Steps a green tile meant Meera wanted the Corner Table marked. ‘Does green mean the satchel edge is dry?’ Oona asks. ‘Not here,’ you say, turning the ribbon to gray. ‘This side could mean wait for an answer.’ ‘Then let's check the board,’ Lee says. Oona feels the board beside the satchel. ‘Still dry.’ You hand her the ribbon; she holds it gray side up."
+  :result "Oona tested the board rather than reading the ribbon as a sign that the satchel was dry."
+  :question "How did Oona check the board after mistaking the green ribbon for a drying signal?"
+  :before "Oona had not mistaken the ribbon for a drying signal or checked the board again."
+  :after "Oona felt the board beside the satchel and found it still dry."
+  :leave "oona-bell")

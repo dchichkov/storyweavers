@@ -1,0 +1,11 @@
+(relay "dovecote-pear-tree-kiln-cooling-table-place-marker" "northmere-frost-brush"
+  :via "shop-end"
+  :item "the green bead bend"
+  :detail "A loop of cord has a green bead for the start and a knot marking a bend."
+  :offer "Jo threads a green bead onto a new length of cord, knots one side and ties the ends together. They shape it into a loop. ‘The bead can be the oval, and the knot can be the bend,’ they say. ‘Someone else might like a road that comes back.’ Tari follows it with a finger from the opposite side. You agree to carry it, and Jo slips it into your pack."
+  :use "Nell is looking at the box when you show Bryn the green bead bend. You trace from the bead around the knot and back. ‘That turn looks backward,’ Bryn whispers. You tell them how Jo turned the drawing for Tari, then turn the loop so Bryn can follow it. ‘Let's surprise Nell with this game after we carry the box home. She can see if the road goes backward for her too.’ You give Bryn the loop, and they put it in their pocket."
+  :result "Bryn agreed to surprise Nell with the returning loop game and received the green bead bend."
+  :question "What game did Bryn agree to surprise Nell with?"
+  :before "Bryn had not agreed to surprise Nell with the returning loop game."
+  :after "Bryn agreed to surprise Nell with the returning loop game after the box goes home."
+  :leave "bryn-lake")

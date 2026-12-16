@@ -1,0 +1,11 @@
+(relay "maplefold-27-elm-turn" "dovecote-jo-reed-rain-hat"
+  :via "card-end"
+  :item "the two-ended test cloth"
+  :detail "A length of pale cotton is knotted at the middle, leaving two long ends."
+  :offer "At Elm Turn, Sami knots a new length of pale cotton at its middle. Tao holds up both ends, and the breeze moves them. ‘Just like the strips,’ he says. ‘But only the one on the dark patch took up water.’ Sami offers you the cloth. ‘Two ends might help someone compare patches without guessing from the wind.’ He tucks it into your open pack."
+  :use "Nell points to two dark patches across the way. ‘I promised to keep it clear, but perhaps both sides are wet.’ You tell her how Sami compared two strips in the same breeze and found water on only one. You give Nell the cloth, and she takes it by the knot. She presses one end onto each patch; one darkens, the other stays pale. ‘One wet, one dry. I'll keep this side open and guide people around the damp patch.’"
+  :result "Nell chose to keep the dry side open and guide people around the damp patch."
+  :question "How did Nell decide to keep the way clear after testing the two dark patches?"
+  :before "Nell had not tested the two dark patches or decided how to keep the way clear around them."
+  :after "Nell chose to keep the dry side open and guide people around the damp patch."
+  :leave "nell-reed")

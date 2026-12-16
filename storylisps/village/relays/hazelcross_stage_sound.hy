@@ -1,0 +1,11 @@
+(relay "hazelcross-stage-sound" "maplefold-stitch"
+  :via "tin-end"
+  :item "Oded's cue cord"
+  :detail "The cord has a loop at one end, followed by a tight knot and a loose knot."
+  :offer "On Hazel Crescent, Oded ties two knots in a new cord, starting from a loop. ‘The tight one is the clear tap; the loose one is the softer tap,’ he says. ‘I heard both from the same place, even with the cloth.’ Deniz asks whether he means every listener would hear them. ‘Just me, there,’ Oded says. He offers you the cord to carry that distinction and slips it into your pack."
+  :use "Beside the tray, you tell the others about Oded's two board tests. ‘Did the cloth stop the sound?’ Ray asks. You guide his fingers along Oded's cue cord, from the loop to the tight knot and then the loose one. ‘He heard both; the second was softer.’ Rin holds out their hand. ‘Could I read it without looking?’ You give them the cord. Eyes shut, Rin finds both knots and asks Ray for a round by touch next."
+  :result "Rin received Oded's cue cord and asked Ray for a round by touch."
+  :question "What round did Rin ask Ray for after reading Oded's cue cord?"
+  :before "Rin had not asked Ray for a round by touch after reading Oded's cue cord."
+  :after "Rin asked Ray for a round by touch after reading Oded's cue cord."
+  :leave "rin-dan")

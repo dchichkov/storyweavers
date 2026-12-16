@@ -1,0 +1,11 @@
+(relay "birchfield-mae-cole-pocket-tin" "birchfield-birch-tool-loan-marking-bench"
+  :via "tray-end"
+  :item "the blue two-knot loop"
+  :detail "A short blue cord is tied into a loop with two knots spaced apart."
+  :offer "On Kite Rise, Mae ties a new blue cord into a loop with two knots. ‘The bicycle covered my two taps,’ she says. ‘These can be counted without a sound.’ Erin draws the knots through her fingers. ‘I felt both. Could someone use them for a turn?’ Mae offers you the loop for another game and tucks it into your pack."
+  :use "You offer Noel the loop and tell him how Erin missed Mae's two taps when a bicycle passed. ‘Do two knots mean covered?’ Noel asks. ‘Not in this game,’ Tess says. ‘How about feeling both knots to start the next round? Then you can wait for my taps.’ Noel draws the knots through his fingers. ‘Yes, I'll know when to start listening.’ You give him the loop, and he holds it."
+  :result "Tess and Noel agreed that he could start their next round by feeling both knots."
+  :question "How did Tess and Noel agree he could start their next round?"
+  :before "Tess and Noel had not agreed that he could start by feeling both knots."
+  :after "Tess and Noel agreed that he could start by feeling both knots."
+  :leave "noel-kim")

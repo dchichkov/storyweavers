@@ -1,0 +1,3 @@
+(remember "birchfield-pip-pause" "birchfield-oona-bell-rain-hat" "lee-bell"
+  (when-ending "roll-end" "hand-end" "choose-hand" "‘A second lift?’ Lee says. ‘Iona put the ball back on the table after Pip followed my short roll. If you put your hat on the tray, Oona, you'll have to pick it up again before we go. I can give you room by the stand.’")
+  (when-ending "rest-end" "tray-end" "choose-tray" "Lee says, ‘I put the ball away and Pip paused beside Iona. That gave us time to watch Pip instead of starting another game. If your hat waits on the tray, Oona, you can see it while we take our time with the card.’"))

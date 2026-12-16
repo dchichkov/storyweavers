@@ -1,0 +1,3 @@
+(remember "northmere-kim-ross-notebook" "northmere-29-northmere-lane" "gita-sen"
+  (when-ending "flat-end" "turn-gift" "choose-cart" "‘Not the cloth just yet,’ Gita says. ‘When Kim began the flat show, I could see the space beside the circle at once. The frame is already in view too. Without a cloth, we could see where its ends sit over the wheels.’")
+  (when-ending "fold-end" "lane-gift" "choose-lane" "Gita rests a hand on the trestle. ‘Not another lift just yet. At the folded show, I left the lines inside until someone wanted to see them. The frame has already been seen; my cloth would protect the wood, not hide a surprise.’"))

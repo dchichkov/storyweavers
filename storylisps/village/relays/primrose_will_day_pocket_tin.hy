@@ -1,0 +1,11 @@
+(relay "primrose-will-day-pocket-tin" "primrose-lamp-reading"
+  :via "finish-side"
+  :item "the line-turn tube"
+  :detail "A small wooden tube has a white band around its middle and a loose pebble that taps sharply at one end and softly against cloth at the other."
+  :offer "Dian fits a different pebble inside a new wooden tube, with cloth at one end. She caps it and paints a white band around the middle. ‘Tari's throw left us choosing between a turn out and one more throw. Perhaps these taps could help someone choose between turns.’ She tips the tube: a sharp tap, then a soft one. She slips it into your pack."
+  :use "At Front Lamp, you tell Blythe how Dian saw Tari's pebble stop across the line. You chose between counting the throw out and giving Tari one more throw. You tip the line-turn tube both ways. Blythe says, ‘I would like to hear Tariq read now. A soft tap can pass my turn; a sharp one can ask for another turn to read. Shall we try?’ You give her the tube. She makes a soft tap, and Tariq reads a line from the card."
+  :result "Blythe used the line-turn tube to pass a turn and listen to Tariq."
+  :question "What did Blythe signal with the soft tap during the reading game?"
+  :before "Blythe had not yet used a soft tap to signal a turn in the reading game."
+  :after "Blythe signaled that her turn was out, so she could listen to Tariq."
+  :leave "blythe-pope")

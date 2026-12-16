@@ -1,0 +1,3 @@
+(remember "coppermead-copper-key-box-cutting-desk-location-marker" "coppermead-safa-ames-pocket-tin" "zaki-ames"
+  (when-ending "measure-end" "old-end" "choose-old" "‘My little oval found a place to wait in the ending you helped me make,’ Zaki says. ‘June remembers waiting for something in her game. I want to know what it was. Trying her old middle might bring it back.’")
+  (when-ending "word-end" "new-end" "choose-new" "‘Mika changed the words in our story from ‘together here’ to ‘here together’. Then I could hear the shapes arrive,’ Zaki says. ‘We could try the new sound while June waits to remember the old one.’ ‘And I'll still get to say Home,’ Safa says."))

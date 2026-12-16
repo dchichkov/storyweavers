@@ -1,0 +1,3 @@
+(remember "eastgate-cloth-window" "eastgate-jem-nash-gloves" "bina-gray"
+  (when-ending "ring-end" "sample-end" "choose-sample" "Bina says, ‘At the Cloth Window, Meg had agreed to reply, so Nia had a reason to wait. I can’t promise the sample will wait while we tie the parcel. It could lift off the ledge into the wet patch. What do you think?’")
+  (when-ending "note-end" "parcel-end" "choose-parcel" "‘After Nia gave Meg the note, Meg came back as she said she would,’ Bina says. ‘I want Ned to keep his word too. He said he’d meet his friend at the corner at the bell. If the parcel waits, he may miss him. What do you think?’"))

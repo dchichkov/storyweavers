@@ -1,0 +1,11 @@
+(relay "birchfield-mae-cole" "kingfisher-mo-boundary-game"
+  :via "finish-turn"
+  :item "the comb boat"
+  :detail "A small wooden boat has comb teeth cut along one side."
+  :offer "On Kite Rise, Mae offers you a little wooden boat with comb teeth along one side. ‘A comb and a boat in one. What do you think?’ Erin runs a finger along the teeth. ‘A comb first, then a boat! It can take turns like the board.’ Mae laughs and slips it into your pack. ‘Take it; someone may have a use for both.’"
+  :use "Beside Mo's board, you hold the comb boat over the waiting tray and tell Mo about Mae's sign and Erin's boat sharing a board. ‘A boat with teeth?’ Mo asks. You comb the air above red, then turn the comb boat and sail it toward blue inside the chalk house. Mo laughs. ‘Red is the barber and the boat!’ They take the comb boat and repeat both parts without moving the counters."
+  :result "Mo made the waiting red visitor a barber and a boat, using the comb boat for both parts."
+  :question "What parts did Mo give the waiting red visitor after the game?"
+  :before "Mo had not given the waiting red visitor either of those parts."
+  :after "Mo made the waiting red visitor a barber and a boat."
+  :leave "mo-aster")

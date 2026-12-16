@@ -1,0 +1,11 @@
+(relay "coppermead-copper-notice-room" "primrose-pickup-case"
+  :via "finish-hold"
+  :item "the moon-stop cord"
+  :detail "A short cord has a blue knot for Pip's tray stop and a red knot for her porch stop."
+  :offer "Pip knots fresh blue and red yarn into one short cord. ‘Blue for the tray, red for the porch. Both could be stops, though you chose only one,’ she says. She holds up the ends. ‘If two people want different stops, they can each hold one.’ Ula mistakes red for the tray; Pip points toward the ledge and corrects her. Pip tucks the cord into your pack for another choice."
+  :use "On Violet Row, you show Ella and Dian the moon-stop cord and tell them how Pip let you choose between the tray and the porch. Ella says, ‘Dian, you have two records to check, and the other owner may be waiting too. Pip let someone else choose; so can I. Which comes first? I can wait.’ ‘The record for the plain watch, then yours,’ Dian says. You give her the cord."
+  :result "Ella gave Dian the next choice, and Dian agreed to check the record for the plain watch first."
+  :question "Which record did Dian agree to check first after Ella gave her the next choice?"
+  :before "Dian had not agreed to check either record first."
+  :after "Dian agreed to check the record for the plain watch first, then Ella’s."
+  :leave "dian-webb")

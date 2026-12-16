@@ -1,0 +1,11 @@
+(relay "maplefold-lise-clay-gloves" "kingfisher-salma-saab-satchel"
+  :via "rami-end"
+  :item "the edge strip"
+  :detail "A soft cloth strip has a blue circle stitched across a white line, with one knot at one end and two at the other."
+  :offer "On Acorn Row, Lise stitches a blue circle across a white line on a fresh cloth strip. She knots one end once and the other twice. ‘The first is for giving the edge point to the other player; the second is for a replay,’ she says. ‘Someone else might need more than one rule to choose from. Will you carry it?’ ‘Please,’ you say, and Lise slips the strip into your pack."
+  :use "‘I still want the line to count next time,’ Fia says. ‘I want it out,’ Rami replies. You unfold the edge strip and explain the rules Lise offered: one knot gives the edge point to the other player; two mean no point and the same throw again. ‘Then a replay,’ Rami says. ‘All right,’ Fia says. You give her the strip, and she holds the end with two knots."
+  :result "Fia and Rami agreed to replay an edge throw in their next game, and Fia received the edge strip."
+  :question "What rule did Fia and Rami agree to use for an edge throw in their next game?"
+  :before "Fia and Rami had not agreed on an edge rule for their next game."
+  :after "Fia and Rami agreed that an edge throw would score nothing and be played again."
+  :leave "fia-saab")

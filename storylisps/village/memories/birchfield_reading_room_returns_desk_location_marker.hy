@@ -1,0 +1,3 @@
+(remember "birchfield-iona" "birchfield-reading-room-returns-desk-location-marker" "iona-bell"
+  (when-ending "share-finished" "sight-end" "choose-sight" "‘I gave Edna and Oona two sheets each,’ Iona says. ‘Both could start, but neither had all the space they wanted. Lee, we can try one cue first without pretending it does everything. Is one easier to use from the walk?’")
+  (when-ending "map-finished" "sound-end" "choose-sound" "‘Oona is waiting for more paper because I gave Edna all four sheets,’ Iona says. ‘I couldn't tell her when more would come. I don't want you left waiting for a tap without someone here. We can try it while I'm here.’"))

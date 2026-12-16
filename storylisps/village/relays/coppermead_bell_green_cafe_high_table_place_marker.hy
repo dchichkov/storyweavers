@@ -1,0 +1,11 @@
+(relay "coppermead-bell-green-cafe-high-table-place-marker" "northmere-27-basin-edge-doormat"
+  :via "return-end"
+  :item "cloth with three rings"
+  :detail "A folded cloth has three raised blue rings inside and plain outer faces."
+  :offer "On Copper Way, Nila folds a new cloth she has sewn with three raised blue rings inside. Zaki feels its plain outside. ‘Nothing there?’ he guesses. ‘Careful, Zaki, you might rub the blue off again,’ Nila says. She opens the cloth and lets him feel the rings. ‘Take it for another guessing show,’ she tells you. With your nod, she tucks the folded cloth into your pack."
+  :use "Beside the blue tray, you bring the folded cloth from your pack. ‘Will a turn bring circles back on that too?’ Luka asks. You turn it; both outer faces are plain. ‘Zaki thought he had rubbed Nila's circles off when her sheet folded,’ you say. ‘Let's let people guess before I open this, after our return show,’ Luka says. You give him the cloth, and he opens it beside the show."
+  :result "Luka added the opening of the cloth with three rings after the return show."
+  :question "What did Luka add after the return show?"
+  :before "Luka had not added the opening of the cloth with three rings after the return show."
+  :after "Luka added the opening of the cloth with three rings after the return show."
+  :leave "luka-pond")

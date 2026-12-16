@@ -1,0 +1,11 @@
+(relay "kingfisher-cup-sort" "kingfisher-beni-promise"
+  :via "talk-today"
+  :item "the round and square loops"
+  :detail "Two joined wire loops have different shapes: one is round and one is square."
+  :offer "At Dock End, you twist a new length of wire into two joined loops, one round and one square. ‘One at a time, without color,’ you say, remembering Eli naming the shapes as he matched the practice cups. Salma's warning comes back too: the marks sorted groups, not washed cups. The loops could give someone else a shape game. They catch on the pack opening, then slip inside."
+  :use "On Kingfisher Way, you show Rami the loops and tell him how Eli matched the round and square marks. ‘A race?’ he asks. You suggest finding a shape by touch instead. ‘Name one,’ Rami says. ‘I can ask you to say it again without losing my turn.’ You say ‘square.’ He asks for the name again, traces both loops and finds the square. You give him the loops, and he holds them ready for another turn."
+  :result "Rami chose a shape game where asking to hear the name again does not cost a turn."
+  :question "What rule did Rami choose for the shape game?"
+  :before "Rami had not chosen a rule for the shape game."
+  :after "Rami chose to find a named shape by touch and could ask to hear its name again without losing his turn."
+  :leave "rami-saab")

@@ -1,0 +1,3 @@
+(remember "northmere-knot-brush" "northmere-knot-watch" "bryn-lake"
+  (when-ending "show-fitted" "finish-screen" "choose-screen" "‘Your sleeve fit my brush, Nell, but that doesn't mean Knot is ready for brushing,’ Bryn says. ‘The screen gave Knot a covered side without us touching the cat, and Knot stayed on the shelf. The way down stayed clear, too.’")
+  (when-ending "show-separate" "finish-open" "choose-open" "‘When I held my brush beside your open sleeve, Nell, we could see what we were checking,’ Bryn says. ‘The screen covers one side of the shelf. If Knot moves, I want us to see the whole shelf.’ ‘Then I can tell you where Knot goes,’ Nell says."))

@@ -1,0 +1,3 @@
+(remember "birchfield-basil-two-places" "birchfield-danny-bell-gloves" "lee-bell"
+  (when-ending "finish-near" "sound-end" "sound-plan" "‘I had to watch Iona for that one brush pass,’ Lee says. ‘I couldn't have seen it if I'd been looking down. Danny, a ring could reach me while I watch my feet. I can probably count to one again.’")
+  (when-ending "finish-quiet" "sight-end" "sight-plan" "‘When Basil was in the box, I could only see part of the cat,’ Lee says. ‘I couldn't tell much from that. Danny, I don't want you guessing what I've noticed either. If I turn to check the card, you'll see me do it.’"))

@@ -1,0 +1,11 @@
+(relay "hazelcross-25-long-paddock" "primrose-one-more-line"
+  :via "together"
+  :item "the two-ending cord"
+  :detail "The cord has a small knot for Aki's listening ending and a large knot for Hana's carrying ending."
+  :offer "Aki knots a fresh cord twice. ‘I nearly started before you chose,’ they say. ‘The small knot is for my listening ending; the large one is for Hana’s carrying ending.’ ‘And no guessing for the audience,’ Pio says. Hana laughs. ‘Not even a little?’ Aki gives you the cord. ‘Someone can feel the choices without looking.’ You put it in your pack."
+  :use "Arno suggests another telling with their eyes closed. ‘But you can’t see my card,’ Suri says. You give Arno the cord and guide his finger over the knots, explaining Aki’s listening ending and Hana’s carrying ending. Suri touches the small knot. ‘Like Aki’s person, you can stop and listen. Tell the story up to the window, then wait for my last line.’ ‘I can do that,’ Arno says. He keeps the cord."
+  :result "Suri chose to say the last line, with Arno stopping to listen, and Arno received the two-ending cord."
+  :question "How did Suri choose to share the next telling?"
+  :before "Suri had not chosen how to share another telling with their eyes closed."
+  :after "Suri chose to say the last line while Arno stopped and listened."
+  :leave "arno-noel")

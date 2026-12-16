@@ -1,0 +1,11 @@
+(relay "dovecote-spinney-seed-house-kit-inventory-board" "primrose-27-rose-bend-doormat"
+  :via "tap-finish"
+  :item "the gray-edge mirror"
+  :detail "A small hinged mirror has a gray strip on its flap and a plain red back."
+  :offer "Billy makes a small hinged mirror with a gray strip on its flap and a red back. ‘I thought the board's gray edge was outside,’ he says. ‘Against the gray reflection in the window, it was hard to place.’ He tilts the flap so its edge meets its reflection. ‘Someone might find a use for a line that changes with the view.’ He folds the mirror and slips it into your pack."
+  :use "You unfold Billy's mirror. ‘The gray edge and its reflection can look like one line,’ you say. You give it to Will, who turns the red back toward Dian so he and Tari can see the glass. ‘A cue without a word!’ Tari says. ‘I'll choose a different last word next time.’ ‘I'll bring the lines together and click as you near the end,’ Will says. ‘Dian can still have her surprise.’"
+  :result "Will received the gray-edge mirror and agreed to use the reflection of its gray edge to time a click for Tari's new last word."
+  :question "What did Will agree to use to time a click for Tari's new last word?"
+  :before "Will had not agreed to use the reflection of a gray edge to time a click for a new last word."
+  :after "Will agreed to use the reflection of the gray edge in the gray-edge mirror to time a click for Tari's new last word."
+  :leave "will-day")

@@ -1,0 +1,11 @@
+(relay "maplefold-maple-first-aid-room-kit-booking-slate" "coppermead-selma-kaur-cloth-bag"
+  :via "card-end"
+  :item "third tap bead cord"
+  :detail "Two cream stone beads and one wooden bead are fixed in that order on a short cord."
+  :offer "Lise threads three new beads onto a short cord and ties them in place: two cream stone, then one wood. ‘Sami said he gave me three slate taps,’ she says. ‘This is what he actually played.’ Sami looks at the wooden bead. ‘And Tao caught my mistake.’ Lise offers you the cord so another player can try the pattern. She tucks it into your pack while you thank her."
+  :use "You tell the sisters how Sami said all three taps were on the slate, and ask what came last. ‘Slate?’ Mira guesses. ‘Wood?’ says Nila. ‘Yes, two stone and one wood,’ you say, bringing out Lise's bead cord. ‘She made this to remember.’ Mira says, ‘I'll try that pattern next, and say what I tapped!’ You give her the cord. She holds the wooden bead between finger and thumb."
+  :result "Mira chose a stone, stone, wood pattern and received Lise's bead cord."
+  :question "Which order did Mira choose for her next sound pattern?"
+  :before "Mira had not chosen a next sound pattern based on Lise's bead cord."
+  :after "Mira chose stone, stone, then wood."
+  :leave "mira-kaur")

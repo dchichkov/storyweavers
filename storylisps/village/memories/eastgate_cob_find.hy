@@ -1,0 +1,3 @@
+(remember "eastgate-25-milk-row-doormat" "eastgate-cob-find" "lia-kent"
+  (when-ending "folded-end" "finish-box" "choose-box" "‘Mel, that bent line worked for your boot mat pattern. Before we make the mat, I'd like to see how Cob gets on with this one.’ Lia turns to you. ‘Shall we try the mat or the box first? Cob can turn away from either.’")
+  (when-ending "flat-end" "finish-mat" "choose-mat" "‘Mel, Enzo gave you more time for that edge, but he still needed his board for his drawing. Let's keep Cob's game short so you can get back to your pattern.’ Lia turns to you. ‘Which place should we try first?’"))

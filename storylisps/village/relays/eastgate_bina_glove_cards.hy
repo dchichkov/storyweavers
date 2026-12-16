@@ -1,0 +1,11 @@
+(relay "eastgate-bina-glove-cards" "maplefold-rin-dan-gloves"
+  :via "pocket-end"
+  :item "thick-and-thin grip"
+  :detail "The wooden grip has a thick end and a narrow end."
+  :offer "At Gravel Cross, Bina shapes a new wooden grip with one thick end and one narrow end. ‘One try doesn't tell you what happened,’ she says. ‘Someone might like a guessing game with this.’ Nia points to the narrow end. ‘They might guess it always slips.’ Bina shakes her head. ‘They'll have to try it.’ Nia slips the grip into your pack, leaving her cards and Bina's gloves undisturbed."
+  :use "As Rin bends to find the red edge, you bring out the grip. ‘Bina lifted a thick card with her gloves, but a thin card slipped in one try,’ you explain. ‘Does the narrow end always slip?’ Tom asks. ‘We only saw one try,’ you say. ‘Let's have one person try an end out of sight, and the others guess which end and whether it slipped,’ Rin says. You give Rin the grip, and they hold it ready."
+  :result "Rin received the thick-and-thin grip and suggested a guessing round about each end and its result."
+  :question "What guessing round did Rin suggest with the thick-and-thin grip?"
+  :before "Rin had not suggested a guessing round with the thick-and-thin grip."
+  :after "Rin suggested asking which end of the grip was tried and what happened."
+  :leave "rin-dan")

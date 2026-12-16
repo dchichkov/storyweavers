@@ -1,0 +1,3 @@
+(remember "alderbank-square" "alderbank-morgan-dill-notebook" "morgan-dill"
+  (when-ending "square-finished" "sign-end" "choose-sign" "‘After Ada checked one line with my square, we still couldn't call the whole paper board square. Here, I'd put the word on the board, where the size gives the joke away instead of leaving it on a measure,’ Morgan says.")
+  (when-ending "fold-finished" "card-end" "choose-card" "Morgan says, ‘Ada made a paper guide and spotted a wrinkle when she tried the fold again. She could show people this fold, too, with the real unit clear, so they can try the joke without getting the wrong length.’"))

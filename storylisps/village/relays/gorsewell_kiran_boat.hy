@@ -1,0 +1,11 @@
+(relay "gorsewell-kiran-boat" "alderbank-wheel-rack-two-supports"
+  :via "finish-stand"
+  :item "door-star box"
+  :detail "The small wooden box has a door shape cut into the lid beside a notch, and a star inside at that same end."
+  :offer "At Well Steps, Dev offers you a small wooden box of his own. A door shape is cut into the lid beside a notch. He opens it to show a star inside at that end. ‘From opposite sides, Kiran saw the boat end near the door on the left, and Meera saw it on the right,’ he says. ‘This box might make a surprise that needs a clear direction.’ He closes it and gives it to you to keep. You put it in your pack."
+  :use "At Wheel Rack, you show Rafi the star inside the box while Kit looks away. You close it and hold it between them as they face each other. ‘Find the notch on my left,’ Rafi says. Kit reaches toward his own left and stops. ‘We had two different views of the same boat near the door,’ you say. ‘Use the door on the lid,’ you suggest. ‘The notch by the door,’ Rafi says. Kit opens it. ‘A star!’ You give Rafi the box."
+  :result "Rafi guided Kit to the notch by the door without giving away the star."
+  :question "How did Rafi help Kit open the surprise box?"
+  :before "Rafi had not helped Kit open the surprise box."
+  :after "Rafi named the notch by the door on the lid, and Kit opened the box to find the star."
+  :leave "rafi-penn")

@@ -1,0 +1,11 @@
+(relay "dovecote-frame-orientation" "hazelcross-case-marker-view"
+  :via "finish-turn"
+  :item "the side-loop arrow block"
+  :detail "A balanced wooden block has a raised arrow and a loop halfway along its right edge when the arrow points up."
+  :offer "On Dove Street, Billy makes a small wooden block with a raised arrow and a loop on its right edge. He hangs it by the loop; the arrow turns sideways. ‘Like Tari's frame in the test,’ he says. Tari feels the raised arrow. ‘Someone could try that without looking.’ Billy offers you the new block for a guessing game. At your nod, he slips it into your pack."
+  :use "Pio says, ‘Turning the model gave me a view. Can I find this arrow by touch?’ He closes his eyes. You whisper to Ruth where the loop is, then hang the block by it. Ruth guides his hand to the arrow. ‘Sideways! I thought the loop would be above the point. Ruth, will you hang it for Huw to guess by touch?’ ‘Yes,’ says Ruth. Huw agrees, and you give Ruth the block."
+  :result "Pio and Huw agreed that Ruth would hang the side-loop arrow block for Huw to guess its direction by touch."
+  :question "What challenge did Pio and Huw agree Ruth would set next?"
+  :before "Pio and Huw had not agreed on an arrow-block challenge."
+  :after "They agreed that Ruth would hang the side-loop arrow block for Huw to guess its direction by touch."
+  :leave "ruth-lang")

@@ -1,0 +1,11 @@
+(relay "primrose-dian-webb-rain-hat" "coppermead-ren-tan-rain-hat"
+  :via "shake-end"
+  :item "the hat-and-hedge spoon"
+  :detail "The new wooden spoon has a red hat and an arrow pointing toward its bowl on one face, and a green hedge and an arrow pointing toward its handle on the other."
+  :offer "On Violet Row, Dian paints a new wooden spoon with a red hat on one face and a hedge on the other. The arrows on its faces point in opposite directions. She flips it over. ‘Zo turned the sheet while drawing, and the turn went to the hedge instead of Rose Bend,’ she says. ‘Keep this; it might make someone look twice.’ She slips the spoon into your pack."
+  :use "Mika supports Ren's hat as you show them the spoon. ‘Zo thought an arrow was right because it reached a hat,’ you say. ‘Dian tried the turn, and it led to a hedge.’ You flip the spoon without turning its handle. Ren says, ‘We should tell people where my hat landed, not just how my fingers missed it. Will you tell that part, Mika?’ ‘Yes. Turn the spoon between your part and mine.’ You give Ren the spoon, and he holds it ready to turn."
+  :result "Ren and Mika chose to tell both parts of the shake, turning the spoon between them."
+  :question "How did Ren and Mika decide to tell the story of Ren's shake?"
+  :before "Ren and Mika had not decided how to tell both parts of the shake with the spoon."
+  :after "They decided to turn the spoon between Ren's account of his fingers missing and Mika's account of the hat landing on the damp patch."
+  :leave "ren-tan")

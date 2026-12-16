@@ -1,0 +1,11 @@
+(relay "eastgate-mel-kent-gloves" "eastgate-milk-row-dairy-kit-price-holder"
+  :via "return-end"
+  :item "glove-and-stone balance"
+  :detail "A narrow wooden balance has a middle notch, a tiny red wool glove at one end, and a heavier flat stone at the other."
+  :offer "Bina brings a new little wooden balance from her pocket. A tiny red wool glove and a flat stone are fixed to its ends. ‘Mel's glove slipped first, and then the stone caught the folded corner,’ she says. ‘Find someone to guess which end drops.’ You agree to take her challenge, and Bina slips the balance into your pack."
+  :use "Mel holds the finished notice while Lia holds the dairy holder. You show them Bina's balance. ‘I say the glove end drops. Mine slipped first last time,’ Mel says. ‘If I'm wrong, I'll bow to the stone.’ You rest the notch on your finger. The stone drops and the red glove rises. Mel bows to the toy stone, and Lia laughs. You give her the balance; she takes it in her free hand."
+  :result "Mel guessed wrong and bowed to the toy stone; Lia received the balance."
+  :question "What did Mel do after guessing that the glove end would drop?"
+  :before "Mel had not yet guessed which end would drop or bowed to the toy stone."
+  :after "Mel bowed to the toy stone after the stone end dropped and the glove end rose."
+  :leave "lia-kent")

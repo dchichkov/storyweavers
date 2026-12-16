@@ -1,0 +1,3 @@
+(remember "northmere-number-clip-readers" "northmere-basin-edge-locker-catch-tray-sorting-scoop" "kim-ross"
+  (when-ending "finish-direct" "mat-end" "choose-mat" "‘When I showed Luka Aled’s card, he could see the blue circle for himself,’ Kim says. ‘I was wrong about what Roar would notice, so I want to keep the blue and the paper easy to see.’ Gita says, ‘Two things to look at, then.’")
+  (when-ending "finish-spoken" "board-end" "choose-board" "Gita says, ‘The mat would be bright.’ ‘It would,’ Kim says. ‘Aled told Luka about the blue circle, but Luka hadn’t seen it. I don’t want to say there’s room for the paper to slide until we’ve checked, especially after it went off the tray.’"))

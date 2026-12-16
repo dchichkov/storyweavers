@@ -1,0 +1,11 @@
+(relay "hazelcross-delivery-wrap" "fernwick-stamp-surprise"
+  :via "finish-share"
+  :item "the two-opening cloth model"
+  :detail "A small cloth book has a folded flap that stands for the paper wrap and a sleeve with a separate sliding band."
+  :offer "On Hazel Crescent, Lena makes a small cloth model of the two openings Ruth tested on the closed book. She folds its flap, then slides the band off its sleeve. ‘The flap stands for the paper edge,’ she tells you. Ruth tries the band and laughs when it slips over her thumb. ‘Take it; someone might want to compare the openings,’ Lena says, tucking the model into your pack."
+  :use "Beth wonders whether a band for a card cover would have to be cut. You bring out Lena's model and explain how Ruth tested both openings on a closed book. You open the folded flap, then slide the band off the sleeve. ‘I thought that was a knot,’ Ewan says. He decides that if he makes a cover for his card later, he will try a sliding band. You give him the model, and he holds it beside the open work place."
+  :result "Ewan chose to try a sliding band for a future card cover and received the cloth model."
+  :question "What did Ewan choose to try for a future card cover?"
+  :before "Ewan had not chosen a method for a future card cover."
+  :after "Ewan chose to try a sliding band for a future card cover."
+  :leave "ewan-knox")

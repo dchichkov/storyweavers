@@ -1,0 +1,3 @@
+(remember "maplefold-order-hook" "maplefold-twill" "tom-soto"
+  (when-ending "hang-end" "red-finished" "red-choice" "‘Ray wrote the tag and collection note for Ron’s coat after I joined the seam,’ Tom says. ‘He gave us his time at the shop, so I’d like to give him time for his drawing. Mina, I can walk Twill slowly, and you can rest at home before your task.’")
+  (when-ending "take-end" "elm-finished" "elm-choice" "Tom says, ‘Ray wrote a note about the loose seam when Ron took his coat home. He gave us his time at the shop, and now I’m asking him to save his drawing. Ray, can we walk to the shelter today and leave the leaf for another day?’"))

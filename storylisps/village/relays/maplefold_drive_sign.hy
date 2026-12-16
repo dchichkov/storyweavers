@@ -1,0 +1,11 @@
+(relay "maplefold-drive-sign" "maplefold-spool"
+  :via "tray-end"
+  :item "the blank-back flag"
+  :detail "A small cloth flag says ‘MAPLE FIRST AID ROOM’ on one face and is blank on the other."
+  :offer "On Maple Drive, Erin stitches two fresh pieces of cloth into a small flag and marks one face with the room name. Ron turns the blank face toward you. ‘That was my first view from Dock End,’ he says. ‘From Red Sill I could read the name.’ Erin offers the flag as a way to show the difference without moving the board. She folds it into your pack."
+  :use "Beside the tray, you hold the blank face of the flag above the brown hen. ‘A notice for a hen,’ Sid says. ‘What notice?’ Lise asks. You turn the flag and tell her Ron first saw a room name from Red Sill and a blank face from Dock End. Sid takes the flag. ‘One face can hide a name. I’ll show both faces of the flag when I show people the hen card, and say it’s card.’ Lise smiles. ‘At least the room hasn’t got out.’"
+  :result "Sid decided to show both faces of the blank-back flag when he shows people the hen card."
+  :question "What did Sid decide to show when he shows people the hen card?"
+  :before "Sid had not decided to show both faces of the blank-back flag when he shows people the hen card."
+  :after "Sid decided to show both faces of the blank-back flag when he shows people the hen card."
+  :leave "sid-clay")

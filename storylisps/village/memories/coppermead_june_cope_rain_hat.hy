@@ -1,0 +1,3 @@
+(remember "coppermead-pond-watch-hut-water-gauge-location-marker" "coppermead-june-cope-rain-hat" "june-cope"
+  (when-ending "display-end" "tilt-end" "choose-tilt" "‘My question sheet ended up wet in the grate, and the writing ran,’ June says. ‘If we tilt the cap, perhaps one strip will stay dry enough to write on. But the other may get a bigger patch. What do you think?’")
+  (when-ending "walk-end" "level-end" "choose-level" "‘I read the last line of the reply from Lew twice to be sure we could go to the steps afterward,’ June says. ‘I want him to have dry paper for his next note. If his guess about the level cap is right, might one strip stay dry? Which stand would you choose?’"))

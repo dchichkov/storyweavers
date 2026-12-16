@@ -1,0 +1,3 @@
+(remember "maplefold-rin-dan-water-bottle" "maplefold-moss-dan-gloves" "rin-dan"
+  (when-ending "flat-end" "middle-end" "choose-middle" "‘On the flat board, my bottle moved when I gave it a little push, but we could still see where it ended,’ Rin says. ‘If we wait for both counters to stop, we can compare them too. What do you think?’")
+  (when-ending "slope-end" "first-end" "choose-first" "Rin says, ‘When my bottle rolled down the board, you made sure you could see both ends before I let go. Ray, if we both watch from the start this time, we might be able to tell which counter stops first. What do you think?’"))

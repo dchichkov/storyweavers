@@ -1,0 +1,3 @@
+(remember "coppermead-ula-dunn-pencil" "coppermead-31-bell-green-doormat" "ren-tan"
+  (when-ending "tray-end" "house-end" "choose-house" "Ren says, ‘At the awning, you slid Ula's sheet onto the tray while she held the tray still. It stayed flat above the wet paving. The bird could stay on its tray at Ula's porch too, and the trip through the rain would be shorter.’")
+  (when-ending "crate-end" "hut-end" "choose-hut" "Rain taps Ren's coat. ‘At the awning, rain gathered in the empty tray while Ula's sheet stayed on the upright crate. A tray left out can get wet. My folder could cover the bird for the longer crossing, with room for its wings.’"))

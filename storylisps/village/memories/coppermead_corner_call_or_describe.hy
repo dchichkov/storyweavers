@@ -1,0 +1,3 @@
+(remember "coppermead-ren-tan-gloves" "coppermead-corner-call-or-describe" "ren-tan"
+  (when-ending "sign-end" "finish-describe" "choose-describe" "‘You turned my delivery sheet so Mika could read the arrow from the path,’ Ren says. ‘They could check where it pointed for themselves. Jay, you could name the landing after the throw, when we can all see it and check the place together.’")
+  (when-ending "cards-end" "finish-call" "choose-call" "‘Mika went back to check the card that had turned sideways, after you put the numbers in a row,’ Ren says. ‘Jay, if Mika writes your call first, we can go back to the word and check it against the landing. What do you think?’"))

@@ -1,0 +1,3 @@
+(remember "eastgate-label-marker-sight" "eastgate-reem-moss-gloves" "faris-moss"
+  (when-ending "finish-screen" "card-end" "choose-card" "‘At the box, the screen hid the upper marker from my waiting place,’ Faris says. ‘Reem moved it aside, and I could see the marker. Here, I thought the line was a split, but the card may be in the light. That needs a check before we call the wool broken.’")
+  (when-ending "finish-marker" "glove-end" "choose-gloves" "Faris says, ‘At the box, Reem used a yellow card to check the lower place before she moved the real marker. I saw the marker below the screen afterward. If you want to leave my card standing here, Reem, the mat has room for your gloves.’"))

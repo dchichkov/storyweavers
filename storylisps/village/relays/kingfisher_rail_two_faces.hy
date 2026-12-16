@@ -1,0 +1,11 @@
+(relay "kingfisher-rail-two-faces" "northmere-mirror-embroidery-shop"
+  :via "board-end"
+  :item "blue-yellow strip"
+  :detail "The small cloth strip has a blue face and a yellow face."
+  :offer "At Reed Rail, you watched Fia and Rami exchange places while the card stayed still. Now, on Leat Road, you sew two scraps from your own supplies together, blue on one face and yellow on the other. ‘A game for another pair of eyes,’ you say, and tuck the new strip safely into your pack."
+  :use "You hold the strip still between Nell and Orla. ‘What color do you see?’ ‘Blue,’ says Nell. ‘Yellow,’ says Orla. They exchange places. ‘Now mine is yellow!’ Nell says. You tell them how Fia and Rami changed places at Reed Rail too. ‘Can we play this together before you show me the whole thing?’ Nell asks Bryn. ‘Once the cloth dries, yes,’ Bryn says. You give Nell the strip; she holds it by one end."
+  :result "Bryn and Nell agreed to play with the strip before the dry cloth is shown whole."
+  :question "What did Bryn and Nell agree to do before Bryn showed the dry cloth?"
+  :before "Bryn promised to show Nell the whole thing when it was dry; they had not agreed to play with the strip first."
+  :after "Bryn and Nell agreed to play with the blue-yellow strip before Bryn showed the dry cloth whole."
+  :leave "nell-lake")

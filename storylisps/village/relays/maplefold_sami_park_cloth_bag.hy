@@ -1,0 +1,11 @@
+(relay "maplefold-sami-park-cloth-bag" "dovecote-pear-tree-kiln-kit-bench-key"
+  :via "arch-end"
+  :item "the lifting flap"
+  :detail "A light wooden flap is tied by one edge to a small wooden base."
+  :offer "On Elm Turn, Sami ties two small new pieces of wood together with thread, making a flap on a base. He blows under its loose edge; it lifts. ‘The screen looked still at the top, but its corner lifted before it slid off the tray,’ Lise says. ‘Take this to show someone what I missed.’ Sami hands you the lifting flap."
+  :use "Beside Jo, you set the lifting flap on your palm and blow under its edge. It rises. You tell Jo how Lise saw a corner lift before the screen slid off the tray. ‘Tari, tell me if you see the lower edge of the arch lift,’ Jo says. ‘I’ll decide whether it needs help.’ Tari agrees. You give Jo the flap, and they take it by its base."
+  :result "Jo changed the waiting rule: Tari will report a lifting edge, and Jo will decide whether the arch needs help."
+  :question "What rule did Jo make for watching the arch?"
+  :before "Jo had asked the others not to rescue the card yet."
+  :after "Jo asked Tari to report a lifting edge so they could decide whether the arch needed help."
+  :leave "jo-reed")

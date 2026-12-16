@@ -1,0 +1,3 @@
+(remember "northmere-aled-pond-satchel" "northmere-irma-pond-gloves" "aled-pond"
+  (when-ending "hide-end" "fold-end" "choose-return" "‘You and Kim got my card back into the satchel without opening it, while I held it open,’ Aled says. ‘Could you and Luka manage this fold without my hands? Then I could return the gloves now.’")
+  (when-ending "open-end" "frame-end" "choose-more" "‘You helped my tree stand so Irma could see it before she came close,’ Aled says. ‘You set a strip against the soft fold. Luka's boat could be seen from farther away too, if I tie it high. But I'll need more time with the gloves.’"))

@@ -1,0 +1,3 @@
+(remember "eastgate-reem-moss-gloves" "eastgate-minx-brush" "reem-moss"
+  (when-ending "card-end" "hand-end" "choose-hand" "‘Faris thought the stripe on my gloves was a split, Rana,’ Reem says. ‘The card made a shadow instead. If I hold the brush, I can keep my hand from blocking the light on its back, so Faris can see it.’")
+  (when-ending "glove-end" "cloth-end" "choose-cloth" "‘Flat,’ Rana says. ‘Yes,’ Reem says. ‘When you moved my gloves to the mat, Faris could compare the plain wool with the stripe on the board. The cloth beside the paper could let him compare the brush with the damp side without putting them together.’"))

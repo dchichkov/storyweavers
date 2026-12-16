@@ -1,0 +1,3 @@
+(remember "northmere-celia-route-two-faces" "northmere-pavel-change" "bea-cruz"
+  (when-ending "finish-copy" "page-end" "cross-old" "‘Celia made my route copy with both sign accounts separate, Dad, and I kept it after I read it to you. But if a separate note goes missing here, Gita might go to the table. Could both places stay on your page?’ Bea asks.")
+  (when-ending "finish-walk" "note-end" "attach-note" "Bea says, ‘Celia showed Dad the notes in her own pad at Basin Edge, Gita. He wrote the result on a separate note. I like that her notes stayed as they were. Dad, you could leave your page as it is and add the later place separately.’ Gita says, ‘A separate note must stay with it, though.’"))

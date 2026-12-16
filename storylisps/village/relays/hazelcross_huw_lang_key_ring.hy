@@ -1,0 +1,11 @@
+(relay "hazelcross-huw-lang-key-ring" "northmere-greenhouse-kit-bench-key"
+  :via "bea-end"
+  :item "the wire loop with a long cloth tail"
+  :detail "A small oval wire loop has a long cloth tail tied to its edge."
+  :offer "On Clock Lane, Huw bends fresh wire into an oval and ties a long cloth tail to it. ‘Inez's fingers slipped on that short cord,’ he says. ‘This tail gives you more to hold.’ Inez peers through the loop. ‘You can hold it without covering the hole, too.’ Huw offers it for looking at things along the road. ‘Please do,’ you say, and he tucks the new loop into your pack."
+  :use "Keeping one hand on Bea's paper, you lift the loop by its tail and hold it between Pavel and the red card. The card fills the opening. ‘Another red object?’ he says, then leans aside and laughs. You tell him how Inez needed a better grip on a short cord. Bea says, ‘Once I draw the key, could I draw round the loop beside it?’ Pavel takes the loop from you. ‘I'll hold it for you.’"
+  :result "Pavel received the wire loop with a long cloth tail and agreed to hold it for Bea's comparison drawing."
+  :question "What did Pavel agree to hold for Bea to draw beside the key outline?"
+  :before "Pavel had not agreed to hold anything for a comparison drawing beside the key outline."
+  :after "Pavel agreed to hold the wire loop with a long cloth tail for Bea to draw beside the key outline."
+  :leave "pavel-cruz")

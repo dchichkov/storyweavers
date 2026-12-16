@@ -1,0 +1,3 @@
+(remember "fernwick-return-drawing" "fernwick-sam-flint-notebook" "sam-flint"
+  (when-ending "finish-slot" "verge-end" "choose-verge" "‘Once Ivy put the book through the slot, we couldn't see it,’ Sam says. ‘She had her drawing safe in her pocket first. I want to keep my notebook in sight and out of the rain; the box could stay under cover if the crate goes onto the grass.’")
+  (when-ending "finish-hand" "stack-end" "choose-stack" "Sam says, ‘Ivy could watch you return her drawing at the tray, Hal. Through the slot, she couldn't have seen it come out. I want my notebook where I can see it too. The box could go on the crate and stay under cover.’"))

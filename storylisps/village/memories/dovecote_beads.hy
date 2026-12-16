@@ -1,0 +1,3 @@
+(remember "dovecote-jo-reed-rain-hat" "dovecote-beads" "jo-reed"
+  (when-ending "card-end" "finish-story" "choose-story" "Jo says, ‘I heard Nell’s call wrong, but she could read the ready card you set out. If a bead shows when a picture is finished, Ivo, you could see where you are without anyone telling the story for you.’")
+  (when-ending "hat-end" "finish-game" "choose-game" "Jo says, ‘I heard Nell’s call wrong, but she knew my hat meant we were ready. If a bead moves before a turn is done, someone could count the turn too soon. Ivo, could the pictures mark your place while we use the beads for the game?’"))

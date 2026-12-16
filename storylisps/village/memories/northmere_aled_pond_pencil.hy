@@ -1,0 +1,3 @@
+(remember "northmere-color-pairs" "northmere-aled-pond-pencil" "kim-ross"
+  (when-ending "finish-tins" "separate-end" "choose-separate" "Kim says, ‘A thread slid toward the middle when I moved Gita’s tray, so she chose separate tins. After I carried them, she could check each match on its own. Would two notes let Aled use either slip on its own too?’")
+  (when-ending "finish-ties" "long-end" "choose-long" "Kim says, ‘Gita tied each thread to its card after one slid in our loose test. I carried the pairs, and she could still see both matches. Could a long sign keep both words visible where the slips join? What do you think?’"))

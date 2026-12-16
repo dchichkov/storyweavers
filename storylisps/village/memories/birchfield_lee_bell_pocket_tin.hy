@@ -1,0 +1,3 @@
+(remember "birchfield-reading-room-map-drawer-index-tab" "birchfield-lee-bell-pocket-tin" "lee-bell"
+  (when-ending "arrow-end" "fix-end" "choose-fix" "‘Edna thought my waiting words meant she had to wait,’ Lee says. ‘At the rail we turned them away, and the arrow she chose still showed the way. Maybe the tin can work even if I can't see the turn so well. Danny, might the line still show?’")
+  (when-ending "welcome-end" "keep-end" "choose-keep" "‘Edna thought my card meant she had to wait,’ Lee says. ‘At the stand she chose the welcome strip, and it made her place clear. I don't want to get the shape of Danny's turn wrong if we change it later. Oona, could a drawing show it?’"))

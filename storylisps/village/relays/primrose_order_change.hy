@@ -1,0 +1,11 @@
+(relay "primrose-order-change" "primrose-slot-order"
+  :via "voice-end"
+  :item "two-time reed"
+  :detail "A bead rolls into the lower branch of a forked tube, blocking one reed so that blowing sounds the other; turning the tube over changes the note."
+  :offer "On Primrose Road, you remember Blythe saying, ‘I can take my own box now, as planned.’ Her other choice was to return later for both boxes. ‘Two times ought to have two sounds,’ you say. From your own supplies, you make a forked tube with two reeds and a loose bead inside. A puff gives one note; turning it over gives another. The little two-time reed slips neatly into your pack."
+  :use "At the Change Slot, you show Blythe the two-time reed and explain that you made it for her cake-shop choices: her box now, or both later. Blythe grins. ‘I reckon it plays the same note upside down. If I'm wrong, I'll name both notes for my milk order.’ You blow, turn it over, and blow again. The note changes. ‘Received and still to fill,’ she says. You give Blythe the reed; she holds it and tries the two notes herself."
+  :result "Blythe was wrong about the two-time reed and named its notes ‘received’ and ‘still to fill’."
+  :question "What names did Blythe give the two notes after her prediction at the Change Slot?"
+  :before "Blythe had not named the two notes after a prediction at the Change Slot."
+  :after "Blythe named the notes ‘received’ and ‘still to fill’."
+  :leave "blythe-pope")

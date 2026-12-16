@@ -1,0 +1,11 @@
+(relay "gorsewell-21-gorse-way" "alderbank-mina-dari-gloves"
+  :via "edge-end"
+  :item "pink-sky frame"
+  :detail "A small wooden frame has a dry pink edge and an open middle."
+  :offer "On Gorse Way, Kit holds out a small wooden frame with a pink edge. ‘I made this for you. The pink is sky, not blossom. My tree was too big to fit with our house, so I left the house out.’ He holds the frame over his hand to show the opening. ‘Perhaps someone else can use it to choose what fits.’ He slips it into your pack."
+  :use "You lift the pink-sky frame from your pack and hold it above the garden drawing without touching the paper. You tell Nora how Kit Hart left the house out of his tree picture. ‘Does this drawing show what happened afterward?’ ‘No,’ Kit Vale says. ‘I heard the gloves fall, then saw them on the gravel.’ Nora says, ‘When I tell the story, I’ll say they fell onto the gravel after the drawing.’ You hand her the frame, and she holds it beside the board."
+  :result "Nora agreed to say that the gloves fell onto the gravel after Kit made the drawing, and received the pink-sky frame."
+  :question "What did Nora agree to say when telling others about Kit's garden drawing?"
+  :before "Nora had not agreed to say that the gloves fell onto the gravel after Kit made the drawing."
+  :after "Nora agreed to say that the gloves fell onto the gravel after Kit made the drawing."
+  :leave "nora-vale")

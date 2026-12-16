@@ -1,0 +1,11 @@
+(relay "maplefold-whistle-seed-scoop" "birchfield-lime-fold-shelter-kit-route-card"
+  :via "board-end"
+  :item "the blue-flap sight tray"
+  :detail "A tiny wooden tray has a high rim and a blue flap fixed inside it; the flap is hidden when viewed from behind the rim."
+  :offer "On Red Sill, Rin offers you a tiny wooden tray with a high rim and a blue flap fixed inside. ‘The blue paper flew into my hand when the wide tray tipped. This flap stays put, but the rim can hide it.’ Tom looks from behind the rim. ‘Gone from here!’ Rin looks from the other side. ‘I can see it. Try it when a view changes.’ You open your pack, and Rin slips the sight tray inside."
+  :use "Beside the standing board, you hold the sight tray between Naji and Anwar. Naji cannot see the flap behind the high rim, though Anwar can. Naji says, ‘From the curb I thought my arrow pointed at the card. From the porch it pointed past the tray.’ Anwar asks, ‘What will someone see from the curb now?’ Naji holds out a hand. ‘May I use the tray to show why we should check?’ You give him the blue-flap sight tray."
+  :result "Naji received the blue-flap sight tray to show why a view needs checking from another place."
+  :question "Why does Naji want the blue-flap sight tray?"
+  :before "Naji had not yet used the sight tray to show why a view needs checking."
+  :after "Naji has the blue-flap sight tray to show why a view needs checking from another place."
+  :leave "naji-hess")

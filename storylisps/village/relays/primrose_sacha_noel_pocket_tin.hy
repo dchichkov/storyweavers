@@ -1,0 +1,11 @@
+(relay "primrose-sacha-noel-pocket-tin" "kingfisher-vik-crow-pocket-tin"
+  :via "cloth-end"
+  :item "the clink rings"
+  :detail "Two loose metal rings hang from a small loop and clink when they touch."
+  :offer "Arno holds up a new loop with two loose metal rings. He shakes it, then holds the loop still and taps the rings together. Both make a clink. ‘We heard a clink, but didn't see whose tin fell,’ he says. ‘These can make a sound without a tin falling. Perhaps someone can use them for a try.’ Sacha nods. Arno slips the rings into your pack."
+  :use "Beside the patch, you shake the clink rings. ‘Did the tin move?’ Tara asks. You show her the rings, then hold their loop still and tap them together. ‘That clink on Primrose Road didn't tell Arno whose tin fell,’ you explain. Tara listens to the second clink. ‘Next time we could try a clink without waving, then a silent wave,’ she says. You give her the rings, and she holds the loop steady."
+  :result "Tara received the clink rings and suggested trying a clink without waving, then a silent wave."
+  :question "What new test did Tara suggest after hearing the clink rings?"
+  :before "Tara had not suggested a test using the clink rings."
+  :after "Tara suggested trying a clink without waving, then a silent wave."
+  :leave "tara-crow")

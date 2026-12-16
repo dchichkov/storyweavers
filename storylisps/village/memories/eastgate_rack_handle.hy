@@ -1,0 +1,3 @@
+(remember "eastgate-ned-lloyd-needle-case" "eastgate-rack-handle" "ned-lloyd"
+  (when-ending "hat-end" "cover-end" "cover-choice" "‘The hat slipped off my case the first time,’ Ned says. ‘You folded the brim and it stayed. The strip might help with the edge that pressed your hand, Ciro. Enzo can put it on for you to check.’")
+  (when-ending "sail-end" "body-end" "body-choice" "‘I suggested a bit of paper for the fish mayor,’ Ned says. ‘Jem tore a bun ticket to hold up the sail, and now they’ll have to buy a bun. Ciro, I’d rather see whether you can hold the bag by its body before we add anything here.’"))

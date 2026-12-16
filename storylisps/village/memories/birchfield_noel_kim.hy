@@ -1,0 +1,3 @@
+(remember "birchfield-ari-beads-turn" "birchfield-noel-kim" "ari-kim"
+  (when-ending "four-end" "turn-end" "choose-turn" "Noel says, ‘At the shelter you moved all four beads one at a time, Ari. I counted after each move. I can call out what we see as the sheet turns, too.’ Ari raises one finger, then another. ‘All!’ Tess laughs. ‘A whole picture to turn!’")
+  (when-ending "pair-end" "flat-end" "choose-flat" "Tess asks, ‘Ari, what can stay?’ Noel says, ‘At the shelter you left two beads for later, and I agreed to leave them there. I can wait for the arrow to come back, too.’ Ari points to the red circle. ‘This?’ ‘It can,’ Tess says."))

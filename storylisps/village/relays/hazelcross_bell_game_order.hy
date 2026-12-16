@@ -1,0 +1,11 @@
+(relay "hazelcross-bell-game-order" "hazelcross-lune-brush"
+  :via "game-end"
+  :item "the snap peg"
+  :detail "Two short wooden strips held by an elastic loop make a peg that snaps when released."
+  :offer "Back on Cross Piece, you try to work out what a token at the far place would tell someone who missed the turn. It cannot tell them whether the bell came first. You remember Hana saying, ‘I must watch the turn, not guess from where the token ends.’ From wooden strips and an elastic loop in your pack, you make a snap peg to try the puzzle elsewhere. It snaps at the pack flap as you put it away."
+  :use "Beside the mat, Oded says, ‘Hana had to see the move and hear the bell to mark my turn. Could we try that with your peg?’ You snap it, then move it between your palms while Deniz looks away. ‘Move first?’ they guess. ‘Snap first,’ you say. You repeat both actions while they watch, and they name the order. Oded says, ‘Before a game turn, a watcher can name the order of a snap and a move.’ You give him the peg, and he holds it."
+  :result "Oded added a challenge before a game turn: a watcher names the order of a snap and a move. He received the snap peg."
+  :question "What challenge did Oded add before a game turn?"
+  :before "Oded had not added a challenge to name the order of a snap and a move before a game turn."
+  :after "Before a game turn, a watcher can name the order of a snap and a move with the snap peg."
+  :leave "oded-lowe")

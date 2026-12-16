@@ -1,0 +1,3 @@
+(remember "maplefold-lise-notebook" "maplefold-red-sill" "sid-clay"
+  (when-ending "finish-draw" "walk-finished" "walk-choice" "‘The drawing stayed in Lise’s notebook, and I took the piece,’ Sid says. ‘We checked the line against the edge before we left. I can trace that turn all day on the map. I still want to see what's there.’")
+  (when-ending "finish-piece" "map-finished" "map-choice" "Sid traces the route again. ‘When Lise kept the piece and I took the drawing, I checked the end view against it before we left. Here, Mina, we can test the street names on paper, as long as we say what we haven’t seen.’"))

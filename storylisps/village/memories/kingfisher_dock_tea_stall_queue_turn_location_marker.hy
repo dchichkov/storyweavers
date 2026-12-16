@@ -1,0 +1,4 @@
+(remember "kingfisher-salma-two-flavors" "kingfisher-dock-tea-stall-queue-turn-location-marker" "salma-saab"
+  (when-ending "taste-both" "finish-zora" "choose-zora" "‘Fia liked the pear, and Rami preferred the apple,’ Salma says. ‘If I'd picked the apple for Fia, I'd have given her Rami's answer, not hers. Zora, which way will work for you while you listen for the road call?’")
+  (when-ending "taste-one" "finish-vik" "choose-vik" "Salma says, ‘When Fia tasted the pear, she asked me to save the apple. I did as she asked, rather than choose for her. Zora, can you hold the marker and manage your card when the road call comes?’")
+  (when-ending "save-both" "finish-zora" "choose-zora" "‘I saved both pieces when Fia chose not to taste,’ Salma says. ‘I won't make your choice for you either, Zora. Can you hold the marker and still listen for the road call?’"))

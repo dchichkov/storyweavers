@@ -1,0 +1,11 @@
+(relay "kingfisher-fia-boat-return" "fernwick-ava-strap-return"
+  :via "lend-and-return"
+  :item "two-looks slider"
+  :detail "A blue strip slides through a small sleeve, showing two different water heights against one fixed notch."
+  :offer "On Kingfisher Way, you remember Fia saying, ‘TWO LOOKS, not SAFE FOREVER.’ You make a little slider from your own scraps: a blue strip with two water heights and a sleeve with one fixed notch. Sliding it shows how the water crossed the same jetty mark differently on two looks. ‘Someone else might need both looks,’ you say. You slip the new slider into your pack."
+  :use "At the bothy door, you take out the slider and move its blue strip past the notch. ‘One mark, two looks,’ you say. Tom points to the lower water height. ‘If I tell just the end, who will know the paper stayed round?’ ‘Two parts, then,’ Ava says. ‘You watched the paper during the carry; I waited for the strap at the end.’ Tom decides to use the two positions when telling the story, so neither moment gets left out. You give him the slider, and he takes it."
+  :result "Tom received the two-looks slider and decided to use both positions when recounting the carry."
+  :question "What did Tom decide to show when recounting the carry?"
+  :before "Tom had not decided to use the two-looks slider to recount the carry."
+  :after "Tom decided to use its two positions for the paper check and the strap's return."
+  :leave "tom-gill")

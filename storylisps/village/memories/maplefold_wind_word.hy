@@ -1,0 +1,3 @@
+(remember "maplefold-frond-tunnel" "maplefold-wind-word" "sami-park"
+  (when-ending "wall-end" "listen-end" "listen-choice" "‘I wrote that Frond came out by the wall,’ Sami says, ‘after first going back. If I had only written that Frond went through, the first turn would be missing.’ Erin says, ‘I can repeat the whole request behind the screen, if you like.’")
+  (when-ending "open-end" "read-end" "read-choice" "Sami says, ‘I wrote that Frond came out on the open rug. If I'd left out where, the note wouldn't have said which end.’ Erin asks, ‘Would writing the whole request keep the bag and its color together?’"))

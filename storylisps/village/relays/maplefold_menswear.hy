@@ -1,0 +1,11 @@
+(relay "maplefold-menswear" "coppermead-oat-lead"
+  :via "quiet-end"
+  :item "the tide loops"
+  :detail "A short cord has a narrow loop and a wide loop, like the narrow sea Ray meant to make and the larger tide he made."
+  :offer "Ray ties two loose loops in a new cord, one narrow and one wide. ‘I meant the sea to be this small,’ he says, holding up the narrow loop. ‘Then the cup tipped farther.’ Tom gives the wide loop a tug, and its knot slips. Ray grins. ‘Someone might like a sea they can hold.’ He tucks the tide loops into your pack."
+  :use "You bring out the tide loops and tell June how Ray meant to make a narrow sea but made a bigger tide. You tug the narrow loop; its loose knot slips too. ‘Like my ribbon,’ Lew says. ‘June, could you show me a knot that holds, without asking what it's for?’ She ties the loop again and shows him how to pull it firm. You give her the cord, and she holds it for him to practise."
+  :result "June showed Lew a firm knot on Ray's tide loops without learning what the ribbon was for."
+  :question "What did June show Lew using Ray's tide loops?"
+  :before "June had not used Ray's tide loops to show Lew a firm knot."
+  :after "June showed Lew a firm knot on the narrow loop without asking what the ribbon was for."
+  :leave "june-cope")

@@ -1,0 +1,11 @@
+(relay "maplefold-erin-muir-stamp" "maplefold-cobweb-brush"
+  :via "visit-end"
+  :item "leaf bell pouch"
+  :detail "A small cloth pouch holds a dry leaf and makes a crackle when pressed."
+  :offer "‘I was waiting for a bell, not a leaf,’ Ron says. Sami slips another dry leaf from his pocket into a small cloth pouch and presses it. A crackle answers him. ‘A bell you can carry. Will you give it to someone who likes a surprise?’ ‘Yes,’ you say. Sami hands you the leaf bell pouch, and you put it in your pack."
+  :use "You press the leaf bell pouch beside the settled box. ‘That sounds like the leaf Ron heard when he expected a bell,’ Erin says. ‘Let's play without looking: ask for a bell, then name what you expected, not what you heard.’ Sami closes his eyes and asks for a bell. You press the pouch, and he says, ‘Bell!’ You give Erin the pouch; she holds it ready for her turn."
+  :result "Erin chose a listening game with the leaf bell pouch and received it for her turn."
+  :question "What rule did Erin choose for the listening game?"
+  :before "Erin had not chosen a rule for a listening game with the leaf bell pouch."
+  :after "Erin chose to ask for a bell and name what was expected rather than what was heard."
+  :leave "erin-muir")

@@ -1,0 +1,3 @@
+(remember "northmere-barber-shop-clippers-shelf-stock-slip" "northmere-coat-place" "luka-pond"
+  (when-ending "row-end" "finish-hook" "choose-hook" "‘On my counter road, you moved red where I asked and I made the two spaces,’ Luka says. ‘I liked being able to do my part. I can hang my coat myself and find it above the tray.’")
+  (when-ending "tin-end" "finish-bag" "choose-bag" "Luka laughs. ‘When yellow went into the tin, there were more sounds than I could count. I checked all three with my eyes. I want to be able to check my coat too. In my bag beside the chair, I can look inside and lift the bag myself.’"))

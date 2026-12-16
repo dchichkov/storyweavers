@@ -35,9 +35,14 @@
     (setv (get weights finish) (+ 1.1 (.get weights finish 0))))
   (if weights (get (rng.choices (list weights) :weights (list (.values weights))) 0) finish))
 
-(defn episode-detour [world rng visits finish]
+(defn episode-detour [world rng visits finish [planned-imports None]]
   (setv weights (dfor beat world.beats
     :if (and (not beat.group) (not (in beat.id world.episode.outcomes)) (not (world.beat-blocker beat)))
+    ;; Using an imported item can commit us to a multi-step test or return.
+    ;; A linked sampler schedules those steps together. An incidental question
+    ;; or local action must not start a second, unplanned arrival route.
+    :if (or (is planned-imports None) (in beat.id planned-imports)
+            (not (any (gfor item beat.carry (in item world.imports)))))
     :setv command (world.toward-beat beat.id)
     :if command command (if (world.accessible? beat.item) 1.5
                         (/ 1 (+ 1 (get visits (world.target-room beat.item)))))))

@@ -1,0 +1,3 @@
+(remember "maplefold-crate-contributions" "maplefold-tao-park-satchel" "tao-park"
+  (when-ending "art-end" "moon-end" "choose-moon" "Tao says, ‘At the Gallery, Erin chose the tree picture and I kept my caption. My words didn't get a turn at the front. I don't want Sami's ending to miss its turn too, though I still like mine. Which would you choose?’")
+  (when-ending "caption-end" "sun-end" "choose-sun" "Tao presses the page flat. ‘At the Gallery, Erin put my caption at the front and returned the tree card to its crate. I liked having my words there, and I'd like my ending to be heard too. My bird opens the door. Which ending will you choose?’"))

@@ -1,0 +1,11 @@
+(relay "dovecote-slate-private-reminder" "alderbank-square"
+  :via "square-finished"
+  :item "the flap puppet"
+  :detail "A small cloth finger puppet has a stitched face hidden beneath a liftable flap."
+  :offer "At the hall, Em showed Billy her note for one check, then covered it before choosing what could go on the public slate. Back on Dove Street, you sew a small cloth finger puppet with a stitched face under a flap. Its new owner can choose when to show the face. You tuck the puppet into your pack."
+  :use "While Ada looks at her checked line, you quietly show Morgan the puppet's hidden face and ask them to help surprise her. You close the flap. ‘Ada, look who wants to check your line,’ Morgan says. You slip the puppet onto a finger and lift its flap beside the board. Ada laughs. ‘A carpenter with no hands! It can be our surprise guest at the garden visit. Morgan, don't tell anyone what it looks like.’ Morgan agrees, and Ada takes the puppet."
+  :result "Ada chose the flap puppet as a surprise guest at the garden visit."
+  :question "What did Ada choose as a surprise guest at the garden visit?"
+  :before "Ada had not chosen a surprise guest for the garden visit."
+  :after "Ada chose the flap puppet as a surprise guest for the garden visit."
+  :leave "ada-firth")

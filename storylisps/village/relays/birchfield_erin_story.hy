@@ -1,0 +1,11 @@
+(relay "birchfield-erin-story" "hazelcross-oded-telling"
+  :via "tell-end"
+  :item "the boat with the blue mark"
+  :detail "A small wooden boat has a pointed bow and a blue mark."
+  :offer "On Kite Rise, Mae shapes a small wooden boat from a fresh offcut and adds a blue mark. Iona says, ‘I thought Erin's last picture was another departure.’ Erin turns the boat toward her hand. ‘It faces the bank when it comes back. Take this one; you can turn it to show why.’ Mae slips the boat into your pack."
+  :use "Oded says, ‘For our next guessing game, a boat at a bank will always mean the beginning.’ Hana agrees. You bring out the boat with the blue mark and hold one hand as a bank. With the other, you turn its bow away from the bank, then toward it. ‘Erin's boat returns to the same bank,’ you explain. Hana says, ‘We should check which way it faces before guessing.’ Oded agrees. You give Hana the boat, and she holds it by its blue mark."
+  :result "Oded and Hana corrected their agreement for the guessing game, and Hana received the boat with the blue mark."
+  :question "How did Oded and Hana correct their agreement for the next guessing game?"
+  :before "Oded and Hana had not corrected an agreement for a boat guessing game."
+  :after "Oded and Hana agreed to check which way a boat faces before guessing whether it is beginning or returning."
+  :leave "hana-kish")

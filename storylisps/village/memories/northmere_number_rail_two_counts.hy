@@ -1,0 +1,3 @@
+(remember "northmere-barber-shop-clippers-shelf" "northmere-number-rail-two-counts" "aled-pond"
+  (when-ending "orla-ending" "finish-open" "choose-open" "‘When you gave Orla my count card, she said she'd bring it when I came back,’ Aled says. ‘I'd first heard her say she'd leave it. Kim, please say whether the second place stays open or is reserved, so Luka hears your plan right.’")
+  (when-ending "aled-ending" "finish-reserve" "choose-reserve" "Aled says, ‘When you handed my card back, I called the four an earlier count. Orla called, ‘Earlier, not now!’ If the second place is reserved, this two-free record will be an earlier count too. Kim, please change it after the tag is in place.’"))

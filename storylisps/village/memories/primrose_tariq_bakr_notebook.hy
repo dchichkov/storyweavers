@@ -1,0 +1,3 @@
+(remember "primrose-tariq-bakr-cloth-bag" "primrose-tariq-bakr-notebook" "sacha-noel"
+  (when-ending "bag-end" "book-end" "choose-book" "‘You opened your bag for my boat at the porch, Tariq,’ Sacha says. ‘You left the top open so I could see it. Could I see just the box line, if you want to show it? I don't want Farah correcting my guess twice.’")
+  (when-ending "tray-end" "voice-end" "choose-voice" "‘I chose the tray for my boat, and you let me, Tariq,’ Sacha says. ‘I'd like to see the box line, but your notebook is yours. I won't take it. Farah, I'll make sure those two people get the correction.’"))

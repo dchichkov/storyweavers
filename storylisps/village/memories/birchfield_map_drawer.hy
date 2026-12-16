@@ -1,0 +1,3 @@
+(remember "birchfield-lee-bell-pocket-tin" "birchfield-map-drawer" "oona-bell"
+  (when-ending "fix-end" "return-end" "return-choice" "‘After you pressed Lee’s tin shut, I had to move my head to find the crease,’ Oona says. ‘Edna, if Iona puts the map away, we have your card to find it again. I can help you check the place next time.’")
+  (when-ending "keep-end" "reading-end" "reading-choice" "Oona taps the search card. ‘You drew the turn on Lee’s tin, and Danny used the drawing to show us the bit he meant. Edna, with the map on the table, we can check its tree mark against your card while you read.’"))

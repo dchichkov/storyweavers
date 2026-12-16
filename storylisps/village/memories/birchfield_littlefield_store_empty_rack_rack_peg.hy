@@ -1,0 +1,3 @@
+(remember "birchfield-lime-fold-shelter-trestle-bay" "birchfield-littlefield-store-empty-rack-rack-peg" "anwar-hess"
+  (when-ending "hand-mae" "sign-end" "choose-sign" "‘We folded the word inside Mae's sign when she chose to carry it herself,’ Anwar says. ‘Here the frame faces the walk, Noel. If we put the wrong words on a sign, Ari could see them. How do we keep the surprise?’")
+  (when-ending "hand-anwar" "note-end" "choose-note" "‘When we rolled Mae's sign, the writing went inside,’ Anwar says. ‘You passed it to me so her hands were free. This card bends too, Noel. How can you get your words to me without the walk hearing them?’"))

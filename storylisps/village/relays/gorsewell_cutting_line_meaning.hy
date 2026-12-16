@@ -1,0 +1,11 @@
+(relay "gorsewell-cutting-line-meaning" "gorsewell-haw-count"
+  :via "finish-steps"
+  :item "the red-end cord"
+  :detail "A cord has a knot in its middle and red thread tied around one end."
+  :offer "On Haw Lane, you knot a fresh length of your own cord in the middle and tie red thread around one end. You remember Kiran mistaking Jemal's dividing line for a choice of side. ‘A knot won't choose either,’ you say, turning the cord around. The red end still stands out. That could be useful to someone looking from the other side. The cord curls into your pack before you finish folding it."
+  :use "At Well Steps, you stretch the red-end cord between your hands. ‘The knot marks the middle, but it doesn't choose an end,’ you say. Meera points to the red thread. ‘Is that the finish?’ ‘Jemal's line didn't choose a side either,’ Kiran says. ‘Let's call the red end the start, so Enid can tell which end we mean from her side.’ You hand the cord to Enid. ‘I'll use it to explain the stretch,’ she says."
+  :result "Kiran chose the red end to represent the start, and Enid received the cord for explaining the stretch."
+  :question "What did Kiran choose to represent the start of the stretch?"
+  :before "Kiran had not chosen the red end of the cord to represent the start."
+  :after "Kiran chose the red end of the cord to represent the start."
+  :leave "enid-pike")

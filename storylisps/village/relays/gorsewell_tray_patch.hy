@@ -1,0 +1,11 @@
+(relay "gorsewell-tray-patch" "gorsewell-kit-hart-gloves"
+  :via "hand-end"
+  :item "the two-and-four loop"
+  :detail "A cord loop has two knots close together on one side and four on the other."
+  :offer "At Well Steps, you knot a length of your own cord into a loop, with two knots on one side and four on the other. ‘Two drops, then four,’ you say, remembering the tray patch. ‘But that was only one patch, and we still don't know where the water came from.’ The loop might help you keep to one area another time. It catches on your pack before you tuck it inside."
+  :use "Beside Kit and Lou, you lay the loop around two dark marks on the paving, then shift it to a clear patch. ‘The marks went!’ Kit says. ‘Only the loop moved,’ you say. ‘At the Drip Tray, we found two drops, then four in the same patch. A different patch could have given us a different count.’ You return the loop to the first spot. ‘I’ll check the same patch before I judge a change,’ Kit says. He takes the loop in his free hand."
+  :result "Kit decided to check the same patch before judging a change, and received the two-and-four loop."
+  :question "What did Kit decide to do before judging whether a patch changed?"
+  :before "Kit had not decided to check the same patch before judging a change."
+  :after "Kit decided to check the same patch before judging a change."
+  :leave "kit-hart")

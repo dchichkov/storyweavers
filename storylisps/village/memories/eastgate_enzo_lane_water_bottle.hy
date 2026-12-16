@@ -1,0 +1,3 @@
+(remember "eastgate-ciro-notebook-flip" "eastgate-enzo-lane-water-bottle" "ciro-lane"
+  (when-ending "current-end" "chalk-end" "choose-chalk" "‘Reem agreed to wait to practise when I left blue ready for Enzo,’ Ciro says. ‘Faris, counting chalk would mean you lose even though you stayed clear under the first rule. Would you be willing to try it just for this turn?’")
+  (when-ending "start-end" "clear-end" "choose-clear" "Ciro says, ‘I chose red for Reem to practise, and Enzo agreed to check the face after I turned it. He was willing to go along with my choice. Faris, I can do the same for you. You tried to stay clear under the first rule. What do you want to do?’"))

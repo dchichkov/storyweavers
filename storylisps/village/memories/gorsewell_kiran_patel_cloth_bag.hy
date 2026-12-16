@@ -1,0 +1,3 @@
+(remember "gorsewell-haw-lane-lunch-room-back-step-grip-mat" "gorsewell-kiran-patel-cloth-bag" "kiran-patel"
+  (when-ending "landing-end" "new-end" "new-choice" "‘Kiran, would a near miss count?’ Osman asks. ‘Not in the round at the Lunch Room,’ Kiran says. ‘Blue stopped on the mat; Meera's red stopped beside it. We knew the score because we'd settled that first. We'd need a rule for the edge here, too.’")
+  (when-ending "distance-end" "old-end" "old-choice" "Osman asks, ‘Kiran, could the tap be the point?’ ‘I nearly counted blue's tap at the Lunch Room, but blue won because it stopped closer to the block than Meera's red,’ Kiran says. ‘If the tap in your game is a clue, what do we guess?’"))

@@ -1,0 +1,11 @@
+(relay "birchfield-mae-cole-pocket-ruler" "northmere-step-hay-basket"
+  :via "return-finish"
+  :item "the wooden arrow"
+  :detail "The new wooden arrow is as long as Mae's plain pocket ruler."
+  :offer "On Kite Rise, Lee brings a new wooden arrow from their bag. Mae holds her ruler beside it, keeping the ruler in her own hand. ‘As long as my ruler, and nearly as long as Lee’s paper arrow,’ she says. Lee turns the wooden arrow toward the path. ‘Someone else might want an arrow this size for a sign.’ They slip it into your pack, point first."
+  :use "Beside the cloth-covered table, you hold the wooden arrow above the sheet without touching the fresh mark. ‘Another mark?’ Asha asks. You explain that Erin gave Lee the arrow to do on their sign, and Mae compared it with her ruler. This wooden arrow is as long as the ruler. ‘Lee had a turn,’ Asha says. ‘Orla, you helped me finish mine, so you can make the next arrow. I’ll wait for another sign.’ You pass Orla the wooden arrow. She takes it in her free hand. ‘I’ll use this size,’ she says."
+  :result "Asha gave Orla the next turn at making an arrow and Orla received the wooden arrow."
+  :question "Who got the next turn at making an arrow for a sign?"
+  :before "Asha had not given Orla the next turn at making an arrow for a sign."
+  :after "Asha gave Orla the next turn at making an arrow for a sign, and agreed to wait for another sign."
+  :leave "orla-finn")

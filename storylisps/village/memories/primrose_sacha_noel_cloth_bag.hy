@@ -1,0 +1,3 @@
+(remember "primrose-cooling-rack-turns" "primrose-sacha-noel-cloth-bag" "sacha-noel"
+  (when-ending "finish-wait" "cake-end" "choose-cake" "‘At the rack I left the first cake in place and the second at the start,’ Sacha says. ‘The card said which one was waiting. Farah, if my parcel goes first, I won't pretend your bottle is getting to the kiosk on time.’")
+  (when-ending "finish-change" "milk-end" "choose-milk" "Sacha holds the bag open. ‘I cleared the rack for Tari to move the second tray, and we marked its separate turn. Two turns took time. I'm better at counting trays than bottles. Farah, how much time have you got left?’ ‘Very little.’"))

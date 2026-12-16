@@ -1,0 +1,11 @@
+(relay "alderbank-alder-boat-store-boat-porch-location-marker" "alderbank-rafi-penn-cloth-bag"
+  :via "mend-end"
+  :item "the oval-and-arrow cord"
+  :detail "A gray cloth oval and a small wooden arrow are tied to opposite ends of a cord."
+  :offer "On Wren Lane, the plain gray marker comes to mind. Rafi thought its round end pointed somewhere, but Jules turned it over and both faces were plain. From fresh cloth and a small piece of wood in your pack, you make a gray oval and an arrow, then tie them to opposite ends of a cord. The arrow can show a direction the oval cannot. You put the oval-and-arrow cord in your pack for the journey."
+  :use "Beside Rafi and Jules, you lift the oval-and-arrow cord from your pack. You hold the oval over your palm and point the arrow toward the splinter without touching the board. ‘The pull went that way?’ Jules asks. ‘No, that's where it caught,’ Rafi says. He turns the arrow to show his pull instead. Jules promises to describe both directions when he tells the story. You give Rafi the cord, and he holds it beside his mended bag."
+  :result "Rafi used the oval-and-arrow cord to distinguish the catch from his pull, and Jules promised to describe both directions."
+  :question "What did Rafi use to distinguish the catch from his pull for Jules?"
+  :before "Rafi had not used the oval-and-arrow cord to distinguish the catch from his pull for Jules."
+  :after "Rafi used the oval-and-arrow cord to distinguish the catch from his pull for Jules."
+  :leave "rafi-penn")

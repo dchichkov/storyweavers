@@ -1,0 +1,3 @@
+(remember "coppermead-21-copper-way-doormat" "coppermead-selma-story-boat" "selma-kaur"
+  (when-ending "tray-end" "finish-dock" "choose-dock" "‘I liked reading your welcome on the tray, Mira,’ Selma says. ‘A welcome at the dock could give the boat someone expecting it, too. Nila could write it, and I could read it when the boat arrives.’")
+  (when-ending "hand-end" "finish-bridge" "choose-bridge" "‘Mira told me Nila thought the hair in her picture was a hat,’ Selma says. ‘My hair has caused enough confusion! If Nila makes a bridge, we can see what the boat really does instead of guessing just by looking.’"))

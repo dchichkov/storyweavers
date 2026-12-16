@@ -1,0 +1,3 @@
+(remember "northmere-23-mirror-turn" "northmere-gita-sen-cloth-bag" "pavel-cruz"
+  (when-ending "flat-end" "old-end" "choose-old" "‘I nearly said to press Nell's wet stripe back on her boat,’ Pavel says. ‘The blue could have left a mark. She chose the boat flat, with the stripe beside it, so she could see all the blue. Gita, if you want the old game, we can check the card before my new turn gets mixed up with it.’")
+  (when-ending "standing-end" "new-end" "choose-new" "Pavel says, ‘Nell chose a standing boat, though its sides hid some blue. I nearly said to press the wet stripe back on, but it could have marked the boat. Gita, I don't want to say my turn is the old middle when we don't know. If you choose it, let's call it new.’"))

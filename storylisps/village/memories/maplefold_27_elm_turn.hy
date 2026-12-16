@@ -1,0 +1,3 @@
+(remember "maplefold-elm-two-walks" "maplefold-27-elm-turn" "tao-park"
+  (when-ending "finish-acorn" "tray-end" "choose-tray" "‘I held one edge of Lise's cover while she slid her drawing in,’ Tao says. ‘She checked she could take it out without pulling the surface. If I carry mine through that narrow way, I might touch its wet edge trying to keep it clear.’")
+  (when-ending "finish-maple" "hand-end" "choose-hand" "‘On Maple Drive, I helped Sami fold his cloth into his bag so he could carry it,’ Tao says. ‘If my drawing stays on the tray, we'll have to pick it up again when we go. That's another chance to touch the wet edge.’"))

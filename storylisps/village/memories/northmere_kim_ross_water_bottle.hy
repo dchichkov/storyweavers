@@ -1,0 +1,3 @@
+(remember "northmere-roar-lead" "northmere-kim-ross-water-bottle" "gita-sen"
+  (when-ending "board-end" "measure-end" "measure-choice" "‘Aled spoke over home at rehearsal,’ Gita says. ‘I nearly cut the word, but trying again let him hear it. I was too quick with his gray shape too. If we compare shapes, we should be clear about what he couldn't see.’")
+  (when-ending "hand-end" "words-end" "words-choice" "‘I held the cue card up through home at rehearsal,’ Gita says. ‘Aled waited and heard the whole word. I want to give his account room too: he saw part of a shape, not someone taking the bottle.’"))

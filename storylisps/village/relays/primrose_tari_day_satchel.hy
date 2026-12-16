@@ -1,0 +1,11 @@
+(relay "primrose-tari-day-satchel" "dovecote-tari-okoro-rim-sponge"
+  :via "board-end"
+  :item "the cloth stick"
+  :detail "A short wooden stick has a small cloth pad at each end."
+  :offer "Will ties a piece of fresh cloth to each end of a short wooden stick. ‘Like our test with the two strips, but you can carry this,’ he says. ‘Press each end for a count of three.’ Tari Day says, ‘And don't say the test found where that water came from.’ Will offers you the stick, and you put it in your pack."
+  :use "Under the porch, Billy says, ‘Once the rain stops, I'll turn the board. If the top looks pale, it should be ready.’ You press one end of the cloth stick against the rain-wet board for three counts, then the other against a dry patch of porch wall for the same count. You show Billy the dark and pale cloth and explain Will's comparison. ‘I'll test both faces before using the board,’ Billy says. You give him the stick. ‘Once the cloth is dry,’ he adds."
+  :result "Billy added a test of both board faces to his plan and received the cloth stick."
+  :question "What test did Billy add to his plan for the board?"
+  :before "Billy had not added a test of both board faces to his plan."
+  :after "Billy planned to test both faces with the dry cloth ends before using the board."
+  :leave "billy-dean")

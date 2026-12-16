@@ -1,0 +1,11 @@
+(relay "dovecote-game" "gorsewell-dove-sound"
+  :via "pad-end"
+  :item "the two-square clicker"
+  :detail "A wooden spring clip clicks when squeezed, with two squares marked on one side and home marked on the other."
+  :offer "Back on Dove Street, you make a wooden spring clip from your own supplies. In the hall, Ivo called ‘done’ while Jo was still choosing a counter; Jo said, ‘I wasn't moving that one yet.’ You mark two squares on one side of the clip and home on the other, then slip it into your pack to test how easily a sound can be mistaken for a finished turn."
+  :use "Beside the padded dish, you tell Jemal how Ivo mistook Jo's choosing for a finished move. You squeeze the clicker once with the squares up and once with home up, keeping both sides out of Jemal's view. ‘Both finished?’ Jemal guesses. You show him the marks: squares for choosing, home for done. Kit says, ‘They sound the same to me.’ Jemal says, ‘Then I'll ask which side is up before I count a click as a finished turn.’ You hand him the clicker."
+  :result "Jemal decided to ask which side of the clicker was up before counting a click as a finished turn."
+  :question "What did Jemal decide to ask before counting a click as a finished turn?"
+  :before "Jemal had not decided to ask which side of the clicker was up."
+  :after "Jemal decided to ask which side of the clicker was up before counting a click as a finished turn."
+  :leave "jemal-kade")

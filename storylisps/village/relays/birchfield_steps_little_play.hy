@@ -1,0 +1,11 @@
+(relay "birchfield-steps-little-play" "primrose-potting-house-sand-tray-sorting-scoop"
+  :via "tray-end"
+  :item "the two-sound clapper"
+  :detail "Two short wooden strips are joined at the middle, with felt between them at one end and bare wood at the other."
+  :offer "On Birch Walk, you remember Lee raising his hand to show that the practice was separate from the play. ‘The same word, but not the same moment,’ you say. You join two wooden offcuts from your pack at the middle and fit felt between them at one end. Pinching that end makes a soft tap; the bare ends click. The new clapper might help someone tell two moments apart, so you tuck it into your pack."
+  :use "Blythe says, ‘I remember a click when the little one went into the blue tray.’ ‘I remember almost no sound,’ Tari says. You bring out the clapper and click its bare ends, then pinch its felt end. ‘At the play, we said grow in practice and again after both lines. Could your test have two moments too?’ Tari says, ‘The pebble clicked; the seed was quiet! Both were little.’ He tries the two taps. You give him the clapper, and he holds it beside him."
+  :result "Blythe and Tari remembered different moments of the same test, and Tari received the two-sound clapper."
+  :question "Why did Blythe and Tari remember different sounds from the little one test?"
+  :before "They had not yet compared their memories of the sounds from the test."
+  :after "Blythe remembered the pebble making a click, while Tari remembered the seed making almost no sound."
+  :leave "tari-day")

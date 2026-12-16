@@ -1,0 +1,3 @@
+(remember "alderbank-ada-firth-key-ring" "alderbank-dry-rack" "jules-penn"
+  (when-ending "hand-end" "open-end" "open-choice" "‘I nearly trusted the first dark line on Ada's ring. We looked again, and Ada felt the seam for herself,’ Jules says. ‘I don't want to trust how the outside feels and leave the damp part shut in. Ida would have to wait, though.’ Kit says, ‘But the inside needs air.’")
+  (when-ending "tray-end" "shared-end" "shared-choice" "‘I checked Ada's ring against the upright card. The shadow changed when I moved, but the edge stayed closed,’ Jules says. ‘I don't want to call this cloth dry just because the outside feels less wet. If we double it, we'll need to check inside again.’ Ida says, ‘I'd like room for mine too.’"))

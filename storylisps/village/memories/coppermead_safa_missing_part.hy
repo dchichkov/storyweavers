@@ -1,0 +1,3 @@
+(remember "coppermead-number-sieve" "coppermead-safa-missing-part" "zaki-ames"
+  (when-ending "hand-end" "keep-question" "keep-question" "‘Mira sorted the four balls by hand, and we checked both cups,’ Zaki says. ‘I can't check who started the song on my own. If I give my guess as an answer, the family may not hear your question, Safa.’")
+  (when-ending "sieve-end" "tell-with-gap" "tell-with-gap" "Zaki lowers the separate drawing. ‘Mira used the sieve for the four balls, but Ren and Mira still checked both groups. We can't check the order of moving the cups and the song until we ask. If I say I moved the cups before the song, the family might think we know.’"))

@@ -1,0 +1,11 @@
+(relay "maplefold-maple-first-aid-room-waiting-step-grip-mat" "birchfield-counter-two-receipts"
+  :via "finish-hold"
+  :item "the slip board"
+  :detail "A small wooden board has red rubber underneath and a cloth square tied loosely to one corner."
+  :offer "On Maple Drive, Sami fits a new red rubber layer underneath a little wooden board and ties a cloth square to one corner. He tilts it; the cloth slides while the rubber grips his palm. ‘Tao's mat held the board, not his paper,’ he says. ‘Someone else might expect it to hold both.’ The model seems worth carrying. Sami slips it into your pack."
+  :use "At the Side Counter, Noel says, ‘When you're ready, I could lift a board on a grip mat to read the number. That would hold the fold shut.’ You show him Sami's slip board, tilting it until the cloth slides. ‘The mat held Tao's board, not his paper,’ you explain. Tess says, ‘If I choose to show it later, I'll hold my own fold.’ Noel agrees to keep the board flat. You give him the model, and he holds it."
+  :result "Noel and Tess agreed on how to keep her receipt folded if she chooses a later check."
+  :question "What did Noel and Tess agree about a later check after seeing the slip board?"
+  :before "They had not agreed on how to hold Tess's fold during a later check."
+  :after "If Tess chooses a later check, she will hold her own fold and Noel will keep the board flat."
+  :leave "noel-kim")

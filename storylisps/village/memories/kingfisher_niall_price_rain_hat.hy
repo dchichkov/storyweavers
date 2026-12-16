@@ -1,0 +1,3 @@
+(remember "kingfisher-leat-road-lifeguard-shed-practice-step-grip-mat" "kingfisher-niall-price-rain-hat" "zora-fay"
+  (when-ending "hand-end" "wear-end" "choose-wear" "‘I thought my sign would make Vik laugh, but he waited instead of helping,’ Zora says. ‘I don't want you waiting for my sake, Niall. Would you rather go on now, or stay here a little?’")
+  (when-ending "foot-end" "board-end" "choose-board" "Zora draws her hand back. ‘Vik folded my sign after guiding my foot onto the mat. Its arrow had made him think he should wait instead of helping. Niall, the space beside my sheet isn't an instruction; I don't want you standing here for my sake.’"))

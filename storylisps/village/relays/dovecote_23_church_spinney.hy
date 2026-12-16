@@ -1,0 +1,11 @@
+(relay "dovecote-23-church-spinney" "maplefold-tom-soto-pocket-tin"
+  :via "button-end"
+  :item "the porch and corner cloth"
+  :detail "The soft cloth has a stitched street corner on its blue side and a stitched porch rail on its white side."
+  :offer "On Church Spinney, Nell stitches two meeting roads onto the blue side of a new soft cloth and a porch rail onto the white side. ‘Which side is the porch?’ she asks Ivo. He points to the blue. ‘I guessed again,’ he says when she turns it over. ‘Blue can catch an eye, but it can't name a place,’ Nell says. You hold your pack open, and she slips the cloth inside for you to share."
+  :use "You spread the cloth blue side up and tell Ray how Em called porch but Ivo heard corner over a cart. ‘Blue means porch, then?’ Ray asks. You turn the cloth over to show the stitched rail, then trace the corner on the blue side. Ray laughs. ‘When I tell Moss the seeds are late, I'll ask which packet they think I mean, too.’ You give him the cloth, and he holds it with the porch showing."
+  :result "Ray decided to check which packet Moss understood to be late, and received the porch and corner cloth."
+  :question "What did Ray decide to ask Moss when he told them about the late seeds?"
+  :before "Ray had offered to tell Moss the seeds were late, but had not decided to check which packet they understood him to mean."
+  :after "Ray decided to ask which packet Moss thought he meant."
+  :leave "ray-soto")

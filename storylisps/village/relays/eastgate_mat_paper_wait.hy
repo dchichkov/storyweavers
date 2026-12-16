@@ -1,0 +1,11 @@
+(relay "eastgate-mat-paper-wait" "alderbank-delivery"
+  :via "two-finished"
+  :item "the raised-corner cloth"
+  :detail "A small cloth mat has one corner stitched up and a red dot underneath its far edge."
+  :offer "On Market Walk, you think of Ciro lifting one corner of his damp picture. The corner rose, but the rest stayed against the damp place; he wanted to choose before trying it. From your own cloth and thread, you stitch a small mat with one corner raised and a red dot underneath the far edge. You put it in your pack."
+  :use "You lift the raised corner of the mat. ‘Nothing underneath?’ Mara guesses. You turn it over to show the red dot and tell her how Ciro tested one corner of his damp picture. ‘I was going to sit first,’ Salim says. ‘But Ciro couldn’t judge the rest from one corner. Mara, do you need the bench?’ ‘Yes, after both handoffs,’ Mara says. ‘Then take the first rest. I’ll wait standing.’ You hand Mara the cloth. She sits with it beside the count card."
+  :result "Mara received the raised-corner cloth and the first bench rest; Salim waited standing."
+  :question "Who got the next bench rest, and what did Salim give up?"
+  :before "Mara and Salim had not chosen who would take the next bench rest."
+  :after "Mara got the next bench rest, and Salim gave up resting first."
+  :leave "mara-venn")

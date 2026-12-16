@@ -1,0 +1,3 @@
+(remember "northmere-luka-pond-tally-beads" "northmere-luka-turn" "luka-pond"
+  (when-ending "count-end" "finish-passed" "choose-passed" "‘Asha thought my beads counted boats, not passes,’ Luka says. ‘If I pass my turn, I won't know how many times Irma played while I'm away. Irma, will you tell me?’ ‘Yes,’ Irma says. ‘And I'll mark you next.’")
+  (when-ending "return-end" "finish-held" "choose-held" "‘My beads couldn't show whether a boat came back,’ Luka says. ‘This bead can't stop anyone playing while I'm away. Irma, if I save my turn, will you wait even if the door check takes longer?’ ‘Yes,’ Irma says. ‘Your turn can wait.’"))

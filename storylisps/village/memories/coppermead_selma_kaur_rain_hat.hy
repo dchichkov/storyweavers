@@ -1,0 +1,4 @@
+(remember "coppermead-nila-three-places" "coppermead-selma-kaur-rain-hat" "mira-kaur"
+  (when-ending "let-them-try" "edge-end" "choose-edge" "‘You put the hat in the middle of Nila's puzzle, then changed it when the book had to come before it,’ Mira tells you. ‘I don't want us to mark Nila's point and then change it if you choose the other rule. I'll wait.’")
+  (when-ending "tell-one-clue" "retry-end" "choose-retry" "‘Nila gave me the cup clue, and I moved a card before asking for the hat clue,’ Mira says. ‘No clues this time,’ Nila says. ‘No point yet either,’ Mira replies. ‘If I count your throw and the visitor chooses the other rule, we'll have to change the score. I'll wait.’")
+  (when-ending "show-solution" "edge-end" "choose-edge" "‘Selma showed why the book couldn't go at either end, and I checked both clues,’ Mira says. ‘I don't want us to count Nila's throw under one rule and then change the score if you choose the other. I'll leave the stone for now.’"))

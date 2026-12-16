@@ -1,0 +1,3 @@
+(remember "primrose-glass-mark" "primrose-violet-changed-promise" "dian-webb"
+  (when-ending "finish-wipe" "finish-walk" "choose-walk" "‘Must Zo carry the board?’ Ella asks. ‘It’s mine,’ Zo says. Dian says, ‘I wiped a line off a cover, and it came away on the shop wipe. We don’t need to touch your picture, Zo. You can carry the board if you walk with Ella.’")
+  (when-ending "finish-note" "finish-stay" "choose-stay" "‘Blythe chose to leave a line on a cover for another look,’ Dian says. ‘We hadn’t checked which side it was on. We can look at the circle again without deciding what it means, Zo.’ ‘And I can stay beside you for that,’ Ella says."))

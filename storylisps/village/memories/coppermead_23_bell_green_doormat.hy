@@ -1,0 +1,3 @@
+(remember "coppermead-skip-hay-bowl" "coppermead-23-bell-green-doormat" "june-cope"
+  (when-ending "display-end" "finish-pause" "choose-pause" "June says to you, ‘I asked Selma to help with my bowl, and she came ready to feed Skip. I hadn't made my plan clear. After that slide, I don't want to guess what Lew wants; let's ask if he'd rather wait.’")
+  (when-ending "outline-end" "finish-turn" "choose-turn" "June says to you, ‘Selma didn't want to stand and watch when she came to help with my bowl. She chose to draw around it. Lew's still waiting for his turn after that slide; let's offer to help him play it.’"))

@@ -1,0 +1,3 @@
+(remember "coppermead-lew-cope-rain-hat" "coppermead-pond-watch-hut-reed-steps-location-marker" "lew-cope"
+  (when-ending "board-end" "marker-end" "choose-marker" "‘Not every bit of writing stays easy to read,’ Lew says. ‘Selma's patch covered part of a letter on my welcome. June read it with me, but rain could make the turn on my route disappear altogether.’")
+  (when-ending "hand-end" "sheet-end" "choose-sheet" "‘Selma spent all afternoon on the letters in my welcome,’ Lew says. ‘I was glad to read them. I’d like our visitor to see the route I drew, too. If you lift the sheet, I’ll have the lid ready.’"))

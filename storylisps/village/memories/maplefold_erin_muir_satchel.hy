@@ -1,0 +1,3 @@
+(remember "maplefold-cobweb-brush" "maplefold-erin-muir-satchel" "sami-park"
+  (when-ending "cart-end" "gallery-end" "choose-gallery" "Sami says, ‘I brought the box for Cobweb to Red Sill so Erin could see how it travels. She left it there while she thought about carrying it home. Taking the card over would bring her near it again, but the note would wait. What do you think?’")
+  (when-ending "visit-end" "aid-end" "choose-aid" "‘Erin came back from Red Sill to see the box so we wouldn't have to lift it again,’ Sami says. ‘She'd have to go back there with the card; the note can go out here before the bell. What do you think?’"))

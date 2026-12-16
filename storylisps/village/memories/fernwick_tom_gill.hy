@@ -1,0 +1,3 @@
+(remember "fernwick-bench-windows" "fernwick-tom-gill" "sam-flint"
+  (when-ending "finish-turns" "first-end" "choose-first" "‘Sam, why count first?’ Tom asks. ‘At West Bench, Mara told me Beth had finished and cleared her board before I made my mark,’ Sam says. ‘Knowing the bench was clear let me start my late turn. If you both know which clean throw came first, that could settle this game today.’")
+  (when-ending "finish-share" "near-end" "choose-near" "‘Beth and I finished together at West Bench after checking that both boards fit,’ Sam says. ‘That check let us share the time.’ ‘So we can both check the line stone?’ Lake asks. ‘Yes,’ Sam says. ‘How close it is to the middle, not when it landed.’"))

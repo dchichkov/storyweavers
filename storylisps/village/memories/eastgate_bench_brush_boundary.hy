@@ -1,0 +1,3 @@
+(remember "eastgate-bench-game" "eastgate-bench-brush-boundary" "nia-gray"
+  (when-ending "side-end" "finish-full" "choose-full" "Nia says, ‘Moving my game to the side let Ned sit while I finished my turn. Lia, would you move your bag to the side too? Bina could then clean both patches without brushing beside your open bag.’")
+  (when-ending "pause-end" "finish-part" "choose-part" "Nia says, ‘I wrote down that my second turn was still next when I paused my game for Ned. If the near patch waits, I can mark that it still needs cleaning, so nobody thinks it is clean. Lia, would you rather keep your bag here while Bina cleans the far patch?’"))

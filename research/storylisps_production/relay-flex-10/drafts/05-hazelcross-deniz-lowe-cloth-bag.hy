@@ -1,0 +1,11 @@
+(relay "hazelcross-deniz-lowe-cloth-bag" "kingfisher-fia-boat-return"
+  :via "basin-return"
+  :item "the welcome-early band"
+  :detail "A reversible cloth band is plain outside, with WELCOME EARLY stitched on its inner side."
+  :offer "Oded offers you a new cloth band, turning it inside out to show the stitched words WELCOME EARLY. ‘Pio thought coming early meant moving Deniz's bag,’ he says. ‘The words meant he was welcome to help make the card.’ Pio grins. ‘I like having the first turn to welcome someone.’ Oded turns the band plain-side out again. You accept it as a reminder to ask what help means and slip it into your pack."
+  :use "As Fia holds her boat, you take out the band and shield it from her view. You turn it inside out for Rami and whisper how Pio mistook an early invitation for permission to move a bag. ‘Should I carry Fia's boat next time?’ Rami whispers. ‘Ask her first,’ you say. He turns the band plain-side out. ‘If she comes early next time, I'll surprise her with these words instead.’ You give him the band, and he holds it closed."
+  :result "Rami received the band and decided on a surprise welcome for Fia."
+  :question "What greeting did Rami decide to surprise Fia with if she next arrives early?"
+  :before "Rami had not decided on a surprise greeting for Fia."
+  :after "Rami decided to surprise Fia with WELCOME EARLY if she next arrives early."
+  :leave "rami-saab")

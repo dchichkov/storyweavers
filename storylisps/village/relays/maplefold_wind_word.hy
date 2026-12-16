@@ -1,0 +1,11 @@
+(relay "maplefold-wind-word" "northmere-pond-food-spoon"
+  :via "tray-end"
+  :item "the blue bead screen"
+  :detail "A blue bead is fixed to one face of a little wooden screen and hidden from the other side."
+  :offer "At Elm Turn, Lise makes a little wooden screen with a blue bead fixed to one face. She holds it between Erin and Sami. ‘Erin said blue, but Sami heard only the request for a bag,’ she says. ‘This won't make a gust, but it can show two different views.’ Sami turns the screen and finds the bead. Lise offers it for another telling and slips it into your pack."
+  :use "Beside the tray, you hold the blue bead screen between Orla and Luka, with the bead facing Orla. You tell them how a gust covered the color when Erin asked Sami for the blue bag. ‘I can't see it,’ Luka says. Orla can. ‘I thought you said try it,’ he tells her. ‘I said the ring was wet,’ she replies. They decide to use the screen to show both accounts when they tell the story. You give it to Orla, who holds it between them."
+  :result "Orla and Luka decided to use the blue bead screen to show both accounts of her call, and Orla received it."
+  :question "How did Orla and Luka decide to show their different accounts of her call?"
+  :before "Orla and Luka had not decided how to show their different accounts."
+  :after "They decided to use the blue bead screen to show both accounts."
+  :leave "orla-finn")

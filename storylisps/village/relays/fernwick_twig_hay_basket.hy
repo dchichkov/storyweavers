@@ -1,0 +1,11 @@
+(relay "fernwick-twig-hay-basket" "fernwick-cress-print-room-stamp-desk-location-marker"
+  :via "fold-end"
+  :item "reed jump cage"
+  :detail "A light cotton tail hangs inside a small woven reed cage with an open top."
+  :offer "Sam makes a tiny reed cage and ties a cotton tail inside it. They blow toward the side, and the tail flicks. ‘Like the strip in Twig's basket,’ Lena says. ‘But did the air go through the reeds or over the top?’ Sam smiles. ‘We still can't see it. Would you carry this for someone else to try?’ You hold your pack open, and Sam slips the new cage inside."
+  :use "You say, ‘At Twig's basket, Sam thought air came through the reeds. Lena thought it came over the top. We saw the strip jump, but not the air.’ You blow toward the side of the reed jump cage, and its cotton tail flicks. Ewan looks across the standing sheet. ‘We can't see both sides at once either. A flick can ask me to describe the other side. No need to move or ask aloud.’ He takes the cage, keeping the marker in his other hand."
+  :result "Ewan made a silent request for the other view part of his show and received the reed jump cage."
+  :question "What silent request did Ewan add to his show?"
+  :before "Ewan had not added a silent request to his show."
+  :after "A jump of the cotton tail inside the reed jump cage became a request for the person giving the show to describe the other side."
+  :leave "ewan-knox")

@@ -1,0 +1,11 @@
+(relay "coppermead-key-box-two-cuts" "fernwick-hal-amin"
+  :via "board-end"
+  :item "the two-tail pocket"
+  :detail "A small cloth pocket has a window at its closed end and two strips sewn inside, with their tips together and one tail longer than the other."
+  :offer "On Pond Walk, Safa sews two cloth strips into a new pocket. Their tips meet at the closed end, visible through a little window, but one tail sticks out farther. ‘Like our paper test,’ she says. Zaki turns it over. ‘Someone looking at the tails might tell a different story from someone looking at the tips.’ Safa offers it to you to show both views. As you hold your pack open, she tucks the pocket inside."
+  :use "Beside the board, you turn the pocket so Hal and Mara can see both ends. ‘Safa made it after our paper test: the tips meet, but one tail is longer.’ Mara says, ‘I thought the wet mark made the notice useless. Could we use this at the reading to tell both parts of the wet test: the ink spread, but the time stayed clear?’ ‘Yes,’ Hal says. ‘Both parts matter.’ You give Mara the pocket, and she holds it ready."
+  :result "Mara and Hal agreed to use the two-tail pocket when telling both parts of the wet test at the reading."
+  :question "What did Mara and Hal agree to use when telling both parts of the wet test at the reading?"
+  :before "Mara and Hal had not agreed to use the two-tail pocket when telling both parts of the wet test."
+  :after "Mara and Hal agreed to use the two-tail pocket when telling both parts of the wet test at the reading."
+  :leave "mara-gill")

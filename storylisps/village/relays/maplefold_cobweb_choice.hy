@@ -1,0 +1,11 @@
+(relay "maplefold-cobweb-choice" "maplefold-measure-clip-picture"
+  :via "finish-copy"
+  :item "the three-knot journey cord"
+  :detail "A short cord has three knots in order, with the middle knot larger than the two end knots."
+  :offer "On Maple Drive, you tie two knots in a fresh length of cord to remember Cobweb. Sami said, ‘Mat, cushion, then mat.’ Two knots leave out the return, so you add a third and make the middle knot larger for the cushion. ‘Three stops in order, but how many moves between them?’ You tuck the cord into your pack."
+  :use "At the Measure Rail, you tell Ray and Mina that Sami saw Cobweb go from mat to cushion and back. ‘How many times did Cobweb move between places then?’ Ray says three; Mina says two. You move a finger along the three knots: twice. You give Ray the cord. ‘We checked two turns on the copy,’ he says. ‘Three knots and two moves! I'll ask the next visitor that question.’"
+  :result "Ray guessed three moves, then received the three-knot journey cord."
+  :question "What did Ray decide to ask the next visitor after counting Cobweb's moves?"
+  :before "Ray had not decided to ask the next visitor how many times Cobweb moved between places during the watched sequence."
+  :after "Ray decided to ask the next visitor how many times Cobweb moved between places during the watched sequence."
+  :leave "ray-soto")

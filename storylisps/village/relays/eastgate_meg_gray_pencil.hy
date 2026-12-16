@@ -1,0 +1,11 @@
+(relay "eastgate-meg-gray-pencil" "eastgate-nia-landing"
+  :via "finish-left"
+  :item "flower cord"
+  :detail "A length of cord is tied into five broad petal shapes around a round middle."
+  :offer "You return to Gravel Cross. Nia wanted a flower with five big petal shapes, but the screen hid the sheet from Meg until it was moved. You tie your own spare cord into five broad petals around a round middle, making a flower that can be held up for someone else to see. You tuck the cord into your pack for another visit."
+  :use "Beside the tray, you hold up the flower cord. ‘Nia asked for five big petals, and I drew them where Meg could see.’ ‘Five passengers for the next trip?’ Bina asks. Nia grins. ‘No, five means an empty boat. The petals fill the flower, so let's leave the boat clear. One petal means a flower passenger.’ ‘All five, please,’ Bina says. ‘I can choose without touching your boat.’ Nia agrees. You give Bina the cord, and she holds it up."
+  :result "Nia made five petals mean an empty boat, and Bina received the cord."
+  :question "What did Nia make five petals mean in the boat game?"
+  :before "Nia had not made five petals mean anything in the boat game."
+  :after "Nia made five petals mean an empty boat."
+  :leave "bina-gray")

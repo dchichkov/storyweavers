@@ -1,0 +1,11 @@
+(relay "coppermead-ren-one-peg" "coppermead-29-copper-way"
+  :via "hand-end"
+  :item "the weighted welcome hoop"
+  :detail "A small wooden hoop has a lump of clay tied to its rim with wool."
+  :offer "On Copper Way, Ren ties a lump of clay to the rim of a new little wooden hoop. ‘A shed hoop needs handing back to me for a check,’ he says. ‘This one can travel as a game.’ He hands it to Jay, who tips it in their palm. ‘Will you try it somewhere?’ Jay asks. You agree, and Jay slips the hoop into your pack."
+  :use "Beside the hedge, Ren still holds the folded welcome. You bring out the little hoop. ‘A shed hoop comes back to me for a check,’ Ren says. ‘Will this one come back too?’ Ula says, ‘I think it'll reach the board. If it comes back, I'll welcome it too.’ You roll it toward the board from beside Ula. The clay rises, then pulls the hoop back to you both before it reaches the board. ‘Welcome back, little hoop!’ Ula says. You pick it up and hand it to her."
+  :result "Ula welcomed the weighted hoop after it rolled back to her."
+  :question "What did Ula welcome after guessing it would reach the board?"
+  :before "Ula had not yet guessed the weighted hoop would reach the board or welcomed it."
+  :after "Ula welcomed the weighted hoop after it rolled back instead of reaching the board."
+  :leave "ula-dunn")

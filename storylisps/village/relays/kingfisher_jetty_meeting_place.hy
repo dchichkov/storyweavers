@@ -1,0 +1,11 @@
+(relay "kingfisher-jetty-meeting-place" "hazelcross-tin-marker-place"
+  :via "finish-return"
+  :item "the two-place grass loop"
+  :detail "Two linked grass loops, one long and one short, can be held apart or brought together."
+  :offer "You twist fresh grass on Kingfisher Way into two linked loops: a long one for the jetty seat and a short one for the clear place on the way. Rami agreed to either meeting place, but someone still had to walk so the family would not wait apart. The loops catch on your pack flap; you tuck them inside."
+  :use "Beside the cafe table, you hold the loops apart. ‘Fia and Beni were at the jetty and Rami was on the way. He agreed to either place, but someone had to walk so they could meet.’ You bring the loops together. ‘Could a visitor miss the tin if it moves again?’ Oded says, ‘Yes, if the marker stays behind. I'll check the tin before sending the next visitor to its marker.’ You give Oded the loops; he holds them apart."
+  :result "Oded agreed to check the tin before sending the next visitor to its marker."
+  :question "What did Oded agree to do before sending the next visitor to the cafe tin's marker?"
+  :before "Oded had not agreed to check the tin before sending the next visitor to its marker."
+  :after "Oded agreed to check the tin before sending the next visitor to its marker."
+  :leave "oded-lowe")

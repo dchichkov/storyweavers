@@ -1,0 +1,4 @@
+(remember "primrose-ella-a-favor-later" "primrose-will-day-paint-comb" "dian-webb"
+  (when-ending "help-now" "dots-end" "choose-dots" "‘When Zo and Ella tried the carry, Zo waited for Ella to say she had the handle before letting go,’ Dian says. ‘I’d like a gap between taps too, so I can answer in my own time.’")
+  (when-ending "help-later" "line-end" "choose-line" "Dian says, ‘Zo promised to tell Ella if the story ran late, so she wouldn’t be left waiting. If we try the long sound and I miss the start, I’ll say so. You won’t have to guess.’")
+  (when-ending "ella-manages" "dots-end" "choose-dots" "‘A test first,’ Dian says. ‘Ella took two steps with the lighter bag before choosing to carry it herself. I want to hear the cue before anyone decides what I can manage.’ Will says, ‘Even if it takes another try?’ ‘Especially then.’"))

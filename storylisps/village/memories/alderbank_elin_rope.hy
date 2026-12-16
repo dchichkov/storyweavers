@@ -1,0 +1,3 @@
+(remember "alderbank-21-miller-row-doormat" "alderbank-elin-rope" "elin-venn"
+  (when-ending "mat-end" "shape-end" "shape-choice" "Elin says, ‘I guessed the first quiet tap was paving, but Mara got both mat taps right. I'd like to make a place we can see, instead of guessing where a sound came from. Rafi, would you rather choose a place inside or follow the line?’")
+  (when-ending "paving-end" "trail-end" "trail-choice" "‘Mara nearly answered after one paving click, but I asked her to wait for the second,’ Elin tells Rafi. ‘I liked being the caller while she listened. If you choose the trail, I can help you follow it. Which game would you like?’"))

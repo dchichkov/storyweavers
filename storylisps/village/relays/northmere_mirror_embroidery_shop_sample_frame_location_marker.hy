@@ -1,0 +1,11 @@
+(relay "northmere-mirror-embroidery-shop-sample-frame-location-marker" "northmere-shale-rehearsal"
+  :via "finish-separate"
+  :item "the little ringing lid"
+  :detail "A new little tin lid hangs from a cord and rings when tapped."
+  :offer "At Dock Leaf, Bryn ties a new little tin lid to a cord and taps it. It rings as it hangs. ‘The other lid covered the end of Nell's boat line,’ they say. ‘This one might remind someone to give a sound its own place.’ Nell listens until it fades. ‘It takes longer than it looks,’ she says. Bryn offers you the little lid, and slips it into your pack."
+  :use "After Bea and Bryn keep their group version, you show Bea the little ringing lid. Bryn tells her how the other lid covered the end of Nell's boat line. ‘My hello will outlast that little ring,’ Bea says. You hold the cord and tap the lid. Bea says hello, but the ring goes on after she finishes. ‘I was wrong! Let's wait for it before your hand goes up.’ ‘I'll wait,’ Bryn says. You give Bea the lid, and she holds it by the cord."
+  :result "Bea predicted her hello would outlast the little ring, but finished first. She received the little ringing lid for a new pause before Bryn's cue."
+  :question "What happened when Bea predicted her hello would outlast the little ring?"
+  :before "Bea had not yet predicted that her hello would outlast the little ring."
+  :after "Bea finished hello before the ring went quiet, so her prediction was wrong."
+  :leave "bea-cruz")

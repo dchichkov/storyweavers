@@ -1,0 +1,3 @@
+(remember "gorsewell-laundry-wash-sink-location-marker" "gorsewell-jemal-kade-gloves" "eva-piper"
+  (when-ending "window-end" "table-end" "choose-table" "‘Osman missed Ott's welcome on the paving and scuffed its edge,’ Eva says. ‘You put it on the window ledge, and he could read the whole word. This strip was easy to miss too. I'd like a better view before we touch it.’")
+  (when-ending "hand-end" "hand-end" "choose-hand" "‘Osman kept Ott's welcome in his hand, clear of the paving where his boot scuffed it,’ Eva says. ‘Jemal, once we free the wool, you could keep your gloves with you, away from the board. I don't want them to catch again.’"))

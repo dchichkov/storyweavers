@@ -1,0 +1,3 @@
+(remember "birchfield-naji-hess-notebook" "birchfield-crate-room-space" "mae-cole"
+  (when-ending "bridge-end" "finish-far" "choose-far" "Iona asks, ‘Is a way past enough, Mae?’ Mae says, ‘At the game, Naji thought Erin's bridge move left no way past. There was only a little space, and Erin hadn't noticed it either. I don't want to look for a way around the crate each time. Keeping the near place free would give me more room.’")
+  (when-ending "corner-end" "finish-near" "choose-near" "‘Does the longer walk matter?’ Iona asks. Mae says, ‘Naji counted the spaces to Erin's corner and couldn't reach the stone in one turn. I have to fetch this crate myself; I'd rather not add steps every time.’"))

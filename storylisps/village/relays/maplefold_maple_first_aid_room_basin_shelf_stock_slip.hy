@@ -1,0 +1,11 @@
+(relay "maplefold-maple-first-aid-room-basin-shelf-stock-slip" "coppermead-hush-feed-scoop"
+  :via "stand-end"
+  :item "Tao's breath flag"
+  :detail "A narrow cloth tail is tied to a small wooden stick."
+  :offer "Tao knots a narrow cloth tail to a new stick. He gives it the small breath that moved the test strip on the dry board; the tail lifts. ‘The wet end stayed, though,’ he says. ‘This can show where a breath goes when something else refuses to move.’ Sami asks, ‘Even a little breath?’ Tao tries again. You hold your pack open, and Tao tucks the flag inside for another test."
+  :use "Nila holds the catch dish and looks at the wet grain. ‘I'll clear it without sending it at the scoop. A breath might do it.’ Remembering Tao's test, you hold the flag between the wet dish and the stand. Nila blows; the grain stays, but the tail points toward the scoop. ‘So dry grain might go that way,’ she says. ‘I'll wait for it to dry, then tilt it into the catch dish instead.’ You give Ravi the flag; he holds it beside him."
+  :result "Nila chose to let the grain dry and tilt it into the catch dish rather than blow it toward the scoop."
+  :question "How did Nila decide to clear the grain without sending it toward the scoop?"
+  :before "Nila had not decided how to clear the grain without sending it toward the scoop."
+  :after "Nila decided to let the grain dry and tilt it into the catch dish instead of blowing it."
+  :leave "ravi-kaur")

@@ -1,0 +1,3 @@
+(remember "primrose-farah-bakr-rain-hat" "primrose-farah-bakr-pocket-ruler" "tariq-bakr"
+  (when-ending "ferry-end" "finish-island" "choose-island" "‘You called the far side in our ferry game,’ Tariq says to you. ‘I called land ahead, but Farah's hat stayed on the tray. Could this captain reach land instead of just calling it out?’ ‘If you choose the island,’ Sacha says, ‘we can hear what he has to say there.’")
+  (when-ending "shop-end" "finish-hat" "choose-hat" "‘In our shop game, Farah's hat was the roof,’ Tariq tells Sacha. ‘A duck bought the drop for a puddle. Could the captain have a hat shop?’ ‘If you choose the hat,’ Sacha says to you, ‘he might find a new job.’"))

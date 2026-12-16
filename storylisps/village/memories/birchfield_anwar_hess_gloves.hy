@@ -1,0 +1,3 @@
+(remember "birchfield-anwar-hess-pocket-tin" "birchfield-anwar-hess-gloves" "anwar-hess"
+  (when-ending "quiet-end" "hill-end" "choose-hill" "Anwar says, ‘Naji told Mae she could make a big sound when he was ready to read. My king has a loud voice, too. I’d better let the boat have a say.’ Erin says, ‘What would you like him to do?’")
+  (when-ending "call-end" "harbor-end" "choose-harbor" "Anwar says, ‘Naji chose Mae’s call so anyone else could ask about the paper. Then he asked me to wait with my tin closed while he got ready. Would my king wait for his boat to answer?’ Erin says, ‘What do you think?’"))

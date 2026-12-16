@@ -1,0 +1,11 @@
+(relay "hazelcross-pio-kish-pocket-ruler" "hazelcross-paddock-lodge-gate-seat-gate-pin"
+  :via "pin-end"
+  :item "the gap sticks"
+  :detail "Two sticks as long as Pio's pocket ruler are joined end to end by a cord that reaches the middle notch on either stick."
+  :offer "Pio holds his pocket ruler beside two new wooden sticks while Aki checks their ends. Each stick matches the ruler, and each has a notch halfway along it. Aki ties them together with a cord as long as half a stick. ‘Can a gap pretend to be another ruler?’ they ask. Pio offers you the joined sticks to try elsewhere. Aki folds them together and slips them into your pack."
+  :use "Beside the counter, you stretch the gap sticks end to end. ‘I think that's three ruler lengths,’ Aki says. ‘If it is, Pio must bow to the card. Otherwise I will.’ You lay the cord against a stick: it reaches only the middle notch. ‘Two ruler lengths and half a gap?’ Pio asks. ‘Two ruler lengths and half a ruler,’ Aki says, and bows to the afternoon card. You give Aki the gap sticks, and they take them by the cord."
+  :result "Aki bowed to the card after their guess about the length of the gap sticks was wrong."
+  :question "What did Aki do after guessing the length of the gap sticks?"
+  :before "Aki had not guessed the length of the gap sticks."
+  :after "Aki bowed to the afternoon card after their guess was wrong."
+  :leave "aki-kish")

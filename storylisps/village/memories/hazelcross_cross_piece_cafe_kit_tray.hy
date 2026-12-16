@@ -1,0 +1,3 @@
+(remember "hazelcross-tea-choice" "hazelcross-cross-piece-cafe-kit-tray" "oded-lowe"
+  (when-ending "finish-first" "advance-end" "choose-advance" "Oded says, ‘Rosa chose mint after we read both labels. I checked that apple was still sealed. Deniz asked Rosa before opening her packet; I want to choose what happens to my turn too. What do you suggest?’")
+  (when-ending "finish-second" "reset-end" "choose-reset" "‘I thought opening both tea packets would help Rosa choose,’ Oded says, ‘but she said the labels were enough. She chose apple, and I checked that mint stayed sealed. Maybe I don't have to move blue just because it's my turn. What else could we do?’"))

@@ -1,0 +1,11 @@
+(relay "hazelcross-cloth-choices" "coppermead-desk-two-pieces"
+  :via "finish-fold"
+  :item "blue corner loop"
+  :detail "A small blue cloth corner is stitched to a broad tan band made into a loop and can be tucked underneath the band."
+  :offer "While Ruth talks with Huw, Lena makes a loop from a new broad tan cloth band, stitches a small blue cloth corner to it and tucks the corner under the band. ‘Blue made a neat turn on our practice corner; tan stayed flat across the broad side. This band can hide the turn. What is under it, Ruth?’ ‘Paper?’ Ruth says. ‘Cloth!’ Lena shows her and gives you the blue corner loop for another game."
+  :use "You tell Zaki how blue turned neatly and tan stayed flat in the bindery tests, and show him the tucked corner of the blue corner loop without letting Safa see it. ‘What is hidden?’ you ask. ‘Paper?’ Safa guesses. You unfold the blue corner. ‘Cloth! Zaki, will you check the hidden corner before each guess when we play with other people? Then nobody can change the answer.’ ‘I will,’ Zaki says. You give Safa the loop."
+  :result "Safa received the blue corner loop, and Zaki agreed to check its hidden corner before each guess."
+  :question "What did Zaki agree to check before each guess in Safa's new game?"
+  :before "Zaki had not agreed to check the blue corner loop before each guess."
+  :after "Zaki agreed to check the hidden blue corner of the loop before each guess."
+  :leave "safa-ames")

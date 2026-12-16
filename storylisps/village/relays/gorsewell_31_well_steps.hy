@@ -1,0 +1,11 @@
+(relay "gorsewell-31-well-steps" "maplefold-sami-park-satchel"
+  :via "quiet-end"
+  :item "the snail curl"
+  :detail "A dark rubber cord holds a curl, with two pointed ends like a snail's eyes."
+  :offer "Enid bends a fresh rubber cord into a dark curl, leaving two pointed ends standing up. ‘I thought Jemal's paper snail was real,’ she says. ‘Could this one fool anyone?’ Lou peers at it. ‘From here, perhaps.’ Enid offers you the curl for trying the mistake somewhere else. When you hold your pack open, she slips it inside."
+  :use "Beside the tray, you set the snail curl on the paving. ‘Mind the snail,’ Tao says, drawing back his foot. You lift the cord by its pointed ends and tell him how Enid mistook Jemal's paper snail for a real one. Lise laughs. ‘Could we ask the next reader to guess before coming close?’ Tao agrees, and you give her the curl. She holds it ready while Sami watches the bend."
+  :result "Tao and Lise decided to offer the next reader a snail guessing game, and Lise received the snail curl."
+  :question "What game did Tao and Lise decide to offer the next reader?"
+  :before "Tao and Lise had not decided to offer the next reader a snail guessing game."
+  :after "Tao and Lise decided to ask the next reader to guess whether the snail curl was a real snail before coming close."
+  :leave "lise-clay")

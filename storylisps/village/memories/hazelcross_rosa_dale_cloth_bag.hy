@@ -1,0 +1,3 @@
+(remember "hazelcross-clock-lane-fitting-shop-loan-shelf-stock-slip" "hazelcross-rosa-dale-cloth-bag" "femi-blake"
+  (when-ending "count-end" "map-end" "choose-map" "‘You pointed as Rosa counted the shelf pieces, and she nearly counted one end twice,’ Femi says. ‘I don't want a map that sends someone over the same line twice when they're trying to reach the dot.’")
+  (when-ending "sheet-end" "game-end" "choose-game" "‘Inez found the line she needed when she tested my guide before the clock,’ Femi says. ‘If we'd left it on the wrong side, she would have been looking the wrong way. This time, the wrong way could be the game. I like that, Inez.’"))

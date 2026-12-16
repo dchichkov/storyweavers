@@ -1,0 +1,11 @@
+(relay "northmere-luka-pond-pencil" "hazelcross-aki-kish-rain-hat"
+  :via "carry-end"
+  :item "the quiet beat bell"
+  :detail "The little bell has a soft clapper that makes a quiet beat against its rim."
+  :offer "At Basin Edge, Aled offers you a new little bell. Its soft clapper taps the rim without a loud ring. ‘I called about Luka's note before asking him,’ he says. ‘This might remind someone to leave the next sound to another voice.’ Luka tries a quiet beat and smiles. Aled slips the bell into your pack, and you thank him."
+  :use "Near Pio, you tap the bell and tell him how Aled called that Luka had a note and nearly read it to the street. Luka stopped him and chose what people could hear. ‘I don't want to rush Aki either,’ Pio says. ‘Hana, would you ask Aki for a quiet song when they're ready? I'll wait.’ ‘Yes,’ Hana says. You give Pio the bell, and he holds it."
+  :result "Pio gave Hana the next turn to ask Aki for a quiet song and received the quiet beat bell."
+  :question "What did Pio give Hana the next turn to ask Aki for?"
+  :before "Pio had not given Hana the next turn to ask Aki for a quiet song."
+  :after "Pio gave Hana the next turn to ask Aki for a quiet song."
+  :leave "pio-kish")

@@ -1,0 +1,3 @@
+(remember "hazelcross-hana-kish-gloves" "hazelcross-pio-kish-pocket-tin" "aki-kish"
+  (when-ending "flat-end" "tin-end" "choose-tin" "‘Aki, what would help you picture it?’ Pio asks. ‘I thought the board would stop my drawing, but a corner landed on wet paving,’ Aki says. ‘I could see the mark when it was flat in the tray. Tell me where the tin stopped, and how far the paper went, too.’")
+  (when-ending "roll-end" "strip-end" "choose-strip" "‘What part would you like to hear?’ Huw asks. ‘When I tipped the board, a corner of my drawing landed on wet paving,’ Aki says. ‘You and I rolled it loosely for the tube after that. I'd like to hear how far the paper went, as well as where the tin stopped.’"))

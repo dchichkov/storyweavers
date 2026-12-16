@@ -1,0 +1,11 @@
+(relay "fernwick-annex-shadow-size" "fernwick-school-annex-projects-shelf-stock-slip"
+  :via "board-end"
+  :item "the shadow hinge"
+  :detail "A small lamp and screen stay fixed on a frame while a hinged arm carries a bead between them."
+  :offer "On Fern Road, you make a small frame from your own supplies, with a lamp and screen fixed at the ends and a bead on a hinged arm. Mara suggested moving only the shape while the light and screen stayed put. This frame lets someone try the same comparison by swinging the bead nearer either end. You put the shadow hinge in your pack."
+  :use "Beside the board, you show Lena the shadow hinge. She chooses the lamp for the larger shadow. ‘I'll choose the screen for our game,’ you say, ‘though I saw the larger shadow near the light before.’ You swing the bead between the positions. Lena wins. ‘Five shadows!’ you say. ‘No, that was my count,’ Lena says. ‘Sorry, shadow,’ you say. You give Lena the hinge. She holds it up. ‘It accepts, but only at the larger size.’"
+  :result "Lena won the shadow game and received the shadow hinge."
+  :question "What happened when Lena chose the lamp for the larger shadow?"
+  :before "Lena had not chosen a place for the larger shadow on the shadow hinge."
+  :after "Lena won when the bead cast a larger shadow near the lamp, and you said sorry to the shadow."
+  :leave "lena-amin")

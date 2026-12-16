@@ -1,0 +1,11 @@
+(relay "dovecote-checking-table" "fernwick-label-name"
+  :via "finish-cover"
+  :item "cloth with two pockets"
+  :detail "A soft cloth has two similar pockets, one stitched with Cora's name and the other left blank."
+  :offer "At Stone Arch, Em sews two similar pockets onto a new cloth, with the name Cora on only one. ‘The paper was so similar, we had to check each parcel,’ she says. ‘Would you carry this to show someone why?’ Cora says, ‘The blank pocket still doesn't tell us the other name.’ Em folds the cloth and tucks it into your pack."
+  :use "At the Label Drawer, you show Sam, Hal and Ivy the cloth. ‘One parcel named Cora, but the other had no name, though the paper was similar. Em checked each one.’ Sam says, ‘Then a matching title may not be enough either.’ Ivy says, ‘Hal, you go next.’ Hal asks, ‘Sam, for each matching title, will you check the boat and house separately with Ivy too?’ ‘Yes,’ says Sam. You give Hal the cloth; he holds both pockets open."
+  :result "Ivy gave Hal the next turn, and Sam agreed to check the boat and house separately with Ivy for each matching title."
+  :question "Who got the next turn, and what did Hal ask Sam to check for each matching title?"
+  :before "Ivy had not given Hal the next turn, and Hal had not asked Sam to check the boat and house separately for each matching title."
+  :after "Ivy gave Hal the next turn, and Hal asked Sam to check the boat and house separately with Ivy for each matching title."
+  :leave "hal-amin")

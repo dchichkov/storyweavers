@@ -1,0 +1,3 @@
+(remember "gorsewell-haw-lane-lunch-room-chair-bay-location-marker" "gorsewell-kiran-boat" "kiran-patel"
+  (when-ending "counter-end" "name-end" "name-choice" "‘Meera, I was sure a tap meant the marker had landed, but it was the screen,’ Kiran says. ‘I don't want us guessing which end the other means. The door is clear from both sides, so why not name the end by it?’")
+  (when-ending "tray-end" "same-end" "same-choice" "Kiran says, ‘I thought the marker would make one sound, but watching showed me where the second clack came from. Could we stand together, Meera, and use left from the same side? Then we would both see the boat the same way.’"))

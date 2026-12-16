@@ -1,0 +1,3 @@
+(remember "hazelcross-case-marker-view" "hazelcross-ruth-lang-rain-hat" "ruth-lang"
+  (when-ending "finish-panel" "turn-end" "choose-turns" "‘Pio could see the marker once I moved the panel,’ Ruth says. ‘We didn't have to turn the model too. If we take turns here, we can start wiping without folding the card.’ Huw says, ‘I'll leave the holding to you two. I've had my try.’")
+  (when-ending "finish-turn" "support-end" "choose-support" "‘Huw turned the model so Pio could see the marker before placing his strip,’ Ruth says. ‘I want to see where I'm wiping too. That card might keep the cap open for me.’"))

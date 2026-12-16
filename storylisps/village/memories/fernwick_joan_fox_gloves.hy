@@ -1,0 +1,3 @@
+(remember "fernwick-overhang-wait" "fernwick-joan-fox-gloves" "ava-watt"
+  (when-ending "finish-voice" "repair-end" "choose-repair" "‘Ewan heard only one of my two taps, so I brought the closed packet close and told him it was ready,’ Ava says. ‘Joan has already looked at the seam and the strand. Is that enough for now, so she can warm her hands? What do you think?’")
+  (when-ending "finish-watch" "keep-end" "choose-evidence" "Ava asks, ‘Joan, would seeing both together show you enough about the corner?’ She pauses. ‘Ewan saw me close a packet at the hatch, but he still asked whether it was ready. I don't want to assume the strand tells us everything.’"))

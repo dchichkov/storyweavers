@@ -1,0 +1,11 @@
+(relay "dovecote-em-daw" "alderbank-elin-venn-satchel"
+  :via "tapping-end"
+  :item "the flower grip"
+  :detail "A ribbon passes through a slit in a small cloth flower and is sewn at one end so it cannot come out."
+  :offer "Ivo says, ‘I pulled the ribbon and one edge of the sheet landed on the curb. It needed another hand.’ Nell makes a small cloth flower, cuts a slit and threads a new ribbon through it. She sews one end to the flower. ‘Pull the other end,’ she says. You pull; the flower follows. ‘Hold it and try again.’ This time it stays. Nell slips the flower grip into your pack."
+  :use "You pull the ribbon; the flower follows. ‘It needs a second hand,’ you say. Mara holds it while you pull again. ‘Now it stays,’ Elin says. ‘Who wants the next tap?’ Mara and Salim both ask. ‘I’ll give up my turn, Mara, if you pull while I hold the flower,’ you say. Mara agrees. You hold it for her pull, then she taps the clapper and leaves it on the board. You give her the flower grip; she takes it by its edges."
+  :result "Mara got the next tapping turn, and the visitor gave up a turn to hold the flower."
+  :question "Who got the next tapping turn after the flower grip was tried?"
+  :before "Mara and Salim had not been offered that tapping turn."
+  :after "Mara got the next tapping turn instead of Salim."
+  :leave "mara-venn")

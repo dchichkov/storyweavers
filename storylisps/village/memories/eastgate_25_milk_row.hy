@@ -1,0 +1,3 @@
+(remember "eastgate-cob-lead" "eastgate-25-milk-row" "enzo-lane"
+  (when-ending "old-finish" "public-end" "choose-public" "‘Mel, when you tried red, I could tell you blue came first,’ Enzo says. ‘I can't tell everyone who heard my guess about your house, because I don't know who they are. A notice might reach them. What do you think?’")
+  (when-ending "new-finish" "quiet-end" "choose-quiet" "‘At the game, you made me want to move the piece again, Mel. This time I'll wait for you to call the finish,’ Enzo says. ‘I can tell the neighbor I spoke to without putting a notice about your home on the stand. What do you think?’"))

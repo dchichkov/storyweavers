@@ -1,0 +1,3 @@
+(remember "dovecote-tile" "dovecote-pear-tree-kiln-cooling-table-place-marker" "hamid-reed"
+  (when-ending "show-pair" "game-end" "choose-game" "Hamid says, ‘When Nell tried the comparison, she found the line on the rubbing and the pale patch on the tile herself. A game could let Tari find the way for herself, too, even if I do like a clear map.’ Tari laughs. ‘I might make the road go backward again!’")
+  (when-ending "send-card" "map-end" "choose-map" "Hamid says, ‘The card Nell made said the tile had a pale patch without saying what caused it. I don't want our drawing to send Tari the wrong way, either. A clear map could show the bend from her side.’ Tari laughs. ‘I don't want to make the road go backward twice.’"))

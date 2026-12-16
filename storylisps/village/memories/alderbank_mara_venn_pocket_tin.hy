@@ -1,0 +1,3 @@
+(remember "alderbank-mara-venn-dough-card" "alderbank-mara-venn-pocket-tin" "mina-dari"
+  (when-ending "old-end" "ring-end" "choose-ring" "‘Would touching the ring count, Mina?’ Salim asks. Mina says, ‘My counter touched the line in the game with Elin, but it didn't count, and Elin won two to one. I want the circle all the way inside the ring, so we know what counts. But you choose the target.’")
+  (when-ending "touch-end" "tin-end" "choose-tin" "Mara asks, ‘Would the circle have to drop into the tin, Mina?’ Mina says, ‘Touching made my game with Elin a tie, and I won because my counter was nearer the line. This time I want the circle to drop inside the tin. You pick which target.’"))

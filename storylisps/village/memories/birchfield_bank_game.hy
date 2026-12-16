@@ -1,0 +1,3 @@
+(remember "birchfield-claim-token" "birchfield-bank-game" "noel-kim"
+  (when-ending "finish-token" "finish-sound" "choose-sound" "Noel says, ‘Anwar and I checked a parcel mark even though I lent him the store token for his claim. I don’t want to guess what the visitor will hear, either. Erin, could you and Naji try a listening game that lets the visitor answer?’")
+  (when-ending "finish-card" "finish-shape" "choose-shape" "‘Square again?’ Ari asks. Noel says, ‘I wrote a card for Anwar with the mark of one parcel. The two looked alike, so guessing by size could have sent the wrong one away. Erin, could you and Naji try a looking game that lets the visitor name a shape they see?’"))

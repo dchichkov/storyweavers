@@ -1,0 +1,3 @@
+(remember "kingfisher-tara-crow-cloth-bag" "kingfisher-tara-crow-water-bottle" "tara-crow"
+  (when-ending "balance-end" "weight-end" "choose-weight" "‘That red square stayed on the cup for three breaths, but its corner kept moving in the air,’ Tara says. ‘This sheet is lifting too. Liv, my bottle can hold it still for reading, if that helps.’")
+  (when-ending "sort-end" "fold-end" "choose-fold" "Tara says, ‘I brought the paper shapes in my bag to keep them flat. The red square stayed there while we sorted the blue triangles. Liv, a fold would make this sheet easier to carry, as long as the words stay clear.’"))

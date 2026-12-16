@@ -1,0 +1,3 @@
+(remember "gorsewell-pecan-rest" "gorsewell-care" "kit-hart"
+  (when-ending "finish-rest" "lou-returned" "lou-plan" "‘When Pecan rested, Lou checked on the cat and told me what they saw,’ Kit says. ‘If Lou checks Pompom, I could hear Dev’s tool explanation now and learn what Lou finds afterward. Or should I go with Lou and see for myself?’")
+  (when-ending "finish-offer" "together-returned" "together-plan" "‘When Lou brushed Pecan, I waited outside and heard what happened from Lou,’ Kit says. ‘This time I’d like to see Pompom’s basket for myself and help write what we find. But I want to hear about Dev’s tool too. What do you think?’"))

@@ -1,0 +1,11 @@
+(relay "coppermead-ren-tan-pencil" "gorsewell-enid-pike-gloves"
+  :via "quiet-end"
+  :item "the two-line cloth flap"
+  :detail "A small cloth flap has a blue line and dark mark inside, another blue line on its backing, and a dark mark outside away from the fold."
+  :offer "On Copper Way, Mika brings out a new cloth flap stitched to a backing. Ren draws a blue line inside the flap and another on the backing, then makes a dark mark beside the inside line and one outside, away from the fold. Mika closes it over the first mark. ‘Like our samples,’ they say. ‘Someone might need to see the difference.’ Ren tucks the flap into your pack, leaving his pencil in his own hand."
+  :use "Lou keeps the scrap in their closed hand. You open the cloth flap, showing the blue line inside and the line on its backing. ‘Two blue lines, but not the same line,’ Lou says. ‘I saw blue before the cart, but that doesn't tell me if this scrap is the same bit. It might be.’ Jemal agrees to repeat that uncertainty when he asks around. You give Lou the flap; they hold it in their free hand."
+  :result "Lou added uncertainty about the earlier sighting, and Jemal agreed to repeat it."
+  :question "What did Lou and Jemal agree to say about Lou's earlier sighting?"
+  :before "Lou had said they would describe a blue scrap found on Well Steps; Jemal had approved."
+  :after "Lou and Jemal agreed to say that the scrap might be what Lou saw before the cart, but they could not know."
+  :leave "lou-hart")

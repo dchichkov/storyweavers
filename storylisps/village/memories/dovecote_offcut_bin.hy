@@ -1,0 +1,3 @@
+(remember "dovecote-miter-compare" "dovecote-offcut-bin" "billy-dean"
+  (when-ending "finish-tight" "rests-end" "rests-choice" "‘Billy, would separate rests be a waste?’ Tari asks. ‘The paper went into the second corner, so we used the first for your picture and kept the second for the gap check,’ Billy says. ‘Here each piece might hold a card, but we'd need to test them.’")
+  (when-ending "finish-fixed" "wait-end" "wait-choice" "‘Billy, could clearing help here, like it did at the second corner?’ Edna asks. ‘I took a scrap from that join, and Tari checked it again,’ Billy says. ‘The paper stopped, but clearing won't make these different lengths match.’"))

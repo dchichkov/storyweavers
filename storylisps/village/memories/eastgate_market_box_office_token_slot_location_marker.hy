@@ -1,0 +1,3 @@
+(remember "eastgate-ned-lloyd" "eastgate-market-box-office-token-slot-location-marker" "jem-nash"
+  (when-ending "turns-end" "high-end" "predict-board" "‘When you held the seed sign, Ned, I stepped back and read both words,’ Jem says. ‘If I can see the red from the approach, you won't have to wait here to tell me which parcel is yours.’")
+  (when-ending "support-end" "low-end" "predict-tray" "Jem asks, ‘Could the red stay clear beside the parcel, Ned? The folded card held the seed sign open without covering its words. If I can see the marker, you won't have to wait while I sort the brown things.’"))

@@ -1,0 +1,3 @@
+(remember "hazelcross-costume-clip-stop" "hazelcross-inez-vega-cloth-bag" "lena-vega"
+  (when-ending "finish-flat" "tray-end" "choose-tray" "‘A flat place gave Deniz room to compare my panel without the clip,’ Lena tells Inez. ‘They made one mark on the card, not the cloth. The tray could give you room too, if you want both hands free. What do you think?’")
+  (when-ending "finish-stop" "hand-end" "choose-hand" "Santi taps the tray again. ‘It's louder than I am,’ Lena says. ‘When I ended my costume work, Deniz left the result card blank and I put my panel in my bag. I got to choose what happened to my panel; you get to choose what happens to your bag, Inez. We can move the tray.’"))

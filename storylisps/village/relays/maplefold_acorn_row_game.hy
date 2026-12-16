@@ -1,0 +1,11 @@
+(relay "maplefold-acorn-row-game" "eastgate-sprig"
+  :via "wait-finished"
+  :item "the one-line cord"
+  :detail "A long cord has one short red stitch near one end and an unmarked length beyond it."
+  :offer "On Acorn Row, Sami offers you a new cord with one short red stitch near an end. ‘It isn't Rin's drawing,’ Sami says. ‘It reminds me that one line can leave room, and that waiting to make the first line together is different.’ Rin runs a finger along the unmarked length. ‘Someone might make a different pattern with it.’ Sami slips the cord into your pack for the road."
+  :use "Meg is holding Nia's finished drawing when you stretch out the one-line cord. You explain Sami's stitch and Rin's two possible plans. ‘Let's promise to start a pattern together,’ Nia says. She suggests they each tie a knot, but Meg cannot tie one alone while holding the picture. Instead, each uses one free hand to help tie a single knot in the unmarked length. You give Meg the cord; she holds it alongside the drawing."
+  :result "Nia and Meg began a cord pattern together with a single shared knot."
+  :question "How did Nia and Meg begin their cord pattern together?"
+  :before "Nia and Meg had not begun a cord pattern together."
+  :after "Nia and Meg each used one free hand to tie a single knot together."
+  :leave "meg-gray")

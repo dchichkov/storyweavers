@@ -1,0 +1,11 @@
+(relay "fernwick-tom-gill-gloves" "coppermead-mira-kaur-water-bottle"
+  :via "sound-end"
+  :item "the cord with the middle knot"
+  :detail "A short wool cord has a thick knot halfway along it."
+  :offer "Tom takes a fresh wool cord from his pocket and tries to tie a loop. A thick knot lands halfway along instead. ‘Another old clue?’ Beth asks, smiling at the board. ‘No, another new mistake,’ Tom says. ‘The knot might make a soft tap; try it somewhere that needs one.’ You open your pack, and Tom drops the cord inside."
+  :use "You ask Mira to pause counting, and Nila holds her raised hand still. From your pack, you draw the cord with the middle knot and tap the tin once with the knot, then once with a bare finger. ‘Tom made the knot by mistake,’ you say. Nila listens. ‘After each break, I can tap with the knot and my finger, in any order. Mira, can you guess which comes first?’ You give Nila the cord, and she grips its knot."
+  :result "Nila suggested a sound order game and received the cord with the middle knot."
+  :question "What game did Nila suggest after hearing the cord with the middle knot used on the tin?"
+  :before "Nila had not suggested a game with the cord with the middle knot."
+  :after "Nila suggested guessing the order of the soft and clear taps after each break."
+  :leave "nila-kaur")

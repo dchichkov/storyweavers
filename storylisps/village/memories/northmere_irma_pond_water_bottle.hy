@@ -1,0 +1,3 @@
+(remember "northmere-irma-one-page" "northmere-irma-pond-water-bottle" "irma-pond"
+  (when-ending "finish-return" "sight-end" "choose-sight" "Irma shifts the bottle in her hand. ‘You told me you weren't ready for the second page before you gave my book back, Luka. I'll ask rather than guess when you're ready here too. If we try looking, I'll wait for you to look up.’")
+  (when-ending "finish-keep" "sound-end" "choose-sound" "‘You asked to keep my book for another reading, Luka, and we left the date open,’ Irma says. ‘There's no need to rush your answer here, either. If we try the taps, I'll wait for you before the next turn.’"))

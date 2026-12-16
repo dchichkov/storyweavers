@@ -1,0 +1,3 @@
+(remember "kingfisher-dock-tea-stall-queue-turn-location-marker" "kingfisher-shared-rhythm" "salma-saab"
+  (when-ending "finish-zora" "shared-pattern" "shared-pattern" "‘When you handed Zora the green marker, she raised it and I could see it from the door,’ Salma says. ‘Let's keep the queue turn easy to see too. Nobody should have to guess where to turn while we play.’")
+  (when-ending "finish-vik" "two-patterns" "two-patterns" "Salma sets down her strip. ‘When Zora set out a blank card as a signal, I thought her wait was over. I was wrong. These marks might look like directions if we leave them by the entrance. Let's put the patterns outside, away from the way in.’"))

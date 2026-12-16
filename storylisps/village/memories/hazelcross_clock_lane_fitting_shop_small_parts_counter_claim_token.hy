@@ -1,0 +1,3 @@
+(remember "hazelcross-fitting-sample" "hazelcross-clock-lane-fitting-shop-small-parts-counter-claim-token" "rosa-dale"
+  (when-ending "finish-display" "award-femi" "choose-call" "Rosa laughs. ‘When Inez tried the pin first, it went through but the marks stayed apart. We left the model on display, but a learner needs the order too. A call doesn't tell us who crossed first. You choose which rule counts here.’")
+  (when-ending "finish-card" "award-inez" "choose-crossing" "‘Inez read the practice order back to me after we tested it,’ Rosa says. ‘The pin went through with the marks apart. Inez wrote the order that worked on the card so a learner wouldn't make the same mistake. A first call isn't a first crossing. You choose which counts.’"))

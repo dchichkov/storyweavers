@@ -1,0 +1,3 @@
+(remember "coppermead-june-cope-satchel" "coppermead-pond-watch-hut-kit-route-card" "june-cope"
+  (when-ending "sight-end" "hut-end" "choose-hut" "‘Lew, you moved aside so I could see the bright card beside my satchel,’ June says. ‘If the panel goes just inside, let's leave Selma room to see it too. It needn't go the long way for her to have a clear view.’")
+  (when-ending "sound-end" "street-end" "choose-street" "‘It was the same clock,’ June says. ‘My clock was too quiet under the flap. I could hear it from the same place when we had it out on the tray. Lew, what if we leave the panel out here where Selma can see the whole thing at once?’"))

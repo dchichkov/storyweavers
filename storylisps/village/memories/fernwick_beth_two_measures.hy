@@ -1,0 +1,3 @@
+(remember "fernwick-ewan-knox-gloves" "fernwick-beth-two-measures" "ewan-knox"
+  (when-ending "tray-end" "keep-strip" "keep-strip" "‘I left my gloves to air and need to collect them before I go,’ Ewan says. ‘Beth, could you keep the strip and both samples for another day? Then I can help with the pocket when I have more time.’ ‘Yes,’ Beth says. ‘The wide one shows us what not to do.’")
+  (when-ending "hand-end" "share-measure" "share-measure" "Ewan says, ‘I chose to tell the readers myself. If I take the card with me when I go, I can try a piece at the bench and bring it back for a fit check. Beth, may I have it?’ ‘Yes,’ Beth says. ‘I'll keep my ruler.’"))

@@ -1,0 +1,11 @@
+(relay "coppermead-blank-rack" "fernwick-cress-print-room-drying-cord-location-marker"
+  :via "low-end"
+  :item "the round-square band"
+  :detail "The cloth band has a round end and a square end that can be told apart by touch."
+  :offer "On Pond Walk, Safa sews a new cloth band with one round end and one square end. ‘I could still tell the paper shapes apart after I turned them,’ she says. ‘You can tell the ends of this band apart by touch, too.’ She offers you the band for a game where a person chooses without looking. ‘Please,’ you say, opening your pack. Safa folds the band inside."
+  :use "You offer Ewan the next turn to trace the oval in the air and put the band in his free hand. ‘Keep your eyes on the marker. Round for you, square for Miles. Which will it be?’ Ewan feels both ends. ‘Square. Miles can go next; I’ll keep holding my sheet while he does.’ He passes the band to Miles, who takes it and traces the oval."
+  :result "Ewan gave Miles the next tracing turn and held his sheet while Miles traced the oval."
+  :question "Who gave up the next turn to trace the red oval, and who took it?"
+  :before "Neither Ewan nor Miles had been given the next tracing turn through the band."
+  :after "Ewan gave up the next tracing turn, and Miles took it."
+  :leave "miles-knox")

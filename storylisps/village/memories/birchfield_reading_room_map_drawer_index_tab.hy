@@ -1,0 +1,3 @@
+(remember "birchfield-iona-bell-satchel" "birchfield-reading-room-map-drawer-index-tab" "iona-bell"
+  (when-ending "stop-end" "arrow-end" "choose-arrow" "‘I thought Oona needed my help to stop her wheel,’ Iona says. ‘She showed me she could roll it herself, and later used my satchel as a stop. Edna, I won't decide what help you should give. That's your choice.’")
+  (when-ending "store-end" "welcome-end" "choose-welcome" "‘Oona wanted to reach her wheel when she was ready,’ Iona says. ‘I left my satchel open so she could. Edna, I don't want you waiting for us to decide when you can join in. Choose how you'd like to help.’"))

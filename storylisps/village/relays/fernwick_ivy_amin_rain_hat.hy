@@ -1,0 +1,11 @@
+(relay "fernwick-ivy-amin-rain-hat" "dovecote-tea-stories"
+  :via "finish-two"
+  :item "the welcome cord"
+  :detail "The welcome cord is a new length of cord with a knot at each end, measured against Sam's spread arms."
+  :offer "Sam holds a new length of cord across their spread arms, then knots each end. ‘For a welcome that leaves room to walk,’ they say. Lena laughs. ‘My sheet was a good size for letters, but not for the walking space.’ Sam folds the cord in half. ‘Take it. Someone might like making a smaller welcome from our mistake.’ You open your pack, and Sam tucks the cord inside."
+  :use "Beside the two ending cards, you stretch the welcome cord between your hands. ‘The width of a path?’ Jo asks. You explain how Lena's wide welcome sheet took up walking space and was moved aside. You give Jo the cord; they fold it in half. ‘Readers can use either width,’ Jo says, ‘and invent how a welcome sign gets past the empty chair without closing the tea place.’"
+  :result "Jo received the welcome cord and chose a game about getting a welcome sign past the empty chair."
+  :question "What game did Jo choose after trying the welcome cord?"
+  :before "Jo had not chosen a game using the welcome cord."
+  :after "Jo chose a game in which readers use either width of the cord to invent how a welcome sign gets past the empty chair."
+  :leave "jo-reed")

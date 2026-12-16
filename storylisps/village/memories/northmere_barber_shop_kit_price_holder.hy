@@ -1,0 +1,3 @@
+(remember "northmere-orla-finn-water-bottle" "northmere-barber-shop-kit-price-holder" "orla-finn"
+  (when-ending "objects-end" "board-finish" "choose-board" "Orla says, ‘Asha placed the stone beside my bottle, and Bryn counted both. I liked having a part in the game too. Luka, I’d like you to have a part in showing me the price. I can read it on the board standing up.’ ‘Or use the tray, if you want it flat,’ says Aled.")
+  (when-ending "landings-end" "tray-finish" "choose-tray" "‘Bryn counted my bottle twice by mistake before we counted one stone twice on purpose,’ says Orla. ‘I should have asked what the counters meant. Luka, tell us which way you want to show me the price. I can come close to the tray.’ ‘Or stand back for the board,’ says Aled."))

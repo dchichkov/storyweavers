@@ -1,0 +1,3 @@
+(remember "hazelcross-handel-lead" "hazelcross-handel-walk" "lena-vega"
+  (when-ending "walk-end" "move-end" "pack-choice" "Lena says, ‘Santi counted Handel's steps to the patch before the bell, so he got to see the walk he wanted. Now he says he can finish his bread later. Inez, would you ask him once more before packing it? I'd like the Cross Piece way.’")
+  (when-ending "sample-end" "other-end" "other-choice" "Lena says, ‘Santi missed seeing Handel reach the patch before the bell when Huw's sample went first. I don't want to ask him to wait for his snack too. How far would it be the other way?’"))

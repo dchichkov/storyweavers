@@ -1,0 +1,11 @@
+(relay "maplefold-towel-peg-two-waits" "maplefold-ray"
+  :via "fold-finished"
+  :item "the hidden-star tent"
+  :detail "A small cloth tent has a star sewn inside and a wire hem that can bend."
+  :offer "On Maple Drive, you remember that Erin wanted to place her own towel with the named side folded inside. You sew a small tent from your own cloth and wire, with a star inside. Its wire hem can be bent into a foot, so it stands without showing the star. It could make a guessing game without showing a private name. You put the new hidden-star tent in your pack."
+  :use "Beside Ray’s standing card, you show him the hidden-star tent and explain how Erin kept the named side of her towel folded inside. ‘I think that tent will fall without the block,’ Ray says. You bend its wire hem into a foot and stand it up, star still hidden. Ray watches it stay upright. ‘I was wrong! Mina, will you keep it for a guessing game?’ ‘Yes,’ Mina says. You give her the tent, and she holds it closed."
+  :result "Ray’s prediction was wrong: the hidden-star tent stood without the block, and Mina received it."
+  :question "What happened when Ray predicted the hidden-star tent would fall without the block?"
+  :before "Ray had not made that prediction or tried the hidden-star tent."
+  :after "Ray’s prediction was wrong: the hidden-star tent stood on its wire foot without the block."
+  :leave "mina-soto")

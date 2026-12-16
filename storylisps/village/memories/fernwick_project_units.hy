@@ -1,0 +1,3 @@
+(remember "fernwick-ivy-amin-chalk-box" "fernwick-project-units" "lena-amin"
+  (when-ending "repair-end" "finish-shelf" "choose-shelf" "‘When I tore the flap off Ivy’s bridge, we mended it with tape, but the tape covered some of the tear,’ Lena says. ‘These two pieces are loose. I could lose one if I take them to the lesson.’ Mara says, ‘They can stay together at the shelf.’")
+  (when-ending "evidence-end" "finish-loan" "choose-loan" "Lena taps the first holder. ‘Ivy kept the bridge and flap apart so we could study the white edges. The chalk tracing was wider than the white edge.’ Mara says the holder can stay at the shelf. ‘Then I can’t use the base and top for the lesson today,’ Lena says."))

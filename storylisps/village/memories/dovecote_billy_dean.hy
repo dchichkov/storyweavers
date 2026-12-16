@@ -1,0 +1,3 @@
+(remember "dovecote-rill-watch" "dovecote-billy-dean" "tim-dean"
+  (when-ending "near-end" "sound-end" "choose-sound" "‘When we waited by the tank, I saw Rill move from the weed toward the surface and drew it,’ Tim says. ‘You can’t see the pieces now, so I can tell you where they go as well as make the sounds. Would that help?’")
+  (when-ending "far-end" "touch-end" "choose-touch" "Tim says, ‘I drew Rill where I saw it by the weed, but I couldn’t add a later move I hadn’t seen. You can’t see the pieces now. If I find them by touch, you could ask what I find as we go. Which pattern would you like?’"))

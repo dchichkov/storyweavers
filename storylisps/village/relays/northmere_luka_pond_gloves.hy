@@ -1,0 +1,11 @@
+(relay "northmere-luka-pond-gloves" "gorsewell-eva-piper-water-bottle"
+  :via "bright-end"
+  :item "the water clapper"
+  :detail "Two small wooden arms with a metal tip make a sharp clack when pinched."
+  :offer "On Basin Edge, Kim makes a small clapper from two wooden arms and a metal tip. They pinch it as Luka says ‘water’; the clack covers the word. ‘Just like my tap with the lid,’ Kim says. ‘Someone else might want to hear that mistake.’ Luka tries the word again after the clack and Aled hears it. At your nod, Kim slips the new clapper into your pack."
+  :use "After Ott taps the tray, you pinch the water clapper as you say ‘water.’ ‘Wood?’ Ott guesses. ‘Kim tapped a lid over Luka's word too,’ you say. ‘Aled heard it when Luka said it again.’ ‘Please say yours again,’ Ott says. ‘Water,’ you say. ‘Water. Next time a clack covers a clue, I'll ask for it again and repeat it before I guess.’ You give Ott the clapper, and he closes his hand around it."
+  :result "Ott agreed to repeat a covered clue before a guess and received the water clapper."
+  :question "What did Ott agree to do when a clack covered a clue?"
+  :before "Ott had not agreed to repeat a covered clue before a guess."
+  :after "Ott agreed to repeat a covered clue before a guess."
+  :leave "ott-piper")

@@ -1,0 +1,3 @@
+(remember "kingfisher-rope-slip-custody" "kingfisher-fia-stage-entry" "rami-saab"
+  (when-ending "finish-rami" "finish-slot" "choose-slot" "‘I thought the eight on the slip meant Beni could hand me the cord right away,’ Rami says. ‘But you had to return it first. The blank passed sideways; that doesn't mean I can turn your star card. Which way, Fia?’")
+  (when-ending "finish-fia" "finish-top" "choose-top" "‘Beni let you keep the cord, so I used paper for my loop,’ Rami says. ‘The blank showed the top takes your picture upright, but it's your card to move. Would you like to use the top, Fia?’"))

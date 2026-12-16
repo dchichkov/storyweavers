@@ -1,0 +1,3 @@
+(remember "gorsewell-enid-pike-water-bottle" "gorsewell-enid-pike-needle-case" "enid-pike"
+  (when-ending "bottle-end" "turns-end" "choose-turns" "‘When Lou thought my bottle had gone, I brought it out myself,’ Enid says. ‘I want to keep my case where I can see and reach it, too.’ Jemal says, ‘The rest might keep it from rolling.’ Lou says, ‘A hand would keep it still while Enid opens it.’")
+  (when-ending "arrow-end" "support-end" "choose-support" "Enid says, ‘Lou thought my bottle had gone when they saw your arrow, Jemal. I don't want my case out of sight. Will those folds keep it from rolling?’ Jemal says, ‘They might. I won't promise till we try.’ Lou says, ‘A hand would be quicker.’"))

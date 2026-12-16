@@ -1,0 +1,3 @@
+(remember "fernwick-29-fern-road" "fernwick-print-room-two-orders" "beth-knox"
+  (when-ending "tray-end" "give-one" "give-one" "‘Ava agreed to open my covered arrow at the yard, before the damp edge could stay shut away too long,’ Beth says. ‘We had to be clear about when. This proof tells me when to clear, so I won't have to lift the paper again. Miles, I'll use it for the activity.’")
+  (when-ending "rack-end" "show-both" "show-both" "Beth taps the separate question card. ‘My arrow stayed clipped on the rack, and I could read it from the road while Ava and I waited. But I made it, so I knew what it meant. I know these proofs already. Miles, let's see which order a new reader follows.’"))

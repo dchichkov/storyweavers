@@ -1,0 +1,3 @@
+(remember "alderbank-elin-venn-cloth-bag" "alderbank-flour-two-bags" "elin-venn"
+  (when-ending "bowl-end" "finish-small" "choose-small" "‘Salim asked if we’d play again after I won the bowl round,’ Elin says. ‘Mara, would getting the smaller job ready first leave you time to watch us later?’ ‘The larger batch is waiting too,’ Salim says.")
+  (when-ending "sound-end" "finish-large" "choose-large" "‘Mina beat me with two sounds from one chip in our game, Mara,’ Elin says. ‘I want another round. Would getting the larger batch ready first leave you free to watch later?’ ‘Or the smaller job could go first,’ Salim says."))

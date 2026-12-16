@@ -1,0 +1,3 @@
+(remember "fernwick-lena-amin-pocket-tin" "fernwick-register-three-turns" "ivy-amin"
+  (when-ending "edge-end" "order-end" "choose-order" "‘Lena and I had different ideas about my stone on the line,’ Ivy says. ‘Then we agreed it counted and the edge won. Hal, a later reader could get the color order wrong if the page only says THREE TURNS. The colors in order would settle it.’")
+  (when-ending "retry-end" "total-end" "choose-total" "Ivy says, ‘My extra throw missed, so Lena won without us needing to measure which stone was nearer the middle. Hal, if a reader only needs the count here, THREE TURNS is enough. It leaves room on the page, but it won't give the order.’"))

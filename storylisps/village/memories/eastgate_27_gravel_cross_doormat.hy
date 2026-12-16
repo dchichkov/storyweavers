@@ -1,0 +1,3 @@
+(remember "eastgate-bina" "eastgate-27-gravel-cross-doormat" "meg-gray"
+  (when-ending "together-finished" "show-end" "choose-show" "Meg says to you, ‘When Nia painted beside Bina's bend, I could see both their lines. I'd like to see the line you drew and Nia's patch together too.’ Nia asks, ‘Even the little spaces?’ ‘I might need to come close for those.’")
+  (when-ending "separate-finished" "fold-end" "choose-fold" "‘You wanted Bina to see your own picture, and she looked at it beside hers,’ Meg says to Nia. ‘I did,’ Nia says. ‘I can carry this and still show you the marks, can't I?’ ‘Of course,’ Meg says. ‘You can choose when.’"))

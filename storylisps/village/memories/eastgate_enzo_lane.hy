@@ -1,0 +1,3 @@
+(remember "eastgate-ned-lloyd-key-ring" "eastgate-enzo-lane" "faris-moss"
+  (when-ending "board-end" "public-end" "choose-public" "‘A paper bird I made went sideways on one board run and beak first on the next,’ Faris says. ‘I didn't know which way it would go. Maybe someone knows a fold that will keep this bird from falling on its nose.’ ‘They might,’ Ciro says.")
+  (when-ending "water-end" "private-end" "choose-private" "‘After a paper bird I sailed got wet, I wanted to see it dry,’ Faris says. ‘If this one's wings get pressed flat, will they stay that way? Ciro, could you try the bottom without pressing them?’ ‘I think so,’ Ciro says."))

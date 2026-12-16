@@ -1,0 +1,3 @@
+(remember "eastgate-lia-kent-pocket-tin" "eastgate-mel-kent" "lia-kent"
+  (when-ending "old-end" "shade-end" "choose-shade" "‘Enzo thought he got two turns in a row in our old game, and Mel had to point out their missed turn,’ Lia says. ‘Let's make it easier for Mel to watch Cob without another bright flash.’ ‘The shade could help with that, Mel,’ you say.")
+  (when-ending "new-end" "tray-end" "choose-tray" "‘When I said cake in our new game, Enzo wanted cake and Mel said that was a different game,’ Lia says. ‘You only have to say cake to get Enzo off the game. With Cob it might take just one little shake of the tray.’ ‘Good thing we have a wedge,’ you say."))

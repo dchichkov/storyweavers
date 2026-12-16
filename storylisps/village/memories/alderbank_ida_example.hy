@@ -1,0 +1,3 @@
+(remember "alderbank-bramble-garden-view" "alderbank-ida-example" "ida-vale"
+  (when-ending "end-ida" "real-end" "real-choice" "‘At first the screen hid Kit's hand,’ Ida says. ‘I left my garden work and saw his fingers from the opening. Nora, if you copy my line, I want you to see exactly which words I allow, not guess at the rest.’")
+  (when-ending "end-kit" "sample-end" "sample-choice" "‘I couldn't see Kit's hand until he moved with Bramble,’ Ida says. ‘I don't want you guessing at a hidden line either, Nora. Would a separate practice line give you a person and place to check while my note stays in the tin?’"))

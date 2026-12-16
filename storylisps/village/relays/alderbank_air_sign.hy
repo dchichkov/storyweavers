@@ -1,0 +1,11 @@
+(relay "alderbank-air-sign" "alderbank-mill-court-place"
+  :via "street-end"
+  :item "the clay waiting sign"
+  :detail "A small soft clay sign has a board and two feet shaped in one piece."
+  :offer "You have some clay in your pack. At Brook Turn, you shape a small waiting sign with a board and one foot, thinking of the two feet Elin planned for the Air Stand. You try to stand your sign up, but it tips over. You shape a second foot and try again. This time it stands. ‘Two feet for this one,’ you say, putting the little sign in your pack."
+  :use "You give Ada the clay waiting sign. ‘Would one foot be enough?’ she asks. She presses one foot into the base and sets the sign on the ground. It tips. Ada shapes the foot again and sets the sign on both feet. It stands. ‘I’ll make two feet for my waiting sign and check it on a table,’ she says."
+  :result "Ada decided to make two feet for her waiting sign and check it on a table."
+  :question "What did Ada decide about her waiting sign after testing the clay sign?"
+  :before "Ada had not yet tested the clay sign or decided to make two feet for her waiting sign."
+  :after "Ada decided to make two feet for her waiting sign and check it on a table."
+  :leave "ada-firth")

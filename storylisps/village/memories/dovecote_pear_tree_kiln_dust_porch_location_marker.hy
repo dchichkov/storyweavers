@@ -1,0 +1,3 @@
+(remember "dovecote-pear-tree-kiln-glaze-sink-location-marker" "dovecote-pear-tree-kiln-dust-porch-location-marker" "hamid-reed"
+  (when-ending "sight-end" "marker-end" "choose-marker" "‘At the kiln, you moved the screen and I set the green marker on the board,’ Hamid says. ‘Tari could see it from the bend before she reached the stand. This screen hides the counter too. Clear it and the porch marker can be seen; the slip will have to wait.’")
+  (when-ending "sound-end" "slip-end" "choose-slip" "‘Tari could tap the bell at the post when she got there,’ Hamid says. ‘The collection bell won't wait for us. It marks when the notes go, and the tray is a walk beyond the bend. If the slip goes first, it needs to leave before the bell.’"))

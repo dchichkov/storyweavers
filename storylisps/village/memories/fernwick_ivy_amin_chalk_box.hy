@@ -1,0 +1,3 @@
+(remember "fernwick-lena-amin-plant-labels" "fernwick-ivy-amin-chalk-box" "lena-amin"
+  (when-ending "tray-end" "repair-end" "choose-repair" "‘Did Sam get on with the job?’ Ivy asks. ‘Yes,’ Lena says. ‘After my joke, Sam tipped the washers together. You and Sam sorted them, and my labels kept them apart. Sam could carry on. Ivy, tape would give you your crossing, but cover the white edge.’")
+  (when-ending "box-end" "evidence-end" "choose-evidence" "Hal asks, ‘Did the raised place help Sam see the washers?’ ‘Yes,’ Lena says. ‘The wider ones stayed on my labels, the smaller ones in the tray. Sam checked the edges of both sets. Tape would cover part of this edge, Ivy, so you couldn't look at it again.’"))

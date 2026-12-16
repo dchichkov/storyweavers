@@ -1,0 +1,3 @@
+(remember "kingfisher-fia-stage-entry" "kingfisher-rail-two-faces" "rami-saab"
+  (when-ending "finish-slot" "finish-folded" "choose-folded" "‘The star disappeared while Fia passed it through the slot, then showed at the front,’ Rami says. ‘The next player could have that wait before we explain the colors.’ Salma says, ‘Or we could show both at once. Much quicker.’")
+  (when-ending "finish-top" "finish-open" "choose-open" "‘The surprise is rather good,’ Salma says. ‘It is,’ Rami says, ‘but when Fia lowered her star through the top, the frame hid it until it reached the back. I had to wait to see it again. I’d rather the next player saw both colors straight away.’"))

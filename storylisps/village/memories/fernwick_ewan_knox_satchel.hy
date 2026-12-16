@@ -1,0 +1,3 @@
+(remember "fernwick-paper-links" "fernwick-ewan-knox-satchel" "ewan-knox"
+  (when-ending "finish-separate" "shelter-end" "choose-satchel" "‘When I pulled the paper loops, I stopped when they began to bend,’ Ewan says. ‘Sam opened the tab, separated the loops and closed the first again without tearing either one. If this sheet tears on the grit, the arrow might be hard to read.’")
+  (when-ending "finish-linked" "display-end" "choose-display" "Ewan keeps hold of his satchel. ‘Sam lent me his loops still linked, so a learner could see what happened when I tried to pull them apart. Mara, if the arrow is inside my bag, someone coming along the road might not see it at all.’"))

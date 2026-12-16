@@ -1,0 +1,11 @@
+(relay "gorsewell-osman-yildiz-pocket-tin" "coppermead-mika-north-pocket-tin"
+  :via "loan-end"
+  :item "the line flap"
+  :detail "A small cloth strip has a stitched line and an oval flap that can cover it or fold beside it."
+  :offer "On Haw Lane, Sena stitches a line and an oval flap onto a fresh strip of cloth. She folds the flap over the line, then beside it. ‘Both are by the line,’ she says. ‘Dad's tin showed us that, and the breeze gave us something else to think about.’ Osman grins. ‘Perhaps someone else can try both ways.’ Sena slips the line flap into your pack for you to share."
+  :use "You show Jay the line flap, folding it over the stitched line and then beside it. ‘Sena wanted her line in view, but Osman's tin covered it,’ you say. Jay looks at the closed tin Zaki holds. ‘The name is hidden too. Zaki, do you remember it?’ He says a name quietly. ‘That's not the one I saw,’ Jay says. ‘Check it at home.’ Zaki agrees. You give Jay the line flap, and they fold it beside the line again."
+  :result "Jay tested Zaki's memory of the seed name and received the line flap."
+  :question "What happened when Zaki tried to remember the seed name for Jay?"
+  :before "Zaki had not tried to remember the seed name for Jay."
+  :after "Zaki said a name quietly, but Jay said it was not the one they had read."
+  :leave "jay-north")

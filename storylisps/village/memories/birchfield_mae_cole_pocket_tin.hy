@@ -1,0 +1,3 @@
+(remember "birchfield-wiggle-shade" "birchfield-mae-cole-pocket-tin" "erin-cole"
+  (when-ending "finish-screen" "sight-end" "choose-sight" "‘The light could change after we checked the screen at Wiggle’s mat,’ Erin tells Iona. ‘That’s why I wrote a note to check it later. The blue might be harder to see if the light changes here too. I could test it now and check again later.’")
+  (when-ending "finish-move" "sound-end" "choose-sound" "Erin tells Iona, ‘Mae moved Wiggle’s bowl to the shaded corner, and I left a note at the old mat. The light can change, so I may need to ask Mae about checking it again. If I look at her, I could miss the ribbon. A sound might help.’"))

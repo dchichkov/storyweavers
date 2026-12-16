@@ -1,0 +1,3 @@
+(remember "eastgate-shelter-reunion" "eastgate-gauge" "bina-gray"
+  (when-ending "finish-held" "short-finished" "short-choice" "‘Not just saved,’ Bina says. ‘At the shelter, the note recorded that Lia agreed to keep the middle place for Reem until my call, so the order was clear. If we cut, Nia, can we mark the offcut for another display? I don't want it mistaken for waste.’")
+  (when-ending "finish-back" "tall-finished" "tall-choice" "‘At the shelter, Reem offered Lia the middle place, and Lia agreed before the order changed,’ Bina says. ‘Nia, if we keep the stems whole, will you check the new place from your seat before we settle it? I don't want to assume it works for you.’"))

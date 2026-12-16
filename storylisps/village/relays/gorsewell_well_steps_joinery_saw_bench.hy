@@ -1,0 +1,11 @@
+(relay "gorsewell-well-steps-joinery-saw-bench" "birchfield-mae-cole-gloves"
+  :via "clear-end"
+  :item "the wedge rattle"
+  :detail "A small wooden base has a narrow wedge fixed beneath a loose strip, which rattles when the base is tipped from side to side."
+  :offer "On Haw Lane, Dev holds a new wooden rattle: a small base with a narrow wedge fixed beneath a loose strip. He tips it from side to side, and the strip rattles. ‘I thought the tray made that sound,’ Jemal says. ‘I missed the wedge moving.’ ‘Perhaps someone else can hear it and look for the cause,’ Dev says. He hands you the wedge rattle to carry."
+  :use "After Erin begins, you bring out the wedge rattle and tip it from side to side. ‘Jemal thought a tray made a rattle, but he had missed a wedge moving,’ you tell Lee and Erin. ‘I guessed the tray too,’ Lee says. ‘Let's give the audience more than one view of our rolling tin.’ Erin says, ‘You reached for it; I stopped before my first word. We can put those in alternating lines after the clear cue.’ You hand Lee the wedge rattle."
+  :result "Erin and Lee decided to add their different memories after the clear cue, and Lee received the wedge rattle."
+  :question "What did Erin and Lee decide to add after the clear cue?"
+  :before "They had not decided to add their different memories."
+  :after "They decided to add their memories of the rolling tin as alternating lines."
+  :leave "lee-bell")

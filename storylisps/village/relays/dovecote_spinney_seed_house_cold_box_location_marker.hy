@@ -1,0 +1,11 @@
+(relay "dovecote-spinney-seed-house-cold-box-location-marker" "dovecote-emmett-reed-key-ring"
+  :via "things-end"
+  :item "the wool place oval"
+  :detail "The soft brown wool oval has a plain face and gray trim."
+  :offer "Tari takes a stitched wool oval from her pocket. Its brown face and gray trim are like the wooden marker she lent Emmett. ‘Will you label it?’ he asks. ‘No,’ she says. ‘The marker helped you find your seed packet without a word. If we play a game, perhaps this can mark a place for you too. Would you like it?’ You nod, and she tucks the oval into your pack."
+  :use "‘I'd like to join next time, but without being counted,’ you say, offering Tari the wool oval. ‘Is that another thing to count?’ she asks. ‘The wooden marker showed Emmett where to find his packet. This one could mark a place for you to watch.’ ‘Even on a side, it counts as nothing,’ Emmett says. Tari agrees and takes the oval from you."
+  :result "Tari and Emmett agreed that the wool oval could mark a place for someone watching without counting, and Tari received it."
+  :question "What rule did Tari and Emmett agree for the wool oval in their next game?"
+  :before "They had not agreed a rule for the wool oval."
+  :after "The oval would mark a place for someone watching and count as nothing, even on a side."
+  :leave "tari-okoro")

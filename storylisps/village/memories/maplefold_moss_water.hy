@@ -1,0 +1,3 @@
+(remember "maplefold-moss-dan-sowing-dibber" "maplefold-moss-water" "moss-dan"
+  (when-ending "return-end" "first-end" "first-choice" "‘Tom nearly lost his seed when he was in a hurry, before he gave my dibber back and used a stick for the last hole,’ Moss says. ‘I don't want to miss the first pot because its dry top is smaller, when it gets more light.’")
+  (when-ending "extend-end" "second-end" "second-choice" "‘Mina, Tom nearly lost his seed when he was in a hurry,’ Moss says. ‘I gave him time to make one more hole with my dibber, and you set the seed in the mark. With only one cup, I don't want to miss something below that dry top.’"))

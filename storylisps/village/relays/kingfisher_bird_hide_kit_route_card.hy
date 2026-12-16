@@ -1,0 +1,11 @@
+(relay "kingfisher-bird-hide-kit-route-card" "hazelcross-hana-kish-cloth-bag"
+  :via "stand-end"
+  :item "gray-edge cloth oval"
+  :detail "A cream cloth oval has gray cord around its edge and a white cloth tab sewn to it."
+  :offer "On Leat Road, Fia cuts a fresh cloth oval, stitches gray cord around its edge and sews on a white tab. ‘The card’s gray edge didn’t tell us which plain side was up,’ she says. ‘Will this cord leave a mark? Someone can test that too.’ Salma slips the oval into your open pack. ‘The card stays here,’ she says."
+  :use "Beside the stand, you tell Aki how the gray edge on Salma’s route card couldn’t show which plain side was up. Fia sent the oval to ask if its gray cord leaves a mark. ‘Let’s find out before I touch it,’ Aki says. You press the tab against the cord: no mark. At Hana’s nod, you dab the wet stripe, and the tab picks up gray. ‘I’ll test for a mark instead of guessing from the color,’ Aki says. You give them the oval, and they hold its clean edge."
+  :result "Aki decided to test for a mark rather than guess from the gray color."
+  :question "What did Aki decide after comparing the gray cord with the wet stripe?"
+  :before "Aki had not compared the gray cord with the wet stripe or made that decision."
+  :after "Aki decided to test for a mark rather than guess from the gray color."
+  :leave "aki-kish")

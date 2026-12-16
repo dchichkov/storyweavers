@@ -1,0 +1,3 @@
+(remember "gorsewell-23-well-steps-doormat" "gorsewell-31-well-steps" "lou-hart"
+  (when-ending "lou-end" "box-end" "choose-box" "Lou whispers, ‘I wanted that blue cloth back if it was mine, but Usha and I couldn't tell. Jemal knows he made the snail. Would he reach for his own work straight away, even with that bright card?’")
+  (when-ending "line-end" "tray-end" "choose-tray" "Lou whispers, ‘I thought I saw a blue U on Usha's mat, but it was only a corner of cloth. Those are real letters on the bright card. On the box, I think Jemal will see them before he reaches for the snail. What do you think?’"))

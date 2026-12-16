@@ -1,0 +1,3 @@
+(remember "maplefold-acorn-woodshop-kit-bench-key" "maplefold-tape" "mina-soto"
+  (when-ending "bench-end" "long-finished" "long-choice" "‘When the loaded tray caught on the porch lip, you and Lise had to lift the panel separately,’ Mina says. ‘A free hand would help if something like that came up again. Still, the long strap would use all the cloth.’")
+  (when-ending "crate-end" "short-finished" "short-choice" "‘At the porch, the wind took Lise's paper pattern into the gutter while you and Lise covered her panel,’ Mina says. ‘The ink ran, so she has to draw the lines again. That was an extra job. I'd like cloth left in case another repair comes up.’"))

@@ -1,0 +1,3 @@
+(remember "hazelcross-santi-vega-tally-beads" "hazelcross-clock-lane-bookbindery-glue-desk-location-marker" "lena-vega"
+  (when-ending "retry-end" "turns-end" "choose-turns" "‘Ruth pushed too hard in Santi’s game, and her marker went outside,’ Lena tells Huw. ‘Santi gave it a little push on his next turn and won. I don’t want to hurry another try at standing this card. How can we keep it steady while I reach?’")
+  (when-ending "still-end" "support-end" "choose-support" "‘Santi’s marker went inside the chalk, then slid back across the line,’ Lena tells Huw. ‘Ruth won when they agreed to count where it stopped. Could a folded support keep this card up after we let go? I don’t want to say it works too soon.’"))

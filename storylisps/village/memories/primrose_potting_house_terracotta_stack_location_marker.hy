@@ -1,0 +1,3 @@
+(remember "primrose-lamp-reading" "primrose-potting-house-terracotta-stack-location-marker" "blythe-pope"
+  (when-ending "finish-side" "end-screen" "choose-screen" "‘Abel, will you still be able to collect the tag if the screen is farther aside?’ Blythe asks. ‘At the lamp I read the whole card from the side chair, and Farah walked past without moving it. I don't want the clear view to cost you a clear way to the tag.’")
+  (when-ending "finish-front" "end-tag" "choose-tag" "‘At the lamp Tariq had to keep holding the card so I could read the last line,’ Blythe says. ‘Abel, would you mind moving the tag to the end ledge? I'd rather not bend toward the near stand, but you still need to collect the tag afterward.’"))

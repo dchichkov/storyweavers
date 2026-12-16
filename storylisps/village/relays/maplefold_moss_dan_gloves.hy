@@ -1,0 +1,11 @@
+(relay "maplefold-moss-dan-gloves" "dovecote-em-daw-gloves"
+  :via "replay-end"
+  :item "the blue-red click tube"
+  :detail "A bead in a capped wooden tube clicks against the blue metal end and makes a soft sound against the red wool end."
+  :offer "At Red Sill, Rin fits a bead into a small wooden tube, lining one end with wool and the other with metal. They cap it and mark the ends red and blue. Ray tips it from red to blue, then back. ‘A click for blue, a soft sound for red! Blue stopped first, but red got nearer the middle.’ Rin offers you the tube. ‘Take it along; you might find a use for both sounds.’ They slip it into your pack."
+  :use "You hold the tube red end down and give it to Em. You tell them how the blue counter stopped first at Red Sill, but the red one got nearer the middle. ‘Ivo surprised Jo with my glove,’ Em whispers. ‘Let's surprise him. Blue for a wave, red for a bow?’ You nod. Em tips the tube blue end down. It clicks. Em waves a red glove behind Ivo. Jo points, and Ivo turns and jumps. Em keeps the tube beside their gloves."
+  :result "Em received the blue-red click tube and used its blue click to surprise Ivo with a waving glove."
+  :question "What signal prompted Em to surprise Ivo with a waving glove?"
+  :before "Em had not yet used a signal to surprise Ivo with a waving glove."
+  :after "The blue click from the blue-red click tube prompted Em to wave the glove."
+  :leave "em-daw")

@@ -1,0 +1,3 @@
+(remember "coppermead-31-bell-green-doormat" "coppermead-copper-notice-room-pinboard-location-marker" "ren-tan"
+  (when-ending "house-end" "stripe-end" "choose-stripe" "‘I was ready to take the bird all the way to the hut,’ Ren says. ‘But there was room on Ula’s porch. I was too quick to call this throw out, too. Selma aimed for the edge and it touched. I’d rather replay, but I don’t want my call to cost her that throw.’")
+  (when-ending "hut-end" "replay-end" "choose-replay" "‘Not quite so fast,’ Ren says. ‘Before we went to the hut, I pushed the basket across the approach without looking where it would roll. I called this throw out before I saw the chalk underneath. A replay gives Selma another go instead of letting my quick call cost her the game.’"))

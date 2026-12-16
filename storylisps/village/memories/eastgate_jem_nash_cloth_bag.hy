@@ -1,0 +1,3 @@
+(remember "eastgate-market-box-office-ticket-tray" "eastgate-jem-nash-cloth-bag" "jem-nash"
+  (when-ending "return-end" "tray-end" "choose-tray" "‘The cards slipped off the stand before I gave Enzo his board back,’ Jem says. ‘I sorted them in a paper channel so they would stay put. Bina, I don't want your card to sail away too. Any ideas for it and my bag?’")
+  (when-ending "loan-end" "stool-end" "choose-stool" "‘Enzo let me keep his board longer, so I could spread out the cards and see the colours,’ Jem says. ‘Bina, you need to see your sound ideas. Can your card stay there while we find a place for my bag?’ ‘It might stay put,’ Bina says."))

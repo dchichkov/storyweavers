@@ -1,0 +1,11 @@
+(relay "coppermead-button-box" "maplefold-button-choice"
+  :via "red-end"
+  :item "the Button cat box"
+  :detail "A tiny wooden box with a lid has a picture of a cat inside."
+  :offer "On Copper Way, you think of Mira holding her picture when Button settled in the empty box. ‘That was my box,’ she said; Ravi said Button could stay while they made another plan. From a spare block of wood in your pack, you make a tiny box and lid, then draw a cat inside. You close the box and tuck it into your pack for a guessing game."
+  :use "You open your pack and hold up the little box. ‘Which Button is inside?’ Tom points to the red button on Ron's coat. You lift the lid and show him the picture of a cat. ‘Button is also the name of a cat who settled in Mira's picture box before she could put her picture there.’ Mina laughs. ‘I'll keep this for a guessing game: cat or coat button before the lid opens.’ You give her the box, and she closes its lid."
+  :result "Mina received the cat box and chose a Button guessing game."
+  :question "What guessing game did Mina choose after seeing the cat box?"
+  :before "Mina had not chosen a guessing game with the cat box."
+  :after "Mina chose a game of guessing whether the Button inside was a cat or a coat button before opening the lid."
+  :leave "mina-soto")

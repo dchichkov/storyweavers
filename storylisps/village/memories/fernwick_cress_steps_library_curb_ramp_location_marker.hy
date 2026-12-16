@@ -1,0 +1,3 @@
+(remember "fernwick-ramp-cone" "fernwick-cress-steps-library-curb-ramp-location-marker" "sam-flint"
+  (when-ending "finish-near" "slip-end" "choose-slip" "‘Ivy missed the middle words when I read from below, then asked me to come closer for the final reading,’ Sam says. ‘I don't want us to miss the sheet moving too. If I hold the wood, you can draw the sheet out and watch the arrow. What do you think?’")
+  (when-ending "finish-cone" "lift-end" "choose-lift" "Sam says, ‘Hal made the same paper sound for both tries, so Ivy could compare what she heard. Here, if I lift the wood and leave the sheet still, Hal can watch whether the arrow moves. Which test do you want?’"))

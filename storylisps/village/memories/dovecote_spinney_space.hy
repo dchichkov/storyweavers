@@ -1,0 +1,3 @@
+(remember "dovecote-cora-chalk-next" "dovecote-spinney-space" "cora-yu"
+  (when-ending "finish-turn" "table-end" "table-choice" "Cora tells Nell, ‘Ivo returned my chalk after the one turn I lent it for. I trust him to help with my picture, too.’ Ivo says, ‘I can take an edge. Shall we keep both panels open?’")
+  (when-ending "finish-straight" "fold-end" "fold-choice" "Cora tells Nell, ‘Ivo helped me draw a straight line by pointing, without taking my chalk. He can help again without lifting the mat.’ Ivo says, ‘I can check that the hidden panel is inside the fold. Would you rather fold it?’"))

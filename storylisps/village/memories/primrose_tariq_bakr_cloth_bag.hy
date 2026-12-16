@@ -1,0 +1,3 @@
+(remember "primrose-tariq-bakr-puzzle-book" "primrose-tariq-bakr-cloth-bag" "farah-bakr"
+  (when-ending "open-end" "tray-end" "choose-tray" "‘Will the lip stop another slide?’ Sacha asks. ‘Not if the tray tips,’ Farah says. ‘Arno could see where Tariq’s book had been, with my open clue beside the empty space. If the boat moves again, we need to see that too.’")
+  (when-ending "fold-end" "bag-end" "choose-bag" "‘The folds held when the boat fell,’ Tariq says. ‘I folded my clue again after Arno opened it,’ Farah says. ‘But that paper was dry. This boat is wet, and I don’t want the cloth pressing its folds. Could your bag open wide enough?’"))

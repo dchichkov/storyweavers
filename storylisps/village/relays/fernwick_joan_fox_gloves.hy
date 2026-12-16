@@ -1,0 +1,11 @@
+(relay "fernwick-joan-fox-gloves" "kingfisher-nettle-lead"
+  :via "tray-end"
+  :item "the green loop model"
+  :detail "A small wooden block has a hook at one corner and a green wool loop caught on it."
+  :offer "Ava brings out a small wooden block with a hook at one corner and slips a green wool loop over it. She turns the block until the hook disappears behind the edge. ‘I couldn't see the hook on my box at first,’ she says. Joan peers around the block. ‘Someone else might need that view.’ Ava hands you the model to carry with you."
+  :use "You tell Salma how Joan's glove seam opened when you lifted a caught loop, and how Ava could not see the hook until you moved the box together. You turn the green loop model to hide, then show, its hook. ‘I picked up Fia's loop without a close look,’ Salma says. ‘Next time, let's ask the owner to turn what's in the way before we ease a hidden catch.’ ‘Agreed,’ Fia says. You hand Salma the model."
+  :result "Salma and Fia agreed to ask the owner to turn what is in the way before easing a hidden catch."
+  :question "What did Salma and Fia agree to do before easing a hidden catch?"
+  :before "Salma and Fia had not agreed what to do before easing a hidden catch."
+  :after "Salma and Fia agreed to ask the owner to turn what is in the way first."
+  :leave "salma-saab")

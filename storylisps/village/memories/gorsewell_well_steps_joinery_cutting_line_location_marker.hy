@@ -1,0 +1,3 @@
+(remember "gorsewell-whisk-feed-scoop" "gorsewell-well-steps-joinery-cutting-line-location-marker" "kiran-patel"
+  (when-ending "tray-end" "rain-end" "rain-choice" "‘Did the tray hold your paper?’ Jemal asks. ‘Only after you rescued it and tucked a corner under the rim,’ Kiran says. ‘Then you set Usha’s scoop on it, and I waited to draw. I thought the tray would hold it by itself. I was wrong, so I want something better than a guess about the rain.’")
+  (when-ending "mat-end" "tag-end" "tag-choice" "‘Couldn’t you have moved the scoop?’ Jemal asks. ‘Usha chose to put it on the mat herself; I lifted the paper,’ Kiran says. ‘I saw her put it there, so I can picture the scoop on the mat. With the tag, I’m trying to picture two different places at once.’"))

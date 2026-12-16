@@ -1,0 +1,11 @@
+(relay "coppermead-ravi-kaur-stamp" "kingfisher-desk-two-sightings"
+  :via "finish-two"
+  :item "the matching-point peg"
+  :detail "A wooden peg has two matching points, each shaped like the little point torn from Mira's sleeve, and a dot underneath one end."
+  :offer "Mira brings a new wooden peg from her pocket. ‘Look, both ends have a point like the one that fits the sleeve's gap.’ She turns it over and spots a dot underneath one end. ‘I thought they were exactly alike! You could use it to play a guessing game. It's yours.’ She slips the peg into your pack."
+  :use "At the Sighting Desk, you show Rami one point of the peg, hide it in your fist, then turn it and show the other point. ‘One end twice, or both ends?’ you ask. ‘One end twice,’ he guesses. You open your hand. ‘Both. See the dot underneath this one?’ Fia laughs. ‘We still don't know about the birds, though. May I have the peg? I'll use it for a guessing game.’ You give it to her, and she holds it behind her back."
+  :result "Fia received the matching-point peg and decided to use it for a guessing game."
+  :question "What did Fia decide to do with the peg after Rami's guess?"
+  :before "Fia had not decided to use the peg for a guessing game."
+  :after "Fia decided to use the matching-point peg for a guessing game."
+  :leave "fia-saab")

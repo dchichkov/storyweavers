@@ -1,0 +1,3 @@
+(remember "primrose-webb-page" "primrose-zo-webb-notebook" "zo-webb"
+  (when-ending "finish-copy" "repair-end" "choose-repair" "‘Ella could check my line after I closed the notebook because I made a copy,’ Zo says. ‘This drawing will still show the direction of Dian’s push if the band covers the split. Dian, we could try to make the bridge stand again.’")
+  (when-ending "finish-spoken" "evidence-end" "choose-evidence" "‘Ella heard my bird line, but I left her no copy to check afterward,’ Zo says. ‘I don't want someone to have only my drawing to check here: it doesn't show the bent edge. Dian, can you wait to see the bridge stand?’"))

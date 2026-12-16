@@ -1,0 +1,11 @@
+(relay "hazelcross-femi" "eastgate-rana-moss-rain-hat"
+  :via "touch-end"
+  :item "the two-sided story spoon"
+  :detail "A wooden spoon has an ear drawn inside its bowl and an eye drawn on its back."
+  :offer "On Hazel Crescent, you set a wooden spoon and a pencil from your pack together. Oded told one side of his story, then turned the paper door to tell the other. You draw an ear inside the spoon bowl and an eye on its back. You put the spoon in your pack."
+  :use "Faris leaves the ball on the tray. You turn the spoon from ear to eye and tell him how Oded turned his door to show both sides. ‘A judge?’ Faris asks. ‘A story spoon,’ you say. ‘Then I’ll tell about the two taps,’ Faris says. ‘And I’ll tell how the one throw fell outside the hat,’ Rana says. ‘So no one thinks there were two throws.’ ‘Both parts, then,’ says Faris. You give him the spoon, and he turns it in his hand."
+  :result "Rana and Faris agreed to tell their parts of the earlier throw, and Faris received the two-sided story spoon."
+  :question "What did Rana and Faris agree to do when telling the story of the earlier throw?"
+  :before "They had not agreed to each tell their part of the earlier throw."
+  :after "Faris would tell about the two taps, and Rana would tell about the single throw falling outside the hat."
+  :leave "faris-moss")

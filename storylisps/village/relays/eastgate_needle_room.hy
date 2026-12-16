@@ -1,0 +1,11 @@
+(relay "eastgate-needle-room" "alderbank-elin-venn-cloth-bag"
+  :via "sound-end"
+  :item "the seam rattle"
+  :detail "A wooden bead is tied by a short cord to the wooden toggle of a small cloth pouch with a loose seam and an inside pocket."
+  :offer "Ned says, ‘The counter stayed in the trial pocket even with the seam open. An empty tray alone wouldn't tell you where it was.’ Meg brings a small cloth pouch from her coat. A wooden bead is tied by a short cord to its wooden toggle, and the pouch has a loose seam and an inside pocket. ‘A guessing game for someone who likes a better test,’ she says, and gives you the seam rattle."
+  :use "Beside the board, you hold the bead of the seam rattle still in your closed hand and shake the pouch. It makes no sound. ‘The bead must be in the pocket,’ Mina says. You open your hand to show it outside the loose seam. Then you tuck it into the pocket, hold it still through the cloth and shake again. It is quiet again. ‘Next time I'll check before I guess,’ Mina says. You give her the rattle, and she opens the pocket to find the bead."
+  :result "Mina found that the seam rattle could be quiet with its bead held outside or tucked into its pocket."
+  :question "What did Mina discover about the quiet seam rattle?"
+  :before "Mina had not yet tried the seam rattle."
+  :after "Mina found that it could be quiet with its bead held outside or tucked into its pocket."
+  :leave "mina-dari")

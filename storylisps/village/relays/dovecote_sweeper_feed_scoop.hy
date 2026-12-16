@@ -1,0 +1,11 @@
+(relay "dovecote-sweeper-feed-scoop" "eastgate-clack-feed-scoop"
+  :via "save-end"
+  :item "wide-hat hen"
+  :detail "A small wooden hen wears a cloth hat wider than its body, tilted down over its face."
+  :offer "Cora fits a fresh cloth hat onto a little wooden hen she has made. The hat is wider than its body, just like the one in her picture of Sweeper. ‘From this side you can hardly see the hen,’ Anna says. Cora turns it around and grins. ‘But you can from here.’ She offers you the wide-hat hen for someone else to try, then tucks it into your pack."
+  :use "Ciro laughs. ‘I made that cluck from behind the paper.’ ‘And I jumped,’ Enzo says. You hold up the wide-hat hen, its face toward Enzo. Ciro sees it from behind; Enzo sees the hat. ‘It looks different from here. Shall we tell the cluck story from both sides too?’ Ciro asks. ‘Yes,’ Enzo says. You give the hen to Ciro, who holds it up for Enzo again."
+  :result "Ciro and Enzo agreed to tell the cluck story from both sides, and Ciro received the wide-hat hen."
+  :question "How did Ciro and Enzo agree to tell the cluck story?"
+  :before "Ciro and Enzo had not agreed to tell the cluck story from both sides."
+  :after "Ciro and Enzo agreed to tell the cluck story from both sides."
+  :leave "ciro-lane")

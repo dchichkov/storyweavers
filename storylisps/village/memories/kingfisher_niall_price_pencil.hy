@@ -1,0 +1,3 @@
+(remember "kingfisher-29-kingfisher-way" "kingfisher-niall-price-pencil" "niall-price"
+  (when-ending "tray-end" "high-end" "choose-high" "‘The breeze lifted the corner of your card beside the tin, Zora,’ Niall says. ‘It could lift this sheet on the table too. Would you be able to see the mark from the mat?’ ‘If I crouch,’ Zora says. ‘Standing at the table would be easier.’")
+  (when-ending "hand-end" "low-end" "choose-low" "‘When I held the tin, my hand hid it, and Sue would have had to ask me for another look,’ Niall says. ‘If Panko comes away, could you see the mark on the mat without me lifting the sheet?’ ‘Yes, if I crouch,’ Zora says. ‘The table would be easier, though.’"))

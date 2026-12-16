@@ -1,0 +1,11 @@
+(relay "dovecote-stone-arch-florist-stem-bench" "kingfisher-zora-fay"
+  :via "drawing-end"
+  :item "the blank card hinge"
+  :detail "A small wooden model has a blank upright card and a figure on a hinged arm."
+  :offer "On Pear Tree Row, Ivo makes a small wooden model with a blank upright card and a figure on a hinged arm. He swings the figure around the card. ‘You thought there was room to pass, and I did too. Then Em had to step around the card.’ Nell watches the figure turn. ‘That might save someone else a wrong guess,’ she says. You agree, and Ivo slips the model into your pack."
+  :use "Beside the curb, Vik says, ‘I'll stand over the note until Zora returns.’ You swing the figure around the model card and tell him how Em had to step around the card Ivo put on the paving. Eli says, ‘People may have to step around you too. I'll watch from the side while you tend the stall.’ ‘Good,’ says Vik. ‘I'll watch from the side too, and ask Zora about the date later.’ You hand Vik the model; he folds its arm."
+  :result "Vik and Eli agreed to take turns watching the note from the side, and Vik received the blank card hinge."
+  :question "How did Vik and Eli change their plan for watching the note?"
+  :before "Vik had promised to keep an eye on the note, but he and Eli had not agreed to take turns watching from the side."
+  :after "Vik and Eli agreed to take turns watching the note from the side."
+  :leave "vik-crow")

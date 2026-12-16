@@ -1,0 +1,11 @@
+(relay "fernwick-tap-blue-rinse" "coppermead-zaki-ames-measuring-cup"
+  :via "boat-end"
+  :item "the blue-change cord"
+  :detail "A white length of wool and a blue length meet at a knot in the cord."
+  :offer "At School Brae, you knot a white length of wool to a blue one. The white stands for the clear sample from the tap, the knot for the rinse cup, and the blue for the water that touched its paint trace. You put the cord in your pack to show how the two samples looked."
+  :use "‘Which sample looked blue?’ you ask Safa and Zaki. ‘Get it right and you can have my next turn at the story.’ ‘The water straight from the tap,’ says Safa. ‘The water that touched the paint,’ says Zaki. You show them the cord and explain that white stands for the clear direct sample, the knot for the rinse cup, and blue for the sample that touched the trace. ‘Zaki is right.’ You hand him the cord, and he takes it."
+  :result "Zaki won the visitor's next turn at the story and received the blue-change cord."
+  :question "Who won the next turn at the story in the contest about the blue sample?"
+  :before "The contest for the next turn at the story had not been settled."
+  :after "Zaki won the visitor's next turn at the story."
+  :leave "zaki-ames")

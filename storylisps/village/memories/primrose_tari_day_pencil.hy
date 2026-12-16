@@ -1,0 +1,3 @@
+(remember "primrose-rose-bend-milk-kiosk-change-slot-location-marker" "primrose-tari-day-pencil" "tari-day"
+  (when-ending "mat-finish" "hand-end" "choose-hand" "‘Bun pushed a stand and a card fell,’ Tari says. ‘You moved the mat to the patch, and Bun went back to it. That left room by the stand. Dian, you could hold the sheet low and keep the path clear here too.’")
+  (when-ending "rail-finish" "ledge-end" "choose-ledge" "‘You moved the blue card off the rail so I could put the marker there,’ Tari says. ‘The sheet and the stone have room together on the ledge. We could use the stone to hold a corner.’"))

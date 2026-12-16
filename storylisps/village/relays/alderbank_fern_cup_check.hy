@@ -1,0 +1,11 @@
+(relay "alderbank-fern-cup-check" "alderbank-27-alder-close"
+  :via "upright-end"
+  :item "the seed-fold clay"
+  :detail "A soft lump of clay has two marks shaped like seeds, one inside a fold."
+  :offer "When Morgan looked at Fern's cup, Ada said one visible seed did not mean there was only one. On Alder Close, you press two marks shaped like seeds into a soft lump of clay and fold it over one mark, leaving the other visible. You put the clay in your bag, but it sticks to the lining. Perhaps someone will guess how many marks it has."
+  :use "Beside the tray, you show Ada one seed mark on the folded clay. ‘We could not count under the surface in Fern's cup from the first look. How many marks do you think this has?’ ‘Only one,’ Ada says. ‘If I'm wrong, I'll be the rolling button.’ You open the fold, showing the second mark. ‘The rolling button was wrong!’ Ada says. You give Ada the clay, and she folds it closed again."
+  :result "Ada found the second hollow and called herself the rolling button."
+  :question "What did Ada call herself after finding the second seed mark?"
+  :before "Ada had not found the second seed mark or called herself anything for it."
+  :after "Ada called herself the rolling button."
+  :leave "ada-firth")

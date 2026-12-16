@@ -1,0 +1,3 @@
+(remember "hazelcross-lena-vega" "hazelcross-inez-echo" "inez-vega"
+  (when-ending "rattle-end" "solo-end" "choose-solo" "‘Santi wanted to answer your guess at once, Lena, when I shook the stone in the tin,’ Inez says. ‘I let you finish first, and then you saw the stone inside. Santi, would you like that time for your own answer here?’")
+  (when-ending "tap-end" "together-end" "choose-together" "‘When Lena guessed my tap, you said ‘tap’ too, Santi,’ Inez says. ‘Then you made a softer tap on the board. We could both say the answers here. I’ll wait until you’re ready. Would you like to answer together?’"))

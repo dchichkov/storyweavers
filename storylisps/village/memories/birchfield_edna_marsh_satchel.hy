@@ -1,0 +1,3 @@
+(remember "birchfield-31-kite-rise-doormat" "birchfield-edna-marsh-satchel" "edna-marsh"
+  (when-ending "tess-end" "slide-end" "try-slide" "‘That fold beside the red dot made the edge hard to judge,’ Edna says. ‘Tess got the order wrong. If you try this sheet flat, you can keep both lines in sight.’ Tess says, ‘And see if it fits. Which way will you try?’")
+  (when-ending "edna-end" "fold-end" "try-fold" "‘Your cloth had a straight crease when you used the board,’ Edna says. ‘A fold could make this sheet smaller for the satchel, but paper keeps a crease. Would you like to try that first?’ Tess says, ‘Or see if it fits as it is.’"))

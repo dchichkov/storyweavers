@@ -1,0 +1,3 @@
+(remember "kingfisher-mo-aster-chalk-box" "kingfisher-bird-hide-low-window-desk-bell" "fia-saab"
+  (when-ending "old-end" "bell-end" "choose-bell" "Fia says, ‘After my hop, we had to decide whether the line was in. Mo won under the old rule, and my marker went out. We agreed the line will be in next game. Salma, can we make the space after the bell clear before I start, too?’ ‘Yes, or the words could start us without it,’ Salma says.")
+  (when-ending "new-end" "word-end" "choose-words" "‘Liv called Mo the winner before we settled the line, and I thought I’d lost,’ Fia says. ‘The points showed why I’d won. I don’t want the bell to start my line for me, too. Could people see my first word instead?’ ‘A bell and a pause might work too,’ Salma says."))

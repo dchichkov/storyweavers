@@ -1,0 +1,11 @@
+(relay "gorsewell-pompom-reading-light" "eastgate-bina"
+  :via "together-finished"
+  :item "the two-window screen"
+  :detail "Two small holes, one high and one low, let light through a cloth screen stretched between two thin sticks."
+  :offer "On Gorse Way, you make a little screen from fresh cloth and two thin sticks, leaving a high hole and a low one. ‘Lou's screen stopped the lower patch, and Kit's near page stayed lit. We checked both places,’ you say. The two openings might help someone else compare patches of light. You roll the cloth around the sticks and tuck the new screen into your pack."
+  :use "In the sunlight, you unroll the screen above the shared picture without touching it. Two bright spots fall on the marks while the screen shades the rest. ‘Both marks are lit,’ Meg says. ‘But the middle of my bend has disappeared,’ Bina replies. ‘Then the spots aren't enough,’ Meg says. ‘If you choose to show the picture, I'll check Bina's whole bend and Nia's whole line first.’ You roll the screen and hand it to Meg, who holds it in her free hand while keeping the sheet flat."
+  :result "Meg agreed to check both whole marks before showing the shared picture, and received the two-window screen."
+  :question "What did Meg agree to check before showing the shared picture?"
+  :before "Meg had not agreed to check both whole marks before showing the shared picture."
+  :after "Meg agreed to check Bina's whole bend and Nia's whole line if the painters chose to show the picture."
+  :leave "meg-gray")

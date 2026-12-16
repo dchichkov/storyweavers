@@ -1,0 +1,3 @@
+(remember "primrose-29-primrose-road" "primrose-rain-difference" "abel-nunn"
+  (when-ending "board-end" "finish-report" "choose-report" "‘The whole thing was easy to read on Tari's board,’ Abel tells Will. ‘At my welcome, the sheet and Blythe's card stayed open side by side. If you post the readings, keep the bowl on both lines; four alone could sound like water.’")
+  (when-ending "hand-end" "finish-wait" "choose-wait" "‘When you and I folded my welcome, I wanted time for a proper look,’ Abel tells Will. ‘Could you repeat the weighing later before posting? I’d like time to check the readings again, rather than give a final difference from just one set.’"))

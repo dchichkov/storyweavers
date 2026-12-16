@@ -1,0 +1,3 @@
+(remember "alderbank-bed-marker-board" "alderbank-mill-bakehouse-flour-door-location-marker" "salim-dari"
+  (when-ending "finish-far" "roof-end" "roof-choice" "‘At Bed Three, Ada tried her board near, but it covered the shed marker,’ Salim says. ‘I moved the marker to the far end, and Ada set her board near. I’d put the baker up on the roof, where everyone can see it.’")
+  (when-ending "finish-near" "boat-end" "boat-choice" "Salim keeps the moon at his side. ‘At Bed Three, Ada put her board on the dry ledge so it wouldn’t cover the shed marker I left near. I’d send the baker off in the boat, away from this moon before it eats the baker again.’"))

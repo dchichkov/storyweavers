@@ -1,0 +1,3 @@
+(remember "hazelcross-clock-lane-bookbindery-delivery-bench-bench-brush" "hazelcross-lena-vega-gloves" "lena-vega"
+  (when-ending "card-end" "in-end" "choose-in" "Lena says, ‘Huw thought Ruth had heard his knock at the bookbindery, but the cart covered it. The red card worked instead. I don't want to guess what counts here, so let's settle the rule before we mark the point. It's your choice.’")
+  (when-ending "tin-end" "retry-end" "choose-again" "‘Huw thought Ruth had heard his knock at the bookbindery, but the cart covered it,’ Lena says. ‘Ruth heard the tin even with her back turned. I don't want to guess what counts here. We need you to choose the rule before we mark the point.’"))

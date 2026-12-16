@@ -1,0 +1,3 @@
+(remember "kingfisher-practice-box" "kingfisher-counter-third-cup" "eli-fay"
+  (when-ending "finish-tie" "finish-save" "choose-save" "Eli says, ‘I chose to keep my two markers together under the lid at Zora's, even though I couldn't see them. I liked knowing they would stay together. Vik, if we cover the spare, will your note say the third is still there?’")
+  (when-ending "finish-open" "finish-share" "choose-share" "‘At Zora's, I chose to leave my markers where I could see them in the open box,’ Eli says. ‘I like being able to check what's there. If we share now, I can watch Salma put half in each cup. Tara, what do you think?’"))

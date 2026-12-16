@@ -1,0 +1,3 @@
+(remember "northmere-rehearsal" "northmere-luka-pond-pencil" "irma-pond"
+  (when-ending "written-cue" "public-end" "choose-public" "Aled calls to Irma, ‘Would waiting words help?’ ‘At Luka’s reading, he wrote THREE REEDS beside the pictures,’ she calls back. ‘I checked it and counted. Words on the stand could help someone else know to wait, too.’")
+  (when-ending "spoken-check" "private-end" "choose-private" "Irma calls from the curb, ‘At the reading, Luka paused and asked what I’d heard. I could say three reeds, then the bend, before choosing. If there’s something for me, I can read it myself. Aled doesn’t need to call it out.’"))

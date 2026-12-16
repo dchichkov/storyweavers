@@ -1,0 +1,3 @@
+(remember "eastgate-mel-kent" "eastgate-lia-kent-water-bottle" "mel-kent"
+  (when-ending "shade-end" "sight-end" "choose-sight" "‘Cob sat on my arrow, and I could only see a corner,’ Mel says. ‘You and I smoothed it in the shade, where I could see it again. If a cart covers the taps again, I could keep waiting when Lia has already called.’")
+  (when-ending "tray-end" "sound-end" "choose-sound" "‘The tray moved under my arrow, so you put the wedge under it,’ Mel says. ‘I tapped the rim once to check it stayed still. I couldn't hear your two taps clearly over the cart, Enzo. How can I tell if they work?’"))

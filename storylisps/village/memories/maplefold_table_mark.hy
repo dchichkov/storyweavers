@@ -1,0 +1,3 @@
+(remember "maplefold-moss-dan-notebook" "maplefold-table-mark" "rin-dan"
+  (when-ending "ledge-end" "correct-end" "correct-choice" "Rin says, ‘The breeze could have turned our welcome sheet over, but I caught a corner. Mina, let's keep both marks on the first side and cross out the wrong one. If the card turns, the old mark won't be on its own.’")
+  (when-ending "hand-end" "turn-end" "turn-choice" "‘Moss read Tom the welcome rather than make him wait for a copy,’ Rin says. ‘A fresh mark on the back would be quick to read too, without the old mark beside it. Mina, let's show which side is up so Lise checks the right one.’"))

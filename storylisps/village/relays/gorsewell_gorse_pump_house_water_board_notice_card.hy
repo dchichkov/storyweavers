@@ -1,0 +1,11 @@
+(relay "gorsewell-gorse-pump-house-water-board-notice-card" "kingfisher-queue-turn-choice"
+  :via "tara-first"
+  :item "the oval bead loop"
+  :detail "A bead travels around a small gray wire oval, not across its middle."
+  :offer "Dev holds out a small gray wire oval with a bead on it. ‘I thought I drew the pump house, but I drew the edge of a card from memory. I should have stopped to look. Would you like this? The bead goes around the long way.’ You take the loop from him and put it in your pack."
+  :use "At the Queue Turn, you give Vik the loop and tell him how Dev drew the card from memory, thinking it was the pump house. Vik guides the bead around the oval. ‘I was about to take the next break without thinking of Salma. She can have it; I’ll cover her work and wait for mine.’"
+  :result "Vik chose Salma for the next break and agreed to cover her work."
+  :question "Who did Vik choose for the next break after trying the oval bead loop?"
+  :before "Vik had not chosen a person for the next break using the loop."
+  :after "Vik chose Salma and agreed to cover her work."
+  :leave "vik-crow")

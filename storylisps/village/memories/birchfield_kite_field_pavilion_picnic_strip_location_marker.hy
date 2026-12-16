@@ -1,0 +1,3 @@
+(remember "birchfield-23-kite-rise" "birchfield-kite-field-pavilion-picnic-strip-location-marker" "mae-cole"
+  (when-ending "continue-end" "lee-end" "choose-lee" "‘Lee thought it was their turn when my paper covered the game,’ Mae says. ‘The marks showed Erin was next. I don't want us to call this drawing Lee's just because two windows fit their boat. Mine could fit too. Who should keep it while we compare?’")
+  (when-ending "clear-end" "mae-end" "choose-mae" "‘If someone holds it, is it theirs?’ Danny asks. ‘No. Lee wouldn't start a fresh game until we knew if it would take away Erin's turn,’ Mae says. ‘If we name an owner too soon, we could take this from the wrong person. Who should keep it while we compare?’"))

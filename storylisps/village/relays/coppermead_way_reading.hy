@@ -1,0 +1,11 @@
+(relay "coppermead-way-reading" "hazelcross-route"
+  :via "cloth-finished"
+  :item "the listening loops"
+  :detail "A cord has a short loop with three small knots and a long loop with two."
+  :offer "Back on Copper Way, you knot a new length of cord into two loops: three small knots on the short loop, two on the long one. ‘Near, Ren heard the whole line; far, the last word was lost,’ you say, remembering the test. The loops might help someone remember the difference without treating it as a rule for every listener. You tuck them into your pack."
+  :use "You show Pio the listening loops beside the lodge. ‘Ren heard Mira’s whole line near her, but missed the last word from farther away,’ you say. ‘That was one test, not every listener.’ Pio touches the two knots on the long loop. ‘One checked sample doesn’t tell me everything, either. Deniz is still waiting for a first look. I’ll visit Deniz next and leave my extra look at Rosa’s fold for later.’ You give Pio the loops; he holds them beside the card."
+  :result "Pio chose Deniz for his next turn and postponed his extra look at Rosa's fold."
+  :question "Who did Pio choose for his next turn after seeing the listening loops?"
+  :before "Pio had not chosen a next turn using the listening loops."
+  :after "Pio chose Deniz rather than Rosa for his next turn."
+  :leave "pio-kish")

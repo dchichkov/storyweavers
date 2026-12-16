@@ -1,0 +1,11 @@
+(relay "dovecote-tari-okoro" "dovecote-tari-okoro-key-ring"
+  :via "board-end"
+  :item "the rough and smooth peg"
+  :detail "A small wooden peg has one rough end and one smooth end."
+  :offer "On Dove Street, Billy rubs one end of a new wooden peg on the paving, leaving the other end rough. ‘Like my frame sample,’ he says. ‘You can feel the difference without looking.’ Tari closes her eyes and tries it. ‘Someone might find that useful,’ she says. Billy offers you the peg, then slips it into your pack when you agree."
+  :use "Beside the board, you close your eyes and feel the peg, telling Emmett how Billy showed rough and smooth wood on his frame sample. You hand Emmett the peg. ‘The rough end could mean I need a pause,’ he says. ‘To speak louder?’ Billy asks. ‘No, for Tari to welcome the next person while I rest,’ Emmett says. Tari agrees. Emmett raises the rough end and takes a pause as Tari calls a greeting."
+  :result "Emmett used the rough end of the peg to ask Tari for a pause."
+  :question "What signal did Emmett choose to ask for a pause during the board welcome?"
+  :before "Emmett had not chosen a signal to ask for a pause during the board welcome."
+  :after "Emmett raised the rough end of the peg to ask for a pause, and Tari welcomed the next person."
+  :leave "emmett-reed")

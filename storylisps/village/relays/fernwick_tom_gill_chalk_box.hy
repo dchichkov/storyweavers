@@ -1,0 +1,11 @@
+(relay "fernwick-tom-gill-chalk-box" "kingfisher-liv-feedback-choice"
+  :via "finish-caption"
+  :item "the cord with a loop and three knots"
+  :detail "A short cord has one loop and three separate knots."
+  :offer "On School Brae, Tom ties a loop and three separate knots in a new cord. ‘The loop is the light bridge I offered after the chalk broke. The knots are the other choice, a path of dots,’ he says. ‘No arrow?’ Mara asks. ‘Not this time,’ Tom says. He hands you the cord as a record of both choices, not just the one you made. You thank him and put it in your pack."
+  :use "Beside Mo's finished drawing, you tell them and Beni how your first chalk stroke broke the chalk. Beni guesses Tom offered only a bridge; Mo guesses only dots. You lay the cord with a loop and three knots across your palm and explain that Tom made it to record both offers. ‘We both guessed wrong,’ Mo says. ‘I like that Tom asked you which one you wanted. I wanted the caption, not a longer curve.’ You give Mo the cord, and they wind it around their hand."
+  :result "Mo and Beni discovered that Tom offered both a bridge and a path of dots, and Mo received the cord."
+  :question "What did Mo and Beni discover Tom had offered after the chalk broke?"
+  :before "Mo and Beni had not yet discovered which choices Tom offered after the chalk broke."
+  :after "Tom offered a light bridge across the gap or a path of dots on paper."
+  :leave "mo-aster")

@@ -1,0 +1,11 @@
+(relay "gorsewell-whitepath-parcel-shed-short-rack-rack-peg" "kingfisher-leat-road-lifeguard-shed-kit-inventory-board"
+  :via "hand-end"
+  :item "the go-not-no cloth"
+  :detail "The soft cloth says GO, NOT NO; folded over, it shows only NO."
+  :offer "Osman finds a fresh strip of cloth in his pocket and writes GO, NOT NO across it. He folds it until only NO shows. ‘That's what the van did to Sena's answer,’ he says. ‘Someone else might find the whole thing useful.’ He unfolds the cloth and offers it to you. As you open your pack, the breeze lifts one end; Osman catches it and tucks the strip inside."
+  :use "After his bow, Niall suggests Eli call ‘Go’ next time he is ready to let go. Eli agrees. You show them the folded cloth. ‘No?’ Niall asks. You unfold it and explain how the van hid the start of Sena's answer. ‘Then let's each wait to hear the other say ready before letting go,’ Eli says. ‘Agreed,’ Niall says. You give the cloth to Zora, who holds it in both hands."
+  :result "Eli and Niall agreed to wait for each other's ‘Ready’ before releasing an edge."
+  :question "What did Eli and Niall agree to wait for before releasing an edge?"
+  :before "Eli and Niall had not agreed to wait for each other's ‘Ready’ before releasing an edge."
+  :after "Eli and Niall agreed to wait for each other's ‘Ready’ before releasing an edge."
+  :leave "zora-fay")

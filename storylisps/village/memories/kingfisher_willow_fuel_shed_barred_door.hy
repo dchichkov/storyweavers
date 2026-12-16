@@ -1,0 +1,3 @@
+(remember "kingfisher-25-willow-run" "kingfisher-willow-fuel-shed-barred-door" "liv-aster"
+  (when-ending "bell-end" "hand-end" "choose-hand" "‘Tara's walker heard the bell just once and followed it to the open door,’ Liv says. ‘Mo, if you hold the boat, tell us when you've got it. One clear word will keep us from moving the crate too soon.’")
+  (when-ending "window-end" "screen-end" "choose-screen" "‘Vik's walker found the door by a window light, but he hadn't knocked when the story ended,’ Liv says. ‘I don't want Mo left wondering about the boat too. On the sill, they can see its points while we turn the crate.’ ‘I don't want its points pressed,’ Mo says."))

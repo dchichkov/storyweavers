@@ -1,0 +1,3 @@
+(remember "gorsewell-usha-heat" "gorsewell-log-wedge-reading" "meera-patel"
+  (when-ending "bread-end" "finish-raised" "choose-raised" "‘Kiran, sharing bread gave us time together before you left. I like that we can both see the card now,’ Meera says. ‘If I stay here, we can read together with room for me to point.’")
+  (when-ending "soup-end" "finish-flat" "choose-flat" "‘Kiran, you chose soup at lunch, though you wanted warm bread too. You had time for only one,’ Meera says. ‘Jemal, here we have time to move closer after trying the raised view. I don't have to give up one view to try the other.’"))

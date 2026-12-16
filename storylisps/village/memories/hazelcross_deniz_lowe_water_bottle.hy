@@ -1,0 +1,3 @@
+(remember "hazelcross-tin-marker-place" "hazelcross-deniz-lowe-water-bottle" "oded-lowe"
+  (when-ending "finish-new" "long-end" "choose-long" "‘The cafe marker was left at the first place when the tin moved,’ Oded says. ‘Deniz moved it beside the tin after I chose the new place. If I try the far mark, will I be able to see my card from here?’ ‘You'll have to try,’ Deniz says.")
+  (when-ending "finish-return" "tray-end" "choose-tray" "‘The far mark is ready,’ Deniz says. Oded tells you, ‘At the cafe, I chose to bring the tin back to the marker. They had been apart. The tray could keep my ball beside my card, and I'd hear it stop.’"))

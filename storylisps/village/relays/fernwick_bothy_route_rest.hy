@@ -1,0 +1,11 @@
+(relay "fernwick-bothy-route-rest" "eastgate-queue"
+  :via "seat-finished"
+  :item "the two-hook cord"
+  :detail "A cord has two loops, one marked with one knot and the other with two."
+  :offer "On School Brae, you tie two loops in a length of cord, marking one with one knot and the other with two. Mara showed you the route card hook and the separate lost mittens hook in the bothy. You make the loops stand for them and put the cord in your pack."
+  :use "Beside the queue, you hold up the cord. ‘At the bothy, Mara showed me the route card hook and a separate hook for lost mittens. Guess which loop I chose for the card.’ Bina points to the one-knot loop. ‘This one?’ ‘Yes, that one.’ ‘Then the other is for mittens,’ Bina says. ‘People waiting here can try it too.’ You give Bina the cord, and she holds up both loops. Lia keeps Ned's place in line."
+  :result "Bina received the two-hook cord and offered to share its puzzle with waiting people."
+  :question "What puzzle did Bina offer to share with waiting people?"
+  :before "Bina had not offered a puzzle to waiting people."
+  :after "Bina offered to share the two-hook cord puzzle, guessing the route card hook from two knotted loops."
+  :leave "bina-gray")

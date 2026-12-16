@@ -1,0 +1,11 @@
+(relay "alderbank-hall-gathering" "primrose-shared-home-space"
+  :via "finish-share"
+  :item "the mending clock"
+  :detail "A small cloth clock has twelve stitched marks, a fixed hand pointing to two, and the words MENDING SATURDAY sewn across it."
+  :offer "At the Wren Lane notice board, you read the event card again: mending, Saturday at two. From fresh cloth and thread, you stitch a little clock showing the hour and sew the event and day above it. ‘That should keep the time from becoming a guess,’ you say. The new clock catches on the lip of your pack before slipping inside."
+  :use "Beside the table on Rose Bend, you mention the Alderbank gathering. ‘I told our neighbour it was at three,’ Will says. ‘I thought two,’ Tari replies. You unfold the mending clock and point to its stitched hand. ‘I copied the time from the public event card: two in the afternoon.’ Will looks again. ‘I'll correct what I told our neighbour.’ You give him the clock, and he holds it by its edge."
+  :result "Will promised to correct the mending time he had given his neighbour, and received the mending clock."
+  :question "What correction did Will promise to make about the Alderbank mending time?"
+  :before "Will had not promised to correct the time he gave his neighbour."
+  :after "Will promised to correct the time from three to two in the afternoon."
+  :leave "will-day")

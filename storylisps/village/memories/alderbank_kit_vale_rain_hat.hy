@@ -1,0 +1,3 @@
+(remember "alderbank-ida-water-choice" "alderbank-kit-vale-rain-hat" "nora-vale"
+  (when-ending "drink-end" "wear-end" "choose-wear" "‘Ada let her practice line wait so Ida could drink. Kit wants to show Ida this arrow, so you could carry the drawing to me by its dry edges. I can keep the fold open without rubbing it,’ Nora says. Kit says, ‘And my head gets the hat!’")
+  (when-ending "wipe-end" "cover-end" "choose-cover" "Nora keeps her hand clear of the drawing. ‘Ada cleared her practice line with the damp cloth, but Ida had to wait for her drink. If the hat covers the paper, Kit, keep its edge off the arrow. I don't want that line rubbed away too.’ ‘My head will get wet,’ Kit says."))

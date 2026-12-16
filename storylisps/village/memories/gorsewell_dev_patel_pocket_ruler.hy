@@ -1,0 +1,3 @@
+(remember "gorsewell-dev-patel-key-ring" "gorsewell-dev-patel-pocket-ruler" "dev-patel"
+  (when-ending "outline-end" "sound-end" "choose-sound" "Dev says, ‘Meera first took the far mark for the length of my ring. The outline showed where both ends were. I don’t want to mistake part of her line for the whole thing too. Could Kiran’s tap come after her last word?’")
+  (when-ending "strip-end" "quiet-end" "choose-quiet" "‘It took both marks on the strip to show Meera how long my ring was,’ Dev says. ‘She checked it herself. I don’t want to mistake part of her line for the whole thing too. Could we hear it without the click?’"))

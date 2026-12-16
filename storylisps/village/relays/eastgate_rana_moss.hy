@@ -1,0 +1,11 @@
+(relay "eastgate-rana-moss" "fernwick-lena-wheels"
+  :via "finish-joined"
+  :item "hedge-fold cloth"
+  :detail "A small cloth has a stitched hedge and red return dots; a fold hides most of the dots but leaves the hedge visible."
+  :offer "On East Avenue, Rana stitches a small cloth copy of her return dots and the hedge, checking the drawing as she works. She folds the cloth over most of the dots. ‘The hedge still shows,’ Faris says. ‘I folded the paper to fit, but I didn't see your dots then.’ Rana offers you the cloth so someone else can try finding the return. She slips it into your open pack, leaving the drawing untouched."
+  :use "Beside the wheel mat, you tell Ivy and Hal how Faris folded the drawing to fit the board, hiding most of the return dots Rana made. ‘Did it hide the hedge too?’ Ivy asks. ‘Perhaps,’ Hal says. You unfold the hedge-fold cloth and trace the red dots back from the visible hedge. ‘The hedge was showing!’ Ivy says. You give her the cloth, and she folds it again. ‘What does the fold hide? My next visitor can guess before opening it.’"
+  :result "Ivy received the hedge-fold cloth and chose a guessing game for her next visitor."
+  :question "What did Ivy choose to ask her next visitor to guess?"
+  :before "Ivy had not chosen a guessing game about Rana's fold."
+  :after "Ivy chose to ask what the fold hides before her next visitor opens the cloth."
+  :leave "ivy-amin")

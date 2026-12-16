@@ -1,0 +1,11 @@
+(relay "alderbank-four-wren-lane-doormat" "northmere-lane-board"
+  :via "finish-paved"
+  :item "the crooked arrow cloth"
+  :detail "A small cloth has a crooked blue arrow sewn on one side and a plain back."
+  :offer "Ida stitches a crooked blue arrow onto one side of a fresh small cloth, leaving the back plain. Kit turns it over. ‘I thought my arrow had come off,’ he says, looking at his clean hand. ‘Someone else might enjoy guessing where this one went.’ Ida offers you the cloth for another little surprise, then folds it into your pack. The show stays just as it was."
+  :use "You tell Gita how Kit's arrow disappeared when the sheet was turned. You fold the cloth with the arrow inside and hand it to her. ‘I'll bring it back with a turn,’ Gita promises Celia. She turns the cloth, but both sides are plain. ‘Perhaps it came off,’ Celia says. ‘I promised to bring it back, not to hide how,’ Gita says, and unfolds it. Celia points to the crooked blue arrow. Gita keeps the cloth for a guessing game at the visit."
+  :result "Gita unfolded the crooked arrow cloth and kept it for a guessing game at the visit."
+  :question "How did Gita bring the arrow back when turning the folded cloth failed?"
+  :before "Gita had not tried to bring back the arrow on the cloth."
+  :after "Gita unfolded the cloth to show the crooked blue arrow."
+  :leave "gita-sen")

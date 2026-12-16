@@ -1,0 +1,3 @@
+(remember "primrose-arno-noel-pocket-tin" "primrose-arno-rolling" "arno-noel"
+  (when-ending "crate-end" "finish-smooth" "choose-smooth" "‘Will the ball stop in the same place again?’ Sacha asks. Arno says, ‘I thought my paper would stay in my tin, but it slipped out. I closed the tin and left it on a crate under the eaves. I'd rather check than guess. Suri, which path should we try again?’")
+  (when-ending "pocket-end" "finish-cloth" "choose-cloth" "‘Suri, we can wait while you choose,’ Arno says. ‘I thought my paper would stay in my tin, but it slipped onto the tray. I put it back and carried the tin in my pocket. I want to check the ball, not guess. Which path would you like?’"))

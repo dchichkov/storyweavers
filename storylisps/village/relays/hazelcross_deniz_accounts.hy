@@ -1,0 +1,11 @@
+(relay "hazelcross-deniz-accounts" "northmere-catch-piece"
+  :via "finish-loan"
+  :item "blue-face block"
+  :detail "The small wooden block has one blue face and an opposite face of bare wood."
+  :offer "At Cross Piece Cafe, Oded paints one face of a new small wooden block blue, leaving the opposite face bare. ‘Rosa saw a blue tag at the table before she ordered; I saw one by the chair afterward,’ he says. ‘We never saw a move. Perhaps this can start another conversation about different accounts.’ Deniz turns the block over. ‘Without filling the gap for us,’ they say. Oded slips it into your pack."
+  :use "On Mirror Turn, you hold the blue-face block between Gita and Aled. ‘Blue,’ says Gita. ‘Bare wood,’ says Aled. ‘Two blocks?’ Kim asks. You turn it; both change their answers. You tell them Rosa and Oded saw marked bags at different times, but no one saw a move or knew if the bags were the same. Gita says, ‘Our edges match, but we don't know how the piece reached the tray. Let's tell people both.’ Kim agrees. You give Gita the block."
+  :result "Gita and Aled saw different faces of the same block, and Kim agreed to tell people the edges matched and the route to the tray was unknown."
+  :question "What did Gita and Aled see when the visitor held the block between them?"
+  :before "Gita and Aled had not yet compared their views of the block."
+  :after "Gita saw the blue face, while Aled saw the bare wood face."
+  :leave "gita-sen")

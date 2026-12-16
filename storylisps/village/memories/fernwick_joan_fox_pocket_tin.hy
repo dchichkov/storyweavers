@@ -1,0 +1,3 @@
+(remember "fernwick-school-brae-kiosk-tin-box-location-marker" "fernwick-joan-fox-pocket-tin" "ava-watt"
+  (when-ending "return-end" "reset-end" "choose-reset" "Joan asks, ‘Ava, does sending a piece back spoil the game?’ ‘Beth chose to have blue returned,’ Ava says. ‘That cleared the middle so she could take the upper square. You still had a move to plan.’")
+  (when-ending "leave-end" "far-end" "choose-far" "‘Ava, does an early move have to go back?’ Joan asks. ‘Beth let your blue counter stay in the middle, even though you moved before her turn,’ Ava says. ‘She took the lower square and found a narrow way past it. I might find a way past your stone here, too.’"))

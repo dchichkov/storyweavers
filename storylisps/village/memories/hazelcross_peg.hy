@@ -1,0 +1,3 @@
+(remember "hazelcross-clock-room-queue-porch-location-marker" "hazelcross-peg" "huw-lang"
+  (when-ending "counter-end" "draw-finished" "draw-choice" "‘At Queue Porch I left the green marker on the counter for my group,’ Huw says. ‘Inez said someone on the lane would have to come closer to see it. Ruth can find a clear view of Peg while you watch farther away, Pio. I won’t hold Peg still.’")
+  (when-ending "post-end" "wait-finished" "wait-choice" "Huw keeps the lead loose. ‘My group isn’t coming to Queue Porch until later. I left the green marker on the post for them, so I have time to watch Peg now. Pio, if you wait, I’ll tell you when to offer your hand. I’m getting good at standing about.’"))

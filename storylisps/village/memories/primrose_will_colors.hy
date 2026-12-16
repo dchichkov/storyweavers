@@ -1,0 +1,3 @@
+(remember "primrose-will-day-key-ring" "primrose-will-colors" "will-day"
+  (when-ending "roll-end" "finish-green" "choose-green" "‘You thought a hard push would help Pip, Tari, but the hoop went into the gutter,’ Will says. ‘The sample shows what these paints do together, so you don't have to guess. I can mix the final portions for a green shape.’")
+  (when-ending "toss-end" "finish-lines" "choose-lines" "‘Pip wanted the next throw clear of the edge after the bean bag clipped it,’ Will says. ‘A touch of blue on the brush could leave green in your yellow, Tari.’ ‘Can you keep them apart?’ Tari asks. ‘I'll clean and check the brush between colors,’ Will says."))

@@ -1,0 +1,4 @@
+(remember "fernwick-school-brae-pass" "fernwick-tom-gill-rain-hat" "mara-gill"
+  (when-ending "paired-passes" "wear-end" "choose-wear" "‘When you and Ivy stopped your pass for a visitor, you had the board to move,’ Mara says. ‘If we need to make room again, wearing your hat would leave your hands free and this board clear for a tap.’")
+  (when-ending "alternate-passes" "mat-end" "choose-mat" "‘You asked Ivy if she was clear before you moved the passing board,’ Mara says. ‘We can make room for your hat as well, Tom. The dry mat would keep it in sight and leave this board clear for the next sound.’")
+  (when-ending "rest-at-bench" "mat-end" "choose-mat" "‘At the bench, you put the passing board beside the seat so the other seat stayed free,’ Mara tells Tom. ‘I can make a whole game out of making room! The dry mat would keep your hat in sight and leave this board clear for a sound.’"))

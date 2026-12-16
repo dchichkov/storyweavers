@@ -1,0 +1,11 @@
+(relay "birchfield-peep-seed-scoop" "hazelcross-pio-kish"
+  :via "card-end"
+  :item "Anwar's witness disc"
+  :detail "A small wooden disc bears Anwar's account on both faces: ‘I said TRAY — Anwar’ and ‘Noel heard STAY’."
+  :offer "On Orchard Bank, Anwar cuts a new wooden disc and marks its two faces. ‘Someone might think I called stay,’ he says, showing you his signed account of what he actually called. Noel turns it over to read what he heard. ‘That was my mistake, all right.’ Anwar offers you the disc to carry the distinction. You accept it and slip it into your pack."
+  :use "You tell Pio and Deniz about the noisy cart on Orchard Bank. ‘So Anwar called stay?’ Deniz asks. You take out the witness disc and turn it over: Noel heard STAY, but Anwar's signed face says he called TRAY. Pio reads both sides. ‘We'll need both pairs in my lost-word game: tray and stay as well as street and seat.’ You give him the disc, and he takes it."
+  :result "Pio and Deniz settled that Anwar called tray, and Pio received his witness disc."
+  :question "What word did Pio and Deniz settle that Anwar had called on Orchard Bank?"
+  :before "Pio and Deniz had not settled what Anwar called on Orchard Bank."
+  :after "Pio and Deniz settled that Anwar called tray."
+  :leave "pio-kish")

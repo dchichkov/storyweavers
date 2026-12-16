@@ -1,0 +1,3 @@
+(remember "gorsewell-usha-patel-pencil" "gorsewell-dev-patel-cloth-bag" "usha-patel"
+  (when-ending "board-end" "keep-end" "choose-keep" "Usha says, ‘When Lou's fold crossed NOON, the card fell. We got it under the board's band, and the crease still showed where the fold went wrong. Dev, if I sew your bag now, the loose edges won't be there to study as they are.’")
+  (when-ending "tray-end" "sew-end" "choose-sew" "‘You held Lou's card while I pressed it with my pencil,’ Usha says. ‘The crease was still there, but Lou put it on the tray and the words could be read. Your bag won't be just as it was, Dev, but sewing it could get it back in use.’"))

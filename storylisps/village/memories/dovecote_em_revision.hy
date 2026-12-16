@@ -1,0 +1,3 @@
+(remember "dovecote-ivo-arrow" "dovecote-em-revision" "ivo-daw"
+  (when-ending "finish-book" "change-end" "change-choice" "‘Not another guess, please,’ Ivo says. ‘The next reader has to ask me before trying my puzzle book. I don’t want a listener to have to ask which things were left, too. Could the line name the boats on its own?’")
+  (when-ending "finish-copy" "reply-end" "reply-choice" "‘We made the puzzle copy without marking my book,’ Ivo says. ‘That lets the next reader try the puzzle while I keep the original. Could a second line make the boats clear while Em keeps the old wording? I don’t want to hear keys again.’"))

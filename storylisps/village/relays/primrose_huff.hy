@@ -1,0 +1,11 @@
+(relay "primrose-huff" "maplefold-sami-park-pocket-ruler"
+  :via "board-end"
+  :item "the arrow loop"
+  :detail "A short tail points out from a closed loop of blue cord."
+  :offer "Zo ties a fresh length of blue cord into a loop, leaving a short tail pointing outward. ‘That looks like a way out,’ they say. You follow the loop with a finger and come back to the knot. ‘Just like the counter on my pencil line,’ Zo says. ‘Take it in case someone else sees a turn that isn't there.’ They tuck the arrow loop into your pack."
+  :use "You trace the arrow loop. ‘Zo thought a pencil line led out, but I followed it with a counter and the counter went into a loop.’ Lise says, ‘It looked like a way out, and I thought this ruler had a mark until Sami turned it. Someone else could make a mistake too.’ Sami says, ‘I'll show both faces to anyone who asks, then put it back on the board.’ You hand the arrow loop to Lise."
+  :result "Sami agreed to show both faces before returning the ruler to the board, and Lise received the arrow loop."
+  :question "What did Sami and Lise agree to do when someone asks about the ruler?"
+  :before "They had agreed that the ruler would wait on the board beside the card, but not to show both faces to anyone who asks."
+  :after "They agreed that Sami would show both faces to anyone who asks, then return the ruler to the board."
+  :leave "lise-clay")

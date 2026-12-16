@@ -1,0 +1,11 @@
+(relay "kingfisher-liv-aster-pencil" "kingfisher-rope-slip-custody"
+  :via "finish-fia"
+  :item "the four-before-eight bead cord"
+  :detail "A small cord carries four red beads followed by eight blue beads."
+  :offer "Beni strings four red beads and eight blue beads on a new small cord. ‘The last bead is number twelve, but there are only eight after the red ones,’ he says. Mo counts them and grins. ‘A twelve that hides an eight!’ Beni offers you the cord so someone else can try the count. You hold your pack open, and he tucks it inside."
+  :use "Fia still holds the workshop cord as Rami eyes your bead cord. ‘I predict the blue beads can't match the eight on the slip; there are twelve altogether,’ he says. You count the four red beads, then count the eight blue ones aloud with Fia. ‘I forgot where to start,’ Rami says. Fia says, ‘Let's challenge the next visitor to find the eight after the four.’ You give her the bead cord, and she holds it in her free hand."
+  :result "Rami made a wrong prediction, and Fia took the bead cord for a new counting challenge."
+  :question "What did Rami predict about the blue beads, and what happened?"
+  :before "Rami had not made a prediction about the blue beads."
+  :after "Rami predicted that the blue beads could not match the eight on the slip, but counting showed that there were eight blue beads."
+  :leave "fia-saab")

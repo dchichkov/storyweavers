@@ -1,0 +1,3 @@
+(remember "fernwick-mara-gill-satchel" "fernwick-tap-blue-rinse" "tom-gill"
+  (when-ending "card-end" "finish-rinse" "choose-rinse" "‘The blue line on my card ran when I shook the damp cloth, but Mara could still read the card under the awning before the rain,’ Tom tells Sam. ‘Must the cup wait too? The samples will still show what we compared.’ Mara says, ‘They won't show another person the trace inside the cup.’")
+  (when-ending "cloth-end" "finish-hold" "choose-hold" "Sam asks, ‘Isn't the blue sample enough?’ ‘Not for someone who wants to see the trace in the cup,’ Tom says. ‘My card waited on the ledge, and the rain made its blue corner run farther. A rinse would take this trace away.’"))

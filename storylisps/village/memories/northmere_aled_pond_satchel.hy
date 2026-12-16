@@ -1,0 +1,3 @@
+(remember "northmere-aled-shadow-check" "northmere-aled-pond-satchel" "aled-pond"
+  (when-ending "finish-small" "hide-end" "hide-choice" "Aled says, ‘I was wrong about needing a larger shape for a larger shadow. We checked before I traced Luka's smaller one. If we leave this folded, we won't know whether it will stand.’ Kim says, ‘But I can guide the corners without seeing the picture.’")
+  (when-ending "finish-large" "open-end" "open-choice" "Aled says, ‘Luka chose the larger shadow. I thought we needed a larger shape, but checking showed me I was wrong. I don't want to guess whether this fold will hold.’ Kim says, ‘I can help support it if we open it.’"))

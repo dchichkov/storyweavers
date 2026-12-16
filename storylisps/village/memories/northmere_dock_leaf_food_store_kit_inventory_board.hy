@@ -1,0 +1,3 @@
+(remember "northmere-food" "northmere-dock-leaf-food-store-kit-inventory-board" "orla-finn"
+  (when-ending "share-finished" "tray-end" "choose-clear" "Orla says, ‘When Celia took two rolls, I kept four for the shared table and wrote both counts. Six alone wouldn't show what went where. How can we keep this list easy to read and see the board too?’")
+  (when-ending "deliver-finished" "tilt-end" "choose-tilt" "‘I sent all six rolls with Celia, so the shared table has to wait for another gift,’ Orla says. ‘I want people to be able to read the store list without mixing it up with what is available for the table. How can we make the list and board clear?’"))

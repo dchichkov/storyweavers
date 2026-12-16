@@ -1,0 +1,3 @@
+(remember "gorsewell-jemal-corner" "gorsewell-jemal-sides" "jemal-kade"
+  (when-ending "finish-cut" "color-end" "color-choice" "Jemal says, ‘At your board, you checked that your page would fit before I cut it. I don't want to guess what will work for you here, either. Shall we try the color names while you stay opposite?’")
+  (when-ending "finish-turn" "same-end" "same-choice" "Kit asks, ‘Could a turn help here?’ Jemal says, ‘You needed a reminder of which end of your board met the table. If we use left and right here, we'll need to remember which side we mean. Would you like to stand beside me and try it?’"))

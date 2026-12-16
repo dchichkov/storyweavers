@@ -1,0 +1,3 @@
+(remember "alderbank-bramble" "alderbank-nora-vale-rain-hat" "kit-vale"
+  (when-ending "float-end" "support-finish" "choose-support" "Kit holds his hands still. ‘When you put the ticket on the floating boat, it tilted before it settled. The support needs to stay flat, so Mum won't have to catch her cap while she's holding it open.’")
+  (when-ending "dry-end" "turn-finish" "choose-turns" "‘I rubbed the ticket and the ink spread,’ Kit says. ‘You pressed it gently instead, and Mei could read Wren Lane. I don't want to make another mistake. If you hold the cap open, Mum can reach the leaf without pulling the thread.’"))

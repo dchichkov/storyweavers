@@ -1,0 +1,11 @@
+(relay "hazelcross-clock-lane-fitting-shop-grip-stand-location-marker" "maplefold-29-maple-drive-doormat"
+  :via "ron-end"
+  :item "Femi's cat and bead"
+  :detail "A green wooden bead hangs on a cord tied to a small wooden cat cutout and can be lifted above its ears."
+  :offer "Femi cuts a small cat cutout from a fresh wooden offcut and ties a green bead behind it. He lifts the bead above the ears. ‘Rimmer hid the low marker from the lane,’ he says. ‘This can show someone what I missed.’ Rosa peers at the cat. ‘That one sits very straight.’ Femi offers you the model for another try somewhere else, and slips it into your pack."
+  :use "Beside the easel, you hold up Femi's cat, hiding its green bead, then lift the bead above its ears. You tell Ron how Rimmer hid the low marker on Clock Lane. ‘This cat can catch your bird too,’ you say, holding it so the painted bird disappears. Ron frowns. ‘I want to see that bird.’ You give him the cat; he holds it up to cover the red roof instead. ‘There. Now the roof won't draw my eyes away from the bird.’"
+  :result "Ron used Femi's cat to hide the painted roof while he looked at the bird."
+  :question "What did Ron choose to hide with Femi's cat, and why?"
+  :before "Ron had not used Femi's cat to hide part of the painting."
+  :after "Ron hid the red roof so it would not draw his eyes away from the bird."
+  :leave "ron-ford")

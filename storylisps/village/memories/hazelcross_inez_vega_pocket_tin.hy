@@ -1,0 +1,3 @@
+(remember "hazelcross-inez-echo" "hazelcross-inez-vega-pocket-tin" "inez-vega"
+  (when-ending "solo-end" "quiet-end" "choose-quiet" "‘In our picture game, I waited for Santi's rain answer,’ Inez says. ‘He had room for his own words. I want Huw to hear his first word now, without the clack over it.’ Santi makes a small clack with his tongue. ‘But I like that sound.’")
+  (when-ending "together-end" "cue-end" "choose-cue" "Santi taps the table twice. ‘Rain!’ Inez says, ‘When we played the picture game, we said ‘tap tap’ and tapped together for rain. The sound was part of our answer. I don't want Santi to lose his clack.’ Huw says, ‘But I missed your word when I listened for the tick.’"))

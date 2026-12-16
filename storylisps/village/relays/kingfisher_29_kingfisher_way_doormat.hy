@@ -1,0 +1,11 @@
+(relay "kingfisher-29-kingfisher-way-doormat" "kingfisher-leat-road-lifeguard-shed-towel-hook-loop"
+  :via "new-end"
+  :item "the bending blue boot"
+  :detail "Two small wooden pieces tied with cord make a boot with a broken blue line on its bottom."
+  :offer "Zora ties two blue-marked wooden pieces together with a cord, making a little boot. A line on its bottom breaks where it bends, like the print Niall made. ‘Sue was supposed to get the chalk, but Niall arrived first,’ she says. ‘Perhaps the wrong foot could be part of another game.’ Niall bends the boot and laughs. Zora offers it to you, then slips it into your pack."
+  :use "Beside the ledge, you show the bending blue boot and tell Eli how Niall stepped on Zora's card instead of Sue. You bend the boot to show the broken line. ‘Two prints?’ Eli asks. ‘One bent foot,’ Zora says. Eli considers their island game. ‘If the wrong person speaks, they get the boot, but the other person still gets a turn.’ You give Eli the boot. He folds it and shows Niall how to pass it."
+  :result "Eli made a wrong-foot rule for the island game and received the bending blue boot."
+  :question "What wrong-foot rule did Eli make for the island game?"
+  :before "Eli had not made a wrong-foot rule for the island game."
+  :after "The person who speaks out of turn gets the bending blue boot, and the intended player still gets a turn."
+  :leave "eli-fay")

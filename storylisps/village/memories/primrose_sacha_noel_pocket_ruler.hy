@@ -1,0 +1,3 @@
+(remember "primrose-arno-rolling" "primrose-sacha-noel-pocket-ruler" "suri-noel"
+  (when-ending "finish-smooth" "arno-end" "choose-far" "‘The ball reached the end stop on the smooth path,’ Suri says. ‘I chose that path to see it there. Now red is on the target line, so I want that one.’ Arno says, ‘Blue wins if you choose the far line.’")
+  (when-ending "finish-cloth" "suri-end" "choose-target" "‘Short place!’ Suri says. ‘I chose the cloth path to see the ball stop short. Red stopped short of the far line too, but it touches the target. I want that line so red can win.’ Sacha says, ‘Blue wins at the far line.’"))

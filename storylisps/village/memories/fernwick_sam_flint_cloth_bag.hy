@@ -1,0 +1,3 @@
+(remember "fernwick-sam-flint-pedal-spanner" "fernwick-sam-flint-cloth-bag" "lake-flint"
+  (when-ending "bright-end" "bag-end" "choose-bag" "‘If there's a sound, can it be small?’ Lake asks, still facing away. ‘My tap left room for Hal's next line, but the first clang stopped him altogether.’ Hal whispers to you, ‘The fish could call softly from the bag, and Lake could come close to find it.’")
+  (when-ending "soft-end" "crate-end" "choose-crate" "‘Does a surprise need a sound? Hal's quiet pause was long enough for me,’ Lake says without turning. ‘I can wait.’ Hal whispers to you, ‘A fish ought to speak, but it can wait until Lake turns. On the crate, Lake can see it first.’"))

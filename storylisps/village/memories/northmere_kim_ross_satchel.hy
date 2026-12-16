@@ -1,0 +1,3 @@
+(remember "northmere-barber-shop-coat-peg-location-marker" "northmere-kim-ross-satchel" "aled-pond"
+  (when-ending "fold-end" "map-end" "choose-map" "‘Orla noticed the corner of the yellow welcome and said it made the flower look as if it was opening,’ Aled says. ‘She saw something I might have missed. Kim, I’d like to look at both ends here, so I don’t follow the wrong line.’")
+  (when-ending "voice-end" "game-end" "choose-game" "‘At the welcome for Orla, you tapped twice and Luka waited before you spoke together,’ Aled says. ‘If we play with the lines, I’d like a little time to follow each one before we say where it ends. I don’t want to miss the turn.’"))

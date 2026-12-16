@@ -1,0 +1,11 @@
+(relay "kingfisher-rami-saab-satchel" "kingfisher-beni-saab-satchel"
+  :via "turn-end"
+  :item "the satchel choice loop"
+  :detail "A cord loop has a round wooden bead, a knot close beside it, and a flat cloth tab farther away."
+  :offer "On Kingfisher Way, Rami makes a new cord loop with a wooden bead, a knot beside it and a flat cloth tab farther away. ‘The bead is my satchel, the knot is Nettle, and the tab is the mat,’ he says. ‘You can feel the first choice with your eyes closed. Someone else might enjoy guessing it.’ You nod, and Rami slips the loop into your pack."
+  :use "With the plan on the board, you give Fia the loop. ‘The bead is Rami's satchel, the knot is Nettle, and the tab is the mat. Beni called Nettle to the mat, but Nettle sat beside the satchel. Can you find Nettle with your eyes closed?’ Fia feels the knot beside the bead. ‘There!’ ‘A boat for your next fish?’ you ask. Fia closes her hand around the loop. ‘My next fish gets a satchel instead of a boat.’"
+  :result "Fia decided to give her next fish a satchel instead of a boat and received the satchel choice loop."
+  :question "What did Fia decide to give her next fish after feeling the satchel choice loop?"
+  :before "Fia had not decided what to give her next fish after feeling the satchel choice loop."
+  :after "Fia decided to give her next fish a satchel instead of a boat."
+  :leave "fia-saab")

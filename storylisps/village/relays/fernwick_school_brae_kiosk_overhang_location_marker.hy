@@ -1,0 +1,11 @@
+(relay "fernwick-school-brae-kiosk-overhang-location-marker" "alderbank-bed-marker-board"
+  :via "finish-far"
+  :item "lift-and-fall cloth"
+  :detail "The small cloth has a gray end for the lift and a blue end for the fall toward water."
+  :offer "On Cress Lane, Beth brings you a new strip of cloth, gray at one end and blue at the other. She raises the gray end, then dips the blue. ‘I saw the edge lift, and Joan saw it reach the water,’ Beth says. ‘I thought the water pulled it over,’ Joan says. ‘I was too quick.’ Beth hands you the cloth to remember both views."
+  :use "At Bed Three, you raise the gray end of the cloth and dip the blue. You tell Mei and Ada how Joan thought the water pulled the sheet over, though she had missed the lift. ‘Someone could think the board still covers the marker,’ Ada says. ‘It did when I first tried it there.’ ‘Then I’ll tell visitors Salim moved the marker to the far end before you set the board near,’ Mei says. She takes the cloth you offer her."
+  :result "Mei agreed to tell visitors both that Salim moved the marker and that Ada set out the board afterward."
+  :question "What did Mei agree to include when explaining the change at Bed Three?"
+  :before "Mei had not agreed to tell visitors both that Salim moved the marker and that Ada set out the board afterward."
+  :after "Mei agreed to tell visitors both that Salim moved the marker and that Ada set out the board afterward."
+  :leave "mei-vale")

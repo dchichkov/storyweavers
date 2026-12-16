@@ -1,0 +1,3 @@
+(remember "birchfield-tess-lark-key-ring" "birchfield-glint-visit" "tess-lark"
+  (when-ending "tray-finish" "finish-now" "choose-now" "‘I nearly asked Noel to get my ring off his card,’ Tess says. ‘If I put the hay in before I go, Edna, you'll know it was there when I left. Then you can check without guessing whether it ever went in.’")
+  (when-ending "peg-finish" "finish-later" "choose-later" "Tess says, ‘When you moved beside my ring on the peg, the opening looked different. A doorway look won't tell me when the hay went in. If you offer it at the usual time, Edna, tell me you did it then.’"))

@@ -1,0 +1,3 @@
+(remember "gorsewell-well-steps-joinery-kit-bench-key" "gorsewell-cutting-line-meaning" "dev-patel"
+  (when-ending "jemal-end" "finish-label" "choose-label" "Dev says, ‘Jemal checked the board was snug before passing me the key. I don’t want us to guess about Kiran’s side either. If the strip stays where it is, Kiran can write on the part they and Jemal both pointed to, without having to find it again after a turn.’")
+  (when-ending "dev-end" "finish-rest" "choose-rest" "‘I thought the gap at the wide stop would be smaller,’ Dev says. ‘It took a look to show me I was wrong. If we turn this strip, let’s check Kiran’s actual side together, not guess where it went.’"))

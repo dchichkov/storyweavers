@@ -1,0 +1,3 @@
+(remember "maplefold-tao-park-plant-labels" "maplefold-tao-rule" "tao-park"
+  (when-ending "rough-end" "peek-end" "peek-choice" "‘Would checking for yourself help?’ Tao asks. ‘Lise thought a parcel was ready, but when you opened it, she felt the rough edge. Checking gave her a chance to catch her mistake.’ Sid says, ‘Then I’d know what I saw, too.’")
+  (when-ending "smooth-end" "hint-end" "hint-choice" "Sid asks, ‘Could a clue tell me where the bird isn’t?’ Tao says, ‘Lise checked both boards before we agreed what my green label meant. Then she used it to find the ready tray and the one for sanding. My clue would have to be true and useful, too.’"))

@@ -1,0 +1,3 @@
+(remember "eastgate-frog-string-space" "eastgate-reem-moss-key-ring" "faris-moss"
+  (when-ending "finish-main" "upper-end" "choose-upper" "‘I waited for Frog to go back to the box, so I could use the larger board,’ Faris says. ‘That gave me more room to draw. But waiting here won't make the blue lines show under the tray.’")
+  (when-ending "finish-side" "lower-end" "choose-lower" "‘Is your finger tired, Faris?’ Enzo asks. ‘Not yet. I started my drawing on the smaller board while Frog stayed on the mat. My drawing can wait now; I'll keep this corner down so the wind doesn't send the card away again.’"))

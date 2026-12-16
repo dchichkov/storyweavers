@@ -1,0 +1,3 @@
+(remember "fernwick-sam-flint-cloth-bag" "fernwick-falling-page" "sam-flint"
+  (when-ending "bag-end" "show-pairs" "show-pairs" "‘Not straight into their hands,’ Sam says. ‘Lake wanted to guess and waited while I hid the fish in my bag. Hal called, and Lake found it. Let's leave room for a guess before anyone moves the pair.’")
+  (when-ending "crate-end" "open-test" "open-test" "Sam puts a hand beside the sheets. ‘The fold has to match ours, but a visitor can make it. You widened Lake's fish's tail, then turned it across the crate so it stood. Someone might like to try the folding themselves.’"))

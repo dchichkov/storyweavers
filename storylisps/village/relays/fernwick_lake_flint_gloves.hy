@@ -1,0 +1,11 @@
+(relay "fernwick-lake-flint-gloves" "kingfisher-float-care-turn"
+  :via "vik-feeds"
+  :item "big step bead loop"
+  :detail "A bead runs around an uneven cord loop with a wide bend and a small stitched arrow."
+  :offer "On Cress Lane, Sam threads a bead onto a fresh cord and joins the ends. Lake points out where the loop needs a wider bend, and Sam stitches a small arrow at the other side. ‘My line came back instead of reaching the library,’ Lake says. ‘Perhaps this one can surprise someone too.’ Sam asks where to put it; you hold your pack open, and they tuck the loop inside."
+  :use "On Willow Run, you guide the bead around its wide bend and back to the arrow. Tara watches. ‘That's the end, then?’ ‘It's the start again,’ you say. ‘Lake's arrow came back too; Sam first mistook its beginning for the library.’ Tara tries the bead herself. ‘I'll challenge Dad to follow it once without calling the arrow the end. But a bead won't answer a feeding reminder for him.’ You give her the loop, and she holds it ready for the challenge."
+  :result "Tara received the big step bead loop and decided to challenge Vik with it."
+  :question "What challenge did Tara decide to give Vik with the bead loop?"
+  :before "Tara had not decided to challenge Vik with the bead loop."
+  :after "Tara decided to challenge Vik to follow the loop once without calling the arrow the end."
+  :leave "tara-crow")

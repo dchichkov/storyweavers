@@ -1,0 +1,11 @@
+(relay "coppermead-log-two-views" "gorsewell-hut-route-wait"
+  :via "finish-later"
+  :item "the leaf-view loop"
+  :detail "A short cord joins a green bead to an empty wooden loop."
+  :offer "Back on Bell Green, you join your own green bead and empty wooden loop with a short cord. At the Log Bench, June compared the earlier account from Lew with the later one from Selma, who did not note the color of the leaf she saw. Neither account settled whether it was the same leaf. ‘We can look at one place now and label the result as a present view,’ June said. You put the loop in your pack."
+  :use "At the Outside Log, you show Kiran and Meera the leaf-view loop. ‘Lew saw a green leaf at the Reed Steps; later Selma saw a leaf by the Watch Window, but did not note its color.’ ‘The same leaf?’ Kiran asks. ‘We can’t tell,’ you say. Kiran says, ‘I’d like to see those places. Meera, will you choose which one we meet at next time?’ ‘Yes, though we still might not know,’ Meera says. You give her the loop; she holds it beside the note."
+  :result "Kiran gave Meera the next choice of meeting place, and she received the leaf-view loop."
+  :question "Who received the next choice of meeting place?"
+  :before "Kiran and Meera had not agreed who would choose their next meeting place."
+  :after "Kiran gave Meera the next choice of meeting place."
+  :leave "meera-patel")

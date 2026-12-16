@@ -1,0 +1,11 @@
+(relay "gorsewell-rail-turn" "coppermead-sock-partial-claim"
+  :via "finish-hold"
+  :item "the rail band"
+  :detail "A small cloth band has three stitched cloths on one side and a stitched towel on the other."
+  :offer "At the laundry entrance, Eva stitches three little cloths on one side of a new band and a towel on the other. ‘Ott needed three places to practice; Enid needed room for her towels. We had to hear when the first person was ready before changing turns, not just look at the cloth. Perhaps this will help someone ask before looking at more.’ She offers you the band. At your nod, she folds it and slips it into your pack."
+  :use "You show Jay and Ren the rail band. ‘At the laundry, Ott needed three places and Enid needed room for towels. Eva had to hear when the first person was ready before changing turns, not just look at the cloth.’ Ren turns the band. ‘We can see red lines, but that does not settle the claim. When I bring mine, let’s use each side to ask what is shown and what stays folded.’ ‘Yes,’ Jay says. You give Ren the band, and he holds it."
+  :result "Jay and Ren agreed to use the two sides of the rail band when discussing shown and folded parts."
+  :question "What did Jay and Ren agree to use when discussing shown and folded parts?"
+  :before "Jay and Ren had not agreed to use the rail band when discussing shown and folded parts."
+  :after "Jay and Ren agreed to use the two sides of the rail band when discussing shown and folded parts."
+  :leave "ren-tan")

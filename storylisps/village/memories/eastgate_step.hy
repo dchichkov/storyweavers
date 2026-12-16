@@ -1,0 +1,3 @@
+(remember "eastgate-enzo-tin-fit" "eastgate-step" "ciro-lane"
+  (when-ending "packed-end" "full-turn" "full-turn" "‘We tested the tin lid with the narrow sample, not the wide one,’ Ciro says. ‘I don't want to claim more than I know in my talk, either. A full run would let me listen for that from start to finish, Ned.’")
+  (when-ending "wait-end" "shared-turn" "shared-turn" "‘Must it all happen today?’ Ned asks. ‘No,’ Ciro says. ‘Reem and Enzo still need a way to carry the wide sample she chose. If I save the rest of my talk for later, I can think about that while you rest. A short piece would still help me now.’"))

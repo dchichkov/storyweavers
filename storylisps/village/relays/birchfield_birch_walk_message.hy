@@ -1,0 +1,11 @@
+(relay "birchfield-birch-walk-message" "birchfield-danny-bell-pencil"
+  :via "visit-end"
+  :item "the joining road rattle"
+  :detail "A pebble inside a wooden rattle taps sharply at one end and softly at the other, which is padded with cloth."
+  :offer "Back on Birch Walk, you think of Danny asking whether the friend had promised to wait. The friend had not, so the checked joining road was no promise of a meeting. You put a pebble inside a small hollow wooden box from your pack, pad one end with cloth and close it. It taps sharply at one end and softly at the other. You put the new joining road rattle in your pack."
+  :use "You tip the joining road rattle: sharp, then soft. ‘Did you find the friend?’ Lee asks. ‘We checked the road, but had not found the friend,’ Iona says. ‘Let's play without guessing. A sharp tap asks for a joining road; a soft one means I can wait while someone else names it.’ You give Iona the rattle. She gives a sharp tap. ‘What joins Birch Walk?’ Then she gives a soft one, and Danny says, ‘Kite Rise.’"
+  :result "Iona chose a rule using two taps for a joining road game and received the rattle."
+  :question "What rule did Iona choose for the joining road game?"
+  :before "Iona had not chosen a rule using two taps for a joining road game."
+  :after "A sharp tap asks for a joining road; a soft tap means Iona can wait while someone else names it."
+  :leave "iona-bell")

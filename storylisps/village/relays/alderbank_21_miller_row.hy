@@ -1,0 +1,11 @@
+(relay "alderbank-21-miller-row" "alderbank-garden-shed"
+  :via "box-end"
+  :item "scratch-and-light strip"
+  :detail "A polished metal strip has one short scratch near its edge."
+  :offer "Salim holds up a new polished metal strip with a scratch near its edge. He angles it until a second bright line appears. ‘I mistook light for another scratch on the tin,’ he says. Elin moves her head, and the bright line shifts while the scratch stays put. ‘Someone else might like to guess first,’ she says. Salim offers you the strip for another test and slips it into your pack."
+  :use "Beside the closed box, you hold the strip so Mina can see both lines. ‘Salim mistook light for a scratch on a tin. Can you tell which is which?’ ‘Two scratches,’ Mina says. ‘Nora has agreed to wait, so she can have a clue if I’m wrong.’ You turn the strip; the bright line moves, but the scratch stays put. Mina laughs and tells Nora, ‘I made your surprise myself.’ You give Mina the strip; she holds it up to see the light move again."
+  :result "Mina guessed wrong and told Nora she had made the surprise herself."
+  :question "What clue did Mina give Nora after guessing about the strip?"
+  :before "Mina had not yet given Nora a clue after guessing about the strip."
+  :after "Mina told Nora she had made the surprise herself."
+  :leave "mina-dari")

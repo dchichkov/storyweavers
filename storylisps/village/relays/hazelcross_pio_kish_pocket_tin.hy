@@ -1,0 +1,11 @@
+(relay "hazelcross-pio-kish-pocket-tin" "maplefold-moss-dan-satchel"
+  :via "hook-end"
+  :item "wooden snap tongue"
+  :detail "A thin wooden tongue fixed to a small handle snaps against it when bent and released."
+  :offer "Aki bends a new wooden tongue and lets it snap against its handle. ‘Tin?’ Huw asks. ‘Wood,’ Aki says. Huw smiles. ‘I put the old sound with the tin too, but my note says the tin stopped at the line and the paper reached the edge. It doesn't say what made the sound.’ ‘Take this and see what someone else hears,’ Aki says. You hold your pack open, and they slip the snap tongue inside."
+  :use "After a moment listening to the street, Tom turns away. ‘I'll name the next thing I hear without looking.’ You draw out the snap tongue, bend it and let it tap its handle. ‘Tin,’ he says. ‘No. At Long Paddock, Huw thought a sound was a tin too, but his note recorded the paper reaching the edge, not the tin.’ ‘Give me a clue; I promised not to look,’ Tom says. You describe the tongue and put it in his hand. He bends it, hears the tap and names it, still facing away."
+  :result "Tom kept his promise by asking for a clue and feeling the wooden snap tongue without looking."
+  :question "How did Tom keep his promise to name the source of the next tap without looking?"
+  :before "Tom had not made that promise or tried to name the source of the tap from the snap tongue."
+  :after "Tom asked for a clue, then felt and named the wooden snap tongue without looking."
+  :leave "tom-soto")

@@ -1,0 +1,3 @@
+(remember "alderbank-jules-penn-pencil" "alderbank-turn-route" "jules-penn"
+  (when-ending "weight-end" "quick-end" "choose-quick" "Jules says, ‘Your bun drawing still has a torn corner. If we go straight to Birch Walk, we could talk about how to mend it before our meeting. Your friend’s drawing can wait until another day. What do you think?’")
+  (when-ending "open-end" "stop-end" "choose-stop" "Jules says, ‘You saw Mara smile when she saw your bun drawing, even though it was sooner than you meant. Your friend is waiting for your other drawing today. If we make a short stop, you can see your friend get it. What do you think?’") )

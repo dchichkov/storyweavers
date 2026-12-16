@@ -1,0 +1,3 @@
+(remember "birchfield-ari-hat-invitation" "birchfield-lime-fold-shelter-timetable-glass-wipe" "anwar-hess"
+  (when-ending "cloth-end" "wipe-end" "choose-wipe" "‘Ari asked for the hat back, then asked you to hold the cloth, not the hat,’ Anwar says. ‘So let me be clear: I can lend the wipe for this small patch. It won't tell us about the whole pane.’")
+  (when-ending "tray-end" "shade-end" "choose-shade" "‘Ari put the hat on the tray after I checked the entrance was clear,’ Anwar says. ‘People need to read the timetable as well as get inside. Naji can lend the shade so Mae can see the line without covering the timetable.’"))

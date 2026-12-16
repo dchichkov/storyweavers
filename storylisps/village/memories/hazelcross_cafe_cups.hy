@@ -1,0 +1,3 @@
+(remember "hazelcross-lodge-scarf" "hazelcross-cafe-cups" "deniz-lowe"
+  (when-ending "return-end" "finish-apart" "choose-apart" "Femi asks, ‘Does Oded have to be ready before I get my cup?’ Deniz says, ‘At the lodge, Oded checked a found scarf with me and said it was his before Pio returned it. He can tell me about his cup after the check too. Yours needn't wait for that, but it can.’")
+  (when-ending "hold-end" "finish-together" "choose-together" "‘What if Oded needs more time?’ Femi asks. Deniz says, ‘At the lodge, he asked to wait before checking the scarf, and Pio kept it under cover. I'll ask Oded after two minutes, not write that he's ready. If both cups wait, yours may cool too.’"))

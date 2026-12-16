@@ -1,0 +1,4 @@
+(remember "kingfisher-fia-fold-guide" "kingfisher-fia-saab-pencil" "fia-saab"
+  (when-ending "stand-card" "line-end" "choose-line" "‘The words on my card at the jetty could speak for themselves, Dad. This card only has a line, so it needs us to explain it. Liv, will you help me tell him?’")
+  (when-ending "teach-fold" "fold-end" "choose-fold" "‘When you folded the top instead of the bottom, Dad, my directions were a great help!’ Fia laughs. ‘Showing you the fold helped more. This time I have pictures of what Liv and I made, so we can show you as well as tell you.’")
+  (when-ending "keep-notes" "fold-end" "choose-fold" "‘I wrote a question after our tray test, Dad: would a wider foot stand through a bigger movement? I hadn't tried it. My fine writing didn't make it a result!’ Fia laughs. ‘These pictures show what Liv and I actually made.’"))

@@ -1,0 +1,3 @@
+(remember "primrose-zo-webb-tally-beads" "primrose-violet-watchmaker-tiny-spring-tray-sorting-scoop" "zo-webb"
+  (when-ending "visitor-end" "cup-end" "choose-cup" "‘Before I lent you my beads, I could only see five cards when you passed one to Dian,’ Zo says. ‘The cup will hide these counters too, but I can guide each one in and tell you when it lands.’ ‘And a clatter!’ Abel says.")
+  (when-ending "dian-end" "line-end" "choose-line" "‘When you held one of the six cards, Dian, I could only see five on the tray,’ Zo says. ‘If the counters overlap in the cup, I might have to ask for one to come out again. On the strip I can check both.’"))

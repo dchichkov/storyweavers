@@ -1,0 +1,3 @@
+(remember "gorsewell-whitepath-way" "gorsewell-ott-piper-cloth-bag" "osman-yildiz"
+  (when-ending "finish-haw" "keep-end" "choose-keep" "‘Usha and I agreed where to meet when I come by Haw Lane,’ Osman says. ‘If you keep the bag, Ott, I can come back here and tell you what I learn. I don't want to miss you.’")
+  (when-ending "finish-gorse" "wait-end" "choose-wait" "‘When I told Usha I'd checked Gorse Way, we agreed where she'd wait,’ Osman says. ‘If the bag stays on the tray, I'll know where to find you when I have an answer.’ Ott says, ‘But I know my bag.’ Eva says, ‘The tray keeps it in view while he asks. It doesn't settle whose it is.’"))

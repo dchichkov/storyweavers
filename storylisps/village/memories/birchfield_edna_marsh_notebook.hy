@@ -1,0 +1,3 @@
+(remember "birchfield-edna" "birchfield-edna-marsh-notebook" "edna-marsh"
+  (when-ending "finish-private" "tray-end" "write-first" "Edna says, ‘When I told Tess about the window, she waited before I went on about the red curtain. That pause helped me finish. I need a moment for my walk time too, before I forget it. Tess still needs her turn for the nine.’")
+  (when-ending "finish-shared" "write-after-copy" "copy-first" "Edna says, ‘Tess kept the window card to the light and the unknown name, just as I wanted. I trust her to copy the nine from my book. I still need to write my walk time before I forget it.’"))

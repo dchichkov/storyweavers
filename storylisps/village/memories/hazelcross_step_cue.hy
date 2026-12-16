@@ -1,0 +1,3 @@
+(remember "hazelcross-deniz-lowe-water-bottle" "hazelcross-step-cue" "deniz-lowe"
+  (when-ending "long-end" "finish-hand" "choose-hand" "‘I thought I had to guide every roll,’ Deniz says, ‘but Oded chose the far mark and sent the ball there himself. Femi, should I hold START until he begins?’ ‘Not yet,’ Femi says. ‘He gets to choose the signal first.’")
+  (when-ending "tray-end" "finish-spoken" "choose-spoken" "‘Oded chose the tray because he wanted to hear the ball stop,’ Deniz says. ‘He liked that clack. He heard READY from here too. If he wants that cue, I’ll say it once and wait for his line.’"))

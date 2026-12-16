@@ -1,0 +1,3 @@
+(remember "dovecote-row" "dovecote-cora-page" "cora-yu"
+  (when-ending "finish-spinney" "protect-end" "protect-choice" "Cora says, ‘I left the Stone Arch side of our guide blank because we hadn’t checked it. I’d rather leave something alone than guess. Ivo, if you’re not ready to press the page, we can keep the corner clear with a divider. What do you think?’")
+  (when-ending "finish-arch" "flat-end" "flat-choice" "‘I nearly wrote the shop name as the next street when we checked Stone Arch,’ Cora says. ‘That could have sent someone the wrong way. Ivo, I won’t rush ahead with your book. If you choose the press, may I hold the other side steady?’"))

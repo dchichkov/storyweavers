@@ -1,0 +1,11 @@
+(relay "eastgate-market-box-office-closed-shutter-location-marker" "eastgate-market-box-office-ticket-tray-sorting-scoop"
+  :via "game-end"
+  :item "red-strand hoop"
+  :detail "A red strand stretches across a small tan wooden oval hoop."
+  :offer "‘We couldn't be sure about the red line on the marker,’ Ned says. ‘I say Bina can make a red line part of a game without drawing one. A biscuit if I'm right?’ ‘I'll give you one if you are,’ you say. ‘I don't even have a game,’ Bina replies. She ties a red strand across a small tan wooden hoop and gives it to you. ‘Now you can find out,’ says Ned."
+  :use "Jem is still pointing at a line when you hold the hoop above the game sheet. Its red strand appears to cross the pencil line without touching it. ‘Will this work in your game?’ you ask. ‘That isn't a line on the game,’ Bina says. ‘But it could be part of it. A player must find a way past the red strand too.’ You give her the hoop. She holds it above the tray. ‘Ned wins his biscuit.’"
+  :result "Bina made the red strand part of the game, so Ned won his biscuit challenge."
+  :question "What did Ned win his biscuit challenge about?"
+  :before "Ned's biscuit challenge about Bina making a red line part of a game without drawing one had not been decided."
+  :after "Bina made the red strand on the hoop part of the game without drawing it."
+  :leave "bina-gray")

@@ -1,0 +1,3 @@
+(remember "alderbank-wren-weigh-house-kit-inventory-board" "alderbank-fern" "ada-firth"
+  (when-ending "turns-end" "listen-finished" "choose-listen" "‘At the crate, you called each name and waited while I wrote it,’ Ada says. ‘When I tried to do both at once, the sheet folded. Here, calling might sound like asking Fern to answer.’")
+  (when-ending "support-end" "draw-finished" "choose-draw" "‘The two names I copied did not tell us how many things were there,’ Ada says. ‘Morgan, a label on your drawing can show whose memory it is, rather than a record of what we hear today. Which shall we do?’"))

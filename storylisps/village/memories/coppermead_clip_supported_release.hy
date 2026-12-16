@@ -1,0 +1,3 @@
+(remember "coppermead-jay-labels-unknown" "coppermead-clip-supported-release" "jay-north"
+  (when-ending "ask-end" "finish-hand" "choose-hand" "‘When I put ASK on the second pot, I left the question there,’ Jay says. ‘I can go and ask about the plant without taking a card. If I use my hand, I can take my bag toward the exit.’ Ren says, ‘And the tray is here if you want it.’")
+  (when-ending "card-end" "finish-tray" "choose-tray" "‘I gave Mika a question card for the second pot,’ Jay says. ‘My note might help me think what to ask about the plant. Ren, could your tray hold the bag while I read it?’ Ren says, ‘It could. Your bag would stay upright.’"))

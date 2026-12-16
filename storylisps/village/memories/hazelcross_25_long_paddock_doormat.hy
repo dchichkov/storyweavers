@@ -1,0 +1,3 @@
+(remember "hazelcross-lodge-loop-receiver" "hazelcross-25-long-paddock-doormat" "aki-kish"
+  (when-ending "finish-aki" "old-end" "choose-old" "Aki keeps their hands still. ‘At the lodge, I held Huw’s wrapped booklet for you after you went out on your errand. I still want my new game, Pio, but if we try it first, your old round will have to wait.’")
+  (when-ending "finish-pio" "new-end" "choose-new" "‘At the lodge I said no to receiving Huw’s booklet,’ Aki says. ‘You stayed and took it yourself, and your errand had to wait.’ Pio folds his hands. ‘Then your new game can have a turn. My old round can wait.’"))

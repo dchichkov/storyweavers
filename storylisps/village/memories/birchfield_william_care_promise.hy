@@ -1,0 +1,3 @@
+(remember "birchfield-reading-room" "birchfield-william-care-promise" "mae-cole"
+  (when-ending "dry-end" "finish-stay" "choose-stay" "‘At the reading room I thought I knew when the rain came, and I was wrong,’ Mae says. ‘William was quiet when we checked, but I can't be sure what the cat will do next. Erin, I want to be nearby if William needs me.’")
+  (when-ending "rain-end" "finish-go" "choose-go" "Mae says, ‘Iona and I stayed together under the window when the rain came. Edna heard that part, not just the dry beginning. Erin, I want to be there with you too, rather than only hear about your picture afterward.’"))

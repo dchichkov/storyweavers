@@ -1,0 +1,11 @@
+(relay "eastgate-market-box-office-kit-inventory-board" "northmere-basin-edge-locker-claim-window-desk-bell"
+  :via "sound-end"
+  :item "wind ribbon ring"
+  :detail "A new paper ribbon hangs from a small wooden ring."
+  :offer "On Market Walk, after Jem has settled the list, Bina makes a fresh paper ribbon and ties it to a little wooden ring. She holds the ring up; the ribbon dances in the breeze. ‘This one is yours if you want it,’ she says. ‘It can show you where the air is going.’ You accept the new wind ribbon ring and slip it into your pack."
+  :use "On Mirror Turn, you hold up the wind ribbon ring; it dances. ‘Another call?’ Kim asks. ‘Just the wind,’ you say. Gita nods. ‘The bell means I am ready; the ribbon means the air is moving.’ To test it, Kim watches the ribbon dance and stays put. Gita presses the bell with her elbow, and Kim answers, ‘Ready!’ Kim holds the card in one hand and takes the ring with the other."
+  :result "Kim and Gita tested their signals: the ribbon shows moving air, and the bell means Gita is ready."
+  :question "What happened when Kim and Gita tested their signals?"
+  :before "Kim and Gita had not yet tested the ribbon and bell as different signals."
+  :after "Kim stayed put for the dancing ribbon and answered when Gita rang the bell."
+  :leave "kim-ross")

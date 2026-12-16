@@ -1,0 +1,3 @@
+(remember "coppermead-jay-north-cloth-bag" "coppermead-june-cope-pocket-tin" "zaki-ames"
+  (when-ending "quiet-end" "hand-end" "choose-hand" "‘I thought Jay’s nod meant I could call out what was in their bag,’ Zaki says. ‘I was wrong. I thought this tin might be mine, but June named the folds. I can look for my own tin again.’")
+  (when-ending "show-end" "stand-end" "choose-stand" "Zaki says, ‘I thought Jay’s nod meant I could tell everyone what was in their bag. I nearly did, but I had it wrong. I still don’t know whose tin this is. June, could we have another moment to look before either of us takes it?’"))

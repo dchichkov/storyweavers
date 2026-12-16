@@ -1,0 +1,11 @@
+(relay "alderbank-jules-practice-sound" "kingfisher-sorting-table-corner"
+  :via "finish-show"
+  :item "rough edge ribbon"
+  :detail "The short ribbon has a rough woven edge that makes a soft sound when rubbed."
+  :offer "On Brook Turn, Jules brings out a new short ribbon with a rough woven edge. He rubs it, lifts his finger for a silent pass, then rubs it again. ‘Like the practice wheel: contact, clear, contact,’ he says. ‘Not a test of a bicycle. Someone else might hear the gap differently.’ Jules hands you the ribbon. ‘Try it where people disagree,’ Rafi says."
+  :use "At the Sorting Table, you hold the ribbon stretched. ‘Sue, listen with your eyes closed; Zora, watch my finger.’ You draw your finger along the rough edge, pass it just above, then rub the edge again. ‘Two strokes,’ says Sue. ‘Three,’ says Zora. Sue opens her eyes. You repeat the sequence, and she sees the silent middle pass. ‘I counted the sounds,’ she says. ‘I counted the passes,’ says Zora. You give Zora the ribbon, and she holds it."
+  :result "Sue and Zora discovered why they counted the ribbon sequence differently."
+  :question "Why did Sue and Zora count the ribbon sequence differently?"
+  :before "Sue and Zora had not yet counted the ribbon sequence."
+  :after "Sue counted two sounds while Zora counted three finger passes, including the silent middle pass."
+  :leave "zora-fay")

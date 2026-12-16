@@ -1,0 +1,3 @@
+(remember "coppermead-bell-green-cafe-tray-door-sorting-scoop" "coppermead-safa-ames-cloth-bag" "zaki-ames"
+  (when-ending "tray-end" "near-end" "choose-near" "‘You moved the broad crate at the cafe so Ravi and I could get under the porch,’ Zaki says. ‘I'd rather not ask you to shift another thing. June can see the near mat as it is.’")
+  (when-ending "box-end" "far-end" "choose-far" "‘You turned the crate for us at the cafe, and Ravi made room for my elbow under the porch,’ Zaki says. ‘You helped us then, so I can wait if you want the far mat. The screen can move aside so June can see the finish.’"))

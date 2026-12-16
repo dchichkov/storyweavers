@@ -1,0 +1,11 @@
+(relay "fernwick-lake-flint" "fernwick-school-brae-kiosk-hatch-counter-claim-token"
+  :via "sight-end"
+  :item "the boat and arrow paddle"
+  :detail "A small wooden paddle has a white arrow on one face and a blue boat on the other."
+  :offer "On Cress Lane, Sam draws a white arrow on one face of a new wooden paddle. Lake draws a blue boat on the other. ‘Your sign first, my picture afterward,’ they say, turning it over. Sam offers you the paddle. ‘Someone else might like a turn too.’ You ask Lake to pack it for you, and they slip it into your pack."
+  :use "Beside the kiosk, you show Joan both sides of the paddle. ‘A new claim cue?’ she asks. ‘No, the green token stays the cue,’ you say. ‘Sam used a board first for a sign, then Lake had it for a boat picture.’ Joan says, ‘Then let's have turns too. I'll choose a direction on the arrow, and Ava can add to the boat journey. I'll say when the next round starts.’ You give Joan the paddle, and she holds it with the arrow up."
+  :result "Joan made a boat game with the arrow turn first and received the paddle."
+  :question "What rule did Joan make for the paddle game?"
+  :before "Joan had not made a rule for the paddle game."
+  :after "Joan would choose a direction on the arrow side, then Ava would add to the boat's journey, with Joan deciding when another round starts."
+  :leave "joan-fox")

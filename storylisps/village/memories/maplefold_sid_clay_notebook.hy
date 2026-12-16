@@ -1,0 +1,3 @@
+(remember "maplefold-gallery-credit" "maplefold-sid-clay-notebook" "sid-clay"
+  (when-ending "sid-end" "card-arrival" "choose-card" "‘Erin checked my draft while I held the notebook at the gallery,’ Sid says. ‘Then I told the visitors who made the picture. I could give them the answer without showing them all my pages. Could Lise do that for me with a card?’")
+  (when-ending "erin-end" "book-end" "choose-book" "Sid presses his thumb against the cover. ‘At the gallery I showed Erin my earlier draft, so she could check who made the picture. Then I asked her to tell the visitors. If Lise can see what I wrote, could she put the right place beside it?’"))

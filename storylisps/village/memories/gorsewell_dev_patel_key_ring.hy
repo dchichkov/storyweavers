@@ -1,0 +1,3 @@
+(remember "gorsewell-meera-patel-notebook" "gorsewell-dev-patel-key-ring" "meera-patel"
+  (when-ending "ramp-end" "outline-end" "choose-outline" "Meera says, ‘Kiran asked me to add that the wheel didn't go the same way both times. Just writing two tries didn't show that. If we record only three centimeters here, we won't have the shape of the ring. I still want the strip, though.’ Dev says, ‘I can see why.’")
+  (when-ending "lane-end" "strip-end" "choose-strip" "‘Twice on the lane,’ Meera says, ‘but the second try went farther. Kiran showed me the two stopping places, and I added that. A distance we can try against something else would help us compare, not just count the tries.’"))

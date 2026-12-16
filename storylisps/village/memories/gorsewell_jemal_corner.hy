@@ -1,0 +1,3 @@
+(remember "gorsewell-kit-hart-cloth-bag" "gorsewell-jemal-corner" "enid-pike"
+  (when-ending "kit-end" "finish-cut" "choose-cut" "‘I was wrong about a star on Kit's bag,’ Enid says. ‘So I'm glad I checked that my page fits before a cut. He let me choose the apple colour in his story, but I can't put that part of the board back if I change my mind.’")
+  (when-ending "enid-end" "finish-turn" "choose-turn" "Enid says, ‘Kit left his bag on the table for my story, just as it was. Before that I thought it had a star, but he showed me both sides were plain. I could be wrong about how much space I'll need, too. Keeping the whole board leaves me room.’"))

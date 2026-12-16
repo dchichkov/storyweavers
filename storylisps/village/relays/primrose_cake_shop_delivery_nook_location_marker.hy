@@ -1,0 +1,11 @@
+(relay "primrose-cake-shop-delivery-nook-location-marker" "alderbank-morgan-dill-gloves"
+  :via "sound-end"
+  :item "the double chalk fork"
+  :detail "Two short pieces of chalk are tied to a wooden fork so they make parallel lines in one sweep."
+  :offer "‘Will you wait for a rule next time too?’ you ask. ‘I promised Arno I’d wait for both players to agree before placing the marker for the result,’ Sacha says. ‘Next time, let’s agree before we count.’ Arno ties two short pieces of chalk to a wooden fork and draws two lines in one sweep. Tari laughs. ‘Two turns?’ ‘One,’ Arno says. ‘Take this, so nobody has to guess whether two marks mean two turns.’ He hands you the fork."
+  :use "You tell Ada about the promise Sacha made to Arno: Sacha waited for both players to agree on the rule before placing the marker. Ada says, ‘I promise not to choose our next line until Nora and I agree. Nora, two turns to tell me what you heard.’ You draw two lines with the fork. ‘Two turns already?’ Nora asks. ‘One sweep,’ you say. ‘The tap,’ Nora says. ‘And next?’ Ada asks. ‘Your last words.’ ‘Now let’s choose together,’ Ada says. You give Nora the fork."
+  :result "Ada promised to wait until she and Nora agreed on the next line. She asked Nora twice instead of counting the two chalk lines as two turns, and Nora received the double chalk fork."
+  :question "How did Ada give Nora two turns to say what she heard?"
+  :before "Ada had not yet promised Nora two turns to say what she heard."
+  :after "Ada asked Nora for a first answer, waited, and then asked what came next."
+  :leave "nora-vale")

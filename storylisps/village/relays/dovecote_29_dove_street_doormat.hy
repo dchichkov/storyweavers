@@ -1,0 +1,11 @@
+(relay "dovecote-29-dove-street-doormat" "birchfield-ari-door"
+  :via "finish-walk"
+  :item "blue arc cloth"
+  :detail "A small cloth has blue arcs crossing its middle on one face and a plain back."
+  :offer "On Dove Street, Tim draws blue arcs across the middle of a new cloth. He folds it so the lines stop at the fold. ‘Like your sheet,’ Billy says. ‘I made these cross too,’ Tim replies. Tari suggests someone else might enjoy finding the hidden lines. Tim opens your pack and tucks the folded cloth inside for the road. You thank him."
+  :use "At the shelter, Ari points again to the door in the drawing. Wind catches the page; Noel keeps hold of it and Ari's hand. ‘I don't want to fold your drawing,’ he says. You open Tim's cloth, showing how the blue arcs continue past the fold. ‘Could this be a door?’ you ask. ‘Door!’ Ari says. ‘Let's use it for another door,’ Noel says. You give Ari the cloth, and they fold it shut."
+  :result "Noel chose the blue arc cloth as another door for Ari, who received it."
+  :question "What did Noel choose as another door for Ari?"
+  :before "Noel had not chosen another door for Ari."
+  :after "Noel chose the blue arc cloth as another door for Ari."
+  :leave "ari-kim")

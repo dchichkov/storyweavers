@@ -1,0 +1,3 @@
+(remember "alderbank-23-brook-turn-doormat" "alderbank-air-sign" "rafi-penn"
+  (when-ending "sight-end" "stand-end" "stand-choice" "‘But the card is so low,’ Rafi says. ‘At the rail, Jules only saw the yellow cloth when he turned toward it. Someone coming in could miss words flat on the table. Could the board stand where they can see it sooner?’")
+  (when-ending "sound-end" "flat-end" "flat-choice" "‘All those feet first?’ Rafi says. ‘Jules heard my soft tap on the tin, and I waited for his hand to be sure. A card would be ready sooner; we can check whether he can read it close to the table.’"))

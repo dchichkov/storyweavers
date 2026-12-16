@@ -1,0 +1,3 @@
+(remember "birchfield-25-lime-fold-doormat" "birchfield-anwar-ruler-start" "naji-hess"
+  (when-ending "boat-end" "finish-tab" "choose-tab" "Naji tells you, ‘When you helped me fold my page into a boat, my words went inside. Dad had already thought they were gone when he saw the blank side. I don't want the next reader to miss the near mark and call the length eight, like Noel did. The tab would help.’")
+  (when-ending "voice-end" "finish-card" "choose-card" "Naji says, ‘Dad left out who came back in his ending so the listener could decide. But if the card only says six, Noel, a reader might have to guess how we got it. Could the card show both readings?’"))

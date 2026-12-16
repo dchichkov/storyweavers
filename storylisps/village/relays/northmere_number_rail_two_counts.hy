@@ -1,0 +1,11 @@
+(relay "northmere-number-rail-two-counts" "hazelcross-femi-blake-pencil"
+  :via "rings-end"
+  :item "three-loop cord"
+  :detail "A wool cord has three loops in a row, with a blue knot hanging inside the first and the other two empty."
+  :offer "At Mirror Turn, you knot some wool of your own into three loops and hang a blue knot inside the first. ‘Three places, two free at the first check,’ you say, remembering Luka's and Aled's counts at Number Rail. The little cord might make a good counting game. One loop catches on your thumb as you tuck it into your pack."
+  :use "Deniz is still laughing when you hold up the three-loop cord. ‘Three empty loops,’ Femi says. You touch the blue knot inside the first. ‘That one's occupied. At Number Rail, Aled counted two free places and Luka counted all three.’ Femi looks at his dots and Deniz's rings. ‘Different things again!’ Deniz grins. ‘Let's say a number and guess which loops it counts.’ You hand Deniz the cord. They hold it up. ‘Two!’"
+  :result "Deniz suggested a guessing game with the three-loop cord and received it."
+  :question "What game did Deniz suggest after the ring round?"
+  :before "Deniz had not suggested a guessing game with the three-loop cord."
+  :after "Deniz suggested saying a number and guessing which loops on the cord it counts."
+  :leave "deniz-lowe")

@@ -1,0 +1,11 @@
+(relay "coppermead-zaki-ames-pencil" "birchfield-pavilion"
+  :via "shared-flight"
+  :item "the wire finger road"
+  :detail "A length of wire bends into a long road ending in a loop with a small gap for a gate."
+  :offer "Safa bends a new length of wire into a long road with a loop at the end. ‘My finger didn't leave a line on the sheet,’ she says. ‘Will it follow this one?’ You try, but circle the loop twice. Safa laughs. ‘That's two trips home! Take it and see if anyone else gets lost.’ She slips the wire finger road into your pack."
+  :use "With the shared flight finished, you show Oona the wire finger road and tell her Safa called two turns ‘two trips home.’ You follow the wire with your finger and go round the loop twice. Oona laughs. ‘Two trips home? The wind gets a turn too! Whoever goes round home twice must be the wind until the other says ‘ready.’’ You blow at her sleeve. ‘Agreed!’ You give Oona the wire finger road, and she hooks it over a finger."
+  :result "Oona and Lee made a wire road game, and Oona received the wire finger road."
+  :question "What rule did Oona and Lee make for going round home twice in their wire road game?"
+  :before "Oona and Lee had not made a rule for going round home twice in a wire road game."
+  :after "Whoever circles home twice must be the wind until the other says ‘ready.’"
+  :leave "oona-bell")

@@ -1,0 +1,3 @@
+(remember "primrose-snow" "primrose-arno-noel-notebook" "arno-noel"
+  (when-ending "high-end" "visit-end" "choose-visit" "Arno laughs. ‘Blythe had my name set where I could see it as soon as I came around. If she comes here, I want her to see the whole bird just as clearly. The light by the trestle would help. What do you think?’")
+  (when-ending "low-end" "cart-end" "choose-cart" "‘How long?’ Arno laughs. ‘That’s what I asked when Blythe had me wait with one foot in the air. I’d rather take the bird to her than wait here again. Sacha and I can take it on the cart together. What do you think?’"))

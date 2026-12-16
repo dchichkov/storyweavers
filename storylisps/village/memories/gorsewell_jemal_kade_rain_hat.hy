@@ -1,0 +1,3 @@
+(remember "gorsewell-dove-seed-scoop" "gorsewell-jemal-kade-rain-hat" "jemal-kade"
+  (when-ending "tray-end" "hat-end" "choose-hat" "‘You held the tray steady while Ott moved the last grains,’ Jemal says. ‘None went over the far side. My hat might keep this sheet still for Eva.’ ‘If it stays put,’ Eva says. ‘But what about the damp edge?’")
+  (when-ending "card-end" "hand-end" "choose-hand" "‘Those last grains went into the puddle,’ Jemal says. ‘We had to leave them out of Dove's seed. If the damp reaches the writing, Eva might not be able to read it. Holding the sheet up would keep the wet edge off the board.’ ‘The writing is farther in,’ Eva says. ‘The hat might keep it still.’"))

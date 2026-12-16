@@ -1,0 +1,11 @@
+(relay "coppermead-slate-two-hearings" "maplefold-fitting-ask-first"
+  :via "finish-note"
+  :item "the overlap cord"
+  :detail "The yarn cord has two knots close together and a third farther along."
+  :offer "Back on Bell Green, you knot a length of your own yarn twice close together and once farther along. At the Notice Room, Selma missed a word when Ren spoke while Nila read. When Ren wrote quietly, Selma heard the line. The knots can mark a sound puzzle. You put the cord in your pack."
+  :use "At the Fitting Step, you tell Ray and Ron how Selma missed a word when Ren spoke while Nila read, but heard the line when Ren wrote quietly. You give Ray the overlap cord. ‘A sound puzzle, Ron? Close your eyes,’ Ray says. Ron agrees. Ray points to the close knots: you say ‘four’ while he says ‘three’. At the far knot, Ray says ‘three’ alone. ‘Which turn was easier to hear?’ he asks. ‘The second,’ says Ron."
+  :result "Ray received the overlap cord to use for another sound puzzle."
+  :question "What did Ray use to give Ron a sound puzzle at the Fitting Step?"
+  :before "Ray had not yet used anything to give Ron a sound puzzle at the Fitting Step."
+  :after "Ray used the overlap cord to give Ron a sound puzzle at the Fitting Step."
+  :leave "ray-soto")

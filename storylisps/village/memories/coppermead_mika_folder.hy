@@ -1,0 +1,3 @@
+(remember "coppermead-mika-north-pocket-tin" "coppermead-mika-folder" "jay-north"
+  (when-ending "weight-end" "share-total" "share-total" "‘Zaki could read the seed name beside the tin without moving the paper,’ Jay says. ‘This card is clear from the side too, so people can read it without getting in the way of the washing. Shall we post it there, Mika?’")
+  (when-ending "loan-end" "show-receipt" "choose-together" "‘You showed me inside the tin before lending it, and I saw what I needed,’ Jay says. ‘Could we check just one receipt together to see whether it says two paid items? You can take it back; I won't look at the other pages.’"))

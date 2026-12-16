@@ -1,0 +1,3 @@
+(remember "hazelcross-lead-hook-agreement" "hazelcross-clock-routine" "pio-kish"
+  (when-ending "finish-hook" "finish-wait" "choose-wait" "‘Why say the garden message is from you?’ Rosa asks. Pio says, ‘At the lodge, Aki warned that someone might think Lena's lead belonged to the lodge. She lent it to me for the wait, but it was still hers. I don't want the neighbor to mistake my message for yours.’")
+  (when-ending "finish-bag" "finish-card" "choose-card" "‘At the lodge, Aki warned that someone might think Lena's lead belonged to the lodge,’ Pio tells Rosa. ‘Lena chose to keep it in her bag. I don't want the neighbor to think my garden message is yours. Could I explain the change myself before you carry it?’"))

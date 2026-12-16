@@ -1,0 +1,11 @@
+(relay "eastgate-bench-brush-boundary" "eastgate-bina-comb"
+  :via "finish-dry"
+  :item "bag shadow frame"
+  :detail "A wire loop outlines an open bag. A short length of wire holds a raised knot beside it; another reaches farther away to a second knot."
+  :offer "At Gravel Cross, you think of the dry patch beside Lia's open bag. Bina would not sweep there while the bag was beside it, in case dust went inside. You bend a length of your own wire into a loop for the bag, with a raised knot beside it and another farther away for the patches. You tuck the bag shadow frame into your pack."
+  :use "Nia holds her unchanged sample card by its clear edge. You show her the bag shadow frame. ‘The raised knot is the near patch,’ you say. ‘I think its shadow will fall inside the bag's shadow,’ Nia says. You hold the loop flat above the card in sunlight. The shadow of the knot falls outside the loop. ‘I lost! Let me try that on passers!’ You give Nia the frame, and she holds it above the card."
+  :result "Nia received the bag shadow frame and decided to challenge passers with its near-patch shadow."
+  :question "What did Nia decide to challenge passers to predict with the bag shadow frame?"
+  :before "Nia had not decided on a shadow challenge for passers."
+  :after "Nia decided to challenge passers to predict whether the near-patch shadow would fall inside the bag outline."
+  :leave "nia-gray")

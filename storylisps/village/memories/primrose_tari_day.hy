@@ -1,0 +1,3 @@
+(remember "primrose-crate-return" "primrose-tari-day" "farah-bakr"
+  (when-ending "finish-group" "fold-end" "choose-fold" "‘The note for Zo’s three bottles stayed dry,’ Farah says. ‘I kept it away from the damp so it could be read. Will needs to see the blue mark on his paper too. A fold might hide it, so I’d try the shorter gap.’")
+  (when-ending "finish-separate" "close-end" "choose-close" "Farah says, ‘I wrote TWO and ONE on separate notes for Zo and kept them away from the damp. Wet notes might have been hard to read. A fold could hide Will’s blue mark. I can help with the closer supports, and Will can still see his mark.’"))

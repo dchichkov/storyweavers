@@ -1,0 +1,3 @@
+(remember "gorsewell-osman-yildiz-cloth-bag" "gorsewell-sena-yildiz-notebook" "osman-yildiz"
+  (when-ending "pieces-end" "board-end" "choose-board" "‘A shop counter, not one to count,’ Osman says. ‘We counted the red and blue ones last time, after Usha mistook two dots for two counters. I can wait for the parcel instead of guessing what's inside.’ ‘A customer can wait,’ says Meera.")
+  (when-ending "dots-end" "tray-end" "choose-tray" "‘Last time Usha saw two dots and thought they were two counters,’ Osman says. ‘Then we counted the dots and made two with just the red one. I won't guess what's inside the boat. It can be a surprise when it lands.’ ‘A long journey first,’ says Meera."))

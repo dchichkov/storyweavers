@@ -1,0 +1,3 @@
+(remember "primrose-dandy-hay-basket" "primrose-farah-glove-cards" "farah-bakr"
+  (when-ending "rack-end" "touch-end" "remove" "Farah says, ‘When I ran my hand along the round edge of Dandy’s basket, I could feel its shape. Could my fingers tell me about this mark through the cover, Tariq? My hands would get cold, but the cover could stay down.’")
+  (when-ending "basket-end" "view-end" "choose-view" "‘The rack still needs a place,’ Farah says. ‘I brought the basket home so I could use it while we decide. I’ll need warm hands when we work that out. Tariq, could I check the card by looking with my gloves on?’"))

@@ -1,0 +1,3 @@
+(remember "northmere-basin-carry" "northmere-scale-separate" "orla-finn"
+  (when-ending "finish-together" "finish-shared" "choose-shared" "‘Asha called a stop when we carried the jars together, so we could level the tray,’ Orla says. ‘I want to be sure things stay where they belong in this tray too. The divider held in our test; I can leave it in place while the bags wait.’")
+  (when-ending "finish-split" "finish-separate" "choose-separate" "Orla says, ‘I stayed with the third jar while Asha took the first two. If either of you needs a bag first, separate places give the other bag its own place to wait. I can put the divider aside.’ ‘And my note stays with mine,’ Pavel says."))

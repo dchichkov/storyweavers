@@ -1,0 +1,3 @@
+(remember "alderbank-brook-cycle-shed-wheel-rack-rack-peg" "alderbank-rafi-penn-water-bottle" "mara-venn"
+  (when-ending "shelf-end" "boat-end" "choose-boat" "‘Rafi said the paper bent and the peg didn't, after Jules put the peg away,’ Mara says. ‘I'd made his green shape into a loan. I'd rather hear his boat in his own words than make another story for him.’")
+  (when-ending "board-end" "train-end" "choose-train" "‘When you left the peg on the board, Jules, Rafi had time to look for himself,’ Mara says. ‘I was too quick to make a story from what he saw. Your bird could have his voice as well as yours. I'd like to hear that train.’"))

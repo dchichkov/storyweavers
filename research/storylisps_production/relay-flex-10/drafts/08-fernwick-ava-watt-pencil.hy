@@ -1,0 +1,11 @@
+(relay "fernwick-ava-watt-pencil" "birchfield-peep-seed-scoop"
+  :via "tray-finish"
+  :item "the two-place slider"
+  :detail "A small wooden slider has KIOSK OR CORNER carved beneath a movable cover."
+  :offer "On Fern Road, Beth makes a small wooden slider with KIOSK OR CORNER carved beneath its cover. She slides the cover until only CORNER shows. ‘That's all I thought I heard,’ she says. Opening it, she reveals both places. ‘A word can survive when half the question doesn't. Take it; someone else might need that reminder.’ You accept the slider and put it in your pack."
+  :use "Beside the tray, you take out the slider and show Noel only CORNER. ‘Was that the whole question?’ you ask. ‘Corner?’ he guesses. You open the cover to reveal KIOSK OR CORNER and explain Beth's mistake. Anwar frowns. ‘If I can't come round the cart next time, calling again might lose a choice.’ He decides to ask a passerby to carry both choices and bring Noel's answer back. You give Anwar the slider, and he takes it."
+  :result "Anwar chose a fallback for carrying both choices and received the two-place slider."
+  :question "What fallback did Anwar choose if he could not come round the cart?"
+  :before "Anwar had not chosen a fallback for carrying both choices."
+  :after "Anwar chose to ask a passerby to carry both choices and bring Noel's answer back."
+  :leave "anwar-hess")

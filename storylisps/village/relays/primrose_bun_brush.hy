@@ -1,0 +1,11 @@
+(relay "primrose-bun-brush" "primrose-dust-brush"
+  :via "box-end"
+  :item "Will's chalk stamp"
+  :detail "A small wooden stamp has a raised ring crossed by a short line, both covered in chalk."
+  :offer "Will shows you a small wooden stamp with chalk on its raised ring and short line. ‘My mark helped us find whose turn it was. I nearly gave myself two,’ he says. He presses the stamp on the paving. ‘For the next time a mark might help.’ Will hands you the stamp, and you put it in your pack."
+  :use "You show Blythe Will's chalk stamp. ‘There's a clock for the box,’ you joke. ‘Does it say which came first?’ she asks. ‘Will made this mark after his rolls. It helped us work out whose turn came next, but it can't tell us about the door and the box.’ ‘Then I'll use the crossed ring when I can't settle an order,’ Blythe says. You give her the stamp and she takes it. ‘The box will have to wait for its clock.’"
+  :result "Blythe chose Will's mark for an order she could not settle and received his chalk stamp."
+  :question "What mark did Blythe choose for an order she could not settle?"
+  :before "Blythe had not chosen Will's mark for an order she could not settle."
+  :after "Blythe chose Will's crossed ring for an order she could not settle."
+  :leave "blythe-pope")

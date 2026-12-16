@@ -1,0 +1,11 @@
+(relay "dovecote-billy-dean" "gorsewell-ott-piper-water-bottle"
+  :via "tray-end"
+  :item "the knock-and-ring clapper"
+  :detail "A small hinged wooden clapper has a little brass bell fixed to it."
+  :offer "On Stone Arch, Billy makes a new hinged wooden clapper with a little brass bell fixed to it. He knocks twice, then rings the bell. ‘Tim heard two knocks when I meant one knock and a ring,’ he says. ‘Someone else might like to guess what made those sounds.’ Tim folds the clapper shut and slips it into your pack. ‘Don't tell them too soon,’ he says."
+  :use "Eva is still laughing when you ask her to turn away for a surprise. You show Ott the clapper and quietly tell him how Billy meant one knock and a ring but made two knocks. ‘Let's give Eva two knocks and a ring,’ Ott whispers. You knock twice and ring. ‘How many things made those sounds?’ Ott asks. ‘Two,’ Eva guesses. You hand Ott the clapper, and he asks her to look. ‘Just one,’ he says. ‘Tomorrow you can guess first.’"
+  :result "Eva discovered that one clapper made the two knocks and the ring, and Ott received it."
+  :question "What surprised Eva after Ott's lesson?"
+  :before "Eva had not yet heard the clapper or guessed what made its sounds."
+  :after "Eva guessed two things had made the sounds, but one clapper had made them both."
+  :leave "ott-piper")

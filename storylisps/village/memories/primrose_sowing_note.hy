@@ -1,0 +1,3 @@
+(remember "primrose-potting-house-terracotta-stack-location-marker" "primrose-sowing-note" "blythe-pope"
+  (when-ending "end-screen" "finish-sow" "choose-sow" "Blythe says, ‘When you set the screen aside, Abel and I could both see the tag clearly. Tari, will you be able to read the note while I work?’ Tari says, ‘Yes, from the raised place, without reaching across the damp area.’")
+  (when-ending "end-tag" "finish-wait" "choose-wait" "Abel asks, ‘Will your note tell us whether you've sown?’ Blythe says, ‘No. You thought the line was a mark until the screen moved. Someone could mistake the note for a record too. If I wait, please write that the packet is closed and we'll sow later.’"))

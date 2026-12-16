@@ -1,0 +1,3 @@
+(remember "primrose-thimble-hay-bowl" "primrose-thimble-hide" "dian-webb"
+  (when-ending "tray-end" "finish-wait" "choose-wait" "‘Zo tapped the board once and the card cradle shifted, though the bowl stayed put,’ Dian tells Ella. ‘I don't want anything shifting across Thimble's path to the hay. A tunnel could get in the way.’ ‘It needs that path,’ Ella says.")
+  (when-ending "pattern-end" "finish-play" "choose-play" "‘Will the tunnel fit without moving the bowl?’ Ella asks. Dian says to you, ‘That outline you drew showed me the bowl's shape. I can leave room for its long side and the path to it. There should be room for the tunnel too.’"))

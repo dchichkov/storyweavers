@@ -1,0 +1,3 @@
+(remember "gorsewell-basket-three-pegs" "gorsewell-29-gorse-way" "eva-piper"
+  (when-ending "finish-all" "jemal-end" "choose-jemal" "Eva says, ‘Enid agreed to clear her practice card even though she wanted it left up for another look. She might be willing to wait while Jemal changes his line too. What do you think?’")
+  (when-ending "finish-two" "enid-end" "choose-enid" "Eva says, ‘Enid chose to keep her practice card clipped for another look at the laundry. She may want to see Jemal's drawing as it is too, before he changes the line. Then she can tell him what she thinks. What do you think?’"))

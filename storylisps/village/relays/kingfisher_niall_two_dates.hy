@@ -1,0 +1,11 @@
+(relay "kingfisher-niall-two-dates" "birchfield-shelter-two-columns"
+  :via "finish-wait"
+  :item "the two-knot cord"
+  :detail "A short cord has a small knot at one end and a large knot at the other."
+  :offer "On Leat Road, Niall ties two different knots in a new cord. ‘The small one is the drawing being made; the large one is my later copy,’ he says. You feel them with your eyes closed and mistake the large knot for the earlier event. ‘That's worth trying again somewhere else,’ he says. He offers you the cord and, with your permission, tucks it into your pack."
+  :use "At the glass, you show Niall’s cord. ‘He used these knots for the drawing date and the later copy date, so people would not mix them up.’ Naji touches the small knot. ‘I thought 2:15 might be next, before the heading was clear.’ Anwar touches the large knot. ‘After I wiped the glass, we saw it was for other days. Let’s say which moment we mean when we tell people.’ ‘Agreed. May I keep the cord?’ Naji asks. You give it to him."
+  :result "Naji and Anwar agreed to name which moment they mean when telling people about the timetable reading, and Naji received the two-knot cord."
+  :question "What did Naji and Anwar agree to do when telling people about the timetable reading?"
+  :before "Naji and Anwar had not agreed to name which moment they mean when telling people about the timetable reading."
+  :after "Naji and Anwar agreed to name which moment they mean when telling people about the timetable reading."
+  :leave "naji-hess")

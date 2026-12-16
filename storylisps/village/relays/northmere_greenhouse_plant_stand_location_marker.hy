@@ -1,0 +1,11 @@
+(relay "northmere-greenhouse-plant-stand-location-marker" "gorsewell-eva-piper-satchel"
+  :via "read-end"
+  :item "the blue boo fruit"
+  :detail "A small blue cloth fruit has a tiny leaf on one side and an arrow and the word ‘boo’ on the other."
+  :offer "On Northmere Lane, Bea stitches a new blue cloth fruit with a tiny leaf. She adds an arrow and the word ‘boo’ on its back. ‘My drawing had an arrow on the back too,’ she tells you. ‘Someone could keep this side a surprise.’ Pavel turns the fruit over and laughs. ‘May I put it in your pack?’ he asks. You agree, and he tucks it inside."
+  :use "‘Want to try a funny short word?’ you ask Ott. He nods, and Eva agrees to look away. You show Ott and Osman the back of the cloth fruit. ‘Bea put an arrow here, like the one on her drawing.’ Osman points to each letter of ‘boo’ as Ott tries it silently. You turn the blue side toward Eva. She looks back. ‘Boo!’ Ott says. ‘I thought it was breakfast,’ Eva says. You give Osman the fruit, and he takes it."
+  :result "Osman helped Ott say ‘boo’ to surprise Eva, and received the blue boo fruit."
+  :question "What word did Ott say to surprise Eva after Osman helped him?"
+  :before "Ott had not yet used the blue boo fruit to surprise Eva with a word."
+  :after "Ott said ‘boo’ to surprise Eva."
+  :leave "osman-yildiz")

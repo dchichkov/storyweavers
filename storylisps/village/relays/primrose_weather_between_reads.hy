@@ -1,0 +1,11 @@
+(relay "primrose-weather-between-reads" "primrose-29-primrose-road"
+  :via "board-end"
+  :item "the two-faced arrow paddle"
+  :detail "A small wooden paddle has a left-pointing arrow on one face and a right-pointing arrow on the other."
+  :offer "On Primrose Road, you try again to work out how often the wind dial moved between Will's checks. You cannot. Will said, ‘And neither is something I saw,’ when he and Tari suggested different numbers of changes. Using your own pencil and a piece of your own wood, you make a paddle with a left arrow on one face and a right arrow on the other. The paddle might help someone else try the puzzle; you slip it into your pack."
+  :use "Beside the board, you show Blythe the left arrow on the paddle, turn it three times behind your back, then show her the right. ‘Once?’ she guesses. ‘Three,’ you say. Tari says, ‘I suggested one change at the wind dial, but Will hadn't watched between checks.’ ‘Then I'll ask rather than guess,’ Blythe says. ‘Tari, did the welcome fall more than once?’ ‘Once,’ he says. ‘I saw it.’ You give Blythe the paddle, and she holds it up to try."
+  :result "Blythe asked Tari how often the welcome fell and learned that he saw it fall once."
+  :question "What did Blythe learn from Tari about the fall of the welcome after the paddle demonstration?"
+  :before "Blythe had not asked Tari how often the welcome fell after a paddle demonstration."
+  :after "Tari told Blythe that he saw the welcome fall once."
+  :leave "blythe-pope")

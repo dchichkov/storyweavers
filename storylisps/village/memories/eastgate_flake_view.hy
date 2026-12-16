@@ -1,0 +1,3 @@
+(remember "eastgate-flake-hay-bowl" "eastgate-flake-view" "lia-kent"
+  (when-ending "boat-end" "finish-front" "choose-front" "‘The king had a whole bowl for his boat,’ Lia says. ‘From the front, Mel can show its whole shape without moving it. If you choose that view, the card can say where Flake was visible.’ ‘And no one has to bring the shore closer,’ Mel says.")
+  (when-ending "hill-end" "finish-side" "choose-side" "‘The king found his feet in the end. I was not so sure where Flake was until we looked from the side,’ Mel says. ‘Another visitor might wonder, too,’ Lia says to you. ‘If you choose the side, Mel can show Flake at the opening and note what the front showed.’"))

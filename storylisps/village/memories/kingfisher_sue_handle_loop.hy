@@ -1,0 +1,3 @@
+(remember "kingfisher-sue-hale-rain-hat" "kingfisher-sue-handle-loop" "sue-hale"
+  (when-ending "fold-end" "fit-loop" "choose-own-cloth" "‘I pressed a paper pocket nearly flat,’ Sue tells Beni. ‘You opened the fold while I held the other edge,’ she tells you. ‘We left room in the middle. I'll try my own strip and check it leaves space for my fingers without covering the bag opening.’")
+  (when-ending "trace-end" "set-aside" "set-aside" "‘My first line around my hat was too close,’ Sue tells Beni. ‘You held the sheet steady while I drew a wider one,’ she tells you. ‘I could draw another line, but a stitch takes undoing. I'll wait before sewing the loop.’"))

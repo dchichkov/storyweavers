@@ -1,0 +1,11 @@
+(relay "dovecote-sorting-tray" "dovecote-glaze-marks"
+  :via "cross-end"
+  :item "the ball-width gauge"
+  :detail "A small wooden gauge has two straight-sided notches, one 3 mm wide and the other 5 mm wide."
+  :offer "At Church Spinney, Tari cuts two notches in a new wooden gauge, one 3 mm wide and the other 5 mm wide. ‘The same widths as our round practice balls,’ she says. Ivo peers at it. ‘Not more balls to put away, then?’ ‘No, and someone might find another use for the widths,’ Tari says, offering you the gauge. You hold your pack open and she slips it inside."
+  :use "Beside the table, you show Jo the gauge. ‘The notches are 3 mm and 5 mm across, the widths of the wooden practice balls Ivo checked.’ Jo says, ‘I have a clean face for new practice. Could I use those widths for gaps between lines?’ You give Jo the gauge. ‘Both widths, for my next practice,’ they say."
+  :result "Jo chose the two ball widths for gaps between lines in their next practice and received the gauge."
+  :question "What widths did Jo choose for gaps between lines in their next practice?"
+  :before "Jo had not chosen the ball widths for gaps between lines."
+  :after "Jo chose gaps of 3 mm and 5 mm between lines."
+  :leave "jo-reed")

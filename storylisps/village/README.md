@@ -180,7 +180,10 @@ The new collection has its own [1,728-story plan](worlds/PLAN.md). Enter the vil
 hy -m storylisps.village.edition --list
 hy -m storylisps --world village-roads --offline
 hy -m storylisps.village.edition --world alderbank-boat --offline
+hy -m storylisps.village.edition --sample --prose
+hy -m storylisps.village.edition --sample 6 --start kingfisher-tara-crow-toy-boat --prose
 hy -m storylisps.village.edition --sample 24 --summary
+hy -m storylisps.village.edition --sample 24 --solo --summary
 hy -m storylisps.village.edition --sample 10 --linked --stops 3 --summary
 hy -m storylisps.village.edition_audit
 ```
@@ -189,11 +192,41 @@ From the Street crossing in linked play, type `GO TO THE VILLAGE ROADS`. Try `HO
 
 The collection audit walks from the Street to each entrance, checks that the command rules recognize every authored action, replays authored and sampled endings, and tests that stories keep their state when revisited. It combines the frozen vocabulary with authored descriptions and replies, including imported objects and descriptions that change during play. Replay and sampler replies join the same list. The audit fails above 7,000 word forms.
 
-Linked sampling makes one journey per sample. It walks the roads between stops, plays them in the same session, and asks about earlier stops as it goes. It can seek out an item when a later stop could use it, gives that stop more weight once the item is in the pack, and tries the resulting action when it arrives. When the selection has more stories than stops, one in four journeys can reserve two stops for a handoff. The sampler rotates through the handoffs available within the selection, chooses other stops as it goes, and chooses each move from the live story state. Use `--district` to list or sample a district. Use `--world` more than once to pick specific stories. Omit `--summary` to read the dialogue and commands.
+**Continuous sampling is the default for the published edition.** Bare `--sample` walks until interrupted. A count limits the total chapters. Each chapter is emitted immediately. Use `--prose` for a reading copy or `--jsonl` for one record per chapter with story, turns, passage cargo, connection type and circuit number. `--start` selects the first story. Repeated `--world` or `--district` options restrict the whole walk. The next circuit reopens the puzzles and keeps remembered visits, delivered gifts, outstanding promises, marks and reports. Use `--fresh` to reset the game at each circuit and skip the persistent rules. `--solo --sample N` restores independent samples per world.
+
+The sampler follows [authored relays](RELAYS.md) and older portable links to unvisited destinations when possible. A road-only transition carries memory without claiming an authored payoff. In manual play, ask `WHAT CAN I DO?` at the entrance after finishing a source, collect its gift, then ask `WHERE CAN I USE WHAT I'M CARRYING?` on the roads. At the matching target ending, try `WHAT CAN I DO?` again.
+
+Explicit `--stops N` selects the original fixed-length tour benchmark with its original 70-route scheduling policy. It makes one journey per sample. It walks the roads between stops, plays them in the same session, and asks about earlier stops as it goes. It can seek out an item when a later stop could use it, gives that stop more weight once the item is in the pack, and tries the resulting action when it arrives. When the selection has more stories than stops, one in four journeys can reserve two stops for a handoff. The sampler rotates through the handoffs available within the selection, chooses other stops as it goes, and chooses each move from the live story state. Use `--district` to list or sample a district. Use `--world` more than once to pick specific stories. Omit `--summary` to read the dialogue and commands.
 
 Both samplers can vary a step when a story declares several legal actions that advance it. In One More Way to Play, either card can be inspected with the single permitted look.
 
 On the village roads, ask `Where can I use what I'm carrying?` to find story entrances where an item in your pack can help.
+
+## Persistent sampling
+
+The [connection master plan](CONNECTIONS.md) assigns one live incoming opportunity to each of the [1,728 destinations](connection-plan.tsv). [Read six examples from a sampled walk](../../research/storylisps_production/persistence/walk-scenes.txt).
+
+Continuous walks remember earlier circuits by default. The explicit `--persistent` flag still works. To continue after stopping, add `--state PATH`. The save checks the selected stories, seed, start and published connection rules. A changed set of rules requires a new save. Run the same command twice with the same file to see the next four chapters. Use a new filename to start over.
+
+```sh
+hy -m storylisps.village.edition --sample 4 --seed 0 --prose \
+  --state storylisps/.samples/village/oona.json \
+  --start kingfisher-tara-crow-toy-boat \
+  --world kingfisher-tara-crow-toy-boat --world birchfield-iona-bell-cloth-bag \
+  --world birchfield-oona-bell-water-bottle --world birchfield-oona-bell-cloth-bag
+```
+
+For a whole-village walk use `hy -m storylisps.village.edition --sample --persistent --prose`. Use `--jsonl` instead of `--prose` for the questions and state changes. No API is involved. The solo and fixed-length benchmarks keep their existing defaults.
+
+When a witness has advice, the sampler gives new advice priority over its usual preference for a less-played ending. It skips the same advice on consecutive visits. A commitment takes priority over either. The JSON record includes the eligible connection in `opportunity` and the actions that actually happened in `changes`. A report requires a meeting and an explicit telling. A place mark is made at the shared entrance. A promise must be accepted and then kept. [Read the experiment and examples](../../research/storylisps_production/persistence/CAMPAIGN.md).
+
+Each circuit reopens the local puzzles. The [Hy rules](continuity.hy) retain the latest solution for each story, counts of the endings visited, last encounters with named residents present at the ending, and the last observed positions of visible portable objects with their owners present. These are dated observations. An earlier position does not override a later puzzle's starting conditions. When routes are unconstrained, the sampler prefers a less visited outcome. Older portable tours run on the first circuit. A delivered relay gift is recorded once, its question stays answerable, and its pickup is retired.
+
+Two authored consequences go further. Tara's last trip with Liv affects whether Eli draws a journey or moves her boat. Oona can lend the blue wheel from the wind shop after her listening game. The visitor carries the same object, uses it in a later pebble game, then returns it. The shop improvises if the wheel is out. This loan survives circuit changes. Ordinary loose inventory still lasts one circuit. Other residents have encounter records, not a general model of what they know.
+
+Checkpoints contain data only. They are replaced after each completed chapter, before it is printed. Keep the selection, seed, start, story sources and published relays fixed. Resume replays the unfinished circuit silently up to the checkpoint and checks the resulting state. A stop partway through a long circuit therefore takes time to resume. A short sample may stop with a gift in the pack. Do not run two writers on one path.
+
+[Read the short scenes](../../research/storylisps_production/persistence/scenes.txt) · [Experiments and replay instructions](../../research/storylisps_production/persistence/README.md)
 
 ## Playable checks
 

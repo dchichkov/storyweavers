@@ -1,0 +1,3 @@
+(remember "maplefold-ron-thread" "maplefold-order-hook" "ron-ford"
+  (when-ending "dark-end" "hang-end" "hang-choice" "Ron says, ‘Ray, the dark line I sewed on my bag made the mend easy to find. If Tom joins this seam now, I can check the work before the coat goes on the hook.’ ‘It’s only a short seam,’ Tom says. ‘The right short seam,’ Ron says.")
+  (when-ending "pale-end" "take-end" "take-choice" "‘Ray, I chose pale thread for my bag because I wanted the mend to show less,’ Ron says. ‘I want time to think about how the coat will look before Tom sews it.’ ‘It’s only a short seam,’ Tom says. ‘I know. I still want to think about it,’ Ron says."))

@@ -1,0 +1,11 @@
+(relay "gorsewell-lou-hart-satchel" "alderbank-four-wren-lane"
+  :via "fold-end"
+  :item "the tiny tan satchel"
+  :detail "The tiny tan cloth satchel has an opening underneath, large enough for a fingertip."
+  :offer "On Gorse Way, Kit folds a fresh scrap of tan cloth and ties its sides with thread, leaving an opening underneath. He slips the tiny satchel over his finger. ‘Lou turned their satchel and covered my route,’ he says. ‘This one can hide a finger instead. Perhaps somebody can make a game of hiding things.’ You hold your pack open, and Kit drops the little satchel inside."
+  :use "As Mei studies the blank fold, you slip the tiny satchel over your finger. ‘Lou once set a satchel over a route card and hid the line,’ you say. ‘When Lou moved the bag, we could see the line again.’ ‘Did it eat the dots?’ Kit asks. ‘Only pretending,’ Mei says. ‘It can be my suspect while they guess!’ Kit says. You hand him the satchel, and he holds it ready."
+  :result "Kit chose the tiny tan satchel as a funny suspect for his show."
+  :question "What did Kit choose as a funny suspect for his show?"
+  :before "Kit had not chosen a funny suspect for his show."
+  :after "Kit chose the tiny tan satchel as a funny suspect for his show."
+  :leave "kit-vale")

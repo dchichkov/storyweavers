@@ -1,0 +1,11 @@
+(relay "eastgate-reem-moss-key-ring" "northmere-ebb-hay-bowl"
+  :via "cover-end"
+  :item "the loop-and-tail cord"
+  :detail "A new length of cord is tied into a loop with a long free tail."
+  :offer "Faris ties a loop in a new length of cord, leaving a long tail. He lays the loop on his hand. ‘Put the tail under the loop on my hand. Does it go under my hand?’ He tucks it there. Enzo moves it under the loop on top instead. ‘Two places again,’ Faris says. ‘This could be a game. Will you try it elsewhere?’ You agree, and Faris hands you the loop-and-tail cord."
+  :use "Beside the covered sheet, you lay the loop on your hand and tuck the tail under your hand. ‘Put the tail under the loop on the hand,’ you say. Bea points underneath. ‘It has to be there.’ You move the tail onto your hand, beneath the loop. ‘Faris found two places for those words,’ you say. Bea grins. ‘Both places work! We'll let people try that while they wait for the hiding show.’ You give her the cord, and she loops it over her hand."
+  :result "Bea chose a two-reading cord game for the wait and received the loop-and-tail cord."
+  :question "What waiting game did Bea choose for her hiding show?"
+  :before "Bea had not chosen a cord game for the wait."
+  :after "Bea chose a game with two readings of where the tail goes: under the hand or under the loop on it."
+  :leave "bea-cruz")

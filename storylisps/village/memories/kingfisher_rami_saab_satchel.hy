@@ -1,0 +1,3 @@
+(remember "kingfisher-barge-tunnel" "kingfisher-rami-saab-satchel" "rami-saab"
+  (when-ending "finish-open" "hand-end" "choose-hand" "‘Barge had room to turn on the mat and go back through the tunnel,’ Rami says. ‘We can leave this mat clear too, Beni. My bag is light enough for me to hold while you invite Nettle again.’")
+  (when-ending "finish-pause" "mat-end" "choose-mat" "‘When we paused the tunnel game, Barge stayed in the hutch and we waited to invite a dash,’ Rami says. ‘Nettle has chosen the spot beside my bag, so let's wait until I move it before you call again. It could go on the mat, Beni; you could call somewhere else.’"))

@@ -1,0 +1,3 @@
+(remember "alderbank-mill-bakehouse-flour-door-location-marker" "alderbank-mara-lesson" "mara-venn"
+  (when-ending "roof-end" "practice-end" "try-choice" "‘I told the baker in Mina’s story breakfast was ready,’ Mara says, ‘but the baker asked for it to come up instead. I never gave the baker an answer. Elin, let’s not leave our plan open too. Which would you rather have?’")
+  (when-ending "boat-end" "later-end" "later-choice" "Mara says, ‘In Mina’s story, the baker asked the water for breakfast twice and only got it after asking for tea. I don’t want you to have to keep asking me about the lesson. Which plan would you like?’"))

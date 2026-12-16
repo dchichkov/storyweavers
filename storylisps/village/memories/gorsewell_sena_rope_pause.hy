@@ -1,0 +1,3 @@
+(remember "gorsewell-sena-yildiz-notebook" "gorsewell-sena-rope-pause" "osman-yildiz"
+  (when-ending "board-end" "held-end" "choose-held" "‘Osman, did you get your order?’ Ott asks. ‘Not then. I said I'd come back when the shop owner was ready. Meera said the owner was having tea. I can be a patient customer again, Ott, and wait while Sena holds the rope.’")
+  (when-ending "tray-end" "ground-end" "choose-ground" "‘Was the boat at the shore, Osman?’ Eva asks. ‘Not yet. I called “Land ahead,” but Meera asked me to wait; the boat hadn't reached it. I won't call “Ready” for you, Ott. The rope can stay flat while you decide when to step.’"))

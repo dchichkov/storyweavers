@@ -1,0 +1,3 @@
+(remember "dovecote-pail-levels" "dovecote-rail-label" "ivo-daw"
+  (when-ending "finish-two" "hang-end" "hang-choice" "‘You chose two displays at the florist,’ Ivo says, ‘after I guessed wrong about the higher water line meaning more. I won’t guess which way your picture looks better, Tari. If you choose the post, I’ll keep the way clear for Billy.’")
+  (when-ending "finish-one" "flat-end" "flat-choice" "‘I want a closer look, Tari,’ Ivo says. ‘At the florist, I guessed from the high water line and got the amount wrong. You chose one display, and I put all four measures in the first pail. If you choose the table, I’ll keep it clear for people looking.’"))

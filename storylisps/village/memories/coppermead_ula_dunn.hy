@@ -1,0 +1,4 @@
+(remember "coppermead-ulas-dough-card" "coppermead-ula-dunn" "ula-dunn"
+  (when-ending "lend-card" "keep-end" "keep-choice" "‘Zaki gave my card straight back after one scrape,’ Ula says. ‘I could see its edge again. If we cover this line with tape, pulling it off might open the split again. We might not get the same look at it later.’")
+  (when-ending "keep-card" "repair-end" "repair-choice" "‘I don't want it falling again,’ Ren says. Ula answers, ‘Zaki held the bowl while I drew my card around it. If we mend this, I can line up the corner while you hold the sign, as he held the bowl for me. Then we can tape it straight.’")
+  (when-ending "use-spoon" "keep-end" "keep-choice" "‘Zaki took several spoon passes to clear the last strip of dough,’ Ula says. ‘It took longer, but he finished. Waiting here may not tell us what started the split, but it would give us another look at the line before tape covers it.’"))

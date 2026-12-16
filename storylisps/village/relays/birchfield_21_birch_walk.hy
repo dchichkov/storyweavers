@@ -1,0 +1,11 @@
+(relay "birchfield-21-birch-walk" "eastgate-faris-moss-gloves"
+  :via "hand-end"
+  :item "the gray fish with a blue eye"
+  :detail "A small gray cloth fish has a blue eye and a curled tail."
+  :offer "On Birch Walk, Iona folds a fresh gray cloth scrap into a little fish, ties it with thread and stitches on a blue eye. ‘Lee's fish looked at me, but Oona answered it,’ she says. ‘Perhaps this one can make someone look twice too.’ Oona peers at its curled tail. ‘It looks more like a finger from here.’ Iona slips the new fish into your pack for another listener to try."
+  :use "Beside Faris and Reem, you hold the gray fish inside your fist with only its curled tail showing. ‘Another glove finger?’ Reem asks. You open your hand to show the blue eye and tell her about Lee's fish looking at Iona while Oona answered. Reem laughs. ‘I need to see more than the tip.’ She asks for the fish so she can challenge Faris next time. You give it to her, and she curls its tail into her fist."
+  :result "Reem received the gray fish with a blue eye and decided to use it to challenge Faris."
+  :question "What did Reem decide to use to challenge Faris?"
+  :before "Reem had not decided to use anything to challenge Faris."
+  :after "Reem decided to use the gray fish with a blue eye to challenge Faris."
+  :leave "reem-moss")

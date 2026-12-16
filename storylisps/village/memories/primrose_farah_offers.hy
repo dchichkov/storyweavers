@@ -1,0 +1,3 @@
+(remember "primrose-dian-leaf-pickup" "primrose-farah-offers" "dian-webb"
+  (when-ending "together-end" "finish-loop" "choose-loop" "Dian says, ‘Zo kept their leaf for later when we collected Tari’s packet together. I’d like my pad in hand to plan that board visit.’ Farah says, ‘The spare held your bag for that little lift, and you can open it again.’")
+  (when-ending "split-end" "finish-carry" "choose-carry" "Dian says, ‘Thank you for staying with Zo at the board while I collected Tari’s packet. Now I can stop at the rest place to make the bag ready.’ Farah says, ‘I can carry it that far if you like. You can take it back there.’"))

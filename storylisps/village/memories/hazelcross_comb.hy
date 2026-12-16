@@ -1,0 +1,3 @@
+(remember "hazelcross-27-cross-piece-doormat" "hazelcross-comb" "oded-lowe"
+  (when-ending "flat-end" "comb-finished" "comb-choice" "‘You drew the line across the gap in my oval, and I could tell which bit was yours,’ Oded says. ‘I liked seeing what you did. I want to do some of this work myself too. Hana, could you wait a little longer if we use the comb?’")
+  (when-ending "standing-end" "cloth-finished" "cloth-choice" "‘You folded the rubbed place inside my picture,’ Oded says. ‘Hana, a wipe might leave blue hidden in the brush, too. Could you start your drawing if we leave the wash for later?’"))

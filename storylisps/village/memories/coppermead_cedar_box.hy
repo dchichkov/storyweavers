@@ -1,0 +1,3 @@
+(remember "coppermead-bell-play-shed-chalk-crate-stock-tag" "coppermead-cedar-box" "mika-north"
+  (when-ending "bell-end" "wait-parcel" "wait-parcel" "Mika says, ‘You said ‘In a minute’ when Ula asked for the ending again, Ren. This parcel can wait too, and you have to leave soon. I can hold it until you have time to finish packing. Would you rather wait?’")
+  (when-ending "boat-end" "play-later" "play-later" "‘You let the audience choose my boat ending, Ren, though Ula wanted the bell,’ Mika says. ‘I liked having my turn, but I'm glad the choice was theirs. Cedar can have a choice about the game too. Will you leave it up to the cat when you get home?’"))

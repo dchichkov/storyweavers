@@ -1,0 +1,11 @@
+(relay "kingfisher-dock-tea-stall-used-cups-tray-sorting-scoop" "maplefold-basin-dry-cloths"
+  :via "shelf-end"
+  :item "the gap cord"
+  :detail "The cord has three knots, a wide gap, and two more knots."
+  :offer "Tara ties five knots in a new cord: three, a wide gap, then two. ‘Salma made both groups three,’ she says. ‘This will keep the difference in your fingers, even when you can't see it.’ Salma feels along the cord and stops at the gap. ‘Take it for another count,’ she suggests. With your nod, Tara coils it into your pack."
+  :use "At the Basin Shelf, you offer Erin the cord and tell her how Salma made both groups three until Tara corrected the count. Erin feels the knots. ‘Three and two. Not the same. Sami, do you want the tray for your later check?’ ‘Yes, to keep the fifth apart from the dry four while I check it.’ ‘Then you go first,’ Erin says. ‘My towel folding can wait.’ Sami agrees to leave the tray for her afterward. You hand Erin the cord."
+  :result "Erin gave Sami the next tray turn and received the gap cord."
+  :question "Who got the next turn with the free tray?"
+  :before "Sami and Erin had not chosen who would get the next turn with the free tray."
+  :after "Sami got the next turn with the free tray, and Erin's towel folding had to wait."
+  :leave "erin-muir")

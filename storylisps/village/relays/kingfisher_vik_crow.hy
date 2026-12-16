@@ -1,0 +1,11 @@
+(relay "kingfisher-vik-crow" "hazelcross-tea-choice"
+  :via "finish-first"
+  :item "the blue cloth hand"
+  :detail "A small raised hand is stitched to a blue cloth sleeve."
+  :offer "On Willow Run, Liv raises her hand. ‘Vik's hand looked like a welcome, but WAIT FOR TEA made me think I had to wait.’ Tara folds and stitches fresh blue cloth into a small hand on a sleeve. ‘Try it where someone might see two meanings,’ she says. You slip a finger into the sleeve and raise the hand. Liv waves back. Tara tucks it into your pack."
+  :use "At the Tea Tray, you slip the blue cloth hand onto a finger and hold it upright. ‘Wait,’ says Rosa. ‘Hello,’ says Oded. You tell them how Vik's raised hand looked like a welcome to Liv, while the words WAIT FOR TEA made her think she had to wait. Oded asks Rosa, ‘If you hold that up next time, should I wait or point?’ ‘Wait until I ask you to point,’ she says. You give her the cloth hand, and she slips it onto her finger."
+  :result "Rosa chose the blue cloth hand as a signal for Oded to wait until she asks him to point."
+  :question "What did Rosa choose the blue cloth hand to mean for Oded's pointing?"
+  :before "Rosa had not chosen a meaning for the blue cloth hand."
+  :after "Rosa chose it to mean that Oded should wait until she asks him to point."
+  :leave "rosa-dale")

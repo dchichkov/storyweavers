@@ -1,0 +1,3 @@
+(remember "alderbank-rafi-two-stories" "alderbank-bridge" "elin-venn"
+  (when-ending "finish-drop" "walk-finished" "walk-choice" "Elin says, ‘Rafi chose the drop story after both trials, but his picture alone didn't show whether the umbrella was already open. A sketch won't give Mara the whole view either. Could we invite her to see the waymark herself, even if her task takes longer?’")
+  (when-ending "finish-umbrella" "sketch-finished" "sketch-choice" "Elin says, ‘Rafi chose the umbrella story after we tried the drop first. His picture didn't show when the drop fell, and a sketch won't show Mara everything either. Could we draw the bridge and mark for her while she finishes her task?’"))

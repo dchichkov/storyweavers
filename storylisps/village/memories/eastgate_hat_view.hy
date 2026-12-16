@@ -1,0 +1,3 @@
+(remember "eastgate-meg-gray-key-ring" "eastgate-hat-view" "nia-gray"
+  (when-ending "stone-end" "finish-raised" "choose-raised" "Nia takes the card. ‘I thought the ring would hold our sheet, but the sheet fell. You helped us try a stone instead. I won't guess which view you prefer, Bina; choose, and I'll put it on the card.’ ‘For this reading, not all day,’ Meg says.")
+  (when-ending "ring-end" "finish-side" "choose-side" "‘The ring slipped when I thought it would hold the sheet,’ Nia says. ‘Even after you put it back, I had to hold the far edge. I won't guess which view you prefer, Bina. Tell me when you're ready, and I'll note it.’"))

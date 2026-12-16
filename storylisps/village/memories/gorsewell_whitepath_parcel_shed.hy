@@ -1,0 +1,3 @@
+(remember "gorsewell-whitepath-parcel-shed-tall-rack-rack-peg" "gorsewell-whitepath-parcel-shed" "osman-yildiz"
+  (when-ending "sena-end" "sight-end" "choose-sight" "‘In the ending Sena told, the child waited for the person to come back,’ Osman says. ‘When I put the peg under the cloth, Sena couldn’t see it at first. A sight cue needs to show from the bend, or Sena could be left waiting too.’")
+  (when-ending "osman-end" "sound-end" "choose-sound" "‘When I put the peg under the cloth, Sena couldn’t see it at first,’ Osman says. ‘In my ending, the letter went out of sight too. Two taps might reach her when she’s facing away. I can’t promise they’ll beat a cart, though.’"))

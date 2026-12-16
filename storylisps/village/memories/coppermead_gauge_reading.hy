@@ -1,0 +1,3 @@
+(remember "coppermead-june-cope-rain-hat" "coppermead-gauge-reading" "lew-cope"
+  (when-ending "level-end" "table-end" "table-choice" "‘Both strips got wet when the cap was level,’ Lew says. ‘I guessed one spot, and then I wanted to draw the two trails. If there's room for a next look, the first card won't have to answer for it.’ ‘But who will see it there?’ Selma asks.")
+  (when-ending "tilt-end" "holder-end" "holder-choice" "‘I wanted to keep a note when we tested the cap,’ Lew says. ‘The right strip stayed dry, so I could write on it. I want visitors to be able to read this card, too. The holder would make it easy to find.’ ‘And the next question?’ Selma asks."))

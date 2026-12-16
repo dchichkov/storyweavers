@@ -1,0 +1,11 @@
+(relay "coppermead-mika-north-gloves" "alderbank-kit-vale-gloves"
+  :via "nora-end"
+  :item "the corner pointer"
+  :detail "A little wooden pointer turns on a pin in its stand, with one end raised like a lifting corner."
+  :offer "Safa turns a little wooden pointer on its stand. ‘Dad listened when I told him what my hand did. Someone else might want a turn too.’ Mika says, ‘A turn to change a guess?’ ‘Or to start one!’ Safa says. She gives you the pointer on its stand, and you put it in your pack."
+  :use "You set the corner pointer beside Kit and tell him how Safa corrected Zaki when he said the wind moved the sheet. ‘He missed what Safa knew,’ Kit says. ‘Maybe Nora can see a turn for my line that I can't. Nora, will you choose first? I can wait.’ You give Nora the pointer. She turns it on its stand and studies the blue line."
+  :result "Kit gave Nora the first turn choosing a direction for his line, and Nora received the corner pointer."
+  :question "Who got the first turn choosing a direction for Kit's line?"
+  :before "Kit and Nora had not chosen who would get the first turn."
+  :after "Kit gave Nora the first turn, giving up his own chance to choose first."
+  :leave "nora-vale")

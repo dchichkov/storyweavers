@@ -1,0 +1,11 @@
+(relay "fernwick-sam-flint-pedal-spanner" "fernwick-pump-turn"
+  :via "share-pump"
+  :item "the metal-and-felt paddle"
+  :detail "A small wooden paddle has a metal face and a felt face."
+  :offer "Lake makes a small wooden paddle with a metal face and a felt face. ‘I can mark a pause,’ they say, and tap the metal while Hal tries his lost word. He stops. ‘Too early,’ Lake says. They tap the felt after he finishes; it makes a muffled thud. ‘Take it, so someone else can try the difference without my mistake.’ You accept the paddle and slip it into your pack."
+  :use "As Sam takes the pump, you tap both faces of the paddle and tell Ewan about Lake interrupting Hal. ‘The louder side would be easier to hear,’ Sam suggests. Ewan shakes his head. ‘It might make someone stop halfway.’ You give Ewan the paddle. He taps the felt face and teaches Sam to use that softer thud to request a pause after a completed movement. Sam agrees to try it during their shared lesson."
+  :result "Ewan taught Sam to use the paddle's felt face to request a pause between movements."
+  :question "What did Ewan teach Sam to use the paddle for?"
+  :before "Ewan had not taught Sam to use the paddle."
+  :after "Ewan taught Sam to tap its felt face to request a pause after a completed movement."
+  :leave "ewan-knox")

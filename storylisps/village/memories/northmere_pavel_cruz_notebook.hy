@@ -1,0 +1,3 @@
+(remember "northmere-pavel-change" "northmere-pavel-cruz-notebook" "pavel-cruz"
+  (when-ending "page-end" "gate-end" "gate-choice" "‘I wrote the later meeting place on the page itself,’ Pavel says. ‘There’s no separate correction to lose, so I can set the book down closed for the gate. Would you like Bryn’s garden on the cover?’")
+  (when-ending "note-end" "ground-end" "ground-choice" "‘The later meeting place is on a separate note in my notebook,’ Pavel says. ‘If it comes away from the page, a reader might see only the old place. I’d rather keep the book in my hand. What about the garden on the ground?’"))

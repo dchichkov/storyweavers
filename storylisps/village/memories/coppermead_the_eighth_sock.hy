@@ -1,0 +1,3 @@
+(remember "coppermead-27-nettle-end" "coppermead-the-eighth-sock" "jay-north"
+  (when-ending "ferry-end" "hold-sock" "hold-sock" "‘When my first push sent the star off the boat, you had to get it from the cloth before we could try again,’ Jay says. ‘I don't want Ren to have to search through the seven for this sock. Mika, let's keep it separate until Ren has time to check it.’")
+  (when-ending "shop-end" "match-sock" "match-sock" "‘At the shop I waited for more of Mika's song, but two notes were all there were,’ Jay says. ‘Ren has shown us the repair they described; I don't think we need to make them wait for more. Mika, let's give them the sock.’"))

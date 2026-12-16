@@ -1,0 +1,3 @@
+(remember "kingfisher-bob-feed-scoop" "kingfisher-sue-hale" "beni-saab"
+  (when-ending "hand-end" "repair-end" "choose-repair" "‘When you brought me Liv’s scoop, I filled it for Bob,’ Beni says. ‘You helped me with that job; I can help with Sue’s bird. I sent it flying, so let me close the loop.’ Niall says, ‘Closing the loop will change the bend.’")
+  (when-ending "tray-end" "evidence-end" "choose-evidence" "‘Liv set Bob’s scoop on a tray for me to fill,’ Beni says. ‘She could leave it ready without waiting for me. Can we do that for Niall? Leave the wire with the note so he can see the bend before I close the loop.’ Sue says, ‘And my bird needs its stand.’"))

@@ -1,0 +1,11 @@
+(relay "eastgate-faris-moss-satchel" "kingfisher-leat-boat-workshop-kit-bench-key"
+  :via "turns-end"
+  :item "speck bottle"
+  :detail "A small clear bottle has a black spot painted on its side and a loose black bead inside."
+  :offer "Reem drops a black bead into a new clear bottle with a painted black spot and puts in the cork. She lines the bead up behind the spot. ‘One mark?’ she asks. Rana nods, then laughs as Reem tilts the bottle and the bead rolls away. ‘Like the speck on the page,’ Faris says. Reem offers the bottle for another listener to try, and slips it into your pack."
+  :use "Beside the bench, you line up the bead and painted spot in the speck bottle. ‘One mark,’ Fia guesses. You tilt it, and the bead rolls away. You tell her how Rana mistook a loose speck for ink. Fia draws an arrow in the air. ‘What would that move?’ Beni points at the joint; you point at the strip. ‘Next time I’ll ask people to point to the part before moving it,’ Fia says. You give her the bottle, and she holds it up to Beni."
+  :result "Fia decided to test what part a listener thinks an arrow means, and received the speck bottle."
+  :question "What test did Fia decide to use for a future arrow?"
+  :before "Fia had not decided to ask listeners to point to the part an arrow means."
+  :after "Fia decided to ask listeners to point to the part an arrow means before moving it."
+  :leave "fia-saab")

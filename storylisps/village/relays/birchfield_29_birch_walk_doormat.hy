@@ -1,0 +1,11 @@
+(relay "birchfield-29-birch-walk-doormat" "alderbank-jules-penn-pedal-spanner"
+  :via "fan-end"
+  :item "the coir breeze stick"
+  :detail "A light blue thread has one end caught in a small tuft of coir fixed to a stick."
+  :offer "On Birch Walk, Tess fixes a fresh tuft of coir to a small stick and catches the end of a new blue thread between its fibers. ‘The breath sent the card flying, but our thread stayed caught,’ she says. Noel blows; the free end of the new thread flutters. ‘It stayed and moved!’ he says. Tess offers you the stick for another test and tucks it into your pack."
+  :use "As the fan settles, you show Rafi the coir breeze stick. ‘On Birch Walk, my breath sent a card flying, but a thread stayed caught in coir. This one can show air from your fan.’ Rafi presses the pedal. The thread flutters. ‘I’ll watch the blue edge too, so I can see the fan turn as well as the thread move,’ he says. You give Rafi the stick, and he holds it clear of the fan."
+  :result "Rafi decided to watch the blue edge of the fan as well as the moving thread, and received the coir breeze stick."
+  :question "What did Rafi decide to check when the thread fluttered?"
+  :before "Rafi had not decided what to check when the thread fluttered."
+  :after "Rafi decided to watch the blue edge of the fan as well as the moving thread."
+  :leave "rafi-penn")

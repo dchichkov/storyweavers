@@ -1,0 +1,3 @@
+(remember "alderbank-sack-note-choice" "alderbank-garden-shed-bench-key" "salim-dari"
+  (when-ending "finish-loan" "window-end" "choose-card" "‘Ada waited for my choice, so I could keep my note private and still lend her my sack,’ Salim says. ‘She folded it and gave it back. I’d rather wait for Mina’s choice than move the bench to the wrong place again. How will you get her answer to me?’")
+  (when-ending "finish-spare" "edge-end" "choose-walk" "Salim says, ‘I kept my sack and note, so Ada used the house spare. She waited for my choice, and the note stayed private. I can wait for Mina to choose too; I don’t want to move the bench to the wrong place again. How will you get her answer to me?’"))

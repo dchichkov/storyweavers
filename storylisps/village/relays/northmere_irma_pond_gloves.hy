@@ -1,0 +1,11 @@
+(relay "northmere-irma-pond-gloves" "dovecote-jo-reed-gloves"
+  :via "return-end"
+  :item "the boat and sun stamp"
+  :detail "A small wooden stamp has a raised blue boat and red sun on one side and a blank back."
+  :offer "At Basin Edge, Luka offers you a small wooden stamp. ‘The boat went out of sight when we turned the picture over. You can find this one with your fingers.’ He turns the stamp over. ‘A blue boat and a red sun on one side, a blank back on the other.’ You feel the raised shapes, and Luka slips the stamp into your pack."
+  :use "You keep the stamp out of sight and whisper to Nell, ‘It shows a blue boat and red sun from Luka. Don’t tell Jo yet.’ While Jo holds the fold with one hand, they close their eyes and feel the raised shapes with the other. ‘A flower?’ ‘A blue boat and a red sun,’ Nell says. Jo opens their eyes. ‘Let’s use it on our next welcome!’ Nell agrees. You give her the stamp, and she holds it beside the tray."
+  :result "Jo and Nell agreed to use Luka's stamp on their next welcome."
+  :question "What did Jo and Nell agree to use on their next welcome?"
+  :before "Jo and Nell had not agreed to use Luka's stamp on their next welcome."
+  :after "Jo and Nell agreed to use the boat and sun stamp on their next welcome."
+  :leave "nell-reed")

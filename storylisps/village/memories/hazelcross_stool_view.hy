@@ -1,0 +1,3 @@
+(remember "hazelcross-paddock-lodge-gate-seat-gate-pin" "hazelcross-stool-view" "pio-kish"
+  (when-ending "pin-end" "clear-end" "clear-choice" "‘At Gate Seat I could read the lower lines with the pin left in place,’ Pio says. ‘Here the basket blocks the card, so to keep the board low we would need to move the basket. Rosa, I’ll check the side path first if you want to move it.’")
+  (when-ending "stone-end" "high-end" "high-choice" "Pio says, ‘At Gate Seat I put the pin back on its shelf before you set the stone on the card. I could read the lines below the stone, but this basket blocks the card. If Rosa keeps it there, we can try the high peg; Huw will need to check the view.’"))

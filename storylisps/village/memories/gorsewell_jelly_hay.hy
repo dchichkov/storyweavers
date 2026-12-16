@@ -1,0 +1,3 @@
+(remember "gorsewell-eva-shuttle" "gorsewell-jelly-hay" "ott-piper"
+  (when-ending "thread-end" "fill-end" "fill-choice" "‘I could say the marker stayed attached when I lifted it by the loop,’ Ott says, ‘but not how much the loop could hold. I don't want to guess about the bowl either. Could you fill it now, Eva? I can check from the family table and leave Jelly alone.’")
+  (when-ending "cloth-end" "wait-end" "wait-choice" "‘When I turned the marker by its tab, we hadn't tested it for hanging,’ Ott says. ‘If the bowl waits on the table beside the fresh hay, I can check that it is still empty. Will you prepare the supply first, Eva? I won't call it full just because the hay is nearby.’"))

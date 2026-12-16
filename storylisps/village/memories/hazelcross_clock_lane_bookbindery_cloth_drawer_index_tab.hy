@@ -1,0 +1,3 @@
+(remember "hazelcross-21-hazel-crescent-doormat" "hazelcross-clock-lane-bookbindery-cloth-drawer-index-tab" "huw-lang"
+  (when-ending "board-end" "keep-end" "keep-choice" "‘I was sure the wind came before Inez made the rubbing for Rosa's picture,’ Huw says. ‘My note showed me I had it wrong. If we cover this tear now, Lena can't check where it gave way. I can wait for the sleeve.’")
+  (when-ending "envelope-end" "mend-end" "mend-choice" "‘I said I wouldn't mix up the order when I held Rosa's picture,’ Huw says. ‘This time, I think the patch should come before Lena puts the tab back. My pull sent it out once. What do you think?’"))

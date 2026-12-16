@@ -1,0 +1,3 @@
+(remember "alderbank-rafi-penn-pocket-tin" "alderbank-brook-cycle-shed-wheel-rack-rack-peg" "jules-penn"
+  (when-ending "finish-stones" "board-end" "choose-board" "‘Elin had to bend to see whether the counter was on the mat,’ Jules says. ‘That close look confirmed the draw. Rafi, would a little more time with the peg and card help you see how their edges differ?’")
+  (when-ending "finish-turns" "shelf-end" "choose-shelf" "‘One good turn,’ Jules says. ‘That was your call when both counters landed together, Rafi. Would a turn of my hands show you the round edge after I put the peg back? Then you could still see the shape, and I'd know where the peg was.’"))

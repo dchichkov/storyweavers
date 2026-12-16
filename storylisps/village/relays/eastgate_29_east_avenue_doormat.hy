@@ -1,0 +1,11 @@
+(relay "eastgate-29-east-avenue-doormat" "hazelcross-brass-pause"
+  :via "finish-play"
+  :item "blue-thread wooden button"
+  :detail "The wooden button has blue thread through two holes, a smooth front and a notch on the back."
+  :offer "On East Avenue, Jem makes a small wooden button with blue thread through two holes and cuts a notch in its back. ‘I nearly gave Bina the brass button before hearing Ned. Even the notch didn't tell us whose it was,’ they say. ‘Take this one. It might stop another quick guess.’ Jem puts the wooden button into your pack."
+  :use "Beside the closed pen, you show Huw and Ruth the wooden button's smooth front. Ruth says, ‘I think the back is smooth too.’ Huw says, ‘I say there's a notch. Let's make a game of it.’ ‘We can judge by the front,’ Ruth says. You tell them how Bina thought a brass button had a smooth back, but found a notch when you turned it over. ‘Let's check this back,’ Huw says. You turn it over. ‘You win,’ Ruth says. You give her the wooden button outside the pen."
+  :result "Huw won the guessing game after he and Ruth agreed to check the wooden button's back."
+  :question "How did Huw and Ruth settle their guessing game about the wooden button's back?"
+  :before "Huw and Ruth had not yet played a guessing game about the wooden button's back."
+  :after "They checked the back rather than judging by the front; its notch meant Huw won."
+  :leave "ruth-lang")

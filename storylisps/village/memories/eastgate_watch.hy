@@ -1,0 +1,3 @@
+(remember "eastgate-mel-kent-satchel" "eastgate-watch" "mel-kent"
+  (when-ending "line-end" "compare-finished" "compare-choice" "‘Ciro called my game throw outside until you checked it with a card,’ Mel says. ‘It touched the line, so I won under our new rule. I don't want to call this result too soon. Let's show what both papers look like now, not what happens later.’")
+  (when-ending "replay-end" "wait-finished" "wait-choice" "Bina says, ‘The first wet look won't stay.’ Mel answers, ‘My replay missed and Ciro's went in. I couldn't go back to my first throw after that. This time I want to see what happens to the same patch, so let's wait a minute.’"))

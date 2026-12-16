@@ -1,0 +1,3 @@
+(remember "hazelcross-grip" "hazelcross-clock-lane-fitting-shop-loan-shelf-stock-slip" "rosa-dale"
+  (when-ending "loop-finished" "sheet-end" "choose-sheet" "‘Inez opened the bag twice with the loop and checked it against the table edge before keeping it,’ Rosa says. ‘She needs to know whether this corner gives her the line she wants before she cuts her cloth. If we count first, the test will have to wait until after her appointment.’")
+  (when-ending "tab-finished" "count-end" "choose-count" "‘Inez tried the flat tab twice before she kept it,’ Rosa says. ‘I won't decide for her whether this test can wait. Inez, can Femi keep the sheet until after the appointment?’ ‘Yes,’ Inez says. ‘I can try it when I get back.’"))

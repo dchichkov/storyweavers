@@ -1,0 +1,4 @@
+(remember "birchfield-peep-quiet-visit" "birchfield-noel-kim-rain-hat" "noel-kim"
+  (when-ending "quiet-visit" "wear-end" "wear-choice" "‘Peep fluttered when the paper made that sudden sound,’ Noel says. ‘We waited, then had our short hello while Peep stayed on the perch. If we try again, let's keep it quiet and let Peep choose the cloth.’ Ari says, ‘Peep gets to pick!’")
+  (when-ending "move-paper" "board-end" "board-choice" "Noel says, ‘We waited for Peep to settle after the paper made that sudden sound. The picture stayed in its box while I checked Peep on the perch. I can give Peep time here too. My hat won't forget me.’")
+  (when-ending "wait-later" "wear-end" "wear-choice" "‘Four after the meal was our plan,’ Noel says. ‘We left Peep on the home perch and saved the visit. Today the sky may not wait that long for my head.’ Ari says, ‘Your head isn't Peep!’"))

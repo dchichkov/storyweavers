@@ -1,0 +1,3 @@
+(remember "coppermead-ravi-kaur-pocket-tin" "coppermead-bell-green-cafe-tray-door-sorting-scoop" "ravi-kaur"
+  (when-ending "slide-end" "tray-end" "choose-tray" "Ravi says, ‘Last time you and Zaki moved a crate, one corner caught on the paving. Zaki lifted it free. If this one catches, stop before the box falls. We need room for the tray without another spill.’")
+  (when-ending "fold-end" "box-end" "choose-box" "‘The cardboard crate folded flat last time,’ Ravi says, ‘but it took the bench. This one is wood. Zaki, can you keep the box from falling while the crate turns? The flowers can't wait while we pick it up.’"))

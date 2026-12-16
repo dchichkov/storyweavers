@@ -1,0 +1,11 @@
+(relay "alderbank-wren-weigh-house-mill-court-location-marker" "dovecote-billy-dean-key-ring"
+  :via "whole-end"
+  :item "the blue folding tongue"
+  :detail "A blue wooden tongue folds at its middle on a small wooden base marked with a white line."
+  :offer "Ada brings out a new blue folding tongue. She lays it across the white line on its base, then folds its outer half back inside. ‘Our blue counter was across the chalk,’ she says. ‘This can show that position and the fully inside one without moving anyone's throw.’ Morgan tries the fold. ‘Someone else might need both choices.’ Ada slips the little model into your pack."
+  :use "With Tim's win settled, you set the blue folding tongue before him. You show it folded inside the line, then open it across the line. ‘Which positions should we test before the next round?’ you ask. ‘I thought you wanted the whole rule again,’ Cora says. ‘I do like it,’ Tim replies, ‘but let's test both before we choose.’ ‘All right,’ Cora says. You hand Tim the model, and he folds it."
+  :result "Tim and Cora agreed to test both positions before their next round, and Tim received the blue folding tongue."
+  :question "What test did Tim and Cora agree to use before their next round?"
+  :before "Tim and Cora had not agreed to test both positions with the blue folding tongue."
+  :after "Tim and Cora agreed to test the fully inside and across-the-line positions with the blue folding tongue."
+  :leave "tim-dean")

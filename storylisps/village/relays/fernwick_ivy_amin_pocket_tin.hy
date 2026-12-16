@@ -1,0 +1,11 @@
+(relay "fernwick-ivy-amin-pocket-tin" "coppermead-mira-kaur-pencil"
+  :via "point-end"
+  :item "the clink boat"
+  :detail "A small metal boat holds a loose metal bead beneath a clear lid."
+  :offer "Ivy tips a new little metal boat in her palm. Its loose bead gives a clink, then falls quiet. ‘Like my tin when it fell,’ she says. Lena waits a breath before speaking: ‘Only one clink?’ Ivy holds the boat still; there is no second sound. ‘Take it for someone who needs a little space before a start,’ she says. At your nod, she slips the boat into your open pack."
+  :use "Beside Nila, who holds the sheet, you tip the clink boat once. ‘I thought it would go on,’ Mira says. ‘Ivy waited until Lena was ready to start her story,’ you say. ‘Mira, you have an idea for the road, so why should you wait for me to make another mark? Take my next turn and the boat.’ Nila agrees to wait. ‘Yes, let me find the road,’ Mira says, and you hand her the boat and her pencil."
+  :result "The visitor chose Mira for the next turn and gave up a turn and the clink boat."
+  :question "Who did the visitor choose for the next turn, and what did the visitor give up?"
+  :before "The visitor had not chosen the next turn or given up the clink boat."
+  :after "The visitor chose Mira and gave up both a turn and the clink boat."
+  :leave "mira-kaur")

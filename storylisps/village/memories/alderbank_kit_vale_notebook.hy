@@ -1,0 +1,3 @@
+(remember "alderbank-kit-remembers" "alderbank-kit-vale-notebook" "kit-vale"
+  (when-ending "finish-speak" "journey-end" "choose-journey" "‘I said Mei took my notebook without asking her first. I was wrong, and I said sorry,’ Kit says. ‘Mei, would you be at the stop if our passenger chooses it?’ ‘Yes. The shop can wait,’ Mei says. ‘Where do you want to go?’")
+  (when-ending "finish-write" "shop-end" "choose-shop" "‘I wrote Mei an apology for saying she took my notebook before I asked her,’ Kit says. ‘Mei, do you want to sort tickets first?’ ‘I can wait if our passenger wants the journey,’ Mei says. ‘Or we can start at the shop.’ Kit says, ‘Which would you like?’"))

@@ -1,0 +1,3 @@
+(remember "primrose-31-low-meadow-doormat" "primrose-abel-before-dusk" "abel-nunn"
+  (when-ending "hand-finish" "wait-work" "wait-work" "‘When I brushed away Blythe’s arrow, we had to check the torn end again,’ Abel says. ‘She folded the strip with that end on top. Tari, I don’t want to rush this wipe and make more work when you need time to get home.’")
+  (when-ending "board-finish" "work-now" "work-now" "‘I brushed away Blythe’s arrow trying to clean her strip, and we had to check the torn end again,’ Abel says. ‘She left it open under a stone. I don’t want to make more work by rushing. Tari, can you hold the table for the rest of this one turn?’"))

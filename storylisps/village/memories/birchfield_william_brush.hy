@@ -1,0 +1,3 @@
+(remember "birchfield-erin-cole-rain-hat" "birchfield-william-brush" "erin-cole"
+  (when-ending "return-end" "street-finish" "street-choice" "‘The cloth kept your drawing dry, Mae,’ Erin says, ‘but we couldn't see it. If we cover the box, we won't see William either. I can help make a place here with the opening clear, so we can watch it.’")
+  (when-ending "loan-end" "home-finish" "home-choice" "‘I agreed to wait for my hat while your line dried, Mae. I don't want to rush William any more than I wanted to disturb that line. If we go inside, I can help with the cloth while you put your brush away,’ Erin says."))

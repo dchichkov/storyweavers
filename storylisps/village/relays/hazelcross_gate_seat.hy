@@ -1,0 +1,11 @@
+(relay "hazelcross-gate-seat" "birchfield-gate-crossing"
+  :via "finish-together"
+  :item "the tree-path braid"
+  :detail "The short wool braid has loops for branches on the left and a straight strand on the right."
+  :offer "At Long Paddock, you use your own spare wool to braid a small tree and path. At the lodge, Aki wanted Hana to see the whole tree and path together. The loops and straight strand show both at once, even when there is no room for a wide picture. You put the braid in your pack."
+  :use "You show Oona and Lee the braid. ‘Aki wanted Hana to see the tree and path together,’ you say. ‘When my kite has to wait outside, could we use these loops for it and the straight strand for the coil? We could play with both before I fetch it,’ Oona says. ‘Yes, let's practise our game that way,’ Lee says. You give him the braid, and he keeps it."
+  :result "Oona and Lee agreed to rehearse their kite-and-coil game with the tree-path braid, which Lee received."
+  :question "What did Oona and Lee agree to use to rehearse their kite-and-coil game when the kite must stay outside?"
+  :before "Oona and Lee had not agreed to use anything for that rehearsal."
+  :after "Oona and Lee agreed to use the tree-path braid, tracing its branches as the kite and its straight strand as the coil."
+  :leave "lee-bell")

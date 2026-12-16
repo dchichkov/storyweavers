@@ -1,0 +1,3 @@
+(remember "gorsewell-lou-hart-gloves" "gorsewell-lou-table" "lou-hart"
+  (when-ending "tray-end" "dry-end" "dry-choice" "‘Kit, you offered Usha a turn at our listening game,’ Lou says. ‘If you start drawing now, there may be time for that turn later. I can clear this end, but the sticky mark will still need a wipe. Would you and Ott share the smaller space?’")
+  (when-ending "hand-end" "wet-end" "wet-choice" "‘Kit, you held still long enough for me to find your hand in our listening game,’ Lou says. ‘Can you wait long enough for this end to dry? I’ll hold the paper while I wipe the mark, and check the spot before you and Ott use it.’"))

@@ -1,0 +1,3 @@
+(remember "fernwick-joan-fox-needle-case" "fernwick-school-brae-kiosk-tin-box-location-marker" "ava-watt"
+  (when-ending "rest-end" "return-end" "choose-return" "‘When the strip slipped from Lena, I showed her how to fold it first, and she got another try,’ Ava says. ‘I called you away, Beth. You can have another try too, with blue back at the start.’")
+  (when-ending "sign-end" "leave-end" "choose-leave" "‘A narrow way past blue?’ Beth asks. ‘From the lower square,’ Ava says. ‘Lena asked me to teach her another fold after she made the sign, and I said yes. I’d like to see another way here too.’"))

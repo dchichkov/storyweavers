@@ -1,0 +1,11 @@
+(relay "maplefold-25-acorn-row" "coppermead-bell-green-cafe-side-awning-location-marker"
+  :via "counter-finish"
+  :item "the cloth for two edges"
+  :detail "A cloth strip has a stitched line beside a flap marked ‘shade’ on one face and ‘curb’ on the other."
+  :offer "Lise stitches a line on a new strip of cloth, with a flap beside it marked ‘shade’ on one face and ‘curb’ on the other. ‘The words stayed where I could read them,’ she says. ‘Let’s make something for two names.’ Sid turns the flap. ‘One name at a time. Turn it over and check the other before you choose.’ Lise slips the cloth into your pack. ‘Try it when an edge needs a name.’"
+  :use "You carry the cloth from your pack to Zaki under the awning. You show him the stitched line with ‘shade’ facing up. ‘Sid showed me how to keep words facing out on a fold,’ you say. Zaki turns the flap to ‘curb’. ‘I read that curb line as shade. I’ll turn this over and check the curb before I call an edge shade again.’ He takes the cloth."
+  :result "Zaki took the cloth for two edges and decided to check the curb before calling an edge shade."
+  :question "What did Zaki decide to check before calling an edge shade?"
+  :before "Zaki had not made a new decision about checking an edge."
+  :after "Zaki decided to turn over the cloth for two edges and check the curb before calling an edge shade."
+  :leave "zaki-ames")

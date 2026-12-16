@@ -1,0 +1,11 @@
+(relay "gorsewell-enid-pike-needle-case" "primrose-ella-case-place"
+  :via "pocket-finish"
+  :item "the roll-and-rest toy"
+  :detail "A small oval wooden bead is tied by a thread to a strip of cloth with two edges that can be folded up."
+  :offer "Jemal ties a small oval wooden bead to a new strip of cloth with thread. He tips the flat strip, and the bead rolls off. ‘My flat strip let Enid's case roll away too,’ he says. He folds up both edges and tries again; the bead stays between them. ‘Could someone make a game of my mistake?’ He offers you the toy. You agree and put it in your pack."
+  :use "While Ella points at the first picture, you hold the roll-and-rest toy clear of the cards. You tell Zo about Jemal's flat strip, then tilt the toy until its bead rolls off. ‘Will it always do that?’ Zo asks. You fold the edges and tilt it again; the bead stays. Zo proposes a game before the next picture: Ella will guess whether the bead will roll off or stay between the folds. Ella agrees, and you give Zo the toy."
+  :result "Zo and Ella agreed to play a guessing game with the roll-and-rest toy before the next picture."
+  :question "What game did Zo and Ella agree to play before the next picture?"
+  :before "Zo and Ella had not agreed to play a guessing game with the roll-and-rest toy."
+  :after "Ella would guess whether the bead would roll off the strip or stay between its folds."
+  :leave "zo-webb")

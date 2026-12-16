@@ -1,0 +1,3 @@
+(remember "birchfield-william-care-promise" "birchfield-23-kite-rise-doormat" "erin-cole"
+  (when-ending "finish-stay" "show-end" "choose-show" "‘Mum, you still have to see my picture at the pavilion,’ Erin calls. ‘I don't want to take the wrong way and miss you again. Can I see the arrow from here?’ Iona says, ‘The board might help.’ Mae says, ‘The crossed-out line might still be confusing.’")
+  (when-ending "finish-go" "hand-end" "choose-carry" "‘I showed you my picture at the pavilion, Mum,’ Erin calls. ‘Now I need to see your answer. Is the arrow for the way around?’ Iona says, ‘The new arrow stands out against the board.’ ‘To us,’ Mae says. ‘The crossed-out line might still be confusing.’"))

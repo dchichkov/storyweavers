@@ -1,0 +1,3 @@
+(remember "gorsewell-27-whitepath" "gorsewell-eva-piper-pencil" "ott-piper"
+  (when-ending "fix-end" "turn-end" "choose-turning" "Ott curls a finger. ‘The band held my bridge together, but it hid the broken edge. I couldn't check it without taking the band off. If you step away, your neighbor won't know whether you're coming back soon. Could the card turn to tell them?’")
+  (when-ending "preserve-end" "fixed-end" "choose-fixed" "Ott taps the board. ‘Eva drew the broken edge of my bridge, but she nearly missed a little change at the corner. I showed it to her. If the card turns, your neighbor might miss the waiting words too. Could they always face the path?’"))

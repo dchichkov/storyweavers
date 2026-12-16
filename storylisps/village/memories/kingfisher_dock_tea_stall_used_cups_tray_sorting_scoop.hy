@@ -1,0 +1,3 @@
+(remember "kingfisher-27-dock-end-doormat" "kingfisher-dock-tea-stall-used-cups-tray-sorting-scoop" "vik-crow"
+  (when-ending "private-end" "finish-fold" "choose-fold" "Vik says, ‘Eli kept his drawing folded so Zora couldn't see it before he was ready. This fold hides our dots too, but people need to know the count. Salma, how can they hear the gap without opening the paper and letting the breeze take it?’")
+  (when-ending "public-end" "finish-strip" "choose-strip" "‘The short request on Eli's notice stayed on the outside of the fold,’ Vik says. ‘Zora could read it without opening it. Our dots are inside this fold. Tara, how can people see the gap without opening the paper and letting the breeze take it?’"))

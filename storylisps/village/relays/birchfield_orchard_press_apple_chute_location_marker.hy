@@ -1,0 +1,11 @@
+(relay "birchfield-orchard-press-apple-chute-location-marker" "birchfield-31-kite-rise-doormat"
+  :via "tess-end"
+  :item "three-dot cloth"
+  :detail "A small cloth has three red dots on one face and a plain other face."
+  :offer "Erin folds a new cloth with three red dots on one face, hiding them inside. ‘I thought my paper dots had gone. Now I think two people on different sides of this cloth will count different numbers. Will you carry it and find out?’ Mae asks, ‘Which side do I get?’ Erin opens the cloth and holds it upright between you and Mae, with the dots facing Mae. ‘The good side,’ she says. You agree, and Erin slips the cloth into your pack."
+  :use "You tell Edna and Tess how Erin thought her paper dots had gone, and what she thinks two people will count on her new cloth. You hold the three-dot cloth upright between them, with the dots facing Edna. ‘How many can you see?’ ‘Three,’ says Edna. ‘None,’ says Tess. You turn the cloth around. Tess laughs. ‘Erin was right!’ You give her the cloth, and she holds it up to see both faces."
+  :result "Erin's prediction was right: Edna counted three dots and Tess counted none."
+  :question "What happened when Edna and Tess counted the dots on Erin's cloth?"
+  :before "Edna and Tess had not counted the dots on Erin's cloth."
+  :after "Edna counted three and Tess counted none, so Erin's prediction was right."
+  :leave "tess-lark")

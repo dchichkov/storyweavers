@@ -1,0 +1,11 @@
+(relay "northmere-21-northmere-lane" "northmere-roar"
+  :via "finish-card"
+  :item "the red and blue spoon"
+  :detail "A wooden spoon is painted blue on one face and red on the other."
+  :offer "Bea turns a new wooden spoon over: blue on one face, red on the other. ‘Pavel thought the click might be red landing, but it was blue,’ she says. ‘Can anyone guess a colour by sound alone?’ She taps the handle on the paving, then slips the spoon into your pack. ‘Try it where nobody can see the colour.’"
+  :use "You tell Kim how Pavel mistook a click from blue for red. ‘Then let's try a sound test,’ Kim says. Luka turns away. ‘If I get a colour wrong, I'll bark at my knee.’ You show Kim the blue face and tap the handle on the paving, then turn the spoon red and tap again. ‘Red both times,’ Luka says. You turn the spoon blue again. ‘The first was blue.’ Luka barks at his knee. Roar lifts its head. You give Luka the spoon."
+  :result "Luka guessed a colour wrong and barked at his knee."
+  :question "What did Luka do after guessing the colours of the spoon?"
+  :before "Luka had not guessed the colours of the spoon."
+  :after "Luka barked at his knee after guessing a colour wrong."
+  :leave "luka-pond")

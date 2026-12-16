@@ -1,0 +1,3 @@
+(remember "alderbank-flour-two-bags" "alderbank-mara-venn-key-ring" "salim-dari"
+  (when-ending "finish-small" "turn-end" "choose-turns" "‘Those rubbed flour labels didn't tell us the amounts,’ Salim says. ‘After Mara moved the two-unit bag to work, Elin checked both places. Could you and Elin hold this list at the frame while Mara uses her free hand for the clip? People need to read it as they pass.’")
+  (when-ending "finish-large" "support-end" "choose-support" "Salim says, ‘The rubbed flour labels didn't tell us the amounts. Mara moved the three-unit bag to work, and Elin checked both places. Could the block hold a blank part of the list? Then people can still read the bread names.’"))

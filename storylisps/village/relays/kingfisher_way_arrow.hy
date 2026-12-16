@@ -1,0 +1,11 @@
+(relay "kingfisher-way-arrow" "gorsewell-whisk"
+  :via "home-end"
+  :item "forked way twig"
+  :detail "A small twig has a fork at one end that can mark the pointing end of an arrow."
+  :offer "Back on Kingfisher Way, you find a small forked twig and hold its fork toward Cross Piece. Sue had asked whether the same arrow could serve someone starting at either end. You turn the twig around, remembering how the group tried the reverse. ‘A small arrow for another try,’ you say. The fork catches on your pack as you open it, so you tuck the twig safely inside."
+  :use "As Usha and Kiran start toward the lunch room, you bring out the forked way twig and point its fork toward the home door. ‘Are we moving the tin again?’ Kiran asks. ‘No,’ you say, turning the fork toward the lunch room. You explain how Sue tried the arrow in both directions at the road join. Kiran takes the twig. ‘Next time a door isn't clear, I'll point to both with this and ask before moving the tin.’"
+  :result "Kiran kept the forked way twig to test unclear door directions before moving the tin."
+  :question "What did Kiran decide to do with the forked way twig when a door was unclear?"
+  :before "Kiran had not decided to use the forked way twig to test unclear door directions."
+  :after "Kiran decided to point to both doors with the forked way twig and ask before moving the tin."
+  :leave "kiran-patel")

@@ -1,0 +1,3 @@
+(remember "fernwick-school-brae-kiosk-tin-box" "fernwick-swish-quiet-cue" "ava-watt"
+  (when-ending "tray-finish" "place-tray" "place-tray" "‘The round piece jumped across the game tray when we came outside, and Beth caught the tray before it tipped,’ Ava says. ‘The tin rattle sent grain over the edge too. The low tray can catch any more that falls while I call Swish without shaking the tin.’")
+  (when-ending "cup-finish" "use-quiet" "use-quiet" "‘I thought the bell calls would slow us down, but Sam's two spaced taps helped you find the round piece in the cup,’ Ava says. ‘Swish has answered a quiet call. I can give her time to come for her meal without shaking the feed about.’"))

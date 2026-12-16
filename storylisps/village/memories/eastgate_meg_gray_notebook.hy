@@ -1,0 +1,3 @@
+(remember "eastgate-nia-gray" "eastgate-meg-gray-notebook" "jem-nash"
+  (when-ending "old-end" "public-end" "choose-public" "Jem shifts the flowers. ‘Nia caught it when I nearly said jumps in our game. If I tell people the time myself, they can ask me to check it, instead of taking a mistake away with them.’ ‘The stand can reach more people,’ Bina says.")
+  (when-ending "new-end" "hand-end" "choose-hand" "‘Nia caught my wrong jump when we played,’ Jem says. ‘We made a new turn with wind and boot, but we still don't know the old words. If I tell people the time myself, they can ask me if they aren't sure.’ ‘If you find them,’ Bina says."))

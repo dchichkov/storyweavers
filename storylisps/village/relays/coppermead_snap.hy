@@ -1,0 +1,11 @@
+(relay "coppermead-snap" "fernwick-sam-flint-pedal-spanner"
+  :via "soft-end"
+  :item "bark-and-breath rubber bulb"
+  :detail "A new rubber bulb has a reed that gives a short bark when squeezed and a soft breath when released."
+  :offer "On Nettle End, Zaki offers you a new rubber bulb with a little reed. He squeezes it: a short bark! When he lets go, it gives a soft breath. Snap pricks its ears beside Mika. ‘A bark and a breath in one small thing,’ Zaki says. ‘Perhaps someone else can listen for both.’ You accept the bulb and tuck it into your pack."
+  :use "Outside Cress Steps Library, you take out the bulb and squeeze it. ‘Is there a dog here?’ Hal asks. Lake watches your hand. You let go, and the reed gives a soft breath; you squeeze again, and it barks. ‘The dog fits in your hand!’ Lake says, laughing. ‘It's the bulb,’ you say. You give the bulb to Lake, who tries both sounds."
+  :result "Lake found that the rubber bulb makes both the bark and the breath."
+  :question "What made the bark and the breath outside Cress Steps Library?"
+  :before "Nobody has tried the rubber bulb outside Cress Steps Library yet."
+  :after "Lake tried the rubber bulb and heard it make both the bark and the breath."
+  :leave "lake-flint")

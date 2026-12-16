@@ -1,0 +1,3 @@
+(remember "birchfield-william-brush" "birchfield-erin-story" "erin-cole"
+  (when-ending "street-finish" "finish-voice" "choose-voice" "‘When I tapped the tray, I wanted William to look at the brush,’ Erin says. ‘It went into the box instead, so I saved the next clink. With words, I can tell Iona where the boat goes as well as make the water sound.’")
+  (when-ending "home-finish" "finish-picture" "choose-picture" "Erin says, ‘My clink didn’t make William look at the brush. I said I’d ask about the sound before we try the brush again. I want Iona to know what I mean this time. She thought the boat was leaving until I showed her its direction. Pointing can help her see that.’"))

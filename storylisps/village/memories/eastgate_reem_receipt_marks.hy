@@ -1,0 +1,3 @@
+(remember "eastgate-jem-nash-gloves" "eastgate-reem-receipt-marks" "ned-lloyd"
+  (when-ending "sample-end" "claim-end" "choose-ask" "‘The bell sounded while we were pressing Bina's sample,’ Ned says. ‘My friend was beyond the corner before you tied my parcel with Jem. Reem, I'm here to be asked now; that could save another delay.’")
+  (when-ending "parcel-end" "question-end" "choose-question" "Ned says, ‘My parcel was ready at the bell, but I still had to reach my friend. If anyone had said he had it then, they'd have been wrong. Reem, that makes me careful about saying the circle parcel was collected before we check. You could leave the question open for now.’"))

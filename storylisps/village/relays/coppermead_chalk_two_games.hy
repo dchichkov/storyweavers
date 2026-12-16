@@ -1,0 +1,11 @@
+(relay "coppermead-chalk-two-games" "dovecote-pantry-donation-crate-stock-tag"
+  :via "finish-inside"
+  :item "circle-line stamp"
+  :detail "A small wooden stamp has three raised marks: a circle, a line and another circle."
+  :offer "On Copper Way, June offers you a new wooden stamp and presses its marks into her palm. ‘Both games used these three places,’ she says. Lew points to the circles, then to a circle and the line. ‘Same and different,’ he says. ‘Someone else might find two games in them too.’ You hold your pack open, and June slips the stamp inside."
+  :use "Ivo is still balancing on one boot when you press the circle-line stamp into your palm. You tell him and Cora about the two games on Copper Way. ‘I saw the outside first,’ Cora says. ‘I saw the inside,’ Ivo says. At your suggestion, they point to the two circles for their same throw, then to a circle and line for the different parts they noticed first. Cora decides to use the marks when telling the story. You give her the stamp, and she holds it up to Ivo."
+  :result "Cora received the stamp and chose its marks to tell the story of Ivo's throw."
+  :question "How did Cora and Ivo use the circle-line stamp to describe their memories of Ivo's throw?"
+  :before "Cora and Ivo had not used the circle-line stamp to describe their memories."
+  :after "They pointed to the matching circles for the same throw and to a circle and line for the different parts they noticed first."
+  :leave "cora-yu")

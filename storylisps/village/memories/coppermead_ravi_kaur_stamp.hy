@@ -1,0 +1,3 @@
+(remember "coppermead-hoop-stations" "coppermead-ravi-kaur-stamp" "mira-kaur"
+  (when-ending "stations-end" "repair-end" "choose-repair" "‘Dad, Nila and I played at separate hoop stations, then changed places,’ Mira says. ‘I want to tell you about our game while we mend the sleeve. Then we can see if it fits your stamp. Selma can see the little tip first.’")
+  (when-ending "relay-end" "evidence-end" "choose-evidence" "‘Nila and I took turns at the shared hoop station,’ Mira says. ‘I did enough waiting there. But keeping the tear apart would let us see where it caught. I can wait a little longer for my sleeve.’"))

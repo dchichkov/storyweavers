@@ -1,0 +1,11 @@
+(relay "eastgate-market-repair-shed" "birchfield-iona"
+  :via "map-finished"
+  :item "the bird cloth"
+  :detail "A square cloth has a stitched tree and a blue bird that can be hidden in a fold behind it."
+  :offer "Ciro folds a new square cloth, leaving its stitched tree showing. ‘Just a tree?’ Enzo asks. Ciro opens the fold to show a blue bird. ‘The blue ball hid a whole sheet as big as the white one. This hides something too.’ He offers you the cloth for someone who likes surprises. As you thank him, he folds it again and tucks it into your pack."
+  :use "At the Map Drawer, you tell Iona how the blue ball opened into a sheet as big as the white one. She folds the cloth so only the tree shows and asks Oona, ‘What do you think is behind it?’ You give Oona the cloth. She opens it and laughs. ‘When more paper comes, will you help me fold my picture small so Edna can guess what's behind my tree?’ Iona says, ‘Yes, let's keep that part hidden until she opens it.’"
+  :result "Oona received the bird cloth, and Iona agreed to help her fold her future picture for Edna to guess."
+  :question "What did Iona agree to help Oona fold for Edna to guess?"
+  :before "Iona had not agreed to help Oona fold a picture for Edna to guess."
+  :after "Iona agreed to help Oona fold her future picture small for Edna to guess what is inside."
+  :leave "oona-bell")

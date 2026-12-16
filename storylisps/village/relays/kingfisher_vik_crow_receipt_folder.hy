@@ -1,0 +1,11 @@
+(relay "kingfisher-vik-crow-receipt-folder" "kingfisher-pike-lead"
+  :via "note-end"
+  :item "the bend ribbon"
+  :detail "A ribbon is tied to one of two pegs on a small wooden base, with a gap between the pegs."
+  :offer "On Willow Run, Tara ties a ribbon to one peg of a new wooden base. A second peg stands beyond a gap. ‘Like the ends on Dad's game card,’ she says. ‘But this middle can move.’ She blows the ribbon back, then forward, though it falls short of the far peg. ‘See if anyone can make it reach after sending it back first.’ She slips the bend ribbon into your pack."
+  :use "Beside the wet packet, Tara sees the bend ribbon in your hand. ‘I don't think it can reach the far peg after going back first,’ she says. You hold the base and blow from the far side; the ribbon bends back. A puff from the other side sends it against the far peg. Tara laughs. ‘I was wrong! The next game gets a wind turn.’ She takes the bend ribbon while Vik keeps hold of Pike's lead."
+  :result "Tara predicted that the ribbon could not reach the far peg. She was wrong and gave the next game a wind turn."
+  :question "What happened when Tara predicted that the ribbon could not reach the far peg after going back first?"
+  :before "Tara had not made that prediction."
+  :after "The ribbon reached the far peg, and Tara gave the next game a wind turn."
+  :leave "tara-crow")

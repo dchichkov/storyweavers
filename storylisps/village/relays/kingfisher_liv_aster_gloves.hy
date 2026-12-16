@@ -1,0 +1,11 @@
+(relay "kingfisher-liv-aster-gloves" "dovecote-hamid-reed-pocket-tin"
+  :via "fold-end"
+  :item "the glove-slide cord"
+  :detail "A wool cord about as long as the distance from the tray to where Liv's gloves fell."
+  :offer "Liv brings out a wool cord. ‘Would this be useful?’ Mo says, ‘That looks about as long as the distance from the tray to where the gloves fell when I pushed it. Someone could use it to compare two things.’ Liv folds the cord. ‘Or mark a shorter space. Will you carry it?’ You agree, and Liv places it in your hand."
+  :use "You tell Em how Mo saw gloves slide off a tray and thought the cord could compare things. Em holds it across two empty button places and marks the gap with a finger. ‘That could help me sew.’ Hamid says, ‘May I measure my tin pocket with it?’ You offer Em the next turn. ‘After I sew, Hamid can have it,’ Em says. Hamid agrees to wait, and you give Em the cord."
+  :result "Em received the glove-slide cord for sewing, and Hamid agreed to wait for his measuring turn."
+  :question "Who got the next turn with the glove-slide cord, and what did Hamid give up?"
+  :before "No one had chosen a next turn with the glove-slide cord."
+  :after "Em got the next turn, and Hamid gave up measuring his tin pocket until after Em finished sewing."
+  :leave "em-daw")

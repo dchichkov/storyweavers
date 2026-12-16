@@ -1,0 +1,11 @@
+(relay "northmere-nell-lake-toy-boat" "northmere-bryn-lake-pocket-ruler"
+  :via "arch-end"
+  :item "weighted boat"
+  :detail "A small wooden boat with gray trim has a rounded bottom and a little stone fixed low inside."
+  :offer "Bryn sets a small wooden boat with gray trim on the paving. A little stone is fixed low inside its rounded bottom. ‘You thought Nell's boat would tip right over, but it only leaned,’ they say. Bryn tips the new boat and lets it settle upright. ‘This one can show someone how a boat can lean without going over. It is yours.’ You open your pack, and Bryn puts the weighted boat inside."
+  :use "Beside Nell's arch, you set the weighted boat on the paving and tip it gently. ‘It'll go over,’ Bea says. ‘That's what I thought about Nell's wooden boat,’ you reply. You let go; the little boat rocks and settles upright. Bea tries it herself. Nell says, ‘Make your quiet boat sound while it rocks. Stop when it stops.’ Bea tries the sound, then takes the weighted boat in her hands."
+  :result "Nell gave Bea a rule for a quiet boat sound, and Bea received the weighted boat."
+  :question "What rule did Nell give Bea for making a sound as the weighted boat moves?"
+  :before "Nell had not given Bea a rule for making a sound as the weighted boat moves."
+  :after "Bea was to make a quiet boat sound while the weighted boat was rocking and stop when it stopped."
+  :leave "bea-cruz")

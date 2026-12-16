@@ -1,0 +1,3 @@
+(remember "birchfield-oona-bell-chalk-box" "birchfield-boat" "oona-bell"
+  (when-ending "board-end" "finish-first" "choose-first" "‘Lee, on the board I finished my sun before you drew your arrow,’ Oona says. ‘Before that, you turned the card because you thought I'd finished. If you start with a show, I'll have to wait even if I'm ready to try.’")
+  (when-ending "ground-end" "finish-show" "choose-show" "‘When you pressed the card to show where the arrow could go, Lee, the corner folded. I want to see what the boat does with nothing in it, so I can tell what changes when I add a stone,’ Oona says."))

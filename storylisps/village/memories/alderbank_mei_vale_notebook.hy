@@ -1,0 +1,3 @@
+(remember "alderbank-nora-vale-key-ring" "alderbank-mei-vale-notebook" "nora-vale"
+  (when-ending "open-end" "stone-end" "choose-stone" "‘The breeze turned the counter before I put my ring on it,’ Nora says. ‘I left the blue dot showing, and Kit could see it from both sides. Good of the ring to leave us that much! Kit, would the stone leave this dot showing too?’")
+  (when-ending "shelter-end" "board-end" "choose-board" "Nora holds her hand at the side of the tray. ‘The counter stayed still without my ring, but Kit had to step closer to see the dot over the side. Kit, could you see this dot from where you stand if the lip held the edge?’"))

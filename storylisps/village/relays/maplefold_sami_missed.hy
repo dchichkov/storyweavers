@@ -1,0 +1,11 @@
+(relay "maplefold-sami-missed" "kingfisher-step-missed-mark"
+  :via "finish-gap"
+  :item "the delay cord"
+  :detail "The short cord has a knot at one end and a loose end at the other."
+  :offer "On Elm Turn, Lise ties a knot at one end of a new short cord. ‘Sami said he would tell me before the time if he knew he was delayed,’ she says. She holds up the loose end. ‘But he can't promise to know everything in advance. Someone else might need that distinction.’ You open your pack, and Lise slips the cord inside."
+  :use "At the Practice Step, you give Eli the delay cord and tell him how Lise waited without word when Sami missed their meeting. ‘He said he would tell her before the time if he knew he could not come,’ you add. Eli holds the knot. ‘I told Zora I missed the mark. Next time I can pull this loose end as soon as I cannot see.’ Zora says, ‘I'll check your view before each show and pause when I see you pull it.’"
+  :result "Zora and Eli added a view check and a cord signal to future games."
+  :question "What did Zora and Eli add to their agreement for future games?"
+  :before "Zora and Eli had not agreed on a view check and a cord signal for future games."
+  :after "Zora agreed to check Eli's view before future shows and pause if he pulls the loose end."
+  :leave "eli-fay")

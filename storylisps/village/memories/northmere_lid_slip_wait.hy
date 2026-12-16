@@ -1,0 +1,3 @@
+(remember "northmere-dock-leaf-food-store-kit-inventory-board" "northmere-lid-slip-wait" "asha-finn"
+  (when-ending "tray-end" "finish-clean" "wipe" "‘I could read the list beside the uncovered board when you put it on the tray,’ Asha says. ‘Here, wiping both lids isn't the same as checking them. I want to see each inside in the light.’ ‘Then I can tell people how many are ready,’ Pavel says.")
+  (when-ending "tilt-end" "finish-hold" "hold-lids" "‘Together doesn't mean finished,’ Asha says. ‘When Orla tilted the board on the stool, the list stayed tucked in, and the fold was still there. Closing a box won't clean these lids either.’ Pavel says the card can make that clear."))

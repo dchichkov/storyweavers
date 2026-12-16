@@ -1,0 +1,11 @@
+(relay "northmere-21-northmere-lane-doormat" "gorsewell-25-haw-lane-doormat"
+  :via "osman-end"
+  :item "cart clapper"
+  :detail "Two short wooden slats tied with cord make a clatter when shaken."
+  :offer "Pavel ties two new wooden slats together and shakes them on Northmere Lane. ‘The cart covered Celia's reply, and I thought I heard Elm,’ he says. ‘I made up the rest instead of asking.’ He shakes the little clapper again. ‘Someone else might want to try talking through that.’ ‘I'll carry it,’ you say. Pavel slips the cart clapper into your pack."
+  :use "With the blue card still on the board, you tell Osman how Pavel guessed Elm when a cart covered Celia's call. You say ‘Wait for me’ to Sena, shaking the cart clapper over the last words. ‘I heard wait and a cart,’ Osman says. ‘I heard all three words,’ Sena says. ‘Let's have the sender remember the clatter, and the waiting person remember the whole call.’ You give Sena the clapper; she shakes it once."
+  :result "Sena and Osman chose different memories of the call for their next part, and Sena received the cart clapper."
+  :question "How did Sena and Osman decide the sender and waiting person would remember the call in their next part?"
+  :before "They had not decided how the sender and waiting person would remember a call in their next part."
+  :after "The sender would remember the clatter, while the waiting person would remember the whole call."
+  :leave "sena-yildiz")

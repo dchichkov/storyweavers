@@ -1,0 +1,11 @@
+(relay "fernwick-sam-flint-rain-hat" "dovecote-seed-packet"
+  :via "wait-end"
+  :item "the gust hat rattle"
+  :detail "A bead hangs on a short cord beneath the brim of a little wooden hat."
+  :offer "On Cress Lane, Hal brings a newly made little wooden hat from his pocket. He lifts it quickly and a bead on a cord clacks against the brim. ‘I meant it to be quiet,’ he says. Sam grins. ‘Catch the bead first, then.’ Hal does, and the next lift is silent. ‘A reminder of the sheet I let fly,’ he says. Hal hands you the rattle for a game, and you put it in your pack."
+  :use "Beside the Cold Box, away from the packet, you lift the gust hat rattle sharply. Jo jumps at the clack. ‘Did you knock it against the tray?’ You show Jo the bead beneath the brim and explain how Hal lifted Sam's hat and let the sheet fly. ‘Try lifting this without a clack,’ you say. Jo catches the bead first and lifts it silently. Jo proposes that a clack means another turn for the next player, then takes the rattle from you."
+  :result "Jo lifted the gust hat without a clack and kept it for a game."
+  :question "What did Jo do to lift the gust hat without a clack?"
+  :before "Jo had not tried lifting the gust hat."
+  :after "Jo caught the bead first, then lifted the gust hat silently."
+  :leave "jo-reed")

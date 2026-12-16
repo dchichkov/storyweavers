@@ -1,0 +1,3 @@
+(remember "alderbank-pin-reversal" "alderbank-nora-vale-key-ring" "kit-vale"
+  (when-ending "closed-end" "shelter-end" "choose-shelter" "‘Jules pinned the gate before Rafi drew it,’ Kit says. ‘Here, the ring has to wait until after the count. The tray might keep the breeze off while we see if the paper stays still.’ ‘Might,’ Nora says.")
+  (when-ending "open-end" "open-end" "choose-open" "‘The breeze gets a turn too, if you send it to the open pad,’ Nora says. ‘At the gate I had to stay on the public side while Jules held it open,’ Kit says. ‘Here the tray side might hide the dot from farther away. The open pad gives us room on either side.’"))

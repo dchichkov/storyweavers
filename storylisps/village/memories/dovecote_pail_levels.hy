@@ -1,0 +1,3 @@
+(remember "dovecote-stone-arch-florist-water-pails-location-marker" "dovecote-pail-levels" "em-daw"
+  (when-ending "boat-end" "finish-two" "choose-two" "‘Captain Sock can find his own water to wash the boat,’ Em says. ‘We have enough to give both displays some, so neither is dry.’ ‘One bigger display would be grand,’ Ivo says. ‘What do you think?’")
+  (when-ending "crown-end" "finish-one" "choose-one" "‘The king had to ask the rain for directions when his hat was too big,’ Em says. ‘If we use all the water for one display, the second pail will be empty.’ ‘The king could ask the rain for water,’ Ivo says. ‘What would you choose?’"))

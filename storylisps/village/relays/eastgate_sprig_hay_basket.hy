@@ -1,0 +1,11 @@
+(relay "eastgate-sprig-hay-basket" "kingfisher-25-willow-run"
+  :via "bell-end"
+  :item "the measuring cord"
+  :detail "Two knots in a new cord mark the distance between the two pieces of cord at the upper corners of Meg's notice rack."
+  :offer "Nia stretches a new cord between the rack's upper corners and ties a knot at each point, without disturbing the rack. ‘My paper ears made both jobs later,’ she says. ‘This shows how far apart the ties are on Meg's rack. Take it and tell someone about the ears.’ She coils the cord and tucks it into your pack."
+  :use "You tell Tara about Nia's paper ears and the two jobs that followed. Meg needed her notice on the rack before the bell, but tying it would take time too. You give Tara the measuring cord, and she holds it by the knots. ‘Vik, will you hold one end? I can show Liv where the upper corners had to go when I tell her about the delay.’ ‘Yes,’ Vik says."
+  :result "Tara asked Vik to help show where the upper corners of Meg's notice had to go."
+  :question "How did Tara decide to show where the upper corners of Meg's notice had to go?"
+  :before "Tara had not decided how to show where the upper corners of Meg's notice had to go."
+  :after "Tara asked Vik to hold one end of the measuring cord while she held the other."
+  :leave "tara-crow")

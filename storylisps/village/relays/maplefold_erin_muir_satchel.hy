@@ -1,0 +1,11 @@
+(relay "maplefold-erin-muir-satchel" "birchfield-orchard-press-kit-bench-key"
+  :via "bench-end"
+  :item "the loop-and-knot cord"
+  :detail "The cord has a loop with a hole at one end and a tight knot at the other."
+  :offer "On Maple Drive, Sami ties a loop and a tight knot in a new length of cord. ‘I read open as closed,’ he says, feeling the ends. ‘And the bell meant one errand had to wait. Perhaps these could help someone choose a turn: offer it with the loop, or keep it with the knot.’ He slips the cord into your pack, where the knot catches for a moment before dropping inside."
+  :use "Beside the level bench, you tell Mae, Erin and Anwar how Sami first read ‘open’ as ‘closed’, then corrected himself, and how one errand had to wait until after the bell. You explain that the loop offers a turn and the knot keeps it. Erin feels the loop. ‘Anwar can greet the cart first. The apple can already be seen from the road; I’ll wait to show it to them up close.’ You give Anwar the cord. ‘I’ll call them over,’ he says, closing his hand around it."
+  :result "Erin gave Anwar the first turn to greet the cart, and he received the loop-and-knot cord."
+  :question "Who did Erin give the first turn to greet the cart, and what did she agree to wait to do?"
+  :before "Erin had not given anyone the first turn to greet the cart."
+  :after "Erin gave Anwar the first turn to greet the cart and agreed to wait to show the apple."
+  :leave "anwar-hess")

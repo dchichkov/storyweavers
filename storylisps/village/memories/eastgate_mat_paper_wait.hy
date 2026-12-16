@@ -1,0 +1,3 @@
+(remember "eastgate-ned-lloyd-pencil" "eastgate-mat-paper-wait" "ned-lloyd"
+  (when-ending "door-end" "support-end" "choose-support" "‘You lifted my picture after it slid off when Jem tipped the tray, then drew the red door,’ Ned says. ‘Ciro, the card could support yours. Keeping it flat might stop your picture sliding off like mine did.’")
+  (when-ending "boat-end" "wait-end" "choose-wait" "‘You lifted my picture by a clear corner after Jem tipped the tray, then folded it into a boat,’ Ned says. ‘Ciro, your picture is against a damp place. That free corner doesn't mean the rest will lift like mine did.’"))

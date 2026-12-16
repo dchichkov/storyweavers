@@ -1,0 +1,11 @@
+(relay "eastgate-boat" "maplefold-wind-marker-flag"
+  :via "finish-stay"
+  :item "the boat-height cord"
+  :detail "A cord has knots marking the bottom of Faris's boat and the top of its upright flag."
+  :offer "On East Avenue, Faris holds his boat while Reem measures from its bottom to the top of the upright flag with a new cord. She ties a knot at each height. ‘The dry check showed the boat fit but the flag touched,’ she says. ‘Someone might like to know how tall they were together.’ She folds the length between the knots in half and slips the cord into your pack, leaving Faris with his boat."
+  :use "At the Wind Screen, you show the cord and explain that its knots mark the height of Faris's boat with its flag upright. Tao holds up the folded length between the knots. ‘Was it this tall?’ Sami guesses it was twice that. You pull the marked length straight, then fold it in half again to compare. ‘Twice!’ Tao says. Sami asks to keep the cord as a guessing challenge for visitors. You give it to him."
+  :result "Sami received the boat-height cord and chose to use it for a guessing challenge."
+  :question "How did Tao and Sami check the height of Faris's boat with its upright flag against the folded length of the cord?"
+  :before "Tao and Sami had not compared the folded and full lengths between the knots on the boat-height cord."
+  :after "The cord held straight between its knots showed that the marked height was twice its folded length."
+  :leave "sami-park")

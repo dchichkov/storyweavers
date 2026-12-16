@@ -1,0 +1,11 @@
+(relay "northmere-nell-lake" "birchfield-iona-bell-rain-hat"
+  :via "oona-finish"
+  :item "the blue window shutter"
+  :detail "A small wooden shutter opens to reveal a blue window mark."
+  :offer "On Mirror Turn, Bryn makes a little wooden shutter and draws a blue window mark behind it. ‘I thought Nell's silence meant she was finished,’ they say. ‘The fold hid her light from me.’ Nell opens the shutter and smiles. Bryn offers it to you. ‘Someone else might need to look again.’ You hold your pack open, and Bryn slips the shutter inside."
+  :use "Oona promises that in another telling the friend will find the shelter, even if rain makes the whistle too hard to hear. You open the blue window shutter. ‘Nell drew a light to guide a boat home, but a fold hid it until I opened it.’ ‘A star?’ Lee asks. ‘A window,’ you say. ‘Then the shelter can have a window light, left uncovered,’ Oona says. You give her the shutter, and she holds it open."
+  :result "Oona chose an uncovered window light to guide the friend if rain makes the whistle too hard to hear."
+  :question "What did Oona choose to guide the friend if rain makes the whistle too hard to hear?"
+  :before "Oona had not chosen a way to guide the friend if rain makes the whistle too hard to hear."
+  :after "Oona chose an uncovered window light to guide the friend."
+  :leave "oona-bell")

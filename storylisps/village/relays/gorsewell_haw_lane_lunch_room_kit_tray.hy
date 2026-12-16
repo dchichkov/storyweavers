@@ -1,0 +1,11 @@
+(relay "gorsewell-haw-lane-lunch-room-kit-tray" "gorsewell-23-well-steps-doormat"
+  :via "line-end"
+  :item "the two-side cord"
+  :detail "The cord has a knot in the middle, a red end and a blue end."
+  :offer "Kiran knots the middle of a new cord and holds its red and blue ends apart. ‘I thought by the door meant outside, but Usha meant inside. I think someone else will need to say which side before long.’ Usha laughs. ‘Let's see if you're right.’ Kiran hands you the cord. ‘Maybe it will help.’"
+  :use "You hold the knot in the cord below the clipped fold, with an end on each side, without touching the cloth. ‘What's that for?’ Lou asks. Usha says, ‘Kiran thought by the door meant outside when I meant inside. They thought someone else would need to say which side. After your guess about the mat, let's say which side we see a mark on.’ ‘Good,’ Lou says. ‘Then we'll both know which side.’ You give Usha the cord; she holds the ends apart."
+  :result "Usha and Lou agreed to name the side when describing a mark on the folded cloth."
+  :question "What did Usha and Lou agree to say when describing a mark on the folded cloth?"
+  :before "Usha and Lou had not agreed to say which side they saw a mark on when describing the folded cloth."
+  :after "Usha and Lou agreed to say which side of the folded cloth they saw a mark on."
+  :leave "usha-patel")

@@ -1,0 +1,3 @@
+(remember "maplefold-rin-dan-pocket-tin" "maplefold-ami-dan-toy-boat" "rin-dan"
+  (when-ending "return-end" "band-end" "choose-band" "Moss asks, ‘Rin, why together now?’ ‘Tom needed somewhere for his letters, and I wanted my tin for my stone,’ Rin says. ‘The paper pocket meant I got my tin back without waiting. The band could hold the strip in place for now, so Ami could see her boat together. What do you think?’")
+  (when-ending "loan-end" "card-end" "choose-card" "‘Rin, why leave it apart?’ Moss asks. ‘I want it together,’ Rin says. ‘But Tom caught a letter when he tried to close my tin. I agreed to wait while he checked the letters. We could look at the break and draw it before putting the strip back. What do you think?’"))

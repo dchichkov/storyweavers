@@ -1,0 +1,11 @@
+(relay "alderbank-mill-bakehouse-oven-yard-heat-tile" "alderbank-salim-dari-square"
+  :via "square-end"
+  :item "the oval thread loop"
+  :detail "A dark thread is tied across the middle of a small oval wire loop."
+  :offer "On Miller Row, Salim bends a new wire loop into an oval and ties a dark thread across its middle. He holds it over his palm. ‘There's that line again! But this one goes with the loop, not my hand.’ Mara looks through it. ‘Someone else might like to make a guess before moving it,’ she says. Salim offers you the loop, and Mara slips it into your pack."
+  :use "Beside the table, you hold the oval thread loop over your palm and tell Mina how the line on the drawing stayed with the paper, not the tile. ‘I thought it might be on the tile,’ Salim says. Mina studies the loop. ‘A guessing game, but no talking for the guess. Point instead.’ Salim points to your hand. You move the loop; the dark thread moves with it. ‘Next time I'll get it,’ he says. You give Mina the loop, and she holds it over her own palm."
+  :result "Mina made a pointing rule for the oval thread loop game and received the loop."
+  :question "What rule did Mina make for the oval thread loop game?"
+  :before "Mina had not made a rule for the oval thread loop game."
+  :after "Mina made a rule that guesses must be made by pointing, not talking."
+  :leave "mina-dari")

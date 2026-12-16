@@ -1,0 +1,3 @@
+(remember "gorsewell-corner-time" "gorsewell-haw-lane-lunch-room-corner-table-place-marker" "usha-patel"
+  (when-ending "shared-end" "tile-end" "tile-choice" "‘Eva and Lou agreed to a short turn at three, one side each,’ Usha says. ‘The green tile won't show their time or sides. Kiran, if Meera chooses it, please say she wants the table marked, not that she has booked a time.’")
+  (when-ending "later-end" "paper-end" "paper-choice" "Usha says, ‘Lou agreed to wait until quarter past, so I wrote the actual time, not just later. Kiran, if Meera chooses the card, please keep the public counter part. Just saying inside could leave the marker on the high shelf.’"))

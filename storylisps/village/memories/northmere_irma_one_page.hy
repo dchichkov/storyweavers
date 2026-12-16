@@ -1,0 +1,3 @@
+(remember "northmere-pond-watch" "northmere-irma-one-page" "luka-pond"
+  (when-ending "cross-finished" "finish-return" "choose-return" "‘Dad and I counted four crossings in one minute,’ Luka says. ‘I’d like to watch Pond again, but I don’t know when I’ll have time for that and another reading. If you hold the book, Irma, I can ask when I’m ready.’")
+  (when-ending "look-finished" "finish-keep" "choose-keep" "Luka says, ‘Pond was at the front on the first and third of our three looks. We didn’t watch between. I’d like to watch Pond again and read the second page, but I don’t know when I’ll have time for both. Could we leave the return date open?’"))

@@ -1,0 +1,3 @@
+(remember "eastgate-parcel-room-dispatch-shelf-stock-slip" "eastgate-rana-moss-satchel" "reem-moss"
+  (when-ending "tray-end" "board-end" "board-choice" "‘Reem, does paper stay put on a board?’ Rana asks. ‘Not always,’ Reem says. ‘I set my stock slip near the middle, away from a tilted edge. A gust had already carried another strip into a drain. I don't want the reply lost too, Faris.’")
+  (when-ending "board-end" "hand-end" "hand-choice" "Faris calls, ‘Reem, can your hand say all of it?’ ‘No,’ Reem says. ‘A gust carried a strip into the drain at the parcel room. I kept the stock slip in my hand while the parcel was on the board. My hand won't blow away, but I'll have to say the word too.’"))

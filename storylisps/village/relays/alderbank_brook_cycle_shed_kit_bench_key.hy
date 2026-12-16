@@ -1,0 +1,11 @@
+(relay "alderbank-brook-cycle-shed-kit-bench-key" "coppermead-long-bench"
+  :via "share-bench"
+  :item "the planter signal"
+  :detail "A small wooden signal shaped like a long planter has a curved underside and two flat ends."
+  :offer "On Brook Turn, Ada shows you a small wooden signal shaped like the long planter she made for Rafi. It rests across her palm until she tips it: one end rises as the other drops. ‘The planter stayed still across the trolley until Jules pulled,’ she says. ‘Would you like this? It might help someone remember to check how things work.’ ‘Yes, please,’ you say. Ada puts the signal in your pack."
+  :use "At the Long Bench, you place the planter signal in Ula's hand. ‘It's for you,’ you say. You tell her how the planter stayed still on the trolley until Jules pulled and it slipped. Ula says, ‘We checked that someone could reach the free place, but can a visitor see it while coming in? I'll check from the approach.’ She steps back and checks. ‘Yes. I'll check from here as well next time.’ She holds the signal by both ends."
+  :result "Ula checked whether an approaching visitor could see the free bench place and received the planter signal."
+  :question "What did Ula check from the approach to the Long Bench?"
+  :before "Ula had not checked from the approach whether a visitor could see the free place."
+  :after "Ula checked that an approaching visitor could see the free place."
+  :leave "ula-dunn")

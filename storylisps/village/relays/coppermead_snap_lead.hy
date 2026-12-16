@@ -1,0 +1,11 @@
+(relay "coppermead-snap-lead" "coppermead-nettle-washhouse-kit-peg-basket"
+  :via "jay-first-end"
+  :item "the welcome cloth"
+  :detail "The blue letters on a strip of white cloth show backward through the other side."
+  :offer "Jay pulls a folded strip of white cloth from their pocket. ‘The wind took the big welcome off the board. This one has WELCOME in blue. Will you have it?’ ‘Yes,’ you say. Jay places the folded cloth in your hand, and you put it in your pack. Mika says, ‘A welcome that can travel!’"
+  :use "Jay spots the folded welcome cloth in your pack. ‘I think it reads WELCOME from both sides,’ they say. ‘If I'm wrong, I'll welcome Zaki's apron with the letters in reverse.’ You unfold the cloth and turn it over. Jay calls the letters of WELCOME in reverse, then calls, ‘Apron!’ Zaki laughs. Jay holds out a hand, and you give them the cloth."
+  :result "Jay was wrong and welcomed Zaki's apron with the letters of WELCOME in reverse."
+  :question "How did Jay welcome Zaki's apron after the prediction?"
+  :before "Jay had not made the prediction or welcomed Zaki's apron with the letters in reverse."
+  :after "Jay called the letters of WELCOME in reverse, then called ‘Apron!’"
+  :leave "jay-north")

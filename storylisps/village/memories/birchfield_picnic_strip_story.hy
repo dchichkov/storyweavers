@@ -1,0 +1,3 @@
+(remember "birchfield-oona-bell-cloth-bag" "birchfield-picnic-strip-story" "oona-bell"
+  (when-ending "old-end" "turn-cloth" "turn-cloth" "Oona says, ‘Edna needed time to remember the game's middle, and waiting meant we could play it. Here Mae already has room with the full cloth, so we can begin without lifting it and waiting to set it down again.’")
+  (when-ending "new-end" "fold-cloth" "fold-cloth" "Oona says, ‘Edna wants another turn, and next time we might hide both colors. My bag could help us do that, so I want to keep it with me. It fits on the smaller cloth, and Mae gets more room, though we sit closer.’"))

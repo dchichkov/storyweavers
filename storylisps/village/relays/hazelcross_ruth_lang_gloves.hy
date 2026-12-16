@@ -1,0 +1,11 @@
+(relay "hazelcross-ruth-lang-gloves" "hazelcross-clock-lane-bookbindery-delivery-bench-bench-brush"
+  :via "card-end"
+  :item "the wool finger puppet"
+  :detail "A wool finger puppet has an open stitched mouth on one side and a closed stitched mouth on the other."
+  :offer "On Clock Lane, Huw brings out a new wool finger puppet. ‘Ruth nearly lost her place in the verse, and Inez waited for her. This could ask for a pause without a sound.’ He turns the puppet from its open stitched mouth to its closed one. ‘Would you like to take it with you?’ You nod, and Huw tucks the puppet into your pack."
+  :use "Beside Ruth's wrapped book, you show Lena the puppet. ‘Inez missed Ruth's gloved knock, and later waited when Ruth nearly forgot a line of their verse. This could ask for a pause, too.’ You show the closed mouth. ‘Even in the middle of a word?’ Lena asks. ‘Why not?’ Ruth says. Lena takes the puppet. ‘Then that's my rule.’ Ruth starts a verse; Lena shows the closed mouth, and Ruth stops in the middle of a word. Lena turns the open mouth toward Ruth, and Ruth finishes."
+  :result "Lena received the puppet and joined Ruth's verse by choosing when to pause it."
+  :question "What rule did Lena choose for joining Ruth's verse?"
+  :before "Lena had not chosen a rule for joining Ruth's verse."
+  :after "Lena chose to pause Ruth's verse with the puppet, even in the middle of a word."
+  :leave "lena-vega")

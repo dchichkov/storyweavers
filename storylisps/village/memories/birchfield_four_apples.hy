@@ -1,0 +1,3 @@
+(remember "birchfield-crate-room-space" "birchfield-four-apples" "mae-cole"
+  (when-ending "finish-near" "finish-mixed" "choose-mixed" "‘Edna, Erin asked me to put the empty crate away before I reported where it was,’ Mae says. ‘I put it at the near place first. I won't say an exchange happened here before you both agree and the apples are sorted. What would you like?’")
+  (when-ending "finish-far" "finish-own" "choose-own" "Mae says, ‘I chose the far place for the empty crate and put it there before I reported it, as Erin asked. I'll wait for your answers and the sorting before I say what happened to these apples. Edna, what would you like?’"))

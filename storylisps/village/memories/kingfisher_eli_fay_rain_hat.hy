@@ -1,0 +1,3 @@
+(remember "kingfisher-eli-chalk-picture" "kingfisher-eli-fay-rain-hat" "zora-fay"
+  (when-ending "card-end" "tray-end" "choose-tray" "‘But the corner could curl more,’ Eli says. ‘You gave me that circle on my card at the stall so I could take it with me,’ Zora says. ‘I can hold this picture on the tray where you can see it, too. If you lift it by the edges, the corner may not fold.’")
+  (when-ending "board-end" "eaves-end" "choose-eaves" "Zora keeps the umbrella steady. ‘You left your circle on the stall board for me to see. If the box goes under the eaves, we can see this picture there too, without lifting the curled corner. I can watch the rain’s edge while you move the box.’"))

@@ -1,0 +1,11 @@
+(relay "birchfield-kite-field-pavilion-picnic-strip-location-marker" "gorsewell-haw-lane-lunch-room-back-step-grip-mat"
+  :via "landing-end"
+  :item "the two-window cord"
+  :detail "A short cord is knotted into two connected round loops that can be folded together."
+  :offer "Mae remembered one window on a boat, but when Danny turned the fold back, the drawing had two. Even so, the count did not settle who drew it. Back on Kite Rise, you knot a short cord into two connected round loops. You fold them together, then separate them again. The loops could make a counting game for someone else. You put the cord in your pack."
+  :use "You fold the two loops together and hold them up. ‘How many loops can you see?’ ‘One,’ Meera says. You separate them. ‘Mae remembered one window on a boat, but Danny turned the fold back to show two. Even then, we didn't know who drew it.’ ‘Let's see if we can make two look like one from the line,’ Meera says. You give her the cord, and she folds the loops together. ‘Can you see both, Kiran?’"
+  :result "Meera suggested a game of making the two loops of the cord look like one, and received the cord."
+  :question "What did Meera suggest making look like one from the line?"
+  :before "Meera had not suggested making the two loops of the cord look like one from the line."
+  :after "Meera suggested making the two loops of the two-window cord look like one from the line."
+  :leave "meera-patel")

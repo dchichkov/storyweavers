@@ -1,0 +1,3 @@
+(remember "maplefold-lise-clay-rain-hat" "maplefold-red-sill-grocer-fruit-shelf-stock-slip" "moss-dan"
+  (when-ending "tray-end" "tray-end" "tray-choice" "‘I said Lise’s hat went down the drain, but she left it on a tray while Rin put the green paper on the stone,’ Moss says. ‘Tom, you could spread the buttons out on this tray. I’d rather see them clearly than make another guess.’")
+  (when-ending "wear-end" "hand-end" "hand-choice" "‘I even bowed to Lise’s hat when she put it on,’ Moss says. ‘I’d said it went down the drain, but it was safe at home. Tom, you can hold the slip close to see the buttons. I’ll take it back after your count, and leave the guessing alone.’"))

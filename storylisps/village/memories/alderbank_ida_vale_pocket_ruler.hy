@@ -1,0 +1,3 @@
+(remember "alderbank-kit-vale-gloves" "alderbank-ida-vale-pocket-ruler" "kit-vale"
+  (when-ending "loan-end" "crossing-end" "choose-crossing" "‘I lent you my gloves when your hands got cold holding my drawing,’ Kit says. ‘If we make the crossing, the boat will need a hand to guide it over. We can take a rest if your hands get cold again. Which game would you like?’")
+  (when-ending "nora-end" "shop-end" "choose-shop" "‘That drawing nearly slid away when we let go,’ Kit says. ‘Nora clipped it to the rail after you passed her the clip. The boat could tip off this narrow paper too. Should we keep it in one place at a shop, or make the crossing wider?’"))

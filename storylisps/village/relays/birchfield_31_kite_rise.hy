@@ -1,0 +1,11 @@
+(relay "birchfield-31-kite-rise" "birchfield-wind-post-wait"
+  :via "finish-bell"
+  :item "the mat-end tube"
+  :detail "A clear tube holds a wooden bead, with soft cloth at one end and bare wood at the other."
+  :offer "Captain Pebble tips a new tube, sending its bead down to a soft bump. ‘You caught the parcel on the mat when it slipped from the high edge,’ they say. Turning the tube sends the bead back with a sharp knock. ‘A breeze can cost one tap at my shop. Take this sound along, and perhaps someone will buy one.’ You open your pack, and the captain slips the tube inside."
+  :use "After the entrance person replies to Danny's bell, you show Oona the mat-end tube and tell her how you caught the wind shop parcel on the mat after it slipped off the high edge. ‘I say the mat end makes the louder bump,’ she says. ‘If I'm wrong, Dad gets a free breeze.’ You tip the bead to each end. The bare end knocks louder. Oona offers Danny a pretend breeze. ‘No tap today; I was wrong.’ She takes the tube from you."
+  :result "Oona guessed wrong about the mat-end tube and gave Danny a free pretend breeze."
+  :question "What happened when Oona guessed which end of the mat-end tube would be louder?"
+  :before "Oona had not yet guessed which end of the mat-end tube would be louder."
+  :after "Oona guessed wrong and gave Danny a free pretend breeze."
+  :leave "oona-bell")

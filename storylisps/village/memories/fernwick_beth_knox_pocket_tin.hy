@@ -1,0 +1,3 @@
+(remember "fernwick-wool-hay-bowl" "fernwick-beth-knox-pocket-tin" "ewan-knox"
+  (when-ending "board-end" "whole-end" "choose-whole" "‘Mara hadn't read my request when I left it on the board,’ Ewan says. ‘I could wait for her to come this way, but asking her to see the whole drawing might be quicker. She'd see the window with the roofs, too.’")
+  (when-ending "note-end" "small-end" "choose-small" "‘You carried my folded request to Mara and brought back the brown paper,’ Ewan says. ‘I didn't have to wait by the board. If the window goes to her, she won't have to wait until she can come up here.’"))

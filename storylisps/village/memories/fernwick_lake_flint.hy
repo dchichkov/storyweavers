@@ -1,0 +1,3 @@
+(remember "fernwick-hal-amin-gloves" "fernwick-lake-flint" "hal-amin"
+  (when-ending "tray-end" "paper-end" "choose-paper" "‘Lena hung her damp cloth on the stand and I left my gloves on the tray, after the cloth left a wet streak on her paper,’ Hal says. ‘If Sam writes on paper, where could the sign stay dry and still be seen?’")
+  (when-ending "stand-end" "board-end" "choose-chalk" "‘When Lena checked her drawing space beside the stand, my gloves stayed clear of her paper. Her damp cloth had already left a streak on it,’ Hal says. ‘Sam has dried this board. How long could a chalk arrow face the lane before Lake needs it?’"))

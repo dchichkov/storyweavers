@@ -1,0 +1,3 @@
+(remember "hazelcross-paws-hay-basket" "hazelcross-paws-quiet" "lena-vega"
+  (when-ending "hand-end" "wait-end" "wait-choice" "‘Rosa wanted a strip for her garden,’ Lena says, ‘but she agreed not to use it until she could check if it was hers. We can't ask Paws how it felt after the tap. Waiting means no more game sounds today.’ ‘But I want a turn,’ Santi says. ‘I know. What would you like to do?’")
+  (when-ending "board-end" "quiet-end" "quiet-choice" "Santi asks, ‘Is waiting better?’ ‘Rosa wanted a strip for her garden, but you left it where she and Inez could both see it while they looked for its owner,’ Lena says. ‘Rosa had string she could use instead. We can try a turn without the tap, too.’ ‘I want a turn,’ Santi says."))

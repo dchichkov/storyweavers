@@ -1,0 +1,3 @@
+(remember "maplefold-woodshop-order" "maplefold-acorn-woodshop-kit-bench-key" "lise-clay"
+  (when-ending "finish-edge" "bench-end" "choose-bench" "Lise says, ‘When Mina prepared the sample’s long edge, I checked it with her and laid it on its side. The end was still uneven. I could see the work without standing it up. I’d like to see this panel while it rests, too. Is the bench worth the wait?’")
+  (when-ending "finish-end" "crate-end" "choose-crate" "Lise says, ‘When Mina prepared the sample’s end, I stood it up so we could see it. I’d like to see this panel too, but the rain is coming down. The cover would hide it. Would you wait for the bench, or cover the panel now?’"))

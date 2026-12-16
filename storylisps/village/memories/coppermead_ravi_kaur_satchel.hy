@@ -1,0 +1,3 @@
+(remember "coppermead-mira-kaur-gloves" "coppermead-ravi-kaur-satchel" "selma-kaur"
+  (when-ending "drawing-end" "stand-end" "stand-choice" "Selma says, ‘June had just one free hand for the folded bird, and she said she would look at it when she sat down. The stand could hold the welcome open, so Dad can see the whole thing while keeping his satchel.’")
+  (when-ending "tin-end" "hand-end" "hand-choice" "Selma holds out her hands. ‘When June took her tin to the meeting, Mira's bird had to wait in the basket. Mira, you wanted her to see it that day. You could turn the welcome toward Dad yourself, without keeping him waiting for us to set it up.’"))

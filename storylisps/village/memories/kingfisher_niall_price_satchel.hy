@@ -1,0 +1,4 @@
+(remember "kingfisher-sue-handle-loop" "kingfisher-niall-price-satchel" "sue-hale"
+  (when-ending "fit-loop" "repair-end" "choose-repair" "‘When I fitted a loop to my handle, I tested the grip myself,’ Sue says. ‘Niall, I know what sewing can make easier to use, but these old ends won't sit the same afterward. A drawing could keep their places.’")
+  (when-ending "carry-in-turns" "repair-end" "choose-repair" "‘Beni and I took turns carrying my bag rather than change its handle,’ Sue says. ‘That needed Beni to be there. Niall, leaving your seam open may mean carrying things another way; a drawing could keep a record before sewing.’")
+  (when-ending "set-aside" "preserve-end" "choose-preserve" "‘When I put my strip and needle case away, I could still choose to fit a loop later,’ Sue says. ‘Niall, if I sew these ends now, you can't show them as they broke. I can sew the seam another day if you want.’"))

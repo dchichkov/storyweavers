@@ -1,0 +1,3 @@
+(remember "eastgate-parcel-room-kit-price-holder" "eastgate-avenue-rise" "enzo-lane"
+  (when-ending "front-end" "finish-top" "choose-top" "Enzo says, ‘Faris marked the left patch before we found the arrow pointed right. Once Reem moved the clip, he could read the point from the front. Ciro, checking the cart at the top could catch a problem before it moves. Can we mark that place clearly?’")
+  (when-ending "low-end" "finish-bottom" "choose-bottom" "Enzo says, ‘Reem held the clip in place while you both lowered the board, and I steadied the stand. We could see afterward that the clip had stayed put. Ciro, a bottom check would let someone check the cart after the trip down. They still need to keep control on the way.’"))

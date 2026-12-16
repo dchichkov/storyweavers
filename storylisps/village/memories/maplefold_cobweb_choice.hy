@@ -1,0 +1,3 @@
+(remember "maplefold-basin-dry-cloths" "maplefold-cobweb-choice" "erin-muir"
+  (when-ending "shelf-end" "path-end" "path-choice" "Erin says, ‘Sami, I put the four dry cloths on the shelf, but the fifth still needs your later check. Before you go, could you help me move the chair? We saw Cobweb use the cushion, and I can sort the pages on my own later.’")
+  (when-ending "wait-end" "mat-end" "mat-choice" "‘The four dry cloths are waiting on the tray until you check the fifth, Sami. Could you help me put the pages on the table before you go? Cobweb is on the mat now, and I can move the chair later,’ Erin says."))

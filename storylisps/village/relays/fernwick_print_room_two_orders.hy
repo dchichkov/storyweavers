@@ -1,0 +1,11 @@
+(relay "fernwick-print-room-two-orders" "primrose-vote-table"
+  :via "finish-read"
+  :item "the chirp-and-rasp rubber ball"
+  :detail "A small rubber ball makes a chirp when squeezed and a rasp when released."
+  :offer "On Fern Road, Ewan squeezes a new rubber ball: a chirp, then a rasp as he lets go. ‘The other order made me lift the paper again,’ he says. ‘Could a listener mix up what two sounds mean when their order changes?’ Beth says, ‘I'd know the sounds apart.’ ‘But would you know what each order means?’ Ewan asks. He gives you the ball to try with another listener, and you put it in your pack."
+  :use "After Blythe reads the first line, you squeeze and release the ball: chirp, then rasp. ‘Time to stop?’ Zo asks. You explain Ewan's question about sound order. Farah suggests pause and begin signals, choosing one meaning for the first order without saying it. You squeeze, release and squeeze: rasp, then chirp. ‘Test a listener,’ Zo says. Blythe guesses the first means begin. ‘I meant pause,’ Farah says. You give her the ball; she agrees to test both orders before using them as signals."
+  :result "Farah agreed to test both sound orders before using them as signals."
+  :question "What did Farah agree to test before using the chirp-and-rasp rubber ball as a signal?"
+  :before "Farah had not agreed to test the sound orders of the chirp-and-rasp rubber ball."
+  :after "Farah agreed to test both sound orders before using them as signals."
+  :leave "farah-bakr")

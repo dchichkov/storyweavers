@@ -1,0 +1,3 @@
+(remember "primrose-violet-changed-promise" "primrose-25-violet-row-doormat" "ella-webb"
+  (when-ending "finish-stay" "door-end" "door-vote" "Dian asks, ‘Why do you like the door ending, Ella?’ ‘Zo and I stayed on Violet Row for another look at their picture,’ Ella says. ‘That stop gave us time together. The boat might like a quiet stop too. But the choice is yours.’")
+  (when-ending "finish-walk" "wave-end" "wave-vote" "Zo asks, ‘Ella, did we stop at the bend?’ ‘We reached Rose Bend together, with you carrying your picture,’ Ella says. ‘I didn't wait ahead and wave. Your boat can go beyond its bend, if that's the ending our visitor chooses.’"))

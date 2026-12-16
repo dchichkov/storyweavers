@@ -1,0 +1,3 @@
+(remember "maplefold-marker-two-readers" "maplefold-frond-hay-basket" "tao-park"
+  (when-ending "finish-case" "finish-shelf" "choose-shelf" "‘At the Map Case, Sami, you thought I meant a different road,’ Tao says. ‘Lise named the case-facing place on the note after we checked. I don’t want the family looking on the wrong mat for the basket if it moves. It can stay on the first mat.’")
+  (when-ending "finish-road" "finish-second" "choose-second" "‘Lise named the road-facing place on the Map Case note,’ Tao says. ‘You thought I meant a different road before we checked where we stood, Sami. If my cloth stays on the first mat, we can name the second mat for the basket on the family note, so nobody looks in the wrong place.’"))

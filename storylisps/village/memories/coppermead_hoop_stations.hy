@@ -1,0 +1,3 @@
+(remember "coppermead-hush-feed-scoop" "coppermead-hoop-stations" "nila-kaur"
+  (when-ending "home-end" "stations-end" "stations-choice" "‘Ravi put his scoop back on its shelf, and I was still watching the wet grain that wouldn't move,’ Nila says. ‘I've had enough waiting for one day, Mira. At separate stations, we can both play at once.’")
+  (when-ending "stand-end" "relay-end" "relay-choice" "Nila says, ‘Ravi agreed to leave his scoop on the dry stand for a short wait. He planned to clear the dishes before taking it home. I wanted to see if the stand stayed dry. Mira, he gave my plan a try; I can wait for a turn if it leaves more hoops free for someone else.’"))

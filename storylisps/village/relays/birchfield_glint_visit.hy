@@ -1,0 +1,11 @@
+(relay "birchfield-glint-visit" "coppermead-moss-hay-visit"
+  :via "short-message"
+  :item "the basket note"
+  :detail "A note from Tess says Edna helped with Glint without taking the hay basket, which stayed at home."
+  :offer "On Birch Walk, Tess writes a note: ‘Edna helped with Glint without taking the hay basket. The basket stayed at home.’ Edna reads it and says, ‘Someone else might need a hand and still want to keep the basket.’ Tess folds the note and hands it to you. ‘Please carry it with you,’ she says."
+  :use "On Bell Green, you hand Ren the basket note. He reads it and says, ‘Edna helped without taking the basket? If Ula ever needs a hand with Moss, I can ask whether a doorway check would help. She can keep the basket at home.’ He folds the note and puts it in his pocket."
+  :result "Ren decided to ask Ula whether a doorway check would help if she ever needs help with Moss."
+  :question "What did Ren decide to ask Ula if she ever needs help with Moss?"
+  :before "Ren had not seen the note about Edna helping with Glint without taking the hay basket."
+  :after "Ren read that Edna helped with Glint without taking the hay basket and decided to ask Ula whether a doorway check would help if she ever needs help with Moss."
+  :leave "ren-tan")

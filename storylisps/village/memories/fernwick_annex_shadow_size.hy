@@ -1,0 +1,4 @@
+(remember "fernwick-mara-new-agreement" "fernwick-annex-shadow-size" "mara-gill"
+  (when-ending "carry-separately" "teach-one" "teach-one" "Mara says, ‘Tom told Hal when he was ready to hand over the panel, and Hal waited for him. Ivy, will you let the learner choose where to start and say what they see before you show the traces? They should get their own turn.’")
+  (when-ending "mara-carries" "show-both" "show-both" "Beside the outlines, Mara checks the space. ‘When I carried both project pieces, Tom signaled for a visitor and I stopped. Hal, can you keep the route clear here? The traces won't help much if someone has to move the screen to pass.’")
+  (when-ending "wait-for-later" "save-test" "save-test" "Mara says, ‘When Tom and I left the project pieces for a later carry, Hal checked that the path stayed clear. We need room here too. Hal, can you save the traces and note for the later class while I clear the yard?’"))

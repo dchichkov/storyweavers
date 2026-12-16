@@ -1,0 +1,3 @@
+(remember "gorsewell-eva-story" "gorsewell-ott-piper-notebook" "ott-piper"
+  (when-ending "approved-end" "turn-end" "choose-turn" "Ott says, ‘At the gathering, I chose just one sentence for people to hear. Could I choose when they see the star too? I like the idea of it going away and coming back.’ Eva says, ‘The crossed lines could be lovely too.’")
+  (when-ending "new-end" "weave-end" "choose-weave" "‘I kept my story to myself at the gathering,’ Ott says. ‘This time I want people to see the whole star. Could your ribbon cross the paper without hiding it?’ ‘Or it could disappear,’ Osman says."))

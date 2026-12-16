@@ -1,0 +1,11 @@
+(relay "fernwick-ava-strap-return" "fernwick-ava-watt-pencil"
+  :via "handoff-end"
+  :item "the loose-wrap loop"
+  :detail "A wide loop of soft yarn has a small knot and a short tail."
+  :offer "On Fern Road, you remember Ava saying, ‘I can offer a short loan,’ and asking for a clear return point. Her plan was one carry and a direct handoff, not an eventual return. You knot a fresh length of yarn from your supplies into a wide loop, loose enough to slip around your fist. It could make that particular promise visible to someone else. You tuck the new loop into your pack."
+  :use "You take out the loop, slip it loosely around your fist and place it directly in Ava's hand, demonstrating her proposed one-carry loan. Ava returns it. ‘A strap for a tiny parcel?’ Beth asks. You explain the handoff. ‘Let's play at guessing meeting places,’ she says. ‘I'll join if I can mime instead of shout. And each borrower must return the loop directly after one guess, even a wrong one.’ You give her the loop to keep; Beth takes it and mimes a roof."
+  :result "Beth chose a direct-return rule for her meeting-place guessing game and received the loose-wrap loop."
+  :question "What rule did Beth choose for the meeting-place guessing game?"
+  :before "Beth had not chosen a rule for a meeting-place guessing game."
+  :after "Each borrower must return the loop directly after one guess, even a wrong one."
+  :leave "beth-knox")

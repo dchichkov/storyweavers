@@ -1,0 +1,3 @@
+(remember "eastgate-press-fold" "eastgate-needle-room-pressing-table-place-marker" "nia-gray"
+  (when-ending "finish-edge" "bridge-end" "bridge-choice" "‘When Bina chose the narrow fold, I kept its paper example so she could check the ends stayed apart,’ Nia says. ‘I want to check this ending too: if the chair stays behind, the king has to walk alone. I’d rather they both got across.’")
+  (when-ending "finish-middle" "hat-end" "hat-choice" "Meg makes a tiny chair scrape. ‘A short speech?’ she asks. ‘Bina chose the middle fold, and I kept the paper so she could check the ends met,’ Nia says. ‘Let’s make sure the king gets what he wants too. He was going to make a speech, and he hasn’t made it yet.’"))

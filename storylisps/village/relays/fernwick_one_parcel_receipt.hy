@@ -1,0 +1,11 @@
+(relay "fernwick-one-parcel-receipt" "coppermead-spike-turn"
+  :via "hold-end"
+  :item "the Joan hand block"
+  :detail "A small wooden block has Joan written on one side and a hand drawn on the other."
+  :offer "On Fern Road, Ava writes Joan on one side of a new wooden block and draws a hand on the other. ‘Her name on the parcel told me who it was for, not who took it,’ she says. ‘The hand can remind someone to ask.’ Mara turns the block over. ‘Both sides matter.’ You ask to carry it, and Mara slips it into your pack."
+  :use "‘Joan’s name on a parcel told Ava who it was for, not who received it,’ you tell Zaki. ‘Then I’ll tell anyone who asks that Ula’s slip is still here, even though she took her cup,’ Zaki says. Ula says, ‘Ravi, will you keep the block for me until I come back?’ ‘Yes,’ Ravi says. ‘I’ll ask before I give out either slip.’ You hand him the block for Ula."
+  :result "Zaki learned that Joan’s name on the parcel did not tell Ava who received it. Ravi kept the Joan hand block for Ula."
+  :question "What did Zaki discover when the Joan hand block was handed to Ravi for Ula?"
+  :before "Zaki had not yet heard what Joan’s name on the parcel told Ava."
+  :after "Zaki discovered that Joan’s name on the parcel told Ava who it was for, not who received it."
+  :leave "ravi-kaur")

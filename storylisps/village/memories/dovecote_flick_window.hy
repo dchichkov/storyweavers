@@ -1,0 +1,3 @@
+(remember "dovecote-hamid-reed-notebook" "dovecote-flick-window" "nell-reed"
+  (when-ending "written-end" "window-end" "move-choice" "‘I nearly missed Hamid's boat,’ Nell says. ‘His voice was so soft I had to move closer, and Jo made room for me. Flick hasn't asked for a path, but a chair needn't decide whether there is one.’")
+  (when-ending "spoken-end" "box-end" "curtain-choice" "Nell says, ‘Jo, your pause before the boat turned had me waiting for the ending. Then the draft fell in my cup, and I was so worried about the paper! I don't want to rush Flick just because we're waiting. The cat can look from the box while we wait.’"))

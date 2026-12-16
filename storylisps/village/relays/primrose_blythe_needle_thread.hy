@@ -1,0 +1,11 @@
+(relay "primrose-blythe-needle-thread" "northmere-window-signal"
+  :via "finish-bell"
+  :item "the case loop cord"
+  :detail "A fresh cord has a tightly knotted loop at one end and a long loose tail at the other."
+  :offer "At Low Meadow, Blythe knots a loop in a fresh cord, leaving a long tail. ‘The loop is for the closed case Abel saw; the tail is for the report he needed afterward,’ she says. Abel peers through the loop. ‘I still can't see who threaded the needle!’ ‘Exactly,’ Blythe says. She offers you the cord as a reminder not to mistake a look for a report. You thank her, and she tucks it into your pack."
+  :use "Kim says, ‘I'll make sure you know when Aled will return. You can hear us settle it now.’ ‘I can't stay for the conversation,’ Gita says. You show them the case loop cord and explain that Abel saw Blythe's closed case before leaving, but needed her report to learn who threaded the needle. Kim tells Gita, ‘After Aled and I talk, I'll tell you what we agree.’ You give Gita the cord; she holds the tail."
+  :result "Kim promised to report the agreed return time to Gita after the conversation, and Gita received the case loop cord."
+  :question "How did Kim decide to let Gita know when Aled would return?"
+  :before "Kim had not decided how to let Gita know the agreed return time."
+  :after "Kim promised to tell Gita the agreed return time after the conversation."
+  :leave "gita-sen")

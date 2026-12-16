@@ -1,0 +1,11 @@
+(relay "gorsewell-ott-piper" "hazelcross-21-hazel-crescent"
+  :via "tray-end"
+  :item "the landing bird"
+  :detail "A small wooden bird has a wing that lifts and falls on a pin."
+  :offer "Ott says, ‘The tin covered my last word. What if a click comes after the bird lands?’ Eva holds out a small wooden bird. Ott lifts its wing, says ‘air,’ and lowers the wing. Then he clicks his tongue. ‘That leaves room!’ Eva offers you the bird for another rehearsal and puts it in your pack when you agree."
+  :use "You show Inez and Santi the landing bird. ‘Ott’s word was lost under a rattle, so he let the bird land before his click.’ Inez says her line as you lift the wing. Santi starts to click, but Inez says, ‘Wait for drink!’ You lower the wing after the word, and he clicks. ‘Let’s keep the tray sound first and put my click after the bird lands,’ Santi says. ‘Yes,’ says Inez. You give Santi the bird."
+  :result "Inez and Santi agreed to add a tongue click after the landing bird's wing falls."
+  :question "What did Inez and Santi add to their rehearsal agreement?"
+  :before "Inez and Santi had not agreed to add a tongue click after the landing bird's wing falls."
+  :after "Inez and Santi agreed to keep the tray sound first and add a tongue click after the landing bird's wing falls."
+  :leave "santi-vega")

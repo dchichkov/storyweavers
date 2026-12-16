@@ -1,0 +1,11 @@
+(relay "fernwick-27-bracken-hill" "fernwick-wool-hay-bowl"
+  :via "board-end"
+  :item "the chalk door stamp"
+  :detail "Short pieces of chalk fitted into a wooden block make a line ending at a little door."
+  :offer "Ewan fits short pieces of chalk into slots in a new wooden block, making a line that ends at a little door. ‘I meant my line to reach School Brae, but it reached our door,’ he says. He presses the block on the paving and grins at the mark. ‘You can make my wrong turn somewhere else.’ He slips the stamp into your pack."
+  :use "Beside the tray, you press the chalk door stamp onto the paving. ‘That line joins the street,’ Beth guesses. Ewan shakes his head. ‘Follow it all the way. See the door? Now ask me a clue about the wrong end.’ Beth studies the mark. ‘Which end would send me home instead of along School Brae?’ ‘The door!’ Ewan says. You give Beth the stamp; she holds it and tries another clue."
+  :result "Ewan taught Beth to make a clue about the wrong end of the chalk line, and Beth received the stamp."
+  :question "What clue did Beth make about the chalk line?"
+  :before "Beth had not made a clue about the chalk line."
+  :after "Beth asked which end would send her home instead of along School Brae."
+  :leave "beth-knox")

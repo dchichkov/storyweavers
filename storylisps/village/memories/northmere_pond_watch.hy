@@ -1,0 +1,3 @@
+(remember "northmere-luka-turn" "northmere-pond-watch" "luka-pond"
+  (when-ending "finish-held" "cross-finished" "choose-cross" "‘We knew the game had paused while I was at the door, but the record doesn't say how long,’ Luka says. ‘Could we watch Pond for a set time and count what it does?’ ‘We could count crossings,’ Aled says.")
+  (when-ending "finish-passed" "look-finished" "choose-look" "‘Irma told me she'd played while I was away,’ Luka says. ‘The bead showed I was next, but I hadn't seen her turn. Can we record what we do see of Pond, even if we miss things between looks?’ ‘Each look can have its own mark,’ Aled says.") )

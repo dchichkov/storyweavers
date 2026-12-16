@@ -1,0 +1,3 @@
+(remember "birchfield-reading-room-reading-steps-location-marker" "birchfield-pip-lead" "iona-bell"
+  (when-ending "counter-end" "verge-end" "crate-choice" "Iona says, ‘Danny couldn't see the marker at first. Once you moved the books, he could see it from a few steps away. I can't see Pip behind the crate. I don't want the ball to go past it while we're guessing where it is.’ ‘A clear view first, then,’ Lee says.")
+  (when-ending "hand-end" "patch-end" "patch-choice" "‘Danny came to you along the clear path, Lee,’ Iona says. ‘I can call Pip from my side and leave it a clear way round the crate too.’ ‘And if Pip stays put?’ Lee asks. ‘Then we wait,’ Iona says."))

@@ -1,0 +1,3 @@
+(remember "fernwick-index-tab-place" "fernwick-ava-hat-rain" "beth-knox"
+  (when-ending "finish-tray" "handoff-end" "choose-handoff" "Beth says, ‘I followed the tab when Miles moved the tray. I could follow my paper just as quickly and end up out in the rain. I’d rather wait until we’re both under cover. Would the overhang work for you, Ava?’")
+  (when-ending "finish-place" "wait-end" "choose-wait" "Beth says, ‘When Miles moved the tray, the room tab stayed at the empty place and my card went with the tray. My paper may be on the bothy table, but that won’t mean you’ve handed it to me. Would you rather wait there, Ava?’"))

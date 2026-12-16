@@ -1,0 +1,3 @@
+(remember "eastgate-market-repair-shed-brass-tray" "eastgate-23-market-walk" "enzo-lane"
+  (when-ending "return-end" "end-enzo" "choose-paper" "Enzo keeps his hands clear of the sheet. ‘Ciro made two folds for the pins and screws when we gave Reem her tin back. I caught a pin that nearly rolled back. His wet edge needs care before my pegs do.’")
+  (when-ending "loan-end" "end-ciro" "choose-pegs" "‘Ciro held Reem's tin level when you gave it to him,’ Enzo says. ‘I walked beside him, ready to help with the pieces. If I gather these pegs quickly, he won't have long to wait with that wet edge.’"))

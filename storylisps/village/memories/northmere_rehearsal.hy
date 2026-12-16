@@ -1,0 +1,3 @@
+(remember "northmere-coat-place" "northmere-rehearsal" "irma-pond"
+  (when-ending "finish-hook" "written-cue" "written-cue" "‘Irma, would a cue hurry you?’ Aled asks. ‘Not if Luka waits. At the shop, both coat places passed the test, but I still had to walk past the coat and tray after Luka chose. A cue will let me check the reeds myself. Luka, please write it and give me time to count.’")
+  (when-ending "finish-bag" "spoken-check" "spoken-check" "Luka asks, ‘Irma, why say the clue back?’ ‘At the shop I walked past your bag and the chair, then confirmed the route was clear. Here, watching me point will not tell you which words I heard. I will say the clue back before I choose.’"))

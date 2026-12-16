@@ -1,0 +1,11 @@
+(relay "birchfield-noel-kim-rain-hat" "hazelcross-femi-blake-rain-hat"
+  :via "wear-end"
+  :item "the Peep tap block"
+  :detail "A small wooden block has pale cloth on one face and tan nylon on the other; the cloth gives a soft tap and the nylon a sharper one."
+  :offer "On Orchard Bank, Noel offers you a new little wooden block from his pocket. Ari taps its pale cloth face, then its tan nylon face. ‘I tapped the cloth, but Peep picked the hat,’ they say. ‘Two taps to remember both parts.’ Noel smiles. ‘Someone else might need both parts of a story.’ You hold your pack open, and Ari slips the block inside."
+  :use "Under the eaves, you bring out the Peep tap block. ‘Ari tapped the cloth, but Peep chose the hat,’ you tell Femi and Deniz, tapping the soft face and then the sharp one. ‘We need both taps too,’ Femi says. ‘I meant the card, but Deniz turned the hat, and the writing got wet. Let’s use one tap for each part when we tell it.’ ‘The card and the hat,’ Deniz says. You give them the block, and they hold it ready."
+  :result "Femi and Deniz chose two taps for the two parts of their account, and Deniz received the Peep tap block."
+  :question "What two parts did Femi and Deniz choose to remember about Femi's instruction?"
+  :before "Femi and Deniz had not chosen a two-part account using the Peep tap block."
+  :after "They chose to remember what Femi meant and what Deniz did."
+  :leave "deniz-lowe")

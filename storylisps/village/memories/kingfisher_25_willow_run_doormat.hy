@@ -1,0 +1,3 @@
+(remember "kingfisher-scoop-quiet" "kingfisher-25-willow-run-doormat" "vik-crow"
+  (when-ending "strip-end" "support-finish" "choose-support" "‘Will the card hold the board?’ Tara asks. Vik says, ‘We can check before lifting the sign. Liv’s scoops touched in one small movement; the strip stayed between them in the next check. I’d still want to see if the board stays put. The wet sign could slide.’")
+  (when-ending "apart-end" "turn-finish" "choose-turns" "‘What if we need the tray closer?’ Tara asks. Vik says, ‘Liv left a scoop at each place, so the side place was occupied. Here, I can hold the sheet and pass it to you, Tara, then move the tray within reach. We won’t need another place for the wet paper.’"))

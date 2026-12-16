@@ -1,0 +1,3 @@
+(remember "alderbank-mill-bakehouse" "alderbank-mat-under-crate" "mara-venn"
+  (when-ending "box-end" "finish-wait" "choose-wait" "‘Mina's boat slid off a tipped tray, Elin, before Salim blew across its box. It stayed inside,’ Mara says. ‘I'd rather leave the mat on its shelf than risk it slipping on that water. If we wait, we can mark the water. What do you think, Salim?’")
+  (when-ending "tray-end" "finish-place" "choose-place" "‘Elin, Mina's boat stayed when she tapped the weighted tray, but it slid onto the paving when she tipped it before,’ Mara says. ‘Salim thought the edge would stop it. I don't want to guess about the floor. Shall I wipe and check it before you place the mat, Salim?’"))

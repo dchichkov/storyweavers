@@ -1,0 +1,11 @@
+(relay "hazelcross-stool-view" "hazelcross-ruth-lang-satchel"
+  :via "mend-end"
+  :item "the view rattle"
+  :detail "A bead inside a short wooden tube taps sharply at one end and softly against cloth at the other."
+  :offer "Rosa asked Pio to speak with her before anyone moved her basket. Huw checked the low card from his stool and told them he could not see it behind the basket. On Clock Lane, you make a view rattle from a wooden tube, a bead and a little cloth in your supplies. Its two sounds could offer two ways to look without moving someone else's things. You pack it for the walk."
+  :use "Ruth holds her mended satchel while you tilt the view rattle. You tell her how Huw checked the card from his stool and how Rosa could choose between moving her basket and raising the board. ‘I want a looking game,’ Ruth says. ‘Sharp tap: look low. Soft tap: look high. But nobody moves my bag.’ You tilt the rattle softly; Inez looks from above, and Ruth shows her the seam. Ruth takes the rattle and tries a sharp tap."
+  :result "Ruth chose a two-sound looking game and received the view rattle."
+  :question "What rule did Ruth choose for the looking game?"
+  :before "Ruth had not chosen a rule for a looking game."
+  :after "Ruth chose sharp tap for looking low and soft tap for looking high, with nobody moving her bag."
+  :leave "ruth-lang")

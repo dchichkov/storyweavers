@@ -1,0 +1,11 @@
+(relay "kingfisher-beni-saab-rain-hat" "hazelcross-pio-kish-key-ring"
+  :via "level-end"
+  :item "Fia's slope swatch"
+  :detail "The cloth swatch shows a slanted board and a brown cap on a patch beyond its low end. A knot in the thread marks the raised end of the board."
+  :offer "On Kingfisher Way, Fia stitches a slanted board and a brown cap on a patch beyond its low end onto a new cloth swatch. A knot in the thread marks the raised end. ‘I watched the hat, so I can show which way it went,’ she says. ‘Take this, in case someone guesses the other way.’ Beni looks at the swatch and laughs. ‘I was trying to see underneath!’ Fia slips the swatch into your pack."
+  :use "Beside the level tray, you tell Hana and Aki about Beni tilting his board. ‘The cap went toward the raised end?’ Aki guesses. You unfold the swatch and point from the knot to the cap on the patch. ‘Fia watched it go toward the low end,’ you explain. Aki looks again. ‘I'll tell the next visitors I guessed wrong.’ You give the swatch to Hana, who holds it up beside the tray without touching the ring."
+  :result "Aki corrected their guess about which way Beni's cap slid, and Hana received Fia's slope swatch."
+  :question "Which way did Aki learn that Beni's cap slid?"
+  :before "Aki had not learned which way Beni's cap slid."
+  :after "Aki learned that Beni's cap slid toward the low end of the tilted board."
+  :leave "hana-kish")

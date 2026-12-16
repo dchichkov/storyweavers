@@ -1,0 +1,3 @@
+(remember "eastgate-milk-row-dairy-kit-price-holder" "eastgate-milk-row-dairy-chill-nook-location-marker" "mel-kent"
+  (when-ending "return-end" "line-end" "choose-line" "‘That fold left a crease in the walk notice,’ Mel says. ‘You handed it back and I finished the arrow anyway. If we hang the stripes out, we won't have to make another crease across them. Though I do like a secret.’")
+  (when-ending "renew-end" "fold-end" "choose-fold" "Mel holds their hands flat. ‘For the walk notice, I stopped folding the corner because the arrow wouldn't sit flat. You held the paper while I drew, and Lia lent me the holder again. Here, a fold could hide the stripes on purpose.’"))

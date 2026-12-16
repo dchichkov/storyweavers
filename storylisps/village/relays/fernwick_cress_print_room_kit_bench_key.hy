@@ -1,0 +1,11 @@
+(relay "fernwick-cress-print-room-kit-bench-key" "primrose-farah-bakr-key-ring"
+  :via "guard-end"
+  :item "king-under-boat"
+  :detail "A small wooden boat has a king wearing a loaf painted underneath."
+  :offer "On Fern Road, Ewan makes a small wooden boat and paints a king wearing a loaf underneath. ‘Dad opened my clue because he thought it was the boat,’ he says. ‘Now the king can travel under one.’ Miles looks underneath and laughs. Ewan offers it to you: ‘Perhaps someone else will find the king.’ Miles slips the boat into your pack."
+  :use "Beside the board, you turn the boat over to show Tariq its painted underside. ‘Another mayor?’ he asks. ‘A king wearing a loaf,’ you say, and tell him how Miles opened the clue thinking it was the boat. Tariq grins. ‘Our mayor could be his crown, but only if the king promises not to eat the mayor.’ Farah says, ‘As guard, I'll ask him first.’ You give the boat to Tariq, who holds it upside down."
+  :result "Tariq offered the loaf mayor as the king's crown on condition that the king promise not to eat the mayor."
+  :question "What condition did Tariq set for the mayor becoming the king's crown?"
+  :before "Tariq had not offered the mayor as the king's crown."
+  :after "The king must promise not to eat the mayor."
+  :leave "tariq-bakr")

@@ -1,0 +1,3 @@
+(remember "eastgate-hat-view" "eastgate-bench-game" "nia-gray"
+  (when-ending "finish-raised" "pause-end" "pause-choice" "‘Bina, you lowered your brim after checking the sign. I'd like to ask why you chose the raised view, and give you time to answer. Could my game wait in the box with the counter at first, so Ned can sit while we talk?’ Nia asks.")
+  (when-ending "finish-side" "side-end" "move-choice" "‘Bina, why did you pick the side place for reading the sign? You kept your brim low and came back after the check. I'd like to hear about that while I finish my game. Would the tray leave Ned enough room?’ Nia asks."))

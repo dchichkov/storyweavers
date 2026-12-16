@@ -1,0 +1,11 @@
+(relay "coppermead-reed-steps-signal" "coppermead-window"
+  :via "sound-bell"
+  :item "the signal peg with two levels"
+  :detail "A small wooden peg has a broad cloth flap at its upper end and a cloth loop at its lower end."
+  :offer "From the upper place at the Reed Steps, Lew saw the card Selma raised; from the lower place, he heard her quiet READY. He chose after trying both, and June waited for his reply before giving him the message. On Bell Green, you find a fallen twig, tie a broad cloth flap near one end and a cloth loop near the other, and put the little peg in your pack."
+  :use "At the Watch Window, you show June the peg. ‘Could visitors choose a signal too, as Lew did at the steps? They could raise the flap, or touch the loop and say READY.’ ‘Yes,’ June says. ‘I'll ask if they're ready and wait for their answer before listening to their question.’ You touch the loop and say ‘READY.’ ‘Ready to ask?’ June says. You nod, then hand her the peg. She sets it beside her, leaving the bell in place."
+  :result "June agreed to offer both peg signals and wait for a visitor's reply before listening."
+  :question "What rule did June agree to for visitors using the signal peg with two levels?"
+  :before "June had not agreed on a rule for visitors using the signal peg with two levels."
+  :after "June agreed to offer both peg signals and wait for a visitor's reply before listening."
+  :leave "june-cope")

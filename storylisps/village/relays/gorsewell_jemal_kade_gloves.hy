@@ -1,0 +1,11 @@
+(relay "gorsewell-jemal-kade-gloves" "gorsewell-well-steps"
+  :via "tray-end"
+  :item "the caught loop model"
+  :detail "A pale strip of wood passes through a small loop of wool."
+  :offer "On Gorse Way, Eva makes a fresh wool loop and threads a new pale strip of wood through it. ‘Jemal thought the first strip was a line on the board,’ she says. ‘This one can show someone how it caught.’ She turns the strip and slides it free, then threads it through again. Jemal holds your pack open while Eva slips the model inside."
+  :use "Beside the tray, you hold the model above Kiran's drawing, with its pale strip following the dark line. You explain how a strip that looked like a line caught Jemal's glove, then turn and slide this one free. ‘A road wearing a glove,’ you joke, putting the strip through the loop again. Kiran squints at it. ‘That's a bridge. I'll draw it at the bend and keep the road caught.’ You give Kiran the model; they hold it above the tray."
+  :result "Kiran chose to draw a bridge shaped like a loop at the bend and received the caught loop model."
+  :question "What did Kiran choose to draw at the bend after seeing the caught loop model?"
+  :before "Kiran had not chosen to draw a bridge shaped like a loop at the bend."
+  :after "Kiran chose to draw a bridge shaped like a loop that keeps the road caught."
+  :leave "kiran-patel")

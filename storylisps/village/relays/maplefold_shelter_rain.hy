@@ -1,0 +1,11 @@
+(relay "maplefold-shelter-rain" "gorsewell-kit-rope"
+  :via "finish-turn"
+  :item "the shelter fork"
+  :detail "A forked twig has one scratch on one arm and two scratches on the other."
+  :offer "At Elm Turn, you pick up a fallen forked twig. With a stone, you scratch one mark on one arm and two on the other. ‘One story, and Rin with Moss,’ you say. Rin said she could stand with Moss for one short reading, though sitting would feel better. The marks will help you keep the plan straight. You slip the twig into your pack; its fork catches, then pops inside."
+  :use "Kit holds his coiled rope while you show the shelter fork to him, Ott and Lou. ‘Did Tao bring a story for each of them?’ Kit asks. ‘Just one,’ you say. ‘Rin could stand with Moss for one short reading, but she wanted to sit. The two scratches are for Rin and Moss.’ Kit traces the single scratch. ‘Ott, would you and Lou like one short story together? You can say stop if you need to.’ Ott says yes, and you give him the fork."
+  :result "Kit offered to tell Ott and Lou one story together, and Ott received the shelter fork."
+  :question "How many stories did Kit offer to tell Ott and Lou together after examining the shelter fork?"
+  :before "Kit had not made that offer."
+  :after "Kit offered to tell Ott and Lou one story together."
+  :leave "ott-piper")

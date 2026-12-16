@@ -1,0 +1,3 @@
+(remember "kingfisher-tara-crow-satchel" "kingfisher-willow-fuel-shed-dry-bin-location-marker" "mo-aster"
+  (when-ending "return-end" "map-end" "choose-map" "‘Does the first line need to stay?’ Liv asks. Mo says, ‘You asked which fish should go first, Liv, and I said both. We could keep both lines too: the first can show where I went wrong, and the new one can show the way back.’")
+  (when-ending "loan-end" "game-end" "choose-game" "‘Must the visitor come straight back?’ Liv asks. ‘Not if it goes visiting,’ Mo says. ‘Tara gave you more time to take the fish to the bend, Liv. We could make a display at the bend part of the game, so the visitor has a reason to go there before coming back.’"))

@@ -1,0 +1,11 @@
+(relay "dovecote-offcut-bin" "maplefold-shavings-next-use"
+  :via "finish-curl"
+  :item "the pair-check hinge"
+  :detail "A wooden hinge has two arms of different lengths joined at one end by a pivot."
+  :offer "On Dove Street, Billy shows you a new wooden hinge he has made. He swings its arms together: their joined ends are level, but one far end goes past the other. ‘Like the offcuts we checked,’ Tari says. ‘Someone else might like to try the check without needing our pieces.’ You hold your pack open, and Billy slips the pair-check hinge inside."
+  :use "At Red Sill, you show Lise the pair-check hinge. You swing the arms together and tell her how Tari checked the offcuts: with one end of each level, the far ends did not match. ‘I can use this as a tool, not another sample,’ Lise says. ‘I promise I’ll show the next visitor how to compare lengths with it. The curl can stay around the block.’ You hand her the hinge, and she tries the check herself."
+  :result "Lise chose the pair-check hinge for the promised comparison and received it."
+  :question "What did Lise choose for the comparison she had promised?"
+  :before "Lise had not chosen the pair-check hinge for her promised comparison."
+  :after "Lise chose the pair-check hinge for her promised comparison."
+  :leave "lise-clay")

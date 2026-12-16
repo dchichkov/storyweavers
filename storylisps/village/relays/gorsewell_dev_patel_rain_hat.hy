@@ -1,0 +1,11 @@
+(relay "gorsewell-dev-patel-rain-hat" "gorsewell-cloud-brush"
+  :via "far-end"
+  :item "the island-hat oval"
+  :detail "A small red cloth oval has gray stitches like a hat brim on one side and no stitches on the other."
+  :offer "At Well Steps, you remember Kiran saying, ‘I drew it from the other side and forgot which way the line went.’ The search for an island had ended at a hat. With fresh cloth and thread of your own, you sew a red oval with a gray hat brim on one side. It might give someone else the same surprise. The little oval curls as you slip it into your pack."
+  :use "Beside the far tray, you hold up the island-hat oval with its plain side toward Usha. ‘What might this be?’ you ask. ‘An island?’ she guesses. You turn it over to show the gray brim. Kiran laughs. ‘I followed a line looking for an island, but the red shape was Dev’s hat. Could the next customer guess what this shows before we turn it?’ Usha says, ‘Yes, let’s ask what it shows first.’ You give the oval to Kiran, who holds it beside the tray."
+  :result "Usha agreed that the next customer would guess before the island-hat oval was turned."
+  :question "What did Usha agree the next customer must guess before the oval was turned?"
+  :before "Usha had not agreed to ask the next customer to guess what the oval showed."
+  :after "Usha agreed that the next customer must guess what the oval showed before it was turned."
+  :leave "kiran-patel")

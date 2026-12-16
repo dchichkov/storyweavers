@@ -1,0 +1,27 @@
+"Read ten staged Terra drafts in order without changing the published village."
+(import json sys)
+(import pathlib [Path])
+(import storylisps.village.relay :as relay)
+(import storylisps.village.edition [chapters])
+(import storylisps.village.relay-check [verify])
+
+(setv here (. (Path __file__) parent)
+      links (lfor path (sorted (.glob (/ here "drafts") "*.hy"))
+              (relay.read-relay (.read-text path)))
+      route (+ (lfor r links r.source) [(. (get links -1) target)]))
+(assert (= (len links) 10))
+(assert (= (cut route 1 None) (lfor r links r.target)))
+(when (in "--verify" sys.argv)
+  (for [r links] (print (json.dumps (verify r))))
+  (sys.exit 0))
+(setv previous None)
+(for [[slug row] (zip route (chapters route 27 (len route) (get route 0) (relay.book links)) :strict True)]
+  (assert (= slug (get row "world")))
+  (setv answers (lfor t (get row "turns") :if (.startswith (get t "command") "What solved the problem") (get t "reply")))
+  (when previous
+    (assert (= (get row "connection") "relay"))
+    (assert (= previous (get answers 0))))
+  (setv previous (get answers -1))
+  (if (in "--jsonl" sys.argv)
+    (print (json.dumps row :ensure-ascii False))
+    (print (+ (get row "plot_title") "\n\n" (get row "story") "\n"))))

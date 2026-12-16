@@ -1,0 +1,3 @@
+(remember "coppermead-mira-route-game" "coppermead-slip-one-hoop" "mira-kaur"
+  (when-ending "ground-end" "finish-trace" "choose-trace" "Nila asks, ‘Would chalk stay in place if we moved the hoop?’ Mira says, ‘It did for our route. Ula called tree, boat, star while I walked to the marks; then Ravi had a turn. The marks stayed put, so two chalk rings could give us places to use together.’")
+  (when-ending "table-end" "finish-pass" "choose-pass" "Ren asks, ‘Would the row show whose turn came first?’ Mira says, ‘It could. Ula arranged tree, boat, star and followed the row. I wanted to try backward, but she said the agreed round came first. Our row could show whose turn came first, so there’s no argument about it.’"))

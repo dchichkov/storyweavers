@@ -1,0 +1,3 @@
+(remember "kingfisher-low-window-signal" "kingfisher-stool-two-views" "rami-saab"
+  (when-ending "finish-bell" "finish-limits" "choose-limits" "‘One bell brought Salma to ask what Fia needed,’ Rami says. ‘It didn't say which picture she wanted. I thought Fia meant the whole bank before; a reader could make that mistake too. The separate note would make the limits clear.’")
+  (when-ending "finish-card" "finish-question" "choose-question" "Rami rests a hand beside the account cards. ‘At the low window I saw Fia raise the request card and told Salma. That worked from my watching place, but it needed a watcher. Here, we haven't checked whether two places give both views. Another sighting could be partial too.’"))

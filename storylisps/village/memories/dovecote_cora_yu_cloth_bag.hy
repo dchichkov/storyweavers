@@ -1,0 +1,3 @@
+(remember "dovecote-nell-holder" "dovecote-cora-yu-cloth-bag" "em-daw"
+  (when-ending "holder-end" "crate-end" "choose-crate" "Em says, ‘At the florist, I moved the price to a separate stand so Jo could use the holder. Nell checked the price. Here, we could leave the board away from your arch, then bring your bag in after the crate goes out. Would that work?’")
+  (when-ending "board-end" "board-end" "choose-board" "‘Jo put their drawing on a separate board at the florist, so the price could stay in the holder,’ Em says. ‘Nell checked the drawing. If this board goes out, your bag can stay on the crate. Would you check that it stays clear of the arch?’"))

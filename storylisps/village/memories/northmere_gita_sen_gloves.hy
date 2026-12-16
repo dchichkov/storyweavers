@@ -1,0 +1,3 @@
+(remember "northmere-locker-claim" "northmere-gita-sen-gloves" "kim-ross"
+  (when-ending "finish-witness" "board-end" "choose-board" "‘Luka told me about the blue thread at the locker,’ Kim says, ‘and I checked the corner myself before giving Aled the parcel. I need enough light to check this line too, but the rain could wash it away. How can we see it and keep it dry?’")
+  (when-ending "finish-wait" "shelf-end" "choose-shelf" "Kim says, ‘At the locker, the number alone wasn't enough for me to give Aled the parcel, so I kept it for another check. If the rain takes this line away, I can't check it later. Could we keep it dry until the light is better?’"))

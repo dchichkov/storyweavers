@@ -1,0 +1,3 @@
+(remember "fernwick-21-fern-road-doormat" "fernwick-cress-steps-library-return-slot-location-marker" "hal-amin"
+  (when-ending "sound-end" "map-end" "map-choice" "‘Would both arrows be confusing, Hal?’ Sam asks. ‘At Fern Road, Lena changed the last word of her boat line from home to here so I could hear it over the scrape Ivy made,’ Hal says. ‘With two arrows, we need the right way to be that clear too.’")
+  (when-ending "quiet-end" "game-end" "game-choice" "‘What about the game, Hal?’ Lake asks. ‘At Fern Road, Ivy waited until Lena finished the boat line before making her scrape,’ Hal says. ‘I could hear where the boat went. A player needs to find the library too, even after a wrong turn.’"))

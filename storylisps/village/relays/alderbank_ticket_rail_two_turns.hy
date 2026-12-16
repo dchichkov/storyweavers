@@ -1,0 +1,11 @@
+(relay "alderbank-ticket-rail-two-turns" "alderbank-slip-gate"
+  :via "pass-end"
+  :item "the two three cord"
+  :detail "A forked cord has three knots on each arm, though one arm is longer than the other."
+  :offer "Back on Wren Lane, you think of Nora reading the two cards: each said three, but neither gave its owner first place. ‘Two cards marked three, and still a choice,’ you say. You make a forked cord of your own, with three knots on each arm and one arm longer, to carry that odd pair of numbers with you. The long arm catches on your pack buckle; you tuck it in alongside the short one."
+  :use "With the cart on the porch side and the gate secured, you hold up the cord and count its two sets of three knots. ‘Two sets of three, just like the cards at the rail. That makes six on the porch, counting your cart!’ Rafi looks at his single cart, then at you. You give him the cord; he holds up its longer arm and grins. ‘Then you’re in charge of the other five.’"
+  :result "Rafi gave you charge of five imaginary copies of his cart and received the two three cord."
+  :question "What job did Rafi give the visitor after the six-cart joke?"
+  :before "Rafi had not given the visitor a job after a six-cart joke."
+  :after "Rafi put the visitor in charge of five imaginary copies of his cart."
+  :leave "rafi-penn")

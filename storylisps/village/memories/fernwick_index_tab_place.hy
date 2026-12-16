@@ -1,0 +1,3 @@
+(remember "fernwick-bike-shed-pump-shelf-stock-slip" "fernwick-index-tab-place" "beth-knox"
+  (when-ending "repair-end" "finish-tray" "choose-tray" "Beth says, ‘I nearly lost the stock slip to the breeze, and the clip Sam fitted might come loose. I don’t want to lose track of this tray. Miles, could the tab help me find it at the side for more practice?’")
+  (when-ending "evidence-end" "finish-place" "choose-place" "‘When you put the broken piece on a tray, Sam could study it again while I held the stock slip,’ Beth says. ‘I want to find this tray again for more practice too. Miles, could my card travel with it while the tab marks its place?’"))

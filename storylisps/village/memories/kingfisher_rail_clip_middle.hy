@@ -1,0 +1,3 @@
+(remember "kingfisher-bird-hide-low-window-desk-bell" "kingfisher-rail-clip-middle" "salma-saab"
+  (when-ending "bell-end" "finish-loop" "choose-loop" "‘When you waited for the bell to stop, Fia, I heard every word,’ Salma says. ‘If you choose a loop, I'll wait for the actual tie before opening the clip. Rami can hold the ends while you work.’")
+  (when-ending "word-end" "finish-straight" "choose-straight" "Salma says, ‘Fia, your written beginning was on the board before you spoke, and I could read the first word without another bell. Let's keep this plan clear too. The ends only touch; if you want the cord for another use, they can still come apart.’"))

@@ -1,0 +1,11 @@
+(relay "fernwick-miles-knox-key-ring" "maplefold-rin-revises"
+  :via "finish-swap"
+  :item "the two-bump pouch"
+  :detail "A small cloth pouch has two pockets, one holding a little steel ring and the other a folded piece of cloth."
+  :offer "On Bracken Hill, Ewan sews two pockets into a new little pouch, putting another steel ring in one and folded cloth in the other. Miles presses each pocket. ‘I felt something in my pouch and thought it was my ring,’ he says. ‘It might have been the card.’ Ewan offers you the new pouch. ‘Someone else might like to test a guess.’ He slips it into your pack."
+  :use "Ray still holds the caller card when you offer him the two-bump pouch. He feels both pockets. ‘Two rings?’ You open them to show the ring and folded cloth, and tell him how Miles thought he could feel his ring in his pouch. Ray says, ‘If I hear Rin say something but miss the word, I might guess ready and call too soon. I’ll ask what they said before I call again.’ Rin agrees. You hand Ray the pouch, and he keeps it."
+  :result "Ray decided to ask what Rin said if he misses their words, and received the two-bump pouch."
+  :question "What did Ray decide to do if he missed Rin's words?"
+  :before "Ray had not made a decision after testing the two-bump pouch."
+  :after "Ray decided to ask what Rin said before calling again."
+  :leave "ray-soto")

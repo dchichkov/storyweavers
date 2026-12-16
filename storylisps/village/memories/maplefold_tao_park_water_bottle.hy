@@ -1,0 +1,3 @@
+(remember "maplefold-wind-marker-flag" "maplefold-tao-park-water-bottle" "lise-clay"
+  (when-ending "finish-street" "envelope-end" "choose-envelope" "‘That street gust lifted the strip on my flag,’ Lise says. ‘Tao, if another gust comes while you need to move this sheet, the envelope could keep it together. I can fold it without seeing the drawing.’")
+  (when-ending "finish-stay" "board-end" "choose-bottle" "‘The strip on my flag stayed flat behind the Wind Screen,’ Lise says, ‘but we didn't test the street. Out here, I won't count on paper staying flat by itself. Tao, I can slide this sheet back onto the board so your bottle can hold it.’"))

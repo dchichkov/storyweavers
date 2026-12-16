@@ -1,0 +1,11 @@
+(relay "eastgate-wolf-lead" "primrose-snow-lead"
+  :via "sail-end"
+  :item "the gray sail with an edge of points"
+  :detail "The cloth sail has an edge that turns in and out in a row of points, a gray side and a red side."
+  :offer "On Market Walk, Ciro cuts a triangle from fresh cloth, leaving an edge that turns in and out in a row of points. He folds it into a narrow gray strip. ‘I thought the gray thing I saw fall might be the lead. The torn edges showed it was my paper,’ he says. He opens the cloth to show its red side. ‘This could hide a surprise for someone.’ He folds it gray side out and tucks it into your pack."
+  :use "You show Sacha the red side of the cloth sail, fold it gray side out and give it to them. ‘Ciro thought a bit of gray paper was a lead until the torn edges fit. We could keep the red side hidden and surprise Bun.’ Sacha asks Suri, ‘When shall Bun see the red side?’ ‘Next sailing!’ she says. Sacha keeps the sail folded."
+  :result "Suri chose the next sailing for Bun's surprise, and Sacha received the gray sail with an edge of points."
+  :question "When did Suri choose for Bun to see his surprise?"
+  :before "Suri had not chosen a time for Bun to see the surprise."
+  :after "Suri chose the next sailing for Bun to see his surprise."
+  :leave "sacha-noel")

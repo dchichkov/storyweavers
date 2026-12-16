@@ -1,0 +1,3 @@
+(remember "kingfisher-eli-fay-rain-hat" "kingfisher-cup-sort" "eli-fay"
+  (when-ending "tray-end" "finish-shape" "choose-shape" "Eli says, ‘I saw Zora holding my picture on a tray and the umbrella at the same time. Her hands were full. Salma has the washing to do already; could people match the marks, so she won't have to sort the cups too?’")
+  (when-ending "eaves-end" "finish-single" "choose-single" "‘When you found water under my hat brim, I had thought my picture was safe,’ Eli says. ‘I can read these marks, but I don't want to think everyone can. Could we use one place, Salma, if you can sort later?’"))

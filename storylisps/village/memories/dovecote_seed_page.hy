@@ -1,0 +1,3 @@
+(remember "dovecote-beads" "dovecote-seed-page" "ivo-daw"
+  (when-ending "finish-story" "finish-sound" "choose-sound" "‘I moved a bead only after each story part, and Jo counted the game aloud,’ Ivo says. ‘Tari, if we fill the pause with another note, a reader might count a sound you never heard. There needs to be room to wait.’")
+  (when-ending "finish-game" "finish-shape" "choose-shape" "Ivo holds his hand flat. ‘When Jo kept the beads for the game, I turned each picture after its story part. The pictures showed me where I was without a count. Tari, a reader could use the outline without waiting for Seed to sing.’"))

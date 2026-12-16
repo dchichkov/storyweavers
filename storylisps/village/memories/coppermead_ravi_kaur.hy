@@ -1,0 +1,3 @@
+(remember "coppermead-ravi-kaur-satchel" "coppermead-ravi-kaur" "ravi-kaur"
+  (when-ending "stand-end" "fold-end" "choose-fold" "‘I could read every word of your welcome on the stand without touching it,’ Ravi says. ‘This time he should have to reach,’ Mira whispers. ‘He might take the whole cake,’ Selma says. ‘Only if he has a very big hand,’ Mira whispers back.")
+  (when-ending "hand-end" "draw-end" "choose-draw" "‘Not a bite,’ Selma whispers. Ravi says, ‘Mira held the welcome close so I could see the smaller stars, without giving it to me.’ ‘Then he could see a cake without holding it,’ Mira whispers. ‘He'll ask for a piece,’ Selma says."))

@@ -1,0 +1,3 @@
+(remember "dovecote-spinney-seed-house" "dovecote-pantry-arrange" "tari-okoro"
+  (when-ending "display-end" "mixed-end" "mixed-choice" "‘I thought the blue string would settle who owned the packet at the Seed House, but Emmett remembered it too,’ Tari says. ‘I don't want us to settle on mixed bags just because they look fair. Anna, please check with Ivo and me before you choose.’")
+  (when-ending "hold-end" "chosen-end" "chosen-choice" "Tari says, ‘At the Seed House, Emmett could hold the packet without it being his. Ivo and I can both take mixed bags, but that doesn't mean we asked for the same things. Anna, please check our requests before you choose.’"))

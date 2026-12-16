@@ -1,0 +1,3 @@
+(remember "northmere-scale-separate" "northmere-stock-check-again" "asha-finn"
+  (when-ending "finish-shared" "finish-new" "choose-new" "‘On the shared tray, the two for my bag and the three for Pavel stayed with the bags Orla weighed,’ Asha says. ‘The red note belongs to the tin she checked, too. Blue would need its own check for the lesson.’ ‘I can turn it,’ says Orla.")
+  (when-ending "finish-separate" "finish-old" "choose-old" "Asha says, ‘At the separate waiting places, my bag had its two and Pavel had three for his. Each note stayed with the bag Orla weighed. The red note belongs to the tin she checked, so we could use red without checking blue.’"))

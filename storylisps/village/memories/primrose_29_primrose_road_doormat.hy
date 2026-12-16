@@ -1,0 +1,3 @@
+(remember "primrose-dust-picture" "primrose-29-primrose-road-doormat" "abel-nunn"
+  (when-ending "finish-copy" "repair-end" "choose-repair" "Abel says, ‘Blythe checked her copy to see if it showed the flower she needed. Tari, could people see the tape in your window?’ ‘They could,’ Tari says, ‘but I'll tell them it's there. What do you think?’")
+  (when-ending "finish-original" "keep-end" "choose-keep" "‘Would waiting help here, Abel?’ Tari asks. ‘It helped Blythe get her original,’ Abel says. ‘Dust stepped into the rest box, and I returned her picture. Here, leaving the tear open would give me time to study the actual fibers.’"))

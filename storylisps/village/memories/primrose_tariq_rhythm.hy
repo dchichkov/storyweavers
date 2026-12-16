@@ -1,0 +1,3 @@
+(remember "primrose-dandy" "primrose-tariq-rhythm" "tariq-bakr"
+  (when-ending "arch-end" "finish-pair" "choose-pair" "‘Not the original,’ Tariq says. ‘Farah kept that open arch to show the opening she meant; it wasn't Dandy's tunnel. These two patterns are examples too. Farah, let's keep that clear if we show both.’")
+  (when-ending "guide-end" "finish-gap" "choose-gap" "‘Wait,’ Tariq says. ‘I called six spaces sixty before we checked. When I marked thirty on the guide, Farah could use the right length without remembering which count was wrong. Here, a question mark could stop us from marking a guess as heard.’ Zo says, ‘Not a pause, then.’"))

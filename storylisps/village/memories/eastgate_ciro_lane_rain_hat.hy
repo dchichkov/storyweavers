@@ -1,0 +1,3 @@
+(remember "eastgate-enzo-lane-water-bottle" "eastgate-ciro-lane-rain-hat" "ciro-lane"
+  (when-ending "chalk-end" "ciro-end" "choose-ciro" "‘Don't count me out yet,’ Ciro says. ‘Enzo called my counter out at our chalk game, but he listened when we found the uneven line. Faris agreed to change the rule, and I won. Enzo jumped to his ending here. Will you let me finish mine?’")
+  (when-ending "clear-end" "enzo-end" "choose-enzo" "‘Enzo let Faris and me choose the rule at our chalk game,’ Ciro says. ‘I wanted to change it, but Faris wanted to keep it, and he won. Enzo listened to both of us. I'd like to hear his ending too, if you choose him.’"))

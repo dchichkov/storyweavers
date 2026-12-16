@@ -1,0 +1,3 @@
+(remember "hazelcross-peg-lead" "hazelcross-delivery-wrap" "ruth-lang"
+  (when-ending "solo-end" "finish-paper" "choose-paper" "‘When I tried to pull my sheet by a corner, it bent and the rest stayed put,’ Ruth says. ‘I had to get my fingers under the broad edge instead. Could we mark the opening edge, Lena? I don't want the owner pulling the book cover by mistake.’")
+  (when-ending "share-end" "finish-cloth" "choose-cloth" "‘I bent my paper trying to pull it by one corner. You lifted it by the broad edge for me instead,’ Ruth says. ‘Could the note say to remove the band first, Lena? I don't want the owner pulling at the book while the band is still on.’"))

@@ -1,0 +1,3 @@
+(remember "northmere-nipkin-scratch" "northmere-25-dock-leaf-doormat" "bryn-lake"
+  (when-ending "finish-scratch" "leaves-end" "choose-leaves" "‘When Nipkin did some scratching, Asha saw grains move but didn't count every one,’ Bryn says. ‘If we count leaves left in the oval, we can check each one at the end, even if it moves first. Which rule do you want?’")
+  (when-ending "finish-pause" "crossings-end" "choose-crossings" "‘Asha asked if waiting meant taking away Nipkin's usual feed. Orla said no,’ Bryn says. ‘That made me want to be clear about this choice too: counting entries could give one leaf two points, but counting leaves wouldn't. Which would you like?’"))

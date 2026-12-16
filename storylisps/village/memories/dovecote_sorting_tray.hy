@@ -1,0 +1,3 @@
+(remember "dovecote-em-daw-gloves" "dovecote-sorting-tray" "ivo-daw"
+  (when-ending "first-end" "finish-sorted" "sort-hand" "‘Jo and I argued over whether first touch or the stop counted,’ Ivo says. ‘You chose first touch, so I got the point. I don't want confusion about which size goes where. I'll check each ball again against the examples as I put it in place.’")
+  (when-ending "replay-end" "finish-mixed" "choose-mixed" "‘Jo wanted a turn knowing what counted. You chose a replay, and Jo got the point,’ Ivo says. ‘A later learner could have a turn comparing these balls too, knowing the sizes count. We can leave them mixed and say they still need sorting.’"))

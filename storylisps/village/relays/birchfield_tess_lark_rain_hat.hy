@@ -1,0 +1,11 @@
+(relay "birchfield-tess-lark-rain-hat" "birchfield-tess-lark-key-ring"
+  :via "peg-finish"
+  :item "the blue welcome loop"
+  :detail "A blue elastic loop has two knots on opposite sides."
+  :offer "Noel ties a new length of blue elastic into a loop, then knots the opposite side. ‘I thought spreading the welcome sheet flat would keep it still,’ he says. ‘Someone had to walk around it. These knots can mark its edges when I try to explain.’ He offers you the loop to show someone else. You hold your pack open, and Noel tucks it inside."
+  :use "Beside the hanging ring, you turn the blue welcome loop edge on. ‘It nearly disappears,’ Edna says. Noel points to the knots. ‘I was so busy looking at the welcome words that I missed the path under them. I don't want to get in the way again. Could you use this next time we compare my oval, Edna?’ She turns the loop. ‘Yes. I won't need to ask Tess for her ring again. She can lift it off the peg whenever she wants.’ You give Edna the loop."
+  :result "Edna received the blue welcome loop and chose it for the next comparison with Noel's oval."
+  :question "What did Edna choose for the next comparison with Noel's oval?"
+  :before "Edna had not chosen the blue welcome loop for the next comparison."
+  :after "Edna chose the blue welcome loop instead of asking Tess for her ring."
+  :leave "edna-marsh")

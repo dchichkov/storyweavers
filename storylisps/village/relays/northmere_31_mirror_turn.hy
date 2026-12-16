@@ -1,0 +1,11 @@
+(relay "northmere-31-mirror-turn" "birchfield-stamp-receipt"
+  :via "finish-note"
+  :item "the quiet call pouch"
+  :detail "A small cloth pouch has an inner tab with a stitched circle on one side and a stitched cross on the other."
+  :offer "Kim shows you a new cloth pouch with a tab inside. ‘My quiet call reached Celia without naming what was in the parcel,’ they say. They turn the tab: a stitched circle on one side, a stitched cross on the other. The closed pouch hides both sides. ‘Try it on someone who likes guessing.’ Kim gives you the pouch, and you put it in your pack."
+  :use "You tell Oona how Kim called Celia without naming what was in the parcel. You close the pouch around the tab and ask which mark faces up inside. ‘The circle?’ Oona guesses. You open it: the cross faces up. ‘Kim told Celia enough to help, but I could only guess,’ Oona says. ‘I’ll ask another reader to guess, then open the pouch to check. We had the book to check our slip.’ You give Oona the pouch."
+  :result "Oona planned a test with the quiet call pouch."
+  :question "What test did Oona plan after guessing the stitch inside the pouch?"
+  :before "Oona had not planned a test using the quiet call pouch."
+  :after "Oona planned to ask another reader to guess the hidden stitch, then open the pouch to check."
+  :leave "oona-bell")

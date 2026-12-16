@@ -1,0 +1,3 @@
+(remember "maplefold-nip-quiet" "maplefold-fruit-view" "tom-soto"
+  (when-ending "finish-near" "finish-shelf" "choose-shelf" "‘Ray could see Nip eating by the bowl from the near place,’ Tom says. ‘That clear view mattered: we did not have to guess what Nip was doing. Moss, from the shelf row a customer can see the mark from the front without lifting the fruit.’")
+  (when-ending "finish-far" "finish-tray" "choose-tray" "Tom says, ‘Ray could see both the mat and the hutch from farther back, so we could watch Nip return without moving. I’d like a customer to see the mark and all three pieces from one place too. Moss, how about the tray?’"))

@@ -1,0 +1,11 @@
+(relay "gorsewell-laundry-color" "gorsewell-gorse-pump-house-gravel-forecourt"
+  :via "post-end"
+  :item "hollow chalk stamp"
+  :detail "The hollow chalk stamp makes a ring with an empty middle when twisted on stone."
+  :offer "On Gorse Way, you remember the red sample leaving a trace in the cup. Eva was careful: that was one sample, not every wash of the whole cloth. ‘One small mark might help me remember,’ you say. From a fresh piece of chalk, you make a hollow stamp. When you set it down, it rolls straight into your open pack."
+  :use "You twist the chalk stamp on a clear patch of stone. ‘Why the empty middle?’ Kit asks. You tell him Enid dipped a separate red sample in a cup, leaving a red trace, but that did not show what every wash would do. ‘Pecan touched the edge of the square, turned and went into the box,’ Kit says. ‘If we make rings, let’s keep the middle empty and say only what we saw.’ You give Kit the stamp, and he holds it beside his knee."
+  :result "Kit made a rule for the chalk rings and received the hollow chalk stamp."
+  :question "What rule did Kit make for the chalk rings?"
+  :before "Kit had not made a rule for the chalk rings."
+  :after "Kit said the middle must stay empty and they would say only what they saw."
+  :leave "kit-hart")

@@ -1,0 +1,3 @@
+(remember "kingfisher-rusk-brush" "kingfisher-mo-aster-chalk-box" "liv-aster"
+  (when-ending "board-end" "old-end" "choose-old" "‘I thought the brush line might be a crack until we looked at the end,’ Liv says. ‘Mo was ready to draw the whole shape when I left the brush on the board. I called Fia’s landing wrong too. You can keep the old rule without saying her marker went past.’")
+  (when-ending "hand-end" "new-end" "choose-new" "Liv says, ‘Mo asked me to set the brush still so they could see the end. We had thought the line was a crack. I got Fia’s landing wrong too, so don't let my quick call stop you choosing a rule that counts her hop.’"))

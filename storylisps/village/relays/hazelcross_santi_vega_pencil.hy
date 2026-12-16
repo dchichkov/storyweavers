@@ -1,0 +1,11 @@
+(relay "hazelcross-santi-vega-pencil" "alderbank-six-alder-close"
+  :via "tray-finish"
+  :item "Huw's dot ribbon"
+  :detail "The ribbon has a row of gray dots on one side and a plain reverse."
+  :offer "Huw marks a fresh ribbon with gray dots on one side, leaving the reverse plain. ‘I watched the paper turn,’ he says. ‘The dots were already on its other side; nobody drew them back.’ He turns the ribbon over twice to record what he saw. ‘Take this, in case someone thinks they were rubbed away.’ Santi peers at the plain side. Huw slips the ribbon into your pack."
+  :use "Beside the tray, you tell Mina about Santi's vanishing dots. ‘Perhaps they were rubbed away,’ Salim suggests. You unfold Huw's dot ribbon and turn it from plain side to dotted side. ‘Huw watched the turn and made this record,’ you say. ‘The dots were already on the other side.’ Mina smiles. ‘Then the plain side can mean my clue is hidden.’ You give her the ribbon, and she holds it plain side up."
+  :result "Mina received Huw's dot ribbon and chose its plain side as a sign that her clue is hidden."
+  :question "What did Mina choose as a sign that her clue was hidden?"
+  :before "Mina had not chosen a sign that her clue was hidden."
+  :after "Mina chose the plain side of Huw's dot ribbon as a sign that her clue was hidden."
+  :leave "mina-dari")

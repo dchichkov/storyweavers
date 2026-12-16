@@ -1,0 +1,3 @@
+(remember "fernwick-yard-start" "fernwick-21-fern-road-doormat" "ivy-amin"
+  (when-ending "finish-visible" "sound-end" "sound-choice" "‘When Tom raised the card from the shared view, Lena and I each saw it and moved our own counter,’ Ivy says. ‘Could my boat sound move with Lena's words, if you can still hear them?’ She lifts her whole hand again.")
+  (when-ending "finish-audible" "quiet-end" "quiet-choice" "‘What if the boat has to wait for a word?’ Ivy asks. ‘Tom called go and Lena and I both heard it before we moved our counters. Your last word got lost under my scratch, Lena. How will I know when you're finished?’"))

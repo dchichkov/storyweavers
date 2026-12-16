@@ -1,0 +1,3 @@
+(remember "alderbank-ida-vale-pocket-tin" "alderbank-notice-board-clip" "mei-vale"
+  (when-ending "weight-end" "public-end" "choose-public" "‘I heard Rose when Ida said Brook, and nearly went the wrong way,’ Mei says. ‘Leaving the right turn where we could both see it helped. A short line on the board could give people the time without showing them my song.’")
+  (when-ending "hand-end" "private-end" "choose-private" "Mei says, ‘I nearly went the wrong way when I heard Rose instead of Brook. Keeping the corrected turn with me meant I could read it on the way. Morgan could take the meeting line too, without everyone on the path reading it. The time needs to be clear, though.’"))

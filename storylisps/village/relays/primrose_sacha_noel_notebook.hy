@@ -1,0 +1,11 @@
+(relay "primrose-sacha-noel-notebook" "fernwick-ewan-knox-gloves"
+  :via "tray-end"
+  :item "little green sign"
+  :detail "The little green wooden sign has a round corner and a short stick."
+  :offer "On Primrose Road, Arno holds up a new little green wooden sign. He makes a shadow cross its round corner with his finger. ‘I thought the green notebook was mine. A shadow looked like a bent corner,’ he says. ‘Sacha found their words on the first page, not my boat.’ He offers the sign so you can show someone how a green thing can be mistaken for another. At your nod, he slips it into your pack."
+  :use "As the answering wave drops, you hold up the little green sign and cast a finger shadow across its corner. ‘That looks bent,’ Mara says. You shift your finger. ‘Oh! There could be other green signs, too. The readers might go to the wrong one.’ Ewan says, ‘Then tell them it is the road sign on Bracken Hill.’ Mara calls, ‘Reading at three, by the road sign on Bracken Hill!’ Then she takes the little sign you offer her."
+  :result "Mara added the road sign's location to the call and received the little green sign."
+  :question "What location did Mara add to the call after seeing the little green sign?"
+  :before "Mara had called out the time and green sign, but had not added that it was the road sign on Bracken Hill."
+  :after "Mara added that the meeting was by the road sign on Bracken Hill."
+  :leave "mara-gill")

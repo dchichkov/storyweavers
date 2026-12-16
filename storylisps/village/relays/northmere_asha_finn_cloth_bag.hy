@@ -1,0 +1,11 @@
+(relay "northmere-asha-finn-cloth-bag" "coppermead-receipt-marker-witness"
+  :via "finish-open"
+  :item "the cloth-and-click block"
+  :detail "A small wooden block has brown cloth on one end and a metal tongue on the other."
+  :offer "On Dock Leaf, Orla says, ‘I waited for the tin tap, but the bag made no such sound.’ Asha wraps brown cloth around one end of a new wooden block and fixes a metal tongue to the other. ‘Try both ends on your hand,’ she says. The cloth gives no sharp tap; the tongue clicks. Asha hands you the block. Orla says, ‘Someone might think no tap means nothing happened.’"
+  :use "At the Receipt Spike, you ask Zaki to turn away, then tap the cloth end of the block on your hand. ‘Did you tap it?’ he asks. You show him the cloth, then tap the metal tongue. ‘I didn't hear the first one,’ Zaki says. ‘I didn't see Mika leave, either. Let's say collection was not checked.’ ‘Yes,’ June says, ‘not that nothing happened.’ You give Zaki the block, and he holds it by its cloth end."
+  :result "June and Zaki agreed to tell Mika that collection was not checked, and Zaki received the cloth-and-click block."
+  :question "What did June and Zaki agree to tell Mika about collection?"
+  :before "June and Zaki had not agreed what to tell Mika about collection."
+  :after "June and Zaki agreed to say collection was not checked, rather than that nothing happened."
+  :leave "zaki-ames")

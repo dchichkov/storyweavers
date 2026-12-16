@@ -1,0 +1,3 @@
+(remember "kingfisher-sue-hale-pocket-tin" "kingfisher-peg-two-sides" "sue-hale"
+  (when-ending "card-end" "finish-hang" "choose-hang" "‘You used Beni's card to help me get my slip back after the gust,’ Sue says. ‘I'd like to help Zora too. Zora, would another turn help before I start writing? I can wait until the tag is still.’")
+  (when-ending "slat-end" "finish-flat" "choose-flat" "Sue holds her hands apart. ‘My tin kept my slip from lifting on the tray, but it covered most of the writing. Niall, could we leave this tag clear? I'd like to write without lifting a weight each time I need to see it.’"))

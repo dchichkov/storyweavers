@@ -1,0 +1,11 @@
+(relay "primrose-29-primrose-road-doormat" "primrose-abel-gloves-words"
+  :via "finish-help"
+  :item "the slipping tab pad"
+  :detail "A gray cloth tab rests on a soft coir pad, tied to it by a thread."
+  :offer "Tari folds fresh coir into a small pad and ties a gray cloth tab to it with a thread. He rests the tab on top. ‘When you pressed Abel's sample, the paper tab slipped off,’ he says. ‘Try this with someone who hasn't seen it happen.’ He presses beside the tab, and it slips off, hanging by its thread. You hold your pack open, and Tari tucks the pad inside."
+  :use "Beside the writing table, you bring out the slipping tab pad and tell Blythe how pressing Abel's coir sample made its paper tab slip. You press the pad; its cloth tab slips off. ‘A wool glove might hold it still,’ Blythe suggests. Abel rests the tab on the pad and presses beside it with his own gloved finger. The tab slips off again. ‘I'll keep this to try my touch when I want to write with my gloves on,’ he says. You give him the pad."
+  :result "Abel found that pressing the coir pad with his gloved finger could make its tab slip."
+  :question "What happened when Abel pressed the coir pad with his gloved finger?"
+  :before "Abel had not pressed the coir pad with his gloved finger."
+  :after "The gray cloth tab slipped off the pad."
+  :leave "abel-nunn")

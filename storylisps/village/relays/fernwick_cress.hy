@@ -1,0 +1,11 @@
+(relay "fernwick-cress" "fernwick-school-brae-pass"
+  :via "paired-passes"
+  :item "the wool tail"
+  :detail "The wool tail is a long, soft braid that can be curled without shortening it."
+  :offer "Lena holds a new wool tail and bends it around two fingers. ‘Cress's tail needed room on Lake's picture,’ she says. ‘This one can fit in a small space without being made shorter.’ Lake stretches the braid straight and laughs. ‘Someone else should try it.’ Lena gives it to you, and you put it in your pack."
+  :use "Once the approaching visitor has passed, you bring the wool tail out of your pack. At the side, you hold it straight above the board: it is longer than the space between the marks. You explain how Cress's tail needed room on Lake's picture. ‘I don't think it can fit between our marks without being made shorter,’ Ivy says. ‘If it does, I'll sound like a cat.’ You curl the braid on your palm and hold it between the marks. Ivy makes a sound like a cat, then takes the wool tail from you."
+  :result "Ivy was wrong, made a sound like a cat, and received the wool tail."
+  :question "What happened when Ivy predicted that the wool tail could not fit between the marks without being shortened?"
+  :before "Ivy had not made that prediction."
+  :after "The wool tail fit when curled, and Ivy made a sound like a cat."
+  :leave "ivy-amin")

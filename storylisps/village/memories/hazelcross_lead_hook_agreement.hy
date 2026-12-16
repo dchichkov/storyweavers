@@ -1,0 +1,3 @@
+(remember "hazelcross-handel-walk" "hazelcross-lead-hook-agreement" "lena-vega"
+  (when-ending "move-end" "finish-hook" "choose-hook" "Pio says, ‘You could keep it yourself.’ Lena says, ‘I held it for Handel’s walk after Inez packed the bread. I don’t need it for him while he’s at home, and you returned it as agreed. Could you keep it during my visit?’")
+  (when-ending "other-end" "finish-bag" "choose-bag" "‘The hook is free,’ Pio says. Lena says, ‘I took Handel along Clock Lane so Inez and Santi could keep their snack out. I held his lead then, and I need it for his walks. In my bag it won’t be mistaken for a lodge lead on the hook. Does that work?’"))

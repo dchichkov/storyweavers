@@ -1,0 +1,3 @@
+(remember "dovecote-emmett-reed-key-ring" "dovecote-spinney-seed-house-sorting-tray-sorting-scoop" "emmett-reed"
+  (when-ending "things-end" "song-end" "choose-song" "‘We tied when we counted the loose things,’ Emmett says. ‘Before that, I called a win that wasn't there, and Tari wanted a count we both understood. A song she can answer should tell her this is a joke, and let her join in.’")
+  (when-ending "holes-end" "title-end" "choose-title" "Emmett says, ‘I could see the white card right through my ring. One hole! After my wrong count, Tari wanted a result she could understand, and she could see that win for herself. A grand singing title should make this joke clear, too.’"))

@@ -1,0 +1,11 @@
+(relay "fernwick-tom-gill" "fernwick-25-school-brae"
+  :via "tray-end"
+  :item "the crescent sponge"
+  :detail "The crescent sponge has a curved edge covered with white chalk."
+  :offer "Sam cuts a crescent from a fresh sponge and covers its curved edge with white chalk. ‘The chalk crescent disappeared when my sleeve caught it,’ Tom says. ‘At least Lake's stone stayed on the line.’ Sam offers you the sponge to keep. ‘This one should be easier to hold.’ You open your pack, and Sam tucks it inside."
+  :use "Beside Tom's starting line, you press the crescent sponge onto the pavement. ‘A crescent! The boat is out for touching the line,’ you announce. Tom laughs. ‘Not again! Lake's stone counted when we changed the line rule. If my boat touches the starting line, it counts as home too.’ You give him the sponge. He holds it up. ‘The judge is out, not the boat.’"
+  :result "Tom decided that a boat touching his starting line would count as home, and received the crescent sponge."
+  :question "What did Tom decide about a boat touching his starting line?"
+  :before "Tom had not decided that a boat touching his starting line would count as home."
+  :after "Tom decided that a boat touching his starting line would count as home."
+  :leave "tom-gill")

@@ -1,0 +1,11 @@
+(relay "primrose-road-crossing" "primrose-ella-webb-gloves"
+  :via "visit-end"
+  :item "the folding parcel cart"
+  :detail "A little wooden cart has two hinged blocks that fold into its bed."
+  :offer "On Primrose Road, Suri holds out a little wooden cart. She folds its two blocks out, rolls it empty across her palm and back, then folds them into the bed and moves it a short distance. ‘The blocks stand for our parcels,’ she says. ‘Arno rolled our cart empty across and back. I checked the parcels during a short move. The empty trip didn't tell us they'd stay put.’ She slips the little cart into your pack, wheels first."
+  :use "Beside Farah and Ella, you roll the folding parcel cart empty across your palm and back. Then you fold in its blocks and move it a short distance. ‘This cart can take your planter home,’ you joke. ‘Really?’ Farah asks. You tell her how Arno rolled the real cart empty across and back, and Suri checked the parcels on a short move. You give Farah the little cart. ‘I'll make an empty trip first, then check a cart with the planter. I'll borrow its tests, not its wheels.’"
+  :result "Farah received the folding parcel cart and chose to test an empty cart before checking a load."
+  :question "What tests did Farah choose for a cart after seeing Suri's folding parcel cart?"
+  :before "Farah had not chosen tests after seeing Suri's folding parcel cart."
+  :after "Farah chose an empty trip first, followed by a separate load check."
+  :leave "farah-bakr")

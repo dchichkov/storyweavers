@@ -1,0 +1,3 @@
+(remember "eastgate-jem-nash" "eastgate-needle-room-thread-drawers-location-marker" "bina-gray"
+  (when-ending "fix-end" "hand-end" "choose-bina" "‘Bina, can a little thread settle this?’ Meg asks. ‘Only the slipping,’ Bina says. ‘Jem needed the frame for a sign, and you taped the chip in place. It held for a fold. If this tag slips away, we can't ask whose it is.’")
+  (when-ending "evidence-end" "board-end" "choose-display" "‘Bina, would a card help?’ Meg asks. ‘If it leaves something out,’ Bina says. ‘The rough side of Jem’s chip fit the gap in the frame, so we could see where it came from. Someone might see this tag and tell us a detail we haven't put on the card.’"))

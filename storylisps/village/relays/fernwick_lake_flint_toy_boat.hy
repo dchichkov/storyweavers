@@ -1,0 +1,11 @@
+(relay "fernwick-lake-flint-toy-boat" "eastgate-meg-gray"
+  :via "fold-end"
+  :item "gray-trim boat on a handle"
+  :detail "A small wooden boat with gray trim turns on a pin fixed to a handle."
+  :offer "On Cress Lane, Lake makes a small wooden boat with gray trim and fixes it to a pin on a handle. Sam turns it and lets go; the trim keeps coming round. ‘Like the first launch,’ they say. ‘My hand was out of the water, but the boat still turned.’ Lake offers you the boat on its handle. You open your pack, and Lake tucks it inside."
+  :use "Beside the folded crossing, you turn the gray-trim boat on a handle and let go. ‘Is the boat turning?’ Meg asks. ‘Only this little one,’ you say. ‘At Cress Lane, Lake let a boat go, and the moving water carried it round.’ Nia says, ‘Then the water in my story can turn too! It can carry flowers round to anyone late, while the boat stays here. Meg, call out for them.’ You give Nia the boat on its handle, and she holds it beside the crossing."
+  :result "Nia chose to let the water in her story carry flowers to late arrivals and received the gray-trim boat on a handle."
+  :question "How did Nia decide to get flowers to late arrivals without moving her boat?"
+  :before "Nia had not decided how to get flowers to late arrivals without moving her boat."
+  :after "Nia decided that the turning water in her story could carry flowers round to late arrivals."
+  :leave "nia-gray")

@@ -1,0 +1,3 @@
+(remember "alderbank-seed-tin" "alderbank-mina-dari-jump-rope" "kit-vale"
+  (when-ending "board-end" "wide-end" "choose-wide" "‘At the seed shop, I moved back and looked along the board,’ Kit says. ‘I could see my boat and Mei's tin separately. I like having room to stand back. Let's make the rope a big oval.’ Salim says, ‘A small show has room for a surprise.’")
+  (when-ending "ledge-end" "coil-end" "choose-coil" "‘A little show could have a good view too,’ Salim says. Kit says, ‘At the ledge shop, Mei and I found a side where we could see the sign and my boat. I still like a big turn, but we could look from the side of the board.’"))

@@ -1,0 +1,11 @@
+(relay "alderbank-morgan-dill-notebook" "gorsewell-21-gorse-way-doormat"
+  :via "guide-end"
+  :item "the thirty stick"
+  :detail "The wooden stick is thirty centimetres long, with a notch twenty centimetres from one end."
+  :offer "Morgan cuts a fresh wooden stick to thirty centimetres, checking it against the ruler on the tray. They mark twenty centimetres from one end and cut a notch there. ‘I nearly ordered a great deal of wood after Ada covered the word on her card,’ they say. Ada laughs. ‘Try this instead.’ Morgan hands you the stick to carry for comparing lengths."
+  :use "Beside Kit’s finished guide, you explain that Morgan made the stick after Ada’s label made a small board seem thirty metres long. ‘Would two sticks fit?’ Kit asks. You lay the stick alongside the strip, with the end twenty centimetres from the notch at five. Its other end reaches thirty five. You move the first end to thirty five; the notch reaches fifty five. ‘One whole stick and twenty more,’ Kit says, taking the stick you offer him."
+  :result "Kit found that the strip measures one thirty stick and another twenty centimetres."
+  :question "What did Kit find the strip measured in thirty stick lengths?"
+  :before "Kit had not compared the strip with the thirty stick."
+  :after "Kit found that the strip measures one whole thirty stick and another twenty centimetres."
+  :leave "kit-hart")

@@ -1,0 +1,11 @@
+(relay "primrose-abel-before-dusk" "primrose-holly-light"
+  :via "finish-screen"
+  :item "the gap rim"
+  :detail "A small wire loop has a gap on one side of its rim."
+  :offer "On Low Meadow, Tari bends a fresh length of wire into a loop, leaving a gap. ‘The wall left the far edge of Abel's pot in shade,’ Tari says. ‘After we moved the table, we had to look again.’ Tari holds up the gap rim. ‘Someone might like another way to play with what is missing.’ You open your pack for it, and Tari slips the loop inside."
+  :use "After Farah reports her check, you show Tariq the gap rim and tell him about the shaded edge of Abel's pot. ‘The screen stopped the direct light, but you could still read,’ Tariq says to Farah. ‘Will the gap still show in the shadow if you turn this edge-on to the sun? I say yes. If I'm wrong, I'll chirp for you.’ You turn it over your palm. Its shadow becomes a solid line. Tariq chirps, then you give him the gap rim."
+  :result "Tariq was wrong about the shadow of the gap rim and gave Farah a chirp."
+  :question "What happened when Tariq said the gap would still show in the shadow, and promised to chirp for Farah if he was wrong?"
+  :before "Tariq had not made the prediction or tried the shadow of the gap rim."
+  :after "The shadow became a solid line, and Tariq gave Farah a chirp."
+  :leave "tariq-bakr")

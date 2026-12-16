@@ -1,0 +1,11 @@
+(relay "coppermead-blank-peg-time" "birchfield-tool-bell-note"
+  :via "finish-direct"
+  :item "the old three cord"
+  :detail "The cord has three close knots and a loose loop at one end."
+  :offer "On Pond Walk, Selma knots a new cord three times. ‘That's the old appointment I couldn't make, not a promise for another hour,’ she says. She leaves a loop for holding it. ‘Someone might mistake an old time for a new one. Take this to show the difference.’ She slips the cord into your pack, leaving the appointment card on the table."
+  :use "On Kite Rise, you show Tess and Noel the old three cord. You explain that Selma made three knots for an appointment she could no longer keep, not for a new time. ‘Our note names a place, but no hour,’ Noel says. ‘Then I’ll keep the loop empty until we agree a time,’ Tess says. ‘A knot can show we have one.’ You give her the cord, and she holds it."
+  :result "Tess decided to keep the loop of the old three cord empty until she and Noel agreed a meeting time."
+  :question "What did Tess decide to do with the loop of the old three cord?"
+  :before "Tess had not decided what to do with the loop of the old three cord."
+  :after "Tess decided to keep the loop empty until she and Noel agreed a meeting time."
+  :leave "tess-lark")

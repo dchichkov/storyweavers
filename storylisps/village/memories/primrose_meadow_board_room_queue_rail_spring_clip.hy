@@ -1,0 +1,3 @@
+(remember "primrose-tariq-rhythm" "primrose-meadow-board-room-queue-rail-spring-clip" "tariq-bakr"
+  (when-ending "finish-gap" "tray-end" "choose-tray" "‘Last time, the cart covered the middle,’ Tariq says. ‘I kept a question mark between the two taps. This time let me hear how the move ends before I guess.’ Sacha asks you, ‘Which place shall we use?’")
+  (when-ending "finish-pair" "pocket-end" "choose-pocket" "‘Tap, pause, tap or three taps: both were possible after the cart covered the middle,’ Tariq says. ‘This time I get to hear the move before I guess.’ Sacha asks you, ‘Which place shall we use?’"))

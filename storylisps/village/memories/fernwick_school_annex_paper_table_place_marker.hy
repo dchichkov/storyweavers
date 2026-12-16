@@ -1,0 +1,3 @@
+(remember "fernwick-school-annex-paper-table" "fernwick-school-annex-paper-table-place-marker" "mara-gill"
+  (when-ending "board-end" "shared-end" "choose-shared" "‘Ivy waited while Hal wrote his word, then made her rubbing,’ Mara says. ‘Even if we start before the others come, we can leave room for their turns.’ She asks Joan, ‘Would you mind if they see a fold when they arrive?’")
+  (when-ending "mara-end" "welcome-end" "choose-welcome" "‘When Hal read an arrow through the back of a card, Ivy started the wrong way before she saw his mistake,’ Mara says. ‘This marker has no words at all. We could write a welcome so nobody has to guess if they can join us.’"))

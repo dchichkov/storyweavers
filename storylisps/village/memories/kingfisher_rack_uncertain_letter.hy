@@ -1,0 +1,3 @@
+(remember "kingfisher-sue-hale" "kingfisher-rack-uncertain-letter" "niall-price"
+  (when-ending "repair-end" "finish-label" "choose-label" "‘When Beni closed the loop, we lost its open bend,’ Niall says. ‘Sue got her bird back on the stand, though. Here we can show the plate without losing what we know: the first letter could be E or F, and the rest is unknown.’")
+  (when-ending "evidence-end" "finish-wait" "choose-wait" "Niall says, ‘Sue kept the bird and wire apart so I could look closer, and I wrote down what I saw. Here, I’d rather keep the plate aside with a note until there’s more evidence; the missing part still leaves both letters possible.’"))

@@ -1,0 +1,3 @@
+(remember "coppermead-ula-dunn-gloves" "coppermead-copper-notice-room" "ula-dunn"
+  (when-ending "ren-end" "tray-end" "choose-tray" "Ula turns to you. ‘Ren helped me when my gloves pressed a wing of a paper bird flat. He supported it without covering it. Would you choose a low stop so the small passengers can see the moon around the stone?’")
+  (when-ending "selma-end" "ledge-end" "choose-ledge" "‘Selma held my gloves clear while we worked on her paper bird; I had pressed a wing flat with them,’ Ula says. ‘I don't want Pip's ticket bent by people passing the door. Would the stop by the window keep it clear? What do you think?’"))

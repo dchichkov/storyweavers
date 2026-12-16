@@ -1,0 +1,3 @@
+(remember "maplefold-tape" "maplefold-measure-rail-consent" "ray-soto"
+  (when-ending "short-finished" "finish-private" "choose-private" "‘I flattened a curl before Tom cut Mina’s short handle,’ Ray says. ‘A check can make a difference, but I don’t need to see your length to help, Ron. I can match the blue while Tom handles the length.’")
+  (when-ending "long-finished" "finish-share" "choose-share" "‘The last bit of Mina’s shoulder strap was needed at the end, not spare,’ Ray says. ‘I’d like to check whether this practice strip reaches the full order length too, Ron. May Tom open the order here so I can check?’"))

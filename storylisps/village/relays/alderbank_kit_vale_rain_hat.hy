@@ -1,0 +1,11 @@
+(relay "alderbank-kit-vale-rain-hat" "gorsewell-lou-hart-pocket-tin"
+  :via "hand-end"
+  :item "the cloth curb"
+  :detail "A soft cloth curb has a folded corner caught under a stitched edge, with a gap at one side."
+  :offer "On Wren Lane, Nora stitches a folded corner under the edge of a new cloth curb. ‘I thought a tap would free Kit's drawing,’ she says. ‘Instead it slipped, and he found the gap afterward.’ She points to a gap at the side of the stitched edge. ‘This corner can be caught and freed again. Someone might enjoy trying it.’ Nora offers you the little curb, and Kit slips it into your pack."
+  :use "Dev holds the folded card against his coat. Kit Hart asks, ‘Can we play a game before you go?’ You set the cloth curb on your palm and explain how Kit Vale found a gap after his drawing slipped. Dev tries to pull the corner up, but it stays caught. You slide it sideways through the gap. ‘I'll bring it back tomorrow,’ Dev says. ‘We can take turns freeing the corner.’ You give him the cloth curb, and he holds it beside the card."
+  :result "Dev took the cloth curb and promised Kit Hart a game tomorrow."
+  :question "What game did Dev promise Kit Hart after trying the cloth curb?"
+  :before "Dev had not promised Kit Hart a game with the cloth curb."
+  :after "Dev promised to bring the cloth curb back for a game tomorrow."
+  :leave "dev-patel")

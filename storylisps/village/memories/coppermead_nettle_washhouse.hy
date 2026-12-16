@@ -1,0 +1,3 @@
+(remember "coppermead-rice-scoop" "coppermead-nettle-washhouse" "safa-ames"
+  (when-ending "dry-end" "map-end" "choose-map" "‘The first paper showed a damp mark. Zaki wiped the scoop and checked it on fresh paper. There was no wet mark, so he used it for Rice’s seed,’ Safa says. ‘I want to check the new line too, so people can find the yard without ending up in the house first.’")
+  (when-ending "spare-end" "game-end" "choose-game" "‘Zaki used a dry spoon while Rice’s scoop waited for another check. I’m still waiting to see that check,’ Safa says. ‘Here we can keep the wrong turn and find a way out, so the player doesn’t have to stay stuck.’"))

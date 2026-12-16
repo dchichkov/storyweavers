@@ -1,0 +1,3 @@
+(remember "hazelcross-lena-vega-gloves" "hazelcross-santi-seed-choice" "santi-vega"
+  (when-ending "in-end" "finish-plant" "choose-plant" "‘You chose line in, then you marked my point and I won the extra round,’ Santi tells Inez. ‘I liked taking that turn. Maybe I can try the seed in the soil today too.’ ‘I can help with the soil,’ Lena says.")
+  (when-ending "retry-end" "finish-save" "choose-save" "After my new throw missed, Ruth won and I asked for a point,’ Santi tells Inez. ‘Lena said in the next game. I like having that to look forward to. I could keep the seed for another day too.’ ‘I can help you fold the packet,’ says Lena."))

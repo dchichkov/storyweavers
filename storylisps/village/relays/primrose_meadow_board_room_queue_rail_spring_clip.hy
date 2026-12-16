@@ -1,0 +1,11 @@
+(relay "primrose-meadow-board-room-queue-rail-spring-clip" "primrose-pot-choice"
+  :via "finish-plant"
+  :item "the rustle loop"
+  :detail "A fabric loop has a loose flap that rustles when pulled, while the loop grips without a click."
+  :offer "On Low Meadow, Farah sews a new fabric loop with a loose flap. She slips it around her sleeve and pulls the flap; it rustles, but the loop makes no click. ‘I thought the clip had missed, but it held. Let someone else have a guess!’ Sacha says. Farah hands you the loop, and you tuck it into your pack."
+  :use "Beside Blythe and her planted pot, you slip the rustle loop around your sleeve and pull its flap. ‘It slipped?’ Abel guesses. You tell him about your own wrong prediction at the clip game, then tug the loop gently to show that it holds. ‘I heard the flap, not the grip,’ he says. ‘I’ll let the next visitor guess whether it holds before they check the grip.’ You slip off the loop and give it to Abel. He takes it."
+  :result "Abel decided to use the rustle loop for a listening guess with his next visitor."
+  :question "What did Abel decide to use for a listening guess with his next visitor?"
+  :before "Abel had not decided to use the rustle loop for a listening guess."
+  :after "Abel decided to use the rustle loop for a listening guess before his next visitor checks its grip."
+  :leave "abel-nunn")

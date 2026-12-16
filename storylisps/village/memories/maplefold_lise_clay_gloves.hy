@@ -1,0 +1,3 @@
+(remember "maplefold-step-jar" "maplefold-lise-clay-gloves" "rin-dan"
+  (when-ending "finish-lid" "award-end" "choose-award" "Rin says, ‘At the grocer, Tom tried both ways on a practice jar, then opened his own by turning the lid. That was enough trying for me today. Can we settle this throw without another one?’")
+  (when-ending "finish-base" "replay-end" "choose-replay" "‘But another throw could land on the edge too,’ Sid says. ‘It could,’ says Rin. ‘At the grocer, Tom turned a practice jar body and it opened, but we still had to see if his own would open. I can wait for another try here too.’"))

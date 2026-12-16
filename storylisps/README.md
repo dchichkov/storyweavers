@@ -191,6 +191,12 @@ on warm Puddles calls and 2,475 on warm Pirates calls.
 
 ## Village adventures
 
+For a continuous walk through the 1,728 published stories, run
+`hy -m storylisps.village.edition --sample --prose`. Stop with Ctrl-C or add a
+count after `--sample`. [Read the six-story pilot](../research/storylisps_production/relay-walk.txt)
+or see the [connection master plan](village/CONNECTIONS.md) and [API workflow](village/RELAYS.md). For memories across circuits
+and an optional save file, try [persistent sampling](village/README.md#persistent-sampling).
+
 The village's playable checks use the Adventure runtime and sampler. The Hy
 fact modules supply streets, people, and starting conditions. Each registered
 check adds an episode with goals, actions, dialogue, and state-based answers.

@@ -1,0 +1,3 @@
+(remember "birchfield-wiggle-hay-bowl" "birchfield-wiggle-shade" "mae-cole"
+  (when-ending "collar-end" "finish-screen" "choose-screen" "‘You showed me how you changed the fold after your paper fell,’ Mae says. ‘The screen stood in its test, but I want to check its footing beside the mat too. We must keep the route clear.’")
+  (when-ending "mat-end" "finish-move" "choose-move" "‘My first paper fold fell, but the flat flower worked,’ Erin says. ‘The screen stood in its test,’ Mae says, ‘but I don't want it falling by the mat. The corner is shaded already. If the bowl goes there, I'll need a note at the usual place.’"))

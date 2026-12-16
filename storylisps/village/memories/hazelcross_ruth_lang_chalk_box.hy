@@ -1,0 +1,3 @@
+(remember "hazelcross-shop-claim" "hazelcross-ruth-lang-chalk-box" "huw-lang"
+  (when-ending "collect-end" "turn-end" "choose-turns" "‘If we take turns, do we have to say whose turn?’ Ruth asks. ‘I’d rather,’ Huw says. ‘At Rosa’s I held the shop token while she checked my name, then gave it back. We could say who holds the paper next, so nobody misses a turn.’")
+  (when-ending "wait-end" "cradle-end" "choose-cradle" "‘One fold will catch it,’ Ruth says. ‘Will it?’ Huw says. ‘At Rosa’s I moved the practice part to show how it moved, while my order stayed in its box. This box has already slid, so let’s see if the card holds it before you draw.’"))

@@ -1,0 +1,3 @@
+(remember "alderbank-mill-bakehouse-kit-order-paddle" "alderbank-pebble-brush" "mara-venn"
+  (when-ending "rack-end" "brush-end" "choose-brush" "‘I could have lost words at the bakehouse if the damp order had rubbed against something,’ Mara says. ‘You clipped it by a dry corner instead. Your note is why we think the brush came first, Salim. I’d like Elin to keep that part.’ Salim says, ‘And Pebble?’ ‘Pebble can wait.’")
+  (when-ending "flat-end" "cat-end" "choose-cat" "‘You cleared the dry sample from the tray so I could read the order at the bakehouse,’ Mara says. ‘Salim was ready to blame the air for all of it until we tried those pieces.’ ‘I was,’ Salim says. ‘And we don’t know what moved the brush,’ Mara says. ‘We do know where Pebble was.’"))

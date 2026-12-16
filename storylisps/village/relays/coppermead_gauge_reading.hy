@@ -1,0 +1,11 @@
+(relay "coppermead-gauge-reading" "hazelcross-trough"
+  :via "add-finished"
+  :item "the two-water cord"
+  :detail "A knot joins the blue and brown halves of a cord."
+  :offer "Back on Bell Green, you remember Selma asking Lew, ‘When did you see it, and where?’ At ten on 12 May, the water met the lower line; that one look did not show a rise or a fall. ‘I might forget the difference,’ you say. You knot fresh blue and brown thread into a cord as a reminder. Its loose ends try to escape your pack, but you tuck them in after the knot."
+  :use "‘The water went up,’ Aki says. ‘The water in the cup went down,’ Hana says. You tell them about the Water Gauge: at ten on 12 May the water met the lower line, but one look could not show a rise or fall. You loop the two-water cord over a finger and pull its blue end down, raising the brown end. ‘I’ll name the cup when I tell the story,’ Hana says. You give her the cord; she holds it beside her card."
+  :result "Hana received the two-water cord and decided to name the cup when telling the story of the test."
+  :question "What did Hana decide to name when telling the story of the water test?"
+  :before "Hana had not decided to name the cup when telling the story of the test."
+  :after "Hana decided to name the cup when telling the story of the test."
+  :leave "hana-kish")

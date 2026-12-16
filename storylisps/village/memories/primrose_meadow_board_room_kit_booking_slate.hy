@@ -1,0 +1,3 @@
+(remember "primrose-holly-seed-cup" "primrose-meadow-board-room-kit-booking-slate" "tariq-bakr"
+  (when-ending "ledge-end" "shape-end" "choose-shape" "‘Farah left the cup near Holly and my paper below,’ Tariq says. ‘Holly may still go back to the paper, so I keep thinking about the space between them. Could we make a shape with a space between the counters too? What do you think?’")
+  (when-ending "strip-end" "count-end" "choose-count" "Tariq laughs. ‘Farah took my paper game out, and Holly went down to the seed. I thought it would miss my game more than that! I still want another game, though. Could we count the moves aloud so nobody misses a turn?’"))

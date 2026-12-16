@@ -1,0 +1,3 @@
+(remember "maplefold-31-red-sill" "maplefold-ron-ford-pencil" "ron-ford"
+  (when-ending "boat-end" "return-end" "return-choice" "‘Tom rubbed a damp mark on Nell's boat and tore a corner,’ Ron says. ‘Nell folded a sail away from the tear and left the corner alone. Erin, your arrow could help here without another line, and I'd have time for my note.’")
+  (when-ending "shop-end" "extend-end" "extend-choice" "‘Nell asked Tom for a song at her shop,’ Ron says. ‘He gave her two notes and I added a third. Erin, if you need more time with the pencil, I won't ask for a song. We can agree when it comes back.’"))

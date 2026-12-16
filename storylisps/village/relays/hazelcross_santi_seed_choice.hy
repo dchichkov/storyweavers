@@ -1,0 +1,11 @@
+(relay "hazelcross-santi-seed-choice" "maplefold-ray-soto-pencil"
+  :via "sleeve-end"
+  :item "the in-and-keep loops"
+  :detail "Two joined yarn loops have one knot on one loop and two knots on the other."
+  :offer "Back on Hazel Crescent, you think of Santi pointing to the pot and saying ‘In,’ then pointing to his packet and saying ‘Keep.’ Inez waited until he moved the seed to write the plan card. From a spare length of your own yarn, you make two joined loops, with one knot for ‘In’ and two for ‘Keep.’ You slip them into your pack."
+  :use "You show Moss the loops and quietly explain that Santi said ‘In’ for the pot and ‘Keep’ for his packet. One knot means ‘In’ and two mean ‘Keep.’ Moss asks Ray to close his eyes and choose a loop. ‘I’ll tell you its word.’ You hold the loops where Moss can see, and Ray chooses the two-knot loop. ‘Keep,’ Moss says. ‘How did you know the word?’ Ray asks. Moss shows him the knots, laughing. You give Moss the loops, and they hold them up for another try."
+  :result "Moss used the knots to name Ray's hidden choice and received the in-and-keep loops."
+  :question "How did Moss name Ray's hidden choice?"
+  :before "Moss had not used the loops to name Ray's hidden choice."
+  :after "Moss saw Ray choose the two-knot loop and said ‘Keep,’ the word for two knots."
+  :leave "moss-dan")

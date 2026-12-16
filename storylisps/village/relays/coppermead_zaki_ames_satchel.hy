@@ -1,0 +1,11 @@
+(relay "coppermead-zaki-ames-satchel" "hazelcross-oded-lowe-gloves"
+  :via "deniz-end"
+  :item "ticket-fall ribbon"
+  :detail "A blue ribbon is fixed to a thin wooden tab."
+  :offer "On Pond Walk, Zaki fixes a new blue ribbon to a thin wooden tab and rests it on his palm. Safa gives it a puff; the tab falls and the ribbon folds after it. ‘I thought the ticket fell because it was thin,’ she says. ‘The air helped too.’ Zaki offers you the little thing. ‘Someone else might see a different part of the fall.’ Safa tucks it into your pack."
+  :use "After Oded's wave sound, you balance the ticket-fall ribbon on your palm and puff it over. You explain how Safa noticed the thin ticket and then the air that tipped it. ‘I remember the gloves folding,’ Oded says. ‘I remembered the slide,’ Deniz says. ‘I thought that was the whole fall.’ They ask to keep the ribbon so they can show both parts next time. You give it to Deniz, who folds it into their hand."
+  :result "Oded and Deniz remembered different parts of the gloves' fall, and Deniz received the ticket-fall ribbon."
+  :question "What different parts of the gloves' fall did Oded and Deniz remember?"
+  :before "They had not compared which parts of the fall they remembered."
+  :after "Oded remembered the gloves folding, while Deniz remembered them sliding."
+  :leave "deniz-lowe")

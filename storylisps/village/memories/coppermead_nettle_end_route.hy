@@ -1,0 +1,3 @@
+(remember "coppermead-jay-north-pocket-tin" "coppermead-nettle-end-route" "jay-north"
+  (when-ending "board-end" "wait-home" "wait-home" "‘Does a safe test mean I have to go today?’ Jay asks. ‘When my tin fell through my torn pocket, I put it on the padded board. Mika agreed to wait for the surprise while I had mending to do. Maybe my friend can wait to see the plant, too. Ren, could we go back with it?’")
+  (when-ending "hand-end" "deliver-pot" "deliver-pot" "‘Zaki lent a cloth when my tin fell through my torn pocket,’ Jay says. ‘I could wrap and lift the tin without putting it back in that pocket. Your strap helps with the box, Ren. Could we take it off together after I lift the plant out?’"))

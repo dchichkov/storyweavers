@@ -1,0 +1,3 @@
+(remember "primrose-farah-bakr-pocket-ruler" "primrose-tariq-bakr-puzzle-book" "tariq-bakr"
+  (when-ending "finish-island" "open-end" "choose-open" "‘When Farah asked whether a smaller sea would leave room for a boat, I had an answer at once: a smaller boat,’ Tariq says. ‘I like the clue and the answer together, too. Arno can see both and still work it out.’")
+  (when-ending "finish-hat" "fold-end" "choose-fold" "Tariq laughs. ‘Farah offered me an imaginary measuring tape when the captain needed a larger head for his hat. I liked how her surprise kept the joke going. A fold could give Arno a surprise too, even if he can see the book.’"))

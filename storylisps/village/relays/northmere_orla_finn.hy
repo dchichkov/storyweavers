@@ -1,0 +1,11 @@
+(relay "northmere-orla-finn" "northmere-dock-leaf-food-store-stock-check-location-marker"
+  :via "chart-end"
+  :item "the stick goose"
+  :detail "A small cloth goose with a round body and long neck is fixed to a short stick."
+  :offer "Asha cuts a goose from fresh cloth and fixes it to a short stick. ‘Bryn nearly stopped the boat story before the bridge,’ she says. ‘Would you carry this? Perhaps it can catch someone else ending too soon.’ ‘Yes, please,’ you say. Asha tucks the stick goose into your pack, neck first."
+  :use "Orla still holds the corner of the chart as you lift the stick goose between Asha and the line. ‘Has the line ended at the goose?’ Asha asks. ‘It's only hiding,’ you say. ‘Then my rule is: honk at the goose and keep going to the end you chose.’ Asha gives a honk and follows the line from the store end to the street end. You give her the goose; she takes its stick, grinning."
+  :result "Asha made a goose rule for following the chart and received the stick goose."
+  :question "What rule did Asha make for following the chart with the goose?"
+  :before "Asha had not made a rule for following the chart with the goose."
+  :after "Asha's rule was to honk at the goose and keep going to the chosen end."
+  :leave "asha-finn")

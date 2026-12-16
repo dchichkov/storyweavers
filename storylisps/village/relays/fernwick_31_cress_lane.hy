@@ -1,0 +1,11 @@
+(relay "fernwick-31-cress-lane" "dovecote-nell-stems"
+  :via "tall-end"
+  :item "the little cart and patch"
+  :detail "A broad wooden cart and a small white patch stand fixed to a little wooden base."
+  :offer "Joan fixes a small white wooden patch behind a broad wooden cart on a little base. From one side the cart hides the patch; from the other, the white shows. ‘Ava found that the real cart hid the low card, even though the card was white,’ Joan says. ‘Perhaps someone else would like to try the view.’ She slips the little cart and patch into your pack."
+  :use "At Stone Arch Florist, you turn the little cart and patch so its broad side hides the white. ‘Has it fallen off?’ Jo asks. You turn it back to show the patch, then hold the cart between Jo and the flowers so it hides the lower flower but not the higher one. Jo shifts position and finds both. ‘Let's play that again without moving the flowers,’ Jo says, taking the model from you."
+  :result "Jo chose a find-both game and received the little cart and patch."
+  :question "What game did Jo choose after trying the little cart and patch?"
+  :before "Jo had not chosen a game with the little cart and patch."
+  :after "Jo chose to find both flowers by shifting position after the little cart hid the lower one."
+  :leave "jo-reed")

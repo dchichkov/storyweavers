@@ -1,0 +1,3 @@
+(remember "maplefold-red-sill-grocer-fruit-shelf-stock-slip" "maplefold-21-maple-drive-doormat" "moss-dan"
+  (when-ending "hand-end" "card-end" "choose-return" "Tom says, ‘Moss let me use the stock slip for my button count. Could we use the card instead, Ray?’ Moss says, ‘I need the board for my seed trays, but will the card hold the curve?’ ‘It might, if we keep the middle flat,’ Tom says.")
+  (when-ending "tray-end" "board-end" "choose-renew" "Moss says, ‘At the grocer's, I agreed to leave the stock slip on the tray for the moment. I still need to put it away, so there might be time for your line before I need the board for my seed trays. How long would it take, Ray?’"))

@@ -1,0 +1,3 @@
+(remember "northmere-basin-sports-hut-short-mat-location-marker" "northmere-medal-team" "celia-cruz"
+  (when-ending "old-end" "finish-hook" "choose-hook" "Celia keeps her hands clear of the card. ‘Gita tapped her square straight off the board. We tried a middle stop instead, and each took a turn. Bea, your card makes both turns clear to anyone reading it here, without naming a winner.’")
+  (when-ending "new-end" "finish-flat" "choose-flat" "‘Gita and I made a waiting game after her square went off the board,’ Celia says. ‘You put the square on the tray so it could wait, not be lost. Luka, keeping the card flat for now doesn't stop Bea telling people about your round.’"))

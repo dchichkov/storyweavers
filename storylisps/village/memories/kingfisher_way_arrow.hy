@@ -1,0 +1,3 @@
+(remember "kingfisher-salma-saab-key-ring" "kingfisher-way-arrow" "fia-saab"
+  (when-ending "meet-end" "finish-way" "choose-way" "‘Salma came to my picture on the trestle on Kingfisher Way,’ Fia says. ‘She could see the birds there. But someone starting on Cross Piece would have to reach this end before they could read a board left here.’")
+  (when-ending "carry-end" "finish-cross" "choose-cross" "‘Beni and I carried my picture to Salma,’ Fia says. ‘My hand smeared a wing, and I had that wing to paint again. This board isn't wet, but carrying it still takes time.’ Sue says, ‘The board could stay here, if this is the end we need.’"))

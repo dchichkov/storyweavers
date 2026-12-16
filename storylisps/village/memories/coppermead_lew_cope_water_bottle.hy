@@ -1,0 +1,3 @@
+(remember "coppermead-bench-brush-witness" "coppermead-lew-cope-water-bottle" "selma-kaur"
+  (when-ending "finish-seen" "old-end" "choose-old" "‘Ren let me see his mark before Ula cleared it: two short lines meeting at a corner,’ Selma says. ‘I don't want to mix that up with these bars. Can we give the old turn a chance so I can work out what these ones mean?’")
+  (when-ending "finish-wait" "new-end" "choose-new" "‘Ren kept his mark covered for another witness, so I couldn't say what shape it was,’ Selma says. ‘I still can't tell you the old middle, Lew. If we guess, we might call it the old turn when it isn't. What if we try your idea instead?’"))

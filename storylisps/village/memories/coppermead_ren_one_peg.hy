@@ -1,0 +1,3 @@
+(remember "coppermead-29-copper-way-doormat" "coppermead-ren-one-peg" "jay-north"
+  (when-ending "roof-end" "chalk-now" "chalk-now" "‘Mika wanted to see the ending after Ren blew the paper boot off the board,’ Jay says. ‘I want them to see this game too. Mika can take the short turn and I’ll take the long one. We’ll stop whenever someone needs the path.’")
+  (when-ending "water-end" "wait-for-return" "wait-for-return" "Jay taps ASK AFTER CHECK. ‘Ren meant to make the paper boot fly, but it fell off the board. Mika thought it had gone under it. Mika found it, but I won’t count on the hoop coming back ready to use. I’ll wait for Ren to check it, then ask.’"))

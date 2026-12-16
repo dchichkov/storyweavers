@@ -1,0 +1,4 @@
+(remember "coppermead-the-eighth-sock" "coppermead-rail-edge" "mika-north"
+  (when-ending "return-sock" "wait-end" "wait-choice" "‘The sock I found behind the shelf tray was easy to miss. I put it back, but I don't want your cloth out of sight too, Jay,’ Mika says. ‘I can help you leave it flat until another check.’")
+  (when-ending "match-sock" "fold-end" "fold-choice" "Mika says, ‘I found the sock behind the shelf tray and returned it to Ren after the pair check. Jay, if you want to try the fold, I can put it in the clip. The catch tray can keep your cloth in sight if it slips again.’")
+  (when-ending "hold-sock" "wait-end" "wait-choice" "‘I kept the sock I found behind the shelf tray apart for another check,’ Mika says. ‘Jay, I don't want your cloth out of sight like that sock. I can help you leave it flat until you're ready to check again.’"))

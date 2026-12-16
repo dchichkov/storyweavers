@@ -1,0 +1,3 @@
+(remember "birchfield-danny-bell-notebook" "birchfield-birch-walk-message" "danny-bell"
+  (when-ending "release-end" "finish-carry" "choose-carry" "‘When I lifted my notebook, the paper end came back to the near mark,’ Danny says. ‘I was wrong about it staying there before. Iona, I won't guess where your friend is or leave the note with someone else. If I can't find them, I'll bring it back. Shall I go?’")
+  (when-ending "flat-end" "finish-wait" "choose-wait" "‘I thought the folded end would stay put, but it moved out. The flat strip stayed at the mark,’ Danny says. ‘Iona, you know your friend, and I don't want to hand the note to the wrong person. Would you rather go and look while I wait here with it closed?’"))

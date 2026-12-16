@@ -1,0 +1,3 @@
+(remember "hazelcross-rosa-dale-pocket-tin" "hazelcross-clock-lane-fitting-shop-grip-stand-location-marker" "femi-blake"
+  (when-ending "old-end" "paper-end" "choose-paper" "Rosa asks, ‘Femi, why try the paper?’ Femi says, ‘I guessed stop, but Inez knew it wasn't right. Rosa's scrap gave us pass. I'd rather see whether the marker shows against the pale paper than guess again, if Rimmer will move. What do you think?’")
+  (when-ending "new-end" "board-end" "choose-board" "‘Inez said no to my race,’ Femi says, ‘and the turns worked: red stayed and blue went home. Rimmer chose the paper, so I'd rather leave Rimmer there and try my board. What do you think?’"))

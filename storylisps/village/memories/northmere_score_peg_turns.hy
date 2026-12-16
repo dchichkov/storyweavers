@@ -1,0 +1,3 @@
+(remember "northmere-pavel-cruz-notebook" "northmere-score-peg-turns" "bea-cruz"
+  (when-ending "gate-end" "finish-play" "choose-play" "‘When Bryn asked what I’d plant beside the big seed, I chose a smaller one to be its friend,’ Bea says. ‘But you don’t have to throw just to be a friend to me, Luka. Does the distance feel all right?’")
+  (when-ending "ground-end" "finish-stop" "choose-stop" "‘Bryn accepted the big seed I gave them in a paper garden, and I chose a tiny plant for myself,’ Bea says. ‘I liked that we could each have something different. I liked your catch, Luka. You don’t have to throw just because I did.’"))

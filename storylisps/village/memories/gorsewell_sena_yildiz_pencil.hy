@@ -1,0 +1,3 @@
+(remember "gorsewell-sena-call" "gorsewell-sena-yildiz-pencil" "sena-yildiz"
+  (when-ending "solo-end" "screen-end" "choose-screen" "Sena says, ‘I drew Ott’s cue with this pencil and kept it. He called both taps and gave the stop himself. If you borrow the pencil now, Meera won’t be able to follow its middle on the tray. Would you rather move the card?’")
+  (when-ending "pair-end" "loan-end" "choose-loan" "‘Ott chose to share the call: he called the taps and I gave the stop,’ Sena says. ‘I don’t want to choose your part for you, either. Would you like to borrow my pencil and try it with your hands while Meera watches?’"))

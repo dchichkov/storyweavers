@@ -1,0 +1,3 @@
+(remember "primrose-rose-bend-milk-kiosk-kit-change-dish" "primrose-rose-bend-milk-kiosk-change-slot-location-marker" "farah-bakr"
+  (when-ending "card-end" "mat-finish" "choose-mat" "‘When Tari pointed and waited, I could say bend without a clink over it,’ Farah says. ‘If Bun bumps the stand again, I don't want another clatter over my words. Moving the mat to the patch would leave room by the stand and keep the marker in view.’")
+  (when-ending "soft-end" "rail-finish" "choose-rail" "‘The soft tap gave me room to say bend after the clink covered it,’ Farah says. ‘If Bun pushes the stand again, I don't want the marker falling and making another sound over my words. We could clear my card and let Tari shift the marker to the rail.’"))

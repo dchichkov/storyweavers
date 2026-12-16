@@ -1,0 +1,3 @@
+(remember "fernwick-project-units" "fernwick-dry-marker-smudge" "hal-amin"
+  (when-ending "finish-shelf" "finish-wipe" "choose-wipe" "Hal says, ‘When I put all four project holders back on the staff shelf, Lena couldn't go inside to see them. I had to tell her where they were. Mara can't watch this either, Ivy, so if you try the wipe, let's check the result before we tell her.’")
+  (when-ending "finish-loan" "finish-wait" "choose-wait" "‘Lena still has the two-piece project on loan,’ Hal says. ‘She'll bring it back to me after her lesson. If you leave the smudge, Ivy, that's another thing for me to keep track of. We'll tell Mara it's still there, and I'll handle it later.’"))

@@ -1,0 +1,3 @@
+(remember "northmere-celia" "northmere-celia-route-two-faces" "celia-cruz"
+  (when-ending "now-finished" "finish-copy" "choose-copy" "Celia says to Bea, ‘When you pointed to the wrong branch, reading the street name helped you find the right one. If you read Pavel a copy, he can hear which join we checked and what each of us saw.’ Bea says, ‘Could my copy give me the words for each view and the join?’")
+  (when-ending "later-finished" "finish-walk" "choose-walk" "Celia says to Bea, ‘We set four for your turn lesson, and we haven't tried it yet. I could show Pavel my notes at the join, but I don't want the walk to make us miss your lesson.’ Bea says, ‘Can we keep four in mind?’"))

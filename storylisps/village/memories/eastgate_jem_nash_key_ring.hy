@@ -1,0 +1,3 @@
+(remember "eastgate-needle-room-thread-drawers-location-marker" "eastgate-jem-nash-key-ring" "bina-gray"
+  (when-ending "hand-end" "drawing-end" "choose-drawing" "‘I wonder if anyone will ask about the tag. Meg gave me her thread so I could keep it, but I still can't call it mine,’ Bina says to the hedge. Ned whispers, ‘A drawing inside her loop would be something she can call hers. Which plan?’")
+  (when-ending "board-end" "peg-end" "choose-peg" "‘I wonder if anyone has described the tag yet. I chose to leave it on the board, but I still hope it's mine,’ Bina says to the hedge. Jem whispers, ‘She wants a description before anyone claims it. Will she look as carefully at my ring? Which plan?’"))

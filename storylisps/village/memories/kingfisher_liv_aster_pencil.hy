@@ -1,0 +1,3 @@
+(remember "kingfisher-bob-invitation" "kingfisher-liv-aster-pencil" "mo-aster"
+  (when-ending "finish-story" "flag-end" "choose-flag" "‘My first invitation made Vik think Bob would speak,’ Mo says. ‘Liv and I told him the story instead. I don't want a mark on the strip to give the wrong idea either. If it's a flag, could we make it clear from both sides?’")
+  (when-ending "finish-picture" "book-end" "choose-book" "Mo says, ‘Liv showed Vik her picture of Bob, and I told him it showed her hen. This time I'd like a mark that tells me where my place is without anyone having to explain it. Would a bookmark do that?’"))

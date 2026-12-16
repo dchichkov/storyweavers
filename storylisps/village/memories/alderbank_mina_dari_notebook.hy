@@ -1,0 +1,3 @@
+(remember "alderbank-six-alder-close-doormat" "alderbank-mina-dari-notebook" "mina-dari"
+  (when-ending "picture-finish" "notebook-end" "choose-notebook" "‘Nora left room beside the figures for whoever came next,’ Mina says. ‘You held the sheet while she and I drew, and she wanted to show it herself. A clean page could save you another walk. I'll choose the space if you want it.’")
+  (when-ending "sign-finish" "sheet-end" "choose-sheet" "‘The first time we folded that arrow, the point bent sideways,’ Mina says. ‘I opened the fold and lined up the edges, and Nora told us which way it should face. I'd rather you see the bed again than give Salim a turn I've guessed at.’"))

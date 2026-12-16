@@ -1,0 +1,11 @@
+(relay "maplefold-21-maple-drive" "fernwick-25-school-brae-doormat"
+  :via "game-end"
+  :item "the curve-and-mark box"
+  :detail "A small wooden box has a curved groove with a short notch at its end beneath a hinged lid."
+  :offer "Tom Soto opens a new little wooden box. Inside, a groove curves toward a short notch. ‘Like the line on my pattern and the mark I added,’ he says. Mina traces it with a finger. ‘Someone could feel the turn without seeing it.’ Tom offers you the box for a game. As you thank him, Mina closes the lid and slips it into your pack."
+  :use "Mara starts another round. You open the box where only Beth can see and guide her finger along the groove and notch. ‘Tom Soto's pattern had a curve and a short mark,’ you whisper. ‘A broad curve and a tiny step will surprise Mara when she gets back,’ Beth says. You close the lid and give Beth the box. When Mara comes back, Beth makes a broad turn and takes a tiny step. ‘I thought my turn was big!’ Mara laughs."
+  :result "Beth surprised Mara with a curved turn and a tiny step, and received the curve-and-mark box."
+  :question "What surprise did Beth give Mara after her return?"
+  :before "Beth had not given Mara a surprise after her return."
+  :after "Beth made a broad curve and a tiny step after Mara's return."
+  :leave "beth-knox")

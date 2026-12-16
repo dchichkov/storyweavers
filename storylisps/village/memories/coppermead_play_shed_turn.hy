@@ -1,0 +1,3 @@
+(remember "coppermead-lew-pace" "coppermead-play-shed-turn" "lew-cope"
+  (when-ending "mira-end" "chalk-game" "chalk-game" "Lew tells Ren, ‘Mira read the story line herself. June asked if she wanted another line, and Mira said not yet. I waited for her to finish. Could we keep that choice in our game?’ Ren says, ‘Let’s use your chalk line. We can each choose where to stop.’")
+  (when-ending "lew-end" "shared-game" "shared-game" "‘Mira asked me to read when she was ready, then said the round could stop,’ Lew tells Ren. ‘I followed her choice. I don’t want to choose where your turn ends either.’ Ren says, ‘Let’s use your chalk line beside the hoop. We’ll each choose where to stop.’"))

@@ -1,0 +1,3 @@
+(remember "northmere-basin-edge-locker-catch-tray-sorting-scoop" "northmere-kim-gap" "kim-ross"
+  (when-ending "mat-end" "close-finished" "close-choice" "‘I thought the scoop would be the interesting thing, but Roar chose the circle and sniffed it again on the mat,’ Kim says. ‘I’d rather ask than guess again. Aled, which card should come first?’ Gita says, ‘Mine needs more room.’")
+  (when-ending "board-end" "wide-finished" "wide-choice" "Kim holds their hands apart. ‘On the board, I would have put the scoop too close without the guide. I don’t want to set this gap too close for the card we choose. Gita, which use comes first? Aled’s single card may need the strip if we go wide.’"))

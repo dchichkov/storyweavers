@@ -1,0 +1,3 @@
+(remember "birchfield-noel-kim" "birchfield-shelter-apology" "noel-kim"
+  (when-ending "flat-end" "noel-end" "noel-choice" "‘Not just the sorry,’ Noel says. ‘Ari opened the fold to show me the arrow, then shut it again. If I carry only one line, Tess won't hear the question. Naji, I'd need both.’")
+  (when-ending "turn-end" "naji-end" "naji-choice" "‘The rain may take a while,’ Anwar says. ‘It may,’ Noel says. ‘Ari checked the blank back after I turned the picture out. I had been wrong about the arrow being on that side. I could get your words wrong too, Naji. If you want to speak to Tess yourself, I'll wait with you.’"))

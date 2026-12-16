@@ -1,0 +1,4 @@
+(remember "fernwick-kiosk-reading-time" "fernwick-print-transfer" "ewan-knox"
+  (when-ending "use-short" "finish-transfer" "choose-transfer" "‘At the kiosk I asked why service was pausing, and Ava pointed me to the separate explanation,’ Ewan says. ‘The short notice alone didn’t tell me. This arrow alone can’t show me what happens when the ink meets another sheet, either. It may get lighter, though.’")
+  (when-ending "use-long" "finish-dry" "choose-dry" "‘I needed two turns at the kiosk to finish the full notice and see the reason and return message together,’ Ewan says. ‘I want time to see this arrow clearly too. If ink moves, waiting won’t put it back.’")
+  (when-ending "ask-direct" "finish-transfer" "choose-transfer" "‘Ava answered me directly at the kiosk when I asked why service would pause,’ Ewan says. ‘She gave me the reason and return message. Miles, can we use your wet print for one transfer? I know the original may get lighter.’"))

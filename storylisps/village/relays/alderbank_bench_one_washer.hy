@@ -1,0 +1,11 @@
+(relay "alderbank-bench-one-washer" "primrose-dust-picture"
+  :via "finish-copy"
+  :item "the wooden tapper"
+  :detail "A short wooden stick has a knot at one end and a smooth end."
+  :offer "Back on Brook Turn, you think of Rafi, who heard two taps and predicted two washers. Jules found one on the bench; Elin found no second in the pan. You snap a short stick from a fallen twig, leaving a knot at one end. Two taps on your palm remind you that a sound is not a count. You put the wooden tapper in your pack."
+  :use "You tell Blythe that Rafi heard two taps and guessed two washers, but the bench and pan check found only one. You tap the smooth end of the wooden tapper twice, then each end once. Blythe listens. ‘Rafi could not count from taps, and I cannot tell which ends you used. I’ll tell Abel whether the flower is visible and whether the picture is free before he returns it.’ You give her the tapper, and she holds it."
+  :result "Blythe chose to state both picture conditions in words and received the wooden tapper."
+  :question "What did Blythe decide to say before any return of her picture?"
+  :before "Blythe had not decided to state both picture conditions in words."
+  :after "Blythe decided to state both picture conditions in words before any return."
+  :leave "blythe-pope")

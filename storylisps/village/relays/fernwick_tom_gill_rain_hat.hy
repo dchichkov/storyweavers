@@ -1,0 +1,11 @@
+(relay "fernwick-tom-gill-rain-hat" "northmere-basin-edge-locker-kit-inventory-board"
+  :via "count-end"
+  :item "the tap stick"
+  :detail "The wooden tap stick has one notch at one end and two at the other."
+  :offer "On School Brae, Mara offers a new wooden stick with one notch at one end and two at the other. ‘One tap meant stop; two meant the far square. The notches can help you remember.’ Sam says, ‘I might still think two meant two squares.’ Mara smiles. ‘Then it may be worth taking to another listener.’ You agree, and she slips the stick into your pack."
+  :use "Beside the clear board, you tap the stick twice against your palm. Aled says, ‘Two mats out?’ You explain that on School Brae two taps meant the far square, not a count. Kim studies the notches. ‘For my new count, I'll say what each tap counts: out or left. I'll say stop when I mean stop.’ You give Kim the stick, and they hold it ready beside the board."
+  :result "Kim decided to say what each tap counts and received the tap stick."
+  :question "What did Kim decide to say during the new count?"
+  :before "Kim had not decided to say what each tap counts."
+  :after "Kim decided to say out or left with each tap, and to say stop when they mean stop."
+  :leave "kim-ross")

@@ -1,0 +1,3 @@
+(remember "northmere-mirror-embroidery-shop-color-tray-sorting-scoop" "northmere-color-pairs" "bryn-lake"
+  (when-ending "give-nell" "finish-ties" "choose-ties" "‘Must Gita open something to check both pairs?’ Bryn asks. ‘On Dock Leaf, Nell counted the blue beads and spotted the yellow ones we still needed while you used the scoop. Then you gave her the scoop. She could see both colors; with ties, Gita could check both pairs too.’")
+  (when-ending "give-bryn" "finish-tins" "choose-tins" "‘Can a little movement undo a match?’ Bryn asks. ‘On Dock Leaf, Nell tested the bowl on its folded card. It moved, but the card kept it from rolling away. Here, the tins kept each pair together when Kim moved them. Gita, would you rather use the tins?’"))

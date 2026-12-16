@@ -1,0 +1,3 @@
+(remember "eastgate-minx-string" "eastgate-frog-string-space" "reem-moss"
+  (when-ending "record-end" "finish-main" "choose-wait" "‘We recorded what the separate pull could show and left the first contact unknown rather than ask Minx for another turn,’ Reem says. ‘We can wait for Frog too, though we don't know how long. Is the larger board worth that wait, Faris?’")
+  (when-ending "clear-end" "finish-side" "choose-side" "‘Moving the string off the card let us check it without asking Minx for another turn,’ Reem says. ‘The smaller board would let you start without asking Frog to leave. Is there enough room for your drawing, Faris?’"))

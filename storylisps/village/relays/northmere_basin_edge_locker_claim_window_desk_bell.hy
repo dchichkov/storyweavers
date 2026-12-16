@@ -1,0 +1,11 @@
+(relay "northmere-basin-edge-locker-claim-window-desk-bell" "coppermead-snap"
+  :via "keep-end"
+  :item "wooden sound block with a felt side"
+  :detail "One side of this small wooden block is covered in thick felt."
+  :offer "‘You can have my spare sound block,’ Kim says. ‘By the board. Try the two sides.’ You pick up the small wooden block and tap it against your knee. Knock! You turn it over. The thick felt on the other side makes hardly a sound. ‘That pad ate our first bell ring,’ Gita says. ‘Now you've got a little bit of quiet to carry around.’ You pack the block."
+  :use "On Nettle End, you give the sound block to Zaki. ‘Can you hear a tap on the felt?’ you ask. He taps it gently and waits. ‘Only just,’ he says. Jay tries their last word again, and Zaki hears it over the tiny sound. ‘Listen,’ he repeats, grinning. He turns the block over but keeps the wooden side quiet, leaving Jay's word the clearest sound."
+  :result "Zaki heard Jay's word over a gentle tap on the block's felt side."
+  :question "What did Zaki hear over the tap on the block's felt side?"
+  :before "Zaki had not yet tapped the block's felt side while Jay said the word."
+  :after "Zaki heard Jay's word, Listen, over the gentle tap on the felt."
+  :leave "zaki-ames")

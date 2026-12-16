@@ -1,0 +1,3 @@
+(remember "dovecote-alda-daw" "dovecote-ivo-daw-satchel" "ivo-daw"
+  (when-ending "boat-end" "journey-end" "choose-journey" "‘Will there be a splash?’ Em asks. ‘Alda made a plip when the mayor arrived,’ Ivo says. ‘If you choose the journey, the ticket can wait at the stop and stay dry. Em can make as many splashes as they like.’")
+  (when-ending "crown-end" "shop-end" "choose-shop" "Ivo shifts his grip on the satchel. ‘The crown had the chair, so I sat beside it as the mayor. Alda gave a low laugh. If you choose the shop, Em can stand beside it as the customer. No need to sit on the paving this time.’ ‘My knees are glad,’ Em says."))

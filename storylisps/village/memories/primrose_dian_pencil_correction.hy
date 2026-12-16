@@ -1,0 +1,3 @@
+(remember "primrose-ella-webb-rain-hat" "primrose-dian-pencil-correction" "ella-webb"
+  (when-ending "old-end" "finish-addendum" "choose-addendum" "Ella says, ‘When I forgot our middle, the words on your slip helped us get it back. I can see why you might keep an old note, but THREE on its own would give the wrong count. What if the correction stayed beside it, Zo?’")
+  (when-ending "new-end" "finish-change" "choose-change" "‘Dian offered a third tap in our new middle, but you kept it to two,’ Ella says. ‘Now you and Dian have counted four pieces. I don't want to mix the game taps with the piece count. Would changing THREE on your note help, Zo?’"))

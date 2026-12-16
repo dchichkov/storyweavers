@@ -1,0 +1,3 @@
+(remember "gorsewell-25-haw-lane-doormat" "gorsewell-pru-lead" "sena-yildiz"
+  (when-ending "osman-end" "long-end" "choose-long" "Sena says, ‘In your ending the sender could write again, Osman. After that little word on my slip was missed, I want the next person to see what I mean. The whole strip could show where my half came from, without guessing.’")
+  (when-ending "sena-end" "pair-end" "choose-pair" "‘When you turned the board so we could both see the yellow edge, Osman, I could see which ending we had chosen without moving,’ Sena says. ‘With a half at each chalk mark, someone at either end could see how big my steps were without walking across the gap.’"))

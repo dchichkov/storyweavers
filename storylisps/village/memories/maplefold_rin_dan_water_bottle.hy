@@ -1,0 +1,3 @@
+(remember "maplefold-stitch-brush" "maplefold-rin-dan-water-bottle" "moss-dan"
+  (when-ending "tray-end" "flat-end" "choose-flat" "‘I thought the brush bothered Stitch, but the paper test showed the caught corner could have made the noise,’ Moss says. ‘Rin thought the bottle would stay. If we lower the board and try it on its base, we can see whether it stays within reach.’")
+  (when-ending "box-end" "slope-end" "choose-slope" "‘Stitch went into the box without us lifting it,’ Moss says. ‘The bottle won't choose where to stop. If we try the slope again, the tray could catch it before it reaches the road.’"))

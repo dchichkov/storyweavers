@@ -1,0 +1,11 @@
+(relay "gorsewell-25-haw-lane" "fernwick-school-annex-stone-yard-location-marker"
+  :via "start-end"
+  :item "knotted finger arrow"
+  :detail "A small wooden arrow has a wool loop around its middle and a raised knot at its tip."
+  :offer "Usha ties a wool loop around a small wooden arrow, leaving a raised knot at its tip. Sena feels the knot. ‘That end is easier to find than the right direction,’ she says. She recalls turning her paper while adding the last square: the arrow ended up pointing toward the curb instead of the front path. Usha offers the finger arrow as a reminder to look up. You hold your pack open, and she slips it inside."
+  :use "You bring out Usha’s finger arrow and slip the wool loop onto your finger. ‘Sena turned her paper while she was drawing, and her arrow pointed at the curb instead of the front path,’ you tell Lena. You turn your hand, and the arrow turns too. ‘Then I’ll check its direction after I turn,’ Lena says. You give her the arrow, and she slips the loop onto her finger."
+  :result "Lena received the finger arrow and promised to check its direction after she turns."
+  :question "What did Lena promise to do after she turns with the finger arrow?"
+  :before "Lena had not promised to check the finger arrow after turning."
+  :after "Lena promised to check the finger arrow's direction after she turns."
+  :leave "lena-amin")

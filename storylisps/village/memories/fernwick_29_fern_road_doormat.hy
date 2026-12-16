@@ -1,0 +1,3 @@
+(remember "fernwick-swish-feed-scoop" "fernwick-29-fern-road-doormat" "ava-watt"
+  (when-ending "hand-end" "turns-end" "choose-turns" "Ava says, ‘When Beth took a step with Swish's feed, the grain shifted, and she asked me to wait before opening the door. She wanted both hands steady first. This board tipped too. How can we keep it still and give Beth room to draw?’")
+  (when-ending "tray-end" "support-end" "choose-support" "Ava says, ‘At the tray, Beth found places for our hands so they wouldn't meet in the middle. Here, a hand could cover the line. Could the card leave the curve clear for Beth to draw and for me to see?’"))

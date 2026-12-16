@@ -1,0 +1,3 @@
+(remember "dovecote-wink" "dovecote-anna-yu-satchel" "anna-yu"
+  (when-ending "tray-end" "time-end" "time-choice" "Cora asks, ‘Anna, why go over who set it down?’ Anna says, ‘Em saw the colors by your coat and thought Wink was out. We had to find out what they'd actually seen. Going over who was where this morning might tell us who set the satchel down.’")
+  (when-ending "hand-end" "seam-end" "seam-choice" "Em asks, ‘Anna, why name what's inside first?’ Anna says, ‘You thought Wink was out when you saw Cora's paper ears. Once Cora showed us the paper, we could see what you'd mistaken for Wink. If we name what we expect in the satchel first, we can check those guesses too.’"))

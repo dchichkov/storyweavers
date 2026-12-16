@@ -1,0 +1,3 @@
+(remember "fernwick-stamp-surprise" "fernwick-swish-feed-scoop" "beth-knox"
+  (when-ending "finish-share" "hand-end" "choose-hand" "‘Shall I fill it for you?’ Ava asks. ‘Not just yet,’ Beth says. ‘Ewan showed me the tree he made, and I watched him stamp a square. Seeing his work made me want a turn at the work here, Ava.’")
+  (when-ending "finish-wait" "tray-end" "choose-tray" "‘Must I lend it to you before you can help?’ Ava asks. ‘No,’ Beth says. ‘Ewan gave me a plain reminder when he kept his picture covered. I was glad I could still take part. I’d like to help here too. There must be a way to work with one thing at a time.’"))

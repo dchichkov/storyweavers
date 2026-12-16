@@ -1,0 +1,11 @@
+(relay "birchfield-oona-bell-rain-hat" "dovecote-billy-dean-pencil"
+  :via "dark-end"
+  :item "the crown sight model"
+  :detail "A small wooden model has a cream crown in front of a continuous dark line, with space between them."
+  :offer "On Birch Walk, Lee brings out a new wooden model they made: a cream crown stands in front of a dark line. ‘From here you can only see the ends,’ they say. They turn it so you can see the whole line behind the crown. Oona laughs. ‘That crown can't do my sums either.’ Lee offers the model for someone else to puzzle over, and slips it into your pack."
+  :use "While Billy holds his pencil, you show Cora and Tim the crown sight model. ‘The line goes across the crown,’ Cora says. ‘Lee thought that about a line and Oona’s hat,’ you say. ‘Then I moved the card and they saw the whole line on it.’ You turn the model to show its line. Billy asks, ‘What will you do next time you can’t see the middle?’ ‘I’ll ask someone to check it first,’ Cora says. She takes the model from you."
+  :result "Cora decided to ask someone to check the hidden middle, and received the crown sight model."
+  :question "What did Cora decide to ask someone to check?"
+  :before "Cora had not decided to ask someone to check the hidden middle."
+  :after "Cora decided to ask someone to check the hidden middle first."
+  :leave "cora-yu")

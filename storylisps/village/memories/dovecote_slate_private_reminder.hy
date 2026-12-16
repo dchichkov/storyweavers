@@ -1,0 +1,3 @@
+(remember "dovecote-dove-parish-hall-long-coat-rack-rack-peg" "dovecote-slate-private-reminder" "nell-reed"
+  (when-ending "display-end" "finish-summary" "choose-summary" "‘When I set the hall peg on display, Jo could show its plain face while I stayed with it,’ Nell says. ‘Em, I can put your three words where people can read them while your note stays covered. I’ll write them only if you agree.’")
+  (when-ending "shelf-end" "finish-private" "choose-private" "‘I returned the hall peg to its high shelf, and Jo could still show people how the line moved,’ Nell says. ‘Em, a check of your note needn’t mean a public reminder either. I can put the slate back blank if you want.’"))

@@ -1,0 +1,11 @@
+(relay "coppermead-ravi-kaur" "gorsewell-whitepath-parcel-shed-tall-rack-rack-peg"
+  :via "sena-end"
+  :item "the turning cake arrow"
+  :detail "A small wooden arrow has a turning plate at its end, painted with a cake on one side and bare on the other."
+  :offer "Mira brings out a new wooden arrow with a little turning plate at its end. She points it toward the corner, cake side showing. ‘Cake this way,’ she says, then turns the plate to its bare side. ‘Or no cake, as Gran found.’ Selma laughs. ‘Take it; someone else might expect cake too.’ Mira tucks the arrow into your pack."
+  :use "Beside the frame, you point the arrow down Whitepath, cake side showing. ‘Would you expect cake?’ Osman nods. You turn the plate and tell him how Selma followed a cake sign and found no cake. ‘The arrow didn't promise a real cake,’ he says. ‘But I thought it did.’ Sena asks for the arrow. She decides that next time she'll show listeners the cake side and ask what they expect, then turn it over and ask what they actually saw. You give her the arrow."
+  :result "Sena decided to use the turning cake arrow to ask listeners separately what they expect and what they saw."
+  :question "What test did Sena decide to use for listeners at her next telling?"
+  :before "Sena had not decided to use a turning cake arrow to question her listeners."
+  :after "Sena decided to show the cake side when asking what listeners expect, then turn it over when asking what they actually saw."
+  :leave "sena-yildiz")

@@ -1,0 +1,11 @@
+(relay "dovecote-ivo-daw-rain-hat" "gorsewell-whisk-feed-scoop"
+  :via "mat-end"
+  :item "ear-palm puppet"
+  :detail "The small cloth hand has an ear stitched on its palm and a plain back."
+  :offer "At Church Spinney, Nell brings a small cloth hand from her pocket. ‘An ear on the palm, and a plain back.’ You tell Nell and Ivo that Em waved because they could not hear Ivo, not to tell him to come. ‘I was ready to follow!’ Ivo says. Nell offers you the puppet. ‘Perhaps someone else can use it to make that difference clear.’ She slips it into your pack."
+  :use "Kiran holds the sheet against their coat. ‘If another cart comes, I'll wave until you answer,’ they tell Usha. You slip on the ear-palm puppet and wave its plain back. ‘That could mean come,’ Usha guesses. You turn its ear toward her and explain Em's wave. ‘Then show me the ear when you can't hear,’ Kiran says. Usha agrees to signal that way, and Kiran promises to repeat the whole answer when it's quiet. You give Usha the puppet, and she holds it up."
+  :result "Usha received the ear-palm puppet and agreed with Kiran to use its ear as a signal."
+  :question "What signal did Usha and Kiran agree to use when a cart made their words impossible to hear?"
+  :before "Usha and Kiran had not agreed on a signal for when a cart made their words impossible to hear."
+  :after "Usha agreed to show the puppet's ear when she could not hear, and Kiran would repeat the whole answer when it was quiet."
+  :leave "usha-patel")

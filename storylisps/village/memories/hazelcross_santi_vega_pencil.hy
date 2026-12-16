@@ -1,0 +1,3 @@
+(remember "hazelcross-lena-vega-rain-hat" "hazelcross-santi-vega-pencil" "santi-vega"
+  (when-ending "level-end" "draw-end" "choose-draw" "Santi holds up five fingers. ‘The second drop stayed on Lena's hat while I counted to five. I could see it then, but can people at the back see these little dots?’ ‘They'll be farther away,’ Inez says.")
+  (when-ending "turn-end" "fold-end" "choose-fold" "‘I could still see the second drop reach the low pad after Lena turned her hat. If we turn the paper, will the dots still show too?’ Santi asks. ‘Not if we fold them inside,’ Huw says. ‘The paper covers them.’"))

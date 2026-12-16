@@ -1,0 +1,3 @@
+(remember "maplefold-measure-clip-picture" "maplefold-ray-soto-pocket-tin" "ray-soto"
+  (when-ending "finish-copy" "mat-end" "choose-mat" "Ray says, ‘Mina checked both turns before I gave her the copy. Then we knew it would serve for her walk. I want us to be just as sure about this score: a slide might count in one game but not the other.’ Tom says, ‘Then you choose the rule first.’")
+  (when-ending "finish-original" "touch-end" "choose-touch" "Ray says, ‘I had to wait for Tom to change the sheets in the clip before I could give Mina my original. Let's choose the game before we move the tin, so we only have to move it once.’ Tom says, ‘One slide for the tin, too, then.’"))

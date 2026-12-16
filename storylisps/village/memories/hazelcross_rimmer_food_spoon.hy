@@ -1,0 +1,3 @@
+(remember "hazelcross-31-clock-lane-doormat" "hazelcross-rimmer-food-spoon" "femi-blake"
+  (when-ending "card-end" "visitor-end" "choose-visitor" "‘You wrote my answer on the card, and Rosa could read it on the ledge,’ Femi says. ‘The cart had covered my call. Let's say who is ready to hold the spoon, so Rosa can hear that too.’")
+  (when-ending "board-end" "inez-end" "choose-inez" "‘You set the tray on the board near Rosa, so she could see it fit,’ Femi says. ‘My hands would have given her a very odd size. Inez, have a good look at the spoon handle while Rosa fastens her pouch. I wouldn't trust my hands to show you that either.’"))

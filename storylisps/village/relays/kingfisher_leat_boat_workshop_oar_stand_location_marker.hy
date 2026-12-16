@@ -1,0 +1,11 @@
+(relay "kingfisher-leat-boat-workshop-oar-stand-location-marker" "northmere-number-clip-readers"
+  :via "finish-spoken"
+  :item "two-board window"
+  :detail "A small wooden window frame holds two narrow boards, one behind the other, so the front board can hide the back one."
+  :offer "On Kingfisher Way, Sue fits two narrow wooden boards into a new little window frame, one behind the other. ‘Is that one board?’ Beni asks, looking straight at it. Sue turns the frame so he can see both. ‘The boards behind the workshop window hid the stand from me,’ she says. ‘Perhaps this will give someone else a surprise.’ Beni slips the model into your pack."
+  :use "At Mirror Turn, you hold up Sue's two-board window between Aled at the screen and Luka at the waiting place. ‘Sue made this after boards blocked her view of the Oar Stand,’ you explain. Luka guesses that the model has one board. You turn the frame, revealing the second. ‘Let me try that on someone,’ Luka says. Aled agrees to play along, and you give Luka the model. The practice card remains covered."
+  :result "Luka discovered the second board and received Sue's window model for a guessing game."
+  :question "What did Luka discover when the visitor turned Sue's window model?"
+  :before "Luka had not yet seen Sue's window model turned."
+  :after "Luka discovered that a second board was hidden behind the first."
+  :leave "luka-pond")

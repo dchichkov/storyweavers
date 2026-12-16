@@ -1,0 +1,4 @@
+(remember "birchfield-anwar-cue" "birchfield-29-birch-walk" "noel-kim"
+  (when-ending "use-cue" "slide-end" "slide-choice" "‘Naji turned WAIT and READY, and Anwar asked before continuing,’ Noel says. ‘Naji could change the signal when he needed to. Could we try the other stand first? If that doesn't work, Tess can still lift the strip.’")
+  (when-ending "use-words" "peel-end" "peel-choice" "‘Naji said wait and ready, and Anwar could hear him without looking for a signal,’ Noel says. ‘Could we lift the strip, Tess? I'd like a visitor to see the point without having to stand in just one place.’")
+  (when-ending "pause-today" "slide-end" "slide-choice" "‘Naji stopped after practice and chose four for the conversation,’ Noel says. ‘That makes me think we can leave the glue alone for now. Could we try the other stand first? Tess can still lift the strip later if the view doesn't work.’"))

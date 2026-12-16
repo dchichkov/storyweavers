@@ -1,0 +1,3 @@
+(remember "gorsewell-haw-lane-lunch-room-soup-counter-claim-token" "gorsewell-meera-patel-pencil" "meera-patel"
+  (when-ending "soup-end" "end-board" "choose-meera" "‘The soup came out hot, but Lou got my change of time after the bell,’ Meera says. ‘They said they'd have to hurry on their other errand. I don't want to give my friend the wrong time if I forget four.’")
+  (when-ending "message-end" "end-meera" "choose-kiran" "‘Last time we got my message to Lou before the bell, but Usha's soup was left cooling inside,’ Meera says. ‘Kiran, I don't want to leave you waiting with that wrong arrow just so I can write my note.’"))

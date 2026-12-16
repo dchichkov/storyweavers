@@ -1,0 +1,3 @@
+(remember "maplefold-height-comparison" "maplefold-maple-first-aid-room-kit-booking-slate" "tao-park"
+  (when-ending "low-end" "tray-end" "choose-tray" "‘At the Gallery, I read the low card naming the example we had checked,’ Tao tells Lise. ‘You knew the last sound was wood without seeing it. Now I'd like to check each sound with you looking, so we can see what makes it.’")
+  (when-ending "high-end" "hook-end" "choose-hook" "‘At the Gallery, you checked that the stool was steady and clear of the passage so I could read the high card, Sami,’ Tao says. ‘You caught the slate before it fell today. Could we make the next sounds without it, so you can see to it?’"))

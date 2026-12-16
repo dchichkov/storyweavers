@@ -1,0 +1,11 @@
+(relay "gorsewell-whitepath-parcel-shed-short-rack" "alderbank-ticket-clip-fold"
+  :via "finish-close"
+  :item "the name flap"
+  :detail "A small hinged wooden flap shows ‘From Eva’ on top and covers ‘For Sena’ underneath."
+  :offer "On Whitepath, Osman folds a new wooden flap over a little wooden base. ‘I stopped at Eva's name and put her parcel in the wrong place,’ he says. Eva writes ‘From Eva’ on the flap and ‘For Sena’ underneath. ‘Keep it closed until someone guesses,’ she suggests. Osman offers you the name flap for a guessing game and slips it into your pack."
+  :use "Beside the public table, you show Kit the closed name flap. ‘Osman saw this name and guessed who should get a parcel. Who would you guess?’ ‘Eva,’ Kit says. You lift the flap to show ‘For Sena’. Rafi laughs. ‘Let me ask next. Kit, shut it.’ Kit closes the flap. Rafi asks, ‘Who is the parcel for?’ You give Kit the flap, and he opens it to answer."
+  :result "Kit and Rafi played a guessing game with the name flap, which Kit received."
+  :question "What game did Kit and Rafi play with the name flap?"
+  :before "Kit and Rafi had not played a game with the name flap."
+  :after "Kit closed the name flap, and Rafi asked who the parcel was for before Kit opened it to answer."
+  :leave "kit-vale")

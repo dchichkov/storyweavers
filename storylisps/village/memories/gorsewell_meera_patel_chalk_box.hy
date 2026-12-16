@@ -1,0 +1,3 @@
+(remember "gorsewell-kiran-line" "gorsewell-meera-patel-chalk-box" "meera-patel"
+  (when-ending "cross-end" "map-end" "choose-map" "Meera says, ‘I still care where things stop. That ball crossed the line but rolled back and stopped short. If someone follows my line, they'll stop at the crate unless we show a way around it. What do you think?’")
+  (when-ending "rest-end" "game-end" "choose-game" "‘The ball stopped before the line,’ Meera says. ‘Under my stopping rule, Usha left the score card without a mark, even though the ball crossed first.’ She taps the near paving. ‘For squares here, we could decide where a turn ends before we start.’"))

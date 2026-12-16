@@ -1,0 +1,3 @@
+(remember "maplefold-frond-hay-basket" "maplefold-frond-tunnel" "sami-park"
+  (when-ending "finish-shelf" "wall-end" "wall-choice" "Tao says, ‘We didn’t see Frond eat after I put the cloth on the shelf. I still want to see what Frond does without getting in the way. I could watch the wall end from the side.’ Sami asks, ‘Which end do you want, Tao?’")
+  (when-ending "finish-second" "open-end" "open-choice" "Sami says, ‘We didn’t see Frond eat after I moved the hay basket to the second mat.’ Tao says, ‘If the far end is on the open rug, I could watch from the side without standing at the entrance.’ Sami asks, ‘Which end do you want?’"))

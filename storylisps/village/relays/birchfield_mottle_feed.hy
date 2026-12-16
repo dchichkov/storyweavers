@@ -1,0 +1,11 @@
+(relay "birchfield-mottle-feed" "maplefold-bag-foot"
+  :via "fold-finished"
+  :item "Mottle's pause clapper"
+  :detail "A small wooden clapper has two raised ridges followed by a smooth gap on its handle."
+  :offer "At Lime Fold, Naji joins two small wooden sticks with cord to make a new clapper. He marks two ridges and a smooth gap on its handle. ‘Mottle took steps toward the scoop and paused,’ he says. ‘I still don't know why she stopped.’ He taps twice, then waits. ‘Take it, in case someone else needs time to notice.’ He slips the clapper into your pack."
+  :use "At the Paper Bag Hook, you tap the clapper twice, then wait. ‘Has the bag fallen?’ Tom asks. You tell him Naji saw Mottle pause, and waiting let him see her approach. ‘Perhaps the customer needs to hear more before I offer a fresh bag,’ Tom says. ‘Rin, what happens if this one is pressed flat?’ ‘The fold stays,’ Rin says. You give Tom the clapper; he holds it while he waits for the customer to choose."
+  :result "Tom gave Rin the next turn to explain the fold and received Mottle's pause clapper."
+  :question "Whose explanation did Tom choose to hear next after the rhythm of the clapper?"
+  :before "Tom had not chosen whose explanation would come next after the rhythm of the clapper."
+  :after "Tom chose to let Rin explain the fold before he offered a fresh flat bag."
+  :leave "tom-soto")

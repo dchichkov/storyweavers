@@ -1,0 +1,11 @@
+(relay "maplefold-bench-brush-find" "hazelcross-oded-lowe-pencil"
+  :via "tray-end"
+  :item "wire sun"
+  :detail "A flat wire loop has small rays bent around it in the shape of a sun."
+  :offer "Back on Elm Turn, you bend a spare length of your own wire into a flat loop with small rays, like the sun on the outside of the folded drawing Tao identified. That sun was a clue, not an owner’s name. You tuck the wire sun into your pack."
+  :use "Deniz spots a thin shadow on the paving. ‘Is that a signal from Oded?’ they ask. You turn your wire sun, and its rays appear in the shadow. ‘No, that’s my wire sun. At Elm Turn a sun on folded paper was a clue, but we had to ask Tao whose paper it was.’ You give Deniz the wire sun. ‘Then I’ll wait for Oded to call, not guess from a shadow,’ they say, holding it up to try."
+  :result "Deniz discovered that the thin shadow came from the wire sun and was not an invitation from Oded."
+  :question "What did Deniz discover about the thin shadow at the turn?"
+  :before "Deniz had not tested the shadow of the wire sun at the turn."
+  :after "Deniz discovered that the thin shadow came from the wire sun, not an invitation from Oded."
+  :leave "deniz-lowe")

@@ -1,0 +1,11 @@
+(relay "birchfield-lily-lead" "birchfield-noel-kim-water-bottle"
+  :via "mat-end"
+  :item "Naji's stripe ribbon"
+  :detail "A dark stitched stripe crosses the face of a short tan ribbon."
+  :offer "On Lime Fold, Naji pulls a fresh tan ribbon and dark thread from his pocket and stitches a stripe across the ribbon. ‘This time the line really is on the strap,’ he says. Anwar smiles. ‘Someone might still mistake it for a shadow.’ Naji offers it to you for another guessing game. With your nod, he tucks the ribbon into your pack."
+  :use "Beside the mat, you hold up Naji's ribbon. ‘Another shadow for you to wipe, Noel!’ He rubs the stripe, but it stays. ‘Is it a mark?’ You show him the stitches, explaining how Naji mistook a stripe on a card for a split in Lily's lead. You give the ribbon to Ari, who looks closely at the stitches. ‘You need a needle, not a cloth, Dad.’"
+  :result "Ari discovered that the stripe on Naji's ribbon was stitched."
+  :question "What did Ari discover about the stripe on Naji's ribbon?"
+  :before "Ari had not looked closely at Naji's ribbon."
+  :after "Ari discovered that its stripe was stitched into the ribbon, not made by a shadow."
+  :leave "ari-kim")

@@ -1,0 +1,3 @@
+(remember "northmere-work-clip-turn" "northmere-bryn-lake-notebook" "bryn-lake"
+  (when-ending "finish-clip" "sight-end" "choose-sight" "‘Orla asked me to ask again before the shop clip touched her cloth,’ Bryn says. ‘The spare test worked, and she chose the clip. I fitted it where she wanted. Nell, which cue would you like to try?’")
+  (when-ending "finish-hand" "sound-end" "choose-sound" "‘Pavel, let's wait before trying another tap,’ Bryn says. ‘Orla asked me to ask again before the shop clip touched her cloth. The spare test worked, but she chose her hand, so I put the clip back. Nell, which cue do you want to try?’"))

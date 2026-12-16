@@ -1,0 +1,11 @@
+(relay "alderbank-mara-venn-key-ring" "dovecote-sweeper"
+  :via "display-end"
+  :item "the ring-mark wax"
+  :detail "A small block of wax has a ring mark interrupted by two fingertip marks."
+  :offer "On Miller Row, Salim brings out a fresh block of soft wax. Mara presses her small steel key ring into it, still holding the ring between her fingers. Their tips leave gaps in the circle. ‘It looks broken,’ Elin says. ‘But Mum kept hold of it.’ Mara lifts her hand with the ring still in it. Salim lets the wax cool, then slips it into your pack. ‘A puzzle for someone,’ he says."
+  :use "Beside the corrected card, you show Cora the ring-mark wax and tell her how Mara made it without letting go of her key ring. ‘Was the ring broken?’ Cora asks. Anna thinks the gaps came from fingers. You fit your thumb and finger into the marks at the gaps, as Mara did. ‘Then Anna's right,’ Cora says. She takes the wax from you, grinning. ‘I'll see if anyone else guesses broken first.’"
+  :result "Cora received the ring-mark wax and decided to use it as a guessing puzzle."
+  :question "What made the gaps in the ring mark Cora looked at?"
+  :before "Cora had not looked at the ring mark."
+  :after "Mara's fingertips made the gaps while she held her key ring against the wax."
+  :leave "cora-yu")

@@ -1,0 +1,3 @@
+(remember "fernwick-school-brae-kiosk-kit-price-holder" "fernwick-cress-fragments" "ava-watt"
+  (when-ending "sun-end" "repeat-end" "repeat-choice" "‘At the kite reading, Beth thought the sheet was free, but a corner caught under the clip and the sheet fell,’ Ava says. ‘She had missed that bit. Hal, if we come near Sam, we can hear the whole instruction instead of guessing from parts.’")
+  (when-ending "rain-end" "drawing-end" "drawing-choice" "‘At the kite reading, the clip covered a word until I shifted it,’ Ava says. ‘Beth thought she could see it all, but that word was hidden. Sam could draw both marks and check them, so Hal can see the whole order before he uses it.’"))

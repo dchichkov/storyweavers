@@ -1,0 +1,3 @@
+(remember "maplefold-rin-revises" "maplefold-sid-clay-pencil" "rin-dan"
+  (when-ending "finish-keep" "surprise-end" "choose-surprise" "‘Wait!’ Rin says. ‘I called step before Ray was ready, and he had to stop me. I kept calling, but waited after each word. If we hide the stripes, I can give everyone time before opening the fold.’ Sid says, ‘I can wait!’")
+  (when-ending "finish-swap" "display-end" "choose-display" "Rin says, ‘When Ray called and I followed, I said wait before I could stand still. He waited for me. If the stripes show at once, nobody has to wait for me to open the fold.’ Lise says, ‘And we can put them up high!’"))

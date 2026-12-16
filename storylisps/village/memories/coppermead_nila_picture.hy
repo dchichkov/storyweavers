@@ -1,0 +1,3 @@
+(remember "coppermead-nila-kaur-pencil" "coppermead-nila-picture" "nila-kaur"
+  (when-ending "public-end" "show-end" "show-choice" "‘I chose the words on my reading card,’ Nila says. ‘It told people where and when, but not everything. If your drawing stays, the label should say what you want, not what I want.’ She gives Mira room to decide.")
+  (when-ending "private-end" "remove-end" "remove-choice" "Nila takes a breath. ‘Dad waited while I tried my first line quietly. If he had called my page down the street, I couldn't have taken those words back. You don't have to leave your drawing here for me, Mira.’"))

@@ -1,0 +1,3 @@
+(remember "maplefold-ron-ford-satchel" "maplefold-ron-ford-cloth-bag" "erin-muir"
+  (when-ending "hidden-end" "high-end" "choose-high" "‘Where will the king find his crown?’ Ron asks. ‘When you lifted your satchel, the card was underneath,’ Erin says. ‘On the high stool, his crown could stay beside him, where he can see it.’")
+  (when-ending "patch-end" "low-end" "choose-low" "‘You followed the arrow to the empty patch, Ron,’ Erin says. ‘If the bag catches the crown, the king won't have to look in the wrong place for it.’ ‘Three cheers for the bag!’ Ron says. ‘The king can thank it himself.’"))

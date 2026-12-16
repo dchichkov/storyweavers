@@ -1,0 +1,11 @@
+(relay "dovecote-petal-two-promises" "primrose-violet-watchmaker-glass-bell-wipe"
+  :via "display-end"
+  :item "the two-knot petal loop"
+  :detail "A single closed cord loop has two separate knots, one on each side."
+  :offer "On Pear Tree Row, you tie your own cord into a closed loop with two separate knots, one for each promise Jo made for the single petal. Em and Nell each agreed to release the promise of the original if the other received it and they received the drawing. Both pieces were given. You put the loop in your pack to carry the story with you."
+  :use "Beside the board, you lift the loop by each knot. ‘Two cloths?’ Abel asks. ‘Two promises for one petal,’ you say. ‘Em and Nell each agreed to release the promise if the other got the original and they got the drawing. Both pieces were given.’ Abel says, ‘Then if good evidence shows this cloth is yours, Dian, I’ll release my claim.’ ‘And I’ll release mine if it shows the cloth is yours,’ Dian says. ‘It may belong to someone else, too.’ You give her the loop; she takes it."
+  :result "Dian and Abel agreed to release their claims if evidence shows the cloth belongs to the other, and Dian received the two-knot petal loop."
+  :question "What new agreement did Dian and Abel make about their claims to the lost cloth?"
+  :before "Dian and Abel had agreed to wait before claiming the cloth, but had not agreed to release their claims if evidence showed the cloth belonged to the other."
+  :after "Each agreed to release their claim if good evidence showed the cloth belonged to the other, while leaving room for another owner."
+  :leave "dian-webb")

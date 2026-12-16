@@ -1,0 +1,3 @@
+(remember "hazelcross-paint-stock-nine" "hazelcross-paws-hay-basket" "rosa-dale"
+  (when-ending "finish-loan" "hand-end" "choose-hand" "‘I thought nine pots meant I could take seven,’ Rosa says. ‘Femi checked the stage need and lent me two until four. Getting the knot right doesn't mean this strip is mine, Inez. If it comes to me, you can still ask about it.’")
+  (when-ending "finish-mark" "board-end" "choose-board" "Rosa says, ‘Femi showed me one blue paint mark when I chose not to borrow a pot. It didn't tell me what was in the other pots. This knot fits my memory, Inez, but it can't tell us whose strip this is. The board would keep it in view for both of us.’"))

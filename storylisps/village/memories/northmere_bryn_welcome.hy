@@ -1,0 +1,3 @@
+(remember "northmere-bryn-lake-notebook" "northmere-bryn-welcome" "bryn-lake"
+  (when-ending "sight-end" "finish-arrivals" "choose-arrivals" "‘Nell saw the yellow card and said ‘Now!’ before I started my line,’ Bryn says. ‘She had time to look first.’ Orla asks, ‘Could I greet each person while you stay with her?’")
+  (when-ending "sound-end" "finish-group" "choose-group" "‘Pavel's first taps were so quiet that Nell missed them,’ Bryn says. ‘When she heard the next two, we could start drawing together. If we wait until everyone is here, they can hear the welcome together.’ Orla asks, ‘Can the first arrivals sit while they wait?’"))

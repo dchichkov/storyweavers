@@ -1,0 +1,3 @@
+(remember "maplefold-shelf-views" "maplefold-height-comparison" "erin-muir"
+  (when-ending "side-end" "low-end" "low-choice" "Sami says, ‘We used two table places so Tao could see both pictures without moving a card. Shall we use the lower rail so he can read without a stool, too?’ Erin says, ‘Yes, he can read from the floor.’")
+  (when-ending "swap-end" "high-end" "high-choice" "Erin says, ‘We kept the tree on top in one stack, but that left the bird covered. I don’t want Tao to miss the words if we keep the lower rail open. Sami, can you check the stool and stay beside him?’ ‘Yes,’ Sami says."))

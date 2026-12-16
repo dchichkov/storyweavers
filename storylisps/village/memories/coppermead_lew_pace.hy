@@ -1,0 +1,3 @@
+(remember "coppermead-lew-cope-chalk-box" "coppermead-lew-pace" "lew-cope"
+  (when-ending "chalk-end" "mira-end" "mira-choice" "‘I'll read—no,’ Lew says. ‘I drew the wrong arrow before asking. Then you drew another, and my last long bit of white broke. I won't rush in again, Mira. You choose who reads.’")
+  (when-ending "card-end" "lew-end" "lew-choice" "Lew starts to fill the pause, then stops. ‘I guessed June meant the bend and drew the wrong arrow before asking. You wrote Selma's card so June could check the turn herself. Mira, if you want me to read, tell me when you're ready; I won't guess.’"))

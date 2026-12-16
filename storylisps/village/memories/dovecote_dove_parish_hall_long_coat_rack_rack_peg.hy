@@ -1,0 +1,3 @@
+(remember "dovecote-dove-parish-hall-side-vestibule-location-marker" "dovecote-dove-parish-hall-long-coat-rack-rack-peg" "nell-reed"
+  (when-ending "weight-end" "shelf-end" "choose-shelf" "‘I put the marker on Em's open page and covered the word nook,’ Nell says. ‘Em was ready to say it aloud. We could still explain what was hidden. Could we show people what this line does without leaving the peg out?’")
+  (when-ending "landmark-end" "display-end" "choose-display" "‘At Em's table, I set the marker beside the folded page,’ Nell says. ‘The first arrow showed, but Em would have to open the page to show the rest. If I put the peg back, people can't see its face close up. Would the display help?’"))

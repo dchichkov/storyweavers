@@ -1,0 +1,3 @@
+(remember "gorsewell-gorse-pump-house" "gorsewell-gauge-outline" "dev-patel"
+  (when-ending "tray-end" "finish-trace" "choose-trace" "Dev says, ‘Lou could look at the picture Kit made after you moved it from the patch to the tray. Meera, a line on your card could give you something to look at after Lou returns the gauge. Would you like to trace it?’")
+  (when-ending "folder-end" "finish-talk" "choose-talk" "‘Kit chose the folder so he could decide when to give Lou his drawing,’ Dev says. ‘Meera, if you want to draw the gauge from memory later, I can describe the shape again and leave your card blank now. Would you like that?’"))

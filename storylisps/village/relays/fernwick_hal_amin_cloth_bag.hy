@@ -1,0 +1,11 @@
+(relay "fernwick-hal-amin-cloth-bag" "maplefold-ginger"
+  :via "board-end"
+  :item "the counting cord"
+  :detail "The counting cord has three groups of knots: one, two, then three."
+  :offer "Joan knots a new cord in three groups: one knot, two, then three. ‘Hal put blue in the middle,’ she says, ‘but its three dots told us it came last.’ Hal feels the knots and stops at the second group. ‘A middle you can find with your fingers!’ Joan offers you the cord for remembering a sequence. Hal tucks it into your pack while Joan holds the last knot."
+  :use "Beside the tall board, you tell Sid how Hal put blue in the middle and Joan used the dots to show it came last. Lise says, ‘I saw white, then neither panel.’ Sid says, ‘I heard the cover fall before I saw what it covered. I could put that sound in the wrong place too. I’ll tell both accounts: one knot for white, two for neither panel, three for the sound.’ You give Sid the counting cord, and he feels its three groups."
+  :result "Sid received the counting cord and decided to tell both accounts of the cover falling."
+  :question "How did Sid decide to tell the story of the cover falling?"
+  :before "Sid had not decided to tell both accounts using the counting cord."
+  :after "Sid decided to tell Lise’s and his own accounts, using the knots to keep the views apart."
+  :leave "sid-clay")

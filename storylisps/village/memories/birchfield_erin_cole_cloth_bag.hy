@@ -1,0 +1,3 @@
+(remember "birchfield-quiet-story" "birchfield-erin-cole-cloth-bag" "lee-bell"
+  (when-ending "finish-silent" "stool-end" "choose-stool" "‘Erin, at the Quiet Table Oona moved the wave and paused before I turned the boat toward shore,’ Lee says. ‘Iona could see the change. I like seeing what changed before anyone explains it.’")
+  (when-ending "finish-voice" "mae-end" "choose-mae" "Lee keeps their eyes shut. ‘Erin, on the Reading Steps I described the wave, then Oona said to turn back. I waited for her line before turning the boat. Can I have a guess before you tell me how your trick works?’"))

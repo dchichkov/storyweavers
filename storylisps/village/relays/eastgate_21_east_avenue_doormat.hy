@@ -1,0 +1,11 @@
+(relay "eastgate-21-east-avenue-doormat" "primrose-cake-shop-order-spike-location-marker"
+  :via "tray-end"
+  :item "coir oval loop"
+  :detail "A soft gray coir cord is tied into a loop that can be shaped into an oval or a long strip."
+  :offer "Reem knots a new length of soft gray coir cord into a loop and shapes it between her hands. ‘Our doormat is gray coir and oval, but the mat must stay at home,’ she says. Faris stretches the loop into a long strip. ‘The shape doesn't have to stay!’ Reem offers it to you as a way to show someone the difference. Faris tucks the loop into your pack."
+  :use "Sacha looks at the marker on the tray. ‘That cloth fold looked like this until it moved. Could another oval stand for it when it's inside?’ You bring out Reem's coir loop and shape it like her doormat. ‘Wood?’ Suri asks. You let her feel the coir, then stretch the loop into a long strip. ‘Like the cloth!’ Sacha laughs. ‘Not a stand-in, then. I'll use it to show customers how an oval can change.’ You give the loop to Sacha, who holds it beside Suri."
+  :result "Sacha chose to use Reem's coir loop to show customers how an oval can change."
+  :question "What did Sacha decide to use Reem's coir loop for?"
+  :before "Sacha had not decided how to use Reem's coir loop."
+  :after "Sacha decided to use the loop to show customers how an oval can change."
+  :leave "sacha-noel")

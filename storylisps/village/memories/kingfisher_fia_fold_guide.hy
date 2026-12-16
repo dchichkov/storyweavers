@@ -1,0 +1,3 @@
+(remember "kingfisher-beni-saab-satchel" "kingfisher-fia-fold-guide" "beni-saab"
+  (when-ending "turn-end" "teach-fold" "teach-fold" "‘You held my corner of the boat plan while I changed hands,’ Beni says. ‘Fia, if I get the fold wrong again, show me on your sheet first. I don't want a learner to lose their turn with the paper.’")
+  (when-ending "support-end" "stand-card" "stand-card" "Beni keeps his hands clear of the card. ‘Fia, the frame held the boat sheet above the board after I gave it a small push. Can we check the card with the same tray movement as the papers? A visitor shouldn't have to stop and set it up again.’"))

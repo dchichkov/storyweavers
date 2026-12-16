@@ -1,0 +1,11 @@
+(relay "primrose-rain-difference" "northmere-orla-finn-pencil"
+  :via "carry-end"
+  :item "the bowl cord"
+  :detail "A short cord has five knots making four equal lengths, with red thread tied around the first length."
+  :offer "On Primrose Road, Will knots a new cord into four equal lengths and ties red thread around the first. ‘Is that the rain?’ Tari asks, pointing to all four. ‘It includes the bowl,’ Will says, covering the red length. He gives you the cord as a way to show the comparison without the staff scale. You coil it and slip it into your pack."
+  :use "Beside the bench on Mirror Turn, Bryn says, ‘I’ll measure the whole wall before choosing a place for the board.’ You stretch the bowl cord between your hands and explain Will’s bowl and rain readings. Covering the red length, you show that one of the four is for the bowl, leaving three for the sample. ‘A frame could take some wall space too,’ Bryn says. ‘I’ll check for one and measure the clear wall instead.’ You give Bryn the cord, and they coil it in their hand."
+  :result "Bryn agreed to check for a frame and measure the clear wall before choosing a place for the board."
+  :question "What did Bryn agree to measure before choosing a place for the board?"
+  :before "Bryn had not agreed to measure the clear wall."
+  :after "Bryn agreed to measure the clear wall after checking for a frame."
+  :leave "bryn-lake")

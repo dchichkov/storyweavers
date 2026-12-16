@@ -1,0 +1,3 @@
+(remember "alderbank-brook-cycle-shed-air-stand-location-marker" "alderbank-parts-sort" "rafi-penn"
+  (when-ending "shelf-end" "kind-end" "sorted" "‘I couldn't see the marker on the high shelf, Dad, so I had to take your word for where it was,’ Rafi says. ‘Let's put the rings together and the pins together. Then the cards can tell us where we left each kind, even when we can't see the pieces.’")
+  (when-ending "display-end" "sets-end" "paired" "‘I thought the whole Air Stand had gone when I saw that corner go down,’ Rafi says. ‘With the marker on the board, I could see it and the paper together. Let's put a ring and a pin in each tray, so we can check each set rather than guess it's complete.’"))

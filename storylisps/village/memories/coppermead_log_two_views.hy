@@ -1,0 +1,3 @@
+(remember "coppermead-oat-lead" "coppermead-log-two-views" "june-cope"
+  (when-ending "notice-end" "window-end" "window-choice" "‘A passer read Lew's notice and shook their head,’ June says. ‘We were still waiting to hear about the ribbon when we left it up. Here we can look for ourselves. Could the window give us something to write down now?’")
+  (when-ending "quiet-end" "step-end" "step-choice" "‘I mistook the blue end of Lew's ribbon for a mark on the tray before I found it under the rim,’ June says. ‘I don't want to mistake what I see again. Could we check the part of the steps Lew named, and say just what we see there?’"))

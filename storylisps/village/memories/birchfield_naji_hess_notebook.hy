@@ -1,0 +1,3 @@
+(remember "birchfield-lime-home" "birchfield-naji-hess-notebook" "naji-hess"
+  (when-ending "add-end" "bridge-end" "choose-bridge" "Naji says, ‘Anwar accidentally marked my page, and I drew a line beside it. I like the shape I made. Now give me something to work around here, Erin. Can you make it hard for me?’")
+  (when-ending "copy-end" "corner-end" "choose-corner" "Naji says, ‘Anwar made a separate copy after he accidentally marked my page. My original still has the mark, and I can decide later what to do with either page. I like having time to think. Could you make me come after the stone, Erin? I’d have time to think on my way.’"))

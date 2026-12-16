@@ -1,0 +1,3 @@
+(remember "eastgate-shutter-change" "eastgate-market-box-office-closed-shutter-location-marker" "jem-nash"
+  (when-ending "finish-short" "bell-end" "choose-bell" "‘What about the bell, Jem?’ Bina asks. ‘You and Ned told Lia the rope scene was left out,’ Jem says. ‘That helped her follow the jump. If the bell goes on the card, put my name with it. The slip can't tell Ned when it rang.’")
+  (when-ending "finish-single" "oval-end" "choose-oval" "Ned taps the table. ‘Jem, did Bina give the middle scene alone?’ ‘Yes,’ Jem says. ‘She named your part and told Lia how the pair found a rope. Lia could follow because Bina said you had left and she would speak both parts. Her oval account needs that same care: she isn't sure about the red.’"))

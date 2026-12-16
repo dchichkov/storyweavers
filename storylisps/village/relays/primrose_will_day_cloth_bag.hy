@@ -1,0 +1,11 @@
+(relay "primrose-will-day-cloth-bag" "primrose-will-day-key-ring"
+  :via "toss-end"
+  :item "the blue-stripe cloth"
+  :detail "The small white cloth has broad blue stripes on one face and a plain white back."
+  :offer "Tari brings out a new small cloth with broad blue stripes on one face. He turns it over to show its plain white back. ‘Like Will's sheet,’ he says. ‘The blue doesn't go right through.’ Will smiles. ‘And nobody has to crease my drawing paper to carry the trick.’ Tari offers you the cloth for another little show. At your nod, he tucks it into your pack."
+  :use "Keeping Will's keys in one hand, you lift the blue-stripe cloth with the other and show Pip its striped face. ‘Tari gave me this after Will's stripe show,’ you say. Pip looks closely. ‘I think the blue goes right through the cloth.’ You turn it over: the back is plain white. ‘Oh! Let me try,’ Pip says. You give Pip the cloth, and Pip turns it back to show Tari the blue again."
+  :result "Pip thought the blue went through the cloth and received it for another turn."
+  :question "What did Pip discover when the blue-stripe cloth was turned over?"
+  :before "Pip had not yet seen the blue-stripe cloth turned over."
+  :after "Pip discovered that its back was plain white, not blue."
+  :leave "bend-game-pip")

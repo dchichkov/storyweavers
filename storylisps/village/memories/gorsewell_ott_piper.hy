@@ -1,0 +1,3 @@
+(remember "gorsewell-pickup-bell-witness" "gorsewell-ott-piper" "eva-piper"
+  (when-ending "finish-near" "edge-end" "choose-edge" "‘A clear view helped me at the work board,’ Eva tells Ott. ‘Osman folded the red face in while I watched from near. I could write what I saw, not guess. You could see Osman too, with the board aside.’")
+  (when-ending "finish-cover" "card-end" "choose-card" "‘The screen hid the work board from me,’ Eva tells Ott. ‘Osman brought the practice card to the covered table, and I saw him fold the red face in. We found a way for me to see without moving the screen. The blue could give Osman something to watch without moving this board.’"))

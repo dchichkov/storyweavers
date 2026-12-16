@@ -1,0 +1,11 @@
+(relay "coppermead-23-bell-green-doormat" "coppermead-27-nettle-end-doormat"
+  :via "sound-end"
+  :item "the two-step knot cord"
+  :detail "A short cord has one large knot followed by two small knots."
+  :offer "‘I was sure red would stop,’ you tell Lew. ‘It slid right off.’ Lew finds a new cord and ties one large knot and two small ones. ‘The big one is the start. Two squares make a turn, even if you pause between them.’ He guides your fingers over the knots. The cord could help someone keep count without looking. Lew slips it into your pack."
+  :use "You tell Jay and Mika that Lew's turn was interrupted and June nearly asked for another before he had his. ‘A turn was two squares, even with a pause,’ you say, feeling the two small knots. ‘Would two taps mean two arrivals?’ Mika asks. ‘Two tin taps for one arrival, even with a pause,’ Jay says. ‘Then we won't have to guess if a second tap means a second arrival.’ ‘Yes,’ says Mika. You give Jay the cord."
+  :result "Jay and Mika agreed on two tin taps for one arrival, and Jay received the two-step knot cord."
+  :question "What signal did Jay and Mika agree on for one arrival?"
+  :before "Jay and Mika had not agreed on a two-tap arrival signal."
+  :after "Jay and Mika agreed on two tin taps for one arrival, even with a pause between them."
+  :leave "jay-north")

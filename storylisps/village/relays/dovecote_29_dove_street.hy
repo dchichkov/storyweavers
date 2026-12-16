@@ -1,0 +1,11 @@
+(relay "dovecote-29-dove-street" "birchfield-mae-cole-notebook"
+  :via "side-end"
+  :item "the turn ribbon"
+  :detail "The cloth ribbon has a short red stitched line and a blue stitched line that reaches its end."
+  :offer "On Dove Street, Tari offers you a new cloth ribbon. Its short red stitched line stops before the end; its blue line reaches it. ‘Like our game,’ she says. ‘The clock stopped my line after Tim had finished his.’ Tim points to the short line. ‘Take it. Someone else might need to finish a turn.’ You hold your pack open, and Tari slips the ribbon inside."
+  :use "Beside the sheltered crate, you show Mae and Iona the turn ribbon. You tell them the clock interrupted Tari's move after Tim had finished his. Mae starts to turn again. ‘I haven't turned at all,’ Iona says, ‘but you started, like Tari. Finish yours first; I'll wait, even if my foot stays squeezed.’ Mae finishes turning. You give the ribbon to Iona, who holds it beside the canvas."
+  :result "Iona let Mae finish her turn first and waited with her foot squeezed."
+  :question "How did Iona decide whose turn came first beside the sheltered crate?"
+  :before "Iona had not decided whose turn would come first using the ribbon."
+  :after "Iona let Mae finish her turn first and waited with her foot squeezed."
+  :leave "iona-bell")

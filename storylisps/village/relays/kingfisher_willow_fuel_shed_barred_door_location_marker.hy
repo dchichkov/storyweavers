@@ -1,0 +1,11 @@
+(relay "kingfisher-willow-fuel-shed-barred-door-location-marker" "maplefold-little-acorn-gallery-card-crate-stock-tag"
+  :via "box-end"
+  :item "arrow-and-plain stick"
+  :detail "The small wooden stick has an arrow on one broad face and a plain face on the other."
+  :offer "‘Is that a copy of the marker?’ Liv asks. ‘No,’ Beni says. ‘I drew my sketch the next day, from memory, and this arrow is from memory too.’ He offers you the small wooden stick, with an arrow on one face and the other plain. ‘Someone might use it to talk about what a mark can tell them.’ You put it in your pack."
+  :use "You show Sami the arrow-and-plain stick beside the open box. ‘I thought the stock tag had a mark,’ he says. ‘Then I turned the card and saw that blue corner.’ You explain that Beni drew the arrow from memory, not from the marker. ‘If I show Ron this stick, he might think the arrow came from the tag. I’ll tell him it isn’t a copy, and I saw only a blue corner, not the picture.’ You give Sami the stick; he holds it plain face up."
+  :result "Sami received the stick and decided what to tell Ron about the arrow and the blue corner."
+  :question "What did Sami decide to tell Ron about the arrow and the blue corner?"
+  :before "Sami had not decided to tell Ron about the arrow on the stick."
+  :after "Sami decided to tell Ron that the arrow was not a copy and that he saw only a blue corner."
+  :leave "sami-park")

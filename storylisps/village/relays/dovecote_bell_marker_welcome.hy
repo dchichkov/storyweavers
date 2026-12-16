@@ -1,0 +1,11 @@
+(relay "dovecote-bell-marker-welcome" "hazelcross-santi-vega-tally-beads"
+  :via "retry-end"
+  :item "blue turn cord"
+  :detail "A short blue cord has one knot at one end and two close knots at the other."
+  :offer "On Dove Street, you knot a fresh length of your own blue cord once at one end and twice at the other. Jo faced the marker, then turned to Em so she could hear the welcome. You feel the knots: one for what comes first, two for speaking to the listener. You tuck the cord into your pack, ready to offer it to someone with a plan to share."
+  :use "Beside the game, Ruth looks at the far line. ‘I promised a softer push next time. What if I forget?’ You offer her the blue turn cord. ‘Jo faced a marker, then turned to Em so Em could hear the welcome. One knot for what comes first, two for telling the listener.’ ‘I thought it was for counting,’ Ruth says. She takes the cord. ‘I'll feel one knot to remember my softer push, then the two to remind me to tell Santi before I play.’"
+  :result "Ruth chose to use the blue turn cord to remind herself to tell Santi about her softer push."
+  :question "How did Ruth choose to remember her promise of a softer push?"
+  :before "Ruth had not chosen a way to remember her promise of a softer push."
+  :after "Ruth chose to feel the knots on the blue turn cord and tell Santi before her next push."
+  :leave "ruth-lang")

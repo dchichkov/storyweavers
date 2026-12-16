@@ -1,0 +1,3 @@
+(remember "birchfield-shelter-two-columns" "birchfield-six-counters" "naji-hess"
+  (when-ending "finish-walk" "finish-pairs" "choose-pairs" "‘I first thought 2:15 might be the service,’ Naji says, ‘but its heading was hidden. After we checked the day, Tess and I walked to Birch Walk. A counter was nearly counted twice here, too. I’d like my own pair so I can check it without moving anyone else’s pieces.’")
+  (when-ending "finish-wait" "finish-threes" "choose-threes" "‘Tess agreed to meet me at three when Anwar and I chose to wait for the 2:50 service,’ Naji tells Noel. ‘I want Anwar and me to have a say in where our counters go, too. Let’s share three, Anwar.’"))

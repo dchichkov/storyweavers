@@ -1,0 +1,3 @@
+(remember "maplefold-menswear-order-hook-loop" "maplefold-ray-soto-notebook" "ray-soto"
+  (when-ending "turn-end" "near-end" "choose-near" "‘I thought the squares were gone when I turned my show card,’ Ray says, ‘but they were on the other side. If you choose the notch, the dot will show in a different place even though the far card stays put. I'll name the near card in my note.’")
+  (when-ending "fold-end" "far-end" "choose-far" "‘For my fold show, I hid the squares inside the card,’ Ray says. ‘When I first turned that card, I thought the squares had gone. If you choose the dot, the view will change while the notch stays put. I'll name the far card in my note.’"))

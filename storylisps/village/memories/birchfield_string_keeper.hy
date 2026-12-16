@@ -1,0 +1,4 @@
+(remember "birchfield-picnic-strip-story" "birchfield-string-keeper" "danny-bell"
+  (when-ending "turn-cloth" "finish-keeper" "choose-keeper" "‘At the picnic, turning the full cloth gave Mae and Erin room without making us sit closer,’ Danny says. ‘Oona, the keeper can hold the loops and still leave the tip in sight for Lee. We can have both here too.’")
+  (when-ending "fold-cloth" "finish-open" "choose-open" "Danny says, ‘At the picnic, we accepted sitting closer so Mae and Erin had a wider route. Lee, your card keeps the end easy to find, if we accept gathering the loops before a lift.’")
+  (when-ending "lift-cloth" "finish-keeper" "choose-keeper" "‘Would the loops hold for a lift?’ Lee asks. ‘They did in our test,’ Danny says. ‘At the picnic, I held the cloth while Mae and Erin passed, and we had to pause. Oona, the keeper could save you from gathering loose loops before a lift.’"))

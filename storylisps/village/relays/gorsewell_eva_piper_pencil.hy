@@ -1,0 +1,11 @@
+(relay "gorsewell-eva-piper-pencil" "primrose-tariq-bakr-pencil"
+  :via "visitor-end"
+  :item "Ott's knot arrow"
+  :detail "A cloth strip has arrows pointing opposite ways on its two sides, with a knot at one arrow's point."
+  :offer "Ott holds up a new cloth strip with an arrow stitched on each side. The arrows point opposite ways, but a knot marks one point. ‘I didn't know how quickly the crate could go out of sight when Osman followed my arrow,’ he says. ‘Can someone follow the knot instead of the wrong arrow?’ He offers you the strip. You open your pack, and Ott slips it inside."
+  :use "After the card round, you ask Tariq to face the hedge for a surprise. He agrees. Behind him, you hold up Ott's knot arrow for Farah, pointing the knotted end to Tariq's left. She starts the other way. ‘Follow the knot,’ you whisper. Farah steps left and taps the pavement. Tariq turns, laughing: ‘I thought Sacha had tapped again!’ You give Farah the strip; she takes it and tries the knotted point herself."
+  :result "Farah followed Ott's knot arrow and surprised Tariq by tapping the pavement to his left."
+  :question "What surprise did Farah give Tariq after the card round?"
+  :before "Farah had not given Tariq a surprise after the card round."
+  :after "Farah tapped the pavement to Tariq's left, guided by Ott's knot arrow."
+  :leave "farah-bakr")

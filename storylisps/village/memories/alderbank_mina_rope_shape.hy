@@ -1,0 +1,3 @@
+(remember "alderbank-mina-dari-jump-rope" "alderbank-mina-rope-shape" "mina-dari"
+  (when-ending "wide-end" "end-loop" "choose-loop" "‘I stepped in and out of the rope oval without touching it for Kit's show,’ Mina says. ‘Mei, could you go around a loop instead, without stepping over the rope at all? We'd still need to check the path once it's down.’")
+  (when-ending "coil-end" "end-open" "choose-open" "Mei asks, ‘Where would I start?’ Mina says, ‘Kit's sleeve covered a dot when he pointed from the coil to the card at our small show. He had to point from the edge. Could you follow a line from end to end, staying beside it so we can see it?’"))

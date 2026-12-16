@@ -1,0 +1,3 @@
+(remember "coppermead-tray-one-at-time" "coppermead-nila-kaur-pencil" "nila-kaur"
+  (when-ending "finish-two" "public-end" "choose-public" "‘Dad made two trips to bring our cups,’ Nila says. ‘A card on the board could tell people about the reading without asking him to do more.’ Mira says, ‘And the time you need?’ ‘That can stay off the board,’ Nila says.")
+  (when-ending "finish-counter" "private-end" "choose-private" "Nila says quietly, ‘At the cafe, I told Zaki when I was ready for my cup. Dad nearly called my page out here. I don't want him guessing what I need.’ Mira says, ‘A card for him can say it without the street hearing.’"))

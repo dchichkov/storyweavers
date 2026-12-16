@@ -1,0 +1,3 @@
+(remember "maplefold-fitting-ask-first" "maplefold-towel-peg-two-waits" "ron-ford"
+  (when-ending "finish-fold" "finish-ron" "choose-ron" "‘Erin, you can take the peg if you want it,’ Ron says. ‘At my fitting, I asked Tom for a temporary cuff fold, and he clipped it only after I agreed. I don’t want you to move your towel just for my sake.’")
+  (when-ending "finish-note" "finish-erin" "choose-erin" "Ron says, ‘Ray wrote my wish to consider a cuff fold later, and Tom left my cuff alone. The note wasn’t an order.’ He adds, ‘Erin, please choose the place that suits you. I don’t want my preference for the peg to make your wait harder.’"))

@@ -1,0 +1,11 @@
+(relay "primrose-sacha-noel-cloth-bag" "kingfisher-tara-crow-satchel"
+  :via "return-end"
+  :item "the wooden fish with a turning tail"
+  :detail "A small wooden fish has a tail that turns on a pin, with one end longer than the other."
+  :offer "Arno looks at his paper fish beside the thing that missed noon. ‘It kept the waiting one company,’ he says. He holds out a small wooden fish with a tail that turns on a pin. ‘Point the long end at whoever gets the next turn. The short end points at whoever waits.’ Sacha smiles. ‘Someone else might need that choice.’ Arno gives you the wooden fish."
+  :use "Liv laughs as you bring out the wooden fish with a turning tail. You tell her how Arno's paper fish kept the waiting thing company at noon, and explain the two ends. ‘Both fish can go first,’ Liv says, ‘but Mo can show you the silver one before I show you the blue. Point the long end at Mo.’ You turn the tail. Mo points out the little silver tail while Liv waits. You give the wooden fish to Liv."
+  :result "Mo showed the silver fish first, and Liv received the wooden fish with a turning tail."
+  :question "Who got the first turn to show a fish to the visitor on Willow Run?"
+  :before "Neither Mo nor Liv had been chosen for a first turn to show a fish to the visitor."
+  :after "Mo got the first turn and showed the silver fish while Liv waited."
+  :leave "liv-aster")

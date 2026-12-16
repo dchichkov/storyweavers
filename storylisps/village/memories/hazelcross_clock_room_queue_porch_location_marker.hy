@@ -1,0 +1,3 @@
+(remember "hazelcross-clock-room-kit-bench-key" "hazelcross-clock-room-queue-porch-location-marker" "inez-vega"
+  (when-ending "high-return" "post-end" "choose-post" "Inez says, ‘My board slipped when I tried to make it steady, but you made the hinge tight so I could read my list standing up. The post is small, Huw, but your group may see the green from the lane.’")
+  (when-ending "flat-end" "counter-end" "choose-counter" "‘The sheet slipped from under the key when it was at the edge, but the key held it at the middle of the flat board,’ Inez says. ‘I'd rather give the marker room on the counter than risk it slipping off that small post, Huw.’"))

@@ -1,0 +1,4 @@
+(remember "kingfisher-rami-rope-rule" "kingfisher-beni-saab-key-ring" "fia-saab"
+  (when-ending "swing-turns" "map-end" "choose-map" "Fia says, ‘Rami let me pause my rope turn and carry on without starting again. I'd like Beni to be able to stop and look at this line, too. An arrow could show him which way to start, and he could take his time. What do you think?’")
+  (when-ending "ground-game" "game-end" "choose-game" "‘On the mat, Rami kept his rope still while I took two steps and paused,’ Fia says. ‘He waited until I was ready, then took a different turn. If this is a game, a pause shouldn't send the counter back to the start.’")
+  (when-ending "voice-game" "map-end" "choose-map" "Fia taps a rhythm with her hands. ‘Rami changed the rhythm in our voice game, and I waited for his signal. Beni wants to read this from a little way off. An arrow could give him a signal he can see and show him which way to start. What do you think?’"))

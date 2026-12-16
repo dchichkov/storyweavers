@@ -1,0 +1,3 @@
+(remember "eastgate-milk-row-dairy-price-rail-spring-clip" "eastgate-mel-kent-satchel" "mel-kent"
+  (when-ending "high-end" "line-end" "choose-line" "‘At the dairy I lifted my paper before I saw it had caught on the tray, and tore it,’ Mel says. ‘You helped me set it on the stand, and Lia lent me the clip. I don't want to rush past the edge here, either. Let's be clear before we count it.’")
+  (when-ending "low-end" "replay-end" "choose-replay" "‘After my paper caught on the tray and tore at the dairy, you helped me set it on the board, and Lia lent you the clip for the next try,’ Mel says. ‘Ciro, I like giving us both another try here too, even though counting the line would win me the game.’"))

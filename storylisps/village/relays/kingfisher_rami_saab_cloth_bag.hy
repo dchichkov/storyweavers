@@ -1,0 +1,11 @@
+(relay "kingfisher-rami-saab-cloth-bag" "eastgate-ned-lloyd-needle-case"
+  :via "hat-end"
+  :item "the wooden fish with a cloth tail"
+  :detail "The little wooden fish has a pointed nose and a folded cloth tail."
+  :offer "Fia holds up a new wooden fish with a folded cloth tail. ‘My paper fish went to the curb when I meant it to stop at the patch,’ she says. ‘I had to fetch it myself. Try a smaller push with this one.’ She flicks the tail, and the pointed nose turns. You hold your pack open, and Fia slips the wooden fish inside."
+  :use "Beside the board, you tell Jem how Fia sent her paper fish to the curb on her first throw and fetched it herself. You flick the wooden fish with a cloth tail across the paving; it turns and slides past your hand. ‘What if the mayor’s feet go to the curb like Fia’s fish?’ Jem says. ‘After the meeting, he must flick his tail and fetch them himself!’ You give Jem the fish. They try a little flick, leaving the hat on Ned’s case."
+  :result "Jem made a game of the mayor fetching his runaway feet and received the wooden fish with a cloth tail."
+  :question "What did Jem decide the mayor must do after the meeting?"
+  :before "Jem had not decided what the mayor must do after the meeting."
+  :after "Jem decided the mayor must flick his tail and fetch his runaway feet himself."
+  :leave "jem-nash")

@@ -1,0 +1,3 @@
+(remember "maplefold-tao-park-water-bottle" "maplefold-bench-mark" "tao-park"
+  (when-ending "board-end" "sweep-end" "sweep-choice" "Tao says, ‘Lise stopped my picture when it blew off the board, so I could still keep it for Sami. If the lines go, we only have my drawing. But that would leave the whole bench for sitting. I’ll keep the drawing clear if you sweep.’")
+  (when-ending "envelope-end" "keep-end" "keep-choice" "‘Lise folded my picture for Sami without showing the drawing,’ Tao says. ‘She was careful with it, so I think she can put the cover over these lines without touching them. Could we leave them a little longer and still leave room for sitting?’"))

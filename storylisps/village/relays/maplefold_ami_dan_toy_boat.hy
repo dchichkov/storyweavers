@@ -1,0 +1,11 @@
+(relay "maplefold-ami-dan-toy-boat" "eastgate-market"
+  :via "spin-finished"
+  :item "gray trim clicker"
+  :detail "A thin gray strip fixed at one end clicks against the little wooden base when pressed."
+  :offer "Rin holds out a new wooden clicker. Its thin gray strip is fixed at one end. They press it against the wooden base: click. ‘I heard a click when the boat bumped the tray, before I saw the gray trim lift. Will you carry this?’ Ami presses the strip once. ‘Click!’ ‘Yes,’ you say, and Rin hands you the clicker."
+  :use "Enzo says, ‘If the click returns, I'll check the tag first.’ You press the gray trim clicker and tell him how Rin heard a click as the boat bumped the tray, then saw the trim lift. Ciro says, ‘So there was more than one thing to look at.’ ‘Then I'll look for whatever is touching the wheel before checking the tag,’ Enzo says. Ciro agrees to remind him. You hand Ciro the clicker, and he presses it."
+  :result "Enzo and Ciro agreed to look for whatever was touching before checking the tag, and Ciro received the gray trim clicker."
+  :question "What did Enzo and Ciro agree to look for first if the click returned?"
+  :before "They had not agreed to look for whatever was touching before checking the tag."
+  :after "They agreed to look for whatever was touching before checking the tag."
+  :leave "ciro-lane")

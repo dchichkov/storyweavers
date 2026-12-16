@@ -1,0 +1,11 @@
+(relay "maplefold-grocer-queue" "coppermead-bell-play-shed-kit-inventory-board"
+  :via "finish-end"
+  :item "red line flap"
+  :detail "A folding cloth flap hides a wide red line until it is opened."
+  :offer "On Acorn Row, you think of Rin showing Moss the wide red line in her picture. Moss noticed it. You make a folding cloth flap with a wide red line inside. ‘A line worth looking at,’ you say. The flap curls shut as you tuck it into your pack."
+  :use "Ula still holds the counter. While she studies the chalk, you open the flap toward Mika and Ren, shielding it from her view. ‘A warning?’ Ren whispers. You tell them how Moss noticed the red line in Rin’s picture. Mika takes the flap. ‘A new target for Ula! I’ll surprise her with it.’ ‘I’ll watch for the red line and tell her to look,’ Ren says. Mika folds the flap shut."
+  :result "Mika planned a surprise target for Ula, and Ren agreed to watch for the red line."
+  :question "What did Ren agree to watch for before telling Ula to look?"
+  :before "Ren had not agreed to watch for a signal before telling Ula to look."
+  :after "Ren agreed to watch for the red line in Mika's flap."
+  :leave "mika-north")

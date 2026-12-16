@@ -1,0 +1,3 @@
+(remember "primrose-arno-noel-gloves" "primrose-sacha-noel-notebook" "sacha-noel"
+  (when-ending "rolling-end" "walk-end" "choose-walk" "Sacha says, ‘When Arno wanted time to think about his next push, I waited beside him. He wants to start looking now. You could take my notebook to the ledge, and he can start while I go to collect it.’")
+  (when-ending "turning-end" "tray-end" "choose-tray" "‘Arno wanted another turn when I offered him his gloves, so I waited,’ Sacha says. ‘I don't want to hurry him through this search, either. My notebook can stay close by, and I can come back for it when we're ready.’"))

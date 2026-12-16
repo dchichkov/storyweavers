@@ -1,0 +1,3 @@
+(remember "fernwick-sable-lead-pause" "fernwick-mara-gill-key-ring" "tom-gill"
+  (when-ending "hand-end" "gate-end" "choose-gate" "‘Did anything fall out of your bag, Tom?’ Lake asks. ‘I don't know,’ Tom says. ‘I carried it without checking after it fell. I'd like to see what happens if the king tries the gate without knowing what's on the other side. But you choose.’")
+  (when-ending "table-end" "hill-end" "choose-hill" "‘Mara waited with Sable while I checked my bag after it fell,’ Tom says. ‘Everything was still inside. It helped to have someone wait with me. The king could find company on the hill too.’ ‘If you choose it,’ Lake adds."))

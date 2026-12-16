@@ -1,0 +1,3 @@
+(remember "maplefold-bench-mark" "maplefold-nip-hay-bowl" "rin-dan"
+  (when-ending "sweep-end" "first-end" "choose-first" "‘When Lise swept the dust lines at the shelter, only the drawing Tao made showed them. If we count the retry, only the scuff will show the miss. I want to count the first two, so the stone can show the miss instead,’ Rin says.")
+  (when-ending "keep-end" "retry-end" "choose-retry" "Rin tells Ray, ‘Lise kept the dust lines under a cover at the shelter, though that left only one end of the bench clear. The scuff still shows the miss even if the retry counts. We did agree to it, Ray, even if I lose.’"))

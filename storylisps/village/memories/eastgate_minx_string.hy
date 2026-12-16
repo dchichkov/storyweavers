@@ -1,0 +1,3 @@
+(remember "eastgate-minx-brush" "eastgate-minx-string" "reem-moss"
+  (when-ending "hand-end" "record-end" "record-choice" "‘I thought dry on top meant dry all over,’ Faris says. ‘I don't want to say I saw what touched the card when I didn't.’ Reem says, ‘The separate test gives you something you can put in the note.’")
+  (when-ending "cloth-end" "clear-end" "clear-choice" "‘I only checked the top of the paper before I said it was dry,’ Faris says. ‘Could we check the card with the string off it too? I'll watch while you pull.’ Reem says, ‘That would show us what happens with the string clear, not what happened first.’") )

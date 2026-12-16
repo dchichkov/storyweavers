@@ -1,0 +1,3 @@
+(remember "gorsewell-ott-piper-cloth-bag" "gorsewell-eva-shuttle" "ott-piper"
+  (when-ending "keep-end" "thread-end" "thread-choice" "‘When Osman went to ask, I kept the bag, but we still didn't know for sure if it was mine,’ Ott says. ‘Eva, if you choose the thread loop, let's test it with this marker before we say it holds. I don't want to be too sure again.’")
+  (when-ending "wait-end" "cloth-end" "cloth-choice" "Ott says, ‘I called the bag mine, but we weren't sure. You left the name off the notice. Enid, if Eva uses the tab, will you write that the strip didn't pass flat? I don't want to call the tab a hanging loop before we test it.’"))

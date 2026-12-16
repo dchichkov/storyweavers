@@ -1,0 +1,11 @@
+(relay "northmere-barber-stop-word" "fernwick-hal-date-stamp"
+  :via "lend-personal"
+  :item "the stop and wait cord"
+  :detail "A short cord has two knots, one for putting a tool down and one for waiting for an answer."
+  :offer "‘Luka said stop during the paper test,’ you say. ‘The barber put an empty hand down and waited for his answer. I want to keep both parts together.’ On Northmere Lane, you tie two knots in a short length of cord, one for putting a tool down and one for waiting for an answer. You tuck the cord into your pack."
+  :use "At Cress Steps Library, Lena asks for another turn with the stamp. ‘We agreed on one mark,’ Hal says. ‘Could I practise stopping without making another?’ Lena asks. You bring out the cord. ‘Luka said stop during a paper test, and the barber waited for his answer.’ You put a hand down at the first knot and wait at the second. ‘I can use that to practise the pause,’ Lena says. You give her the cord, and she holds it."
+  :result "Lena chose to practise the pause with the stop and wait cord instead of making another mark."
+  :question "How did Lena decide to practice a pause without making another mark?"
+  :before "Lena had not decided how to practice a pause without making another mark."
+  :after "Lena decided to practise with the stop and wait cord instead."
+  :leave "lena-amin")

@@ -1,0 +1,3 @@
+(remember "primrose-meadow-board-room-stacking-bay-location-marker" "primrose-23-low-meadow-doormat" "tariq-bakr"
+  (when-ending "shelf-end" "give-sacha" "choose-sacha" "Tariq says, ‘Sacha accepted my offer to point out the bay if someone needed a closer look. If they keep the welcome, I can help them bring it out for someone else too.’")
+  (when-ending "counter-end" "give-farah" "choose-farah" "‘Farah gave up some of her work space so Sacha could see the marker from the door,’ Tariq says. ‘I'd like her to have this welcome where she can see it whenever she wants.’ ‘Even the sun?’ Farah asks. ‘Especially the sun,’ Tariq says."))

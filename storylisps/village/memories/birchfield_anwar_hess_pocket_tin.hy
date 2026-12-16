@@ -1,0 +1,3 @@
+(remember "birchfield-wash-apron" "birchfield-anwar-hess-pocket-tin" "mae-cole"
+  (when-ending "cloth-end" "quiet-end" "choose-quiet" "Mae says, ‘Anwar wrote that the fresh corner stayed dry on one touch, not that the whole board was dry. Could you tell him whose paper it is without telling him what’s on it? Only if the owner agrees, of course.’")
+  (when-ending "wait-end" "call-end" "choose-call" "‘I can wait,’ Mae says. ‘At the wash test, I left the wet board in the tray and the fresh paper unused. We couldn’t say it was dry without another check. You know whose paper this is, but might someone else think it’s theirs? A call could leave the name and writing out.’"))

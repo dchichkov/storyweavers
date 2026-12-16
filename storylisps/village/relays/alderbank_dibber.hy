@@ -1,0 +1,11 @@
+(relay "alderbank-dibber" "alderbank-salim-dari-water-bottle"
+  :via "tray-end"
+  :item "six-knot cord"
+  :detail "The cord has six knots, with a much shorter gap between the last two."
+  :offer "After hearing Ada ask Mina to check the gaps as well as count six places, you tie five knots in a fresh length of cord on Alder Close. The gaps are equal, but you put the sixth knot too close to the fifth. You keep the six-knot cord as a puzzle and put it in your pack."
+  :use "While Mina leaves the damp corner alone, you stretch the six-knot cord between your hands. ‘I tried to make the gaps equal,’ you tell her. Nora counts the knots. ‘Six gaps?’ ‘Five, and this one is smaller,’ Mina says. ‘That would make a little step before the door. When the drawing is dry, I'll add six stepping stones under the arch, with the last two close together.’ You give the cord to Nora, who holds it up to check."
+  :result "Mina chose a stepping-stone pattern based on the cord, and Nora received it."
+  :question "What stepping-stone pattern did Mina choose after seeing the cord?"
+  :before "Mina had not chosen a stepping-stone pattern based on the cord."
+  :after "Mina chose six stepping stones with a smaller gap matching the cord."
+  :leave "nora-vale")

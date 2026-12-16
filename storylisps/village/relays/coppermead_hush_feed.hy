@@ -1,0 +1,11 @@
+(relay "coppermead-hush-feed" "birchfield-peep-quiet-visit"
+  :via "move-paper"
+  :item "folding screen with a drawing of Hush"
+  :detail "Two small cloth panels tied to twigs and joined with cloth fold around a drawing of Hush beside a tin."
+  :offer "On Copper Way, you think of Mira saying, ‘I could see from here, but I do not want to stand over Hush.’ She pointed out a far place where a low screen could give Hush a side away from the group, with a clear route. You tie two small cloth panels to twigs and join them with cloth so they fold. You draw Hush beside a tin inside and pack the screen as a quiet surprise."
+  :use "On Orchard Bank, you show Ari the drawing inside the little screen and give it to them. ‘Mira described a screen with a way around it for Hush,’ you whisper. Ari turns the screen toward Tess, holding it partly open. ‘Can you find the surprise without opening it more?’ Tess peers around the end. ‘A hen and a tin! I thought it might be Peep.’ Ari laughs and keeps the screen."
+  :result "Ari used the folding screen with a drawing of Hush to give Tess a quiet surprise."
+  :question "How did Ari surprise Tess on Orchard Bank?"
+  :before "Ari had not yet used the folding screen with a drawing of Hush to surprise Tess."
+  :after "Ari held the folding screen with a drawing of Hush partly open and asked Tess to find the hen drawn inside."
+  :leave "ari-kim")

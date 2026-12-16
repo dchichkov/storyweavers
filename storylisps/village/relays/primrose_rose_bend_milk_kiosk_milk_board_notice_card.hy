@@ -1,0 +1,11 @@
+(relay "primrose-rose-bend-milk-kiosk-milk-board-notice-card" "alderbank-six-alder-close-doormat"
+  :via "sign-finish"
+  :item "the tipping frame"
+  :detail "A small wooden frame has a broad face and a narrow, sloping bottom."
+  :offer "Tari joins fresh wooden offcuts into a small frame and sets it upright on his palm. It tips when he lets go. ‘The big frame fell while it was empty,’ he says. ‘I mistook its wide face for a wide base.’ Farah grins. ‘Perhaps this one can show somebody what might happen to theirs.’ Tari offers you the little frame and slips it into your pack."
+  :use "Beside the crate, Nora proposes making a broad wooden frame for a second sign. ‘It should stand by itself,’ she says, and Mina agrees. You tell them how Tari's empty frame fell, then balance the tipping frame on your palm and let go. It tips. ‘The face looked wide enough,’ Nora says. Mina changes her mind: they will make a folded support for their frame instead. You give the tipping frame to Mina, who catches it before it tips again."
+  :result "Mina and Nora changed their plan to include a folded support for their second sign's frame."
+  :question "How did Mina and Nora change their plan for the second sign's frame?"
+  :before "Mina and Nora had not changed their plan for a second sign's frame."
+  :after "Mina and Nora decided to make a folded support for the frame rather than let it stand by itself."
+  :leave "mina-dari")

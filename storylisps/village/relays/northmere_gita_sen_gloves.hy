@@ -1,0 +1,11 @@
+(relay "northmere-gita-sen-gloves" "northmere-bea-cruz-gloves"
+  :via "ledge-end"
+  :item "the bead awning"
+  :detail "A blue bead hangs on a thread from the edge of a tiny wooden awning."
+  :offer "At Mirror Turn, Kim makes a tiny wooden awning and ties a blue bead to its edge with thread. They swing the bead against a fingertip beneath it. ‘That was the drop on the bench,’ they say. ‘I thought the tracing was safe there.’ Gita smiles. ‘Take it. Someone else might enjoy a rain they can stop.’ Kim slips the bead awning into your pack."
+  :use "As Bea holds up her glove, you bring out the bead awning. ‘The roof inspector has come to test your mat,’ you joke. Pavel looks worried. ‘Must we move the plant again?’ You swing the bead against your fingertip beneath the little roof and explain how a drop darkened Kim's tracing on a bench. ‘Just a visiting drop,’ you say, giving the awning to Bea. She tips it so the bead bows toward her glove. ‘This rain can bow to my glove for a change.’"
+  :result "Bea made the bead bow to her glove."
+  :question "What did Bea make the bead do after hearing about Kim's tracing?"
+  :before "Bea had not made the bead bow to her glove."
+  :after "Bea made the bead bow to her glove."
+  :leave "bea-cruz")

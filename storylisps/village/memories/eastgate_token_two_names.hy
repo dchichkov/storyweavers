@@ -1,0 +1,3 @@
+(remember "alderbank-mina-dari-notebook" "eastgate-token-two-names" "mina-dari"
+  (when-ending "sheet-end" "finish-swap" "choose-swap" "‘Would changing the cards be quicker, Mina?’ Bina asks. ‘Maybe. Salim suggested a quick rub, and the sheet tore. The visitor had to look at the bed edge again. I don’t want a new mistake on the cards. I can wait for the second turn.’")
+  (when-ending "notebook-end" "finish-correct" "choose-correct" "‘At the drawing lesson, I asked our visitor to stop between marks,’ Mina says. ‘The pause helped with the turn.’ Bina asks, ‘Do you need the second turn to get ready?’ ‘No,’ Mina says. ‘I can pause before my sentence, even if I go first.’"))

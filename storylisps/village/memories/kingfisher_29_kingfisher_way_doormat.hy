@@ -1,0 +1,3 @@
+(remember "kingfisher-step-missed-mark" "kingfisher-29-kingfisher-way-doormat" "zora-fay"
+  (when-ending "finish-repeat" "board-end" "choose-board" "Zora says, ‘My child Eli missed a mark, then asked me to show the same card again. He wrote that he saw it on the repeat, not the first show. A clear direction might help me see your surprise the first time. What will you make?’")
+  (when-ending "finish-gap" "tray-end" "choose-tray" "Zora says, ‘My child Eli chose to leave a missed mark unknown and wrote that he hadn't seen it. I kept the mark to myself. I can wait to find out what you've made for me, too. What will it be?’"))

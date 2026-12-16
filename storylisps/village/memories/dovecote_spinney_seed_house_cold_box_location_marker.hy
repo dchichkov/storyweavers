@@ -1,0 +1,3 @@
+(remember "dovecote-emmett-story-end" "dovecote-spinney-seed-house-cold-box-location-marker" "emmett-reed"
+  (when-ending "nell-end" "ledge-end" "ledge-choice" "‘I gave Nell a copy of our two lines, with her name, but kept the other pages private,’ Emmett says. ‘I don't want to open all these folds with people watching, either. A place away from the rest would help me leave them closed.’")
+  (when-ending "own-end" "tray-end" "tray-choice" "‘Nell read my gate ending aloud, but I kept the other pages private,’ Emmett says. ‘I don't want to open these folds with people watching, either.’ ‘Keep the packet close, then,’ Tari says. ‘You can reach it without searching.’"))

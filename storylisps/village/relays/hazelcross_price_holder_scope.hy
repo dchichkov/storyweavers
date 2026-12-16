@@ -1,0 +1,11 @@
+(relay "hazelcross-price-holder-scope" "maplefold-woodshop-order"
+  :via "finish-edge"
+  :item "four-and-two cord"
+  :detail "The cotton cord has four knots close together and two more a little apart."
+  :offer "On Clock Lane, you think back to Inez asking Rosa not to start work just because she asked for a price. Rosa made the difference clear: four for repair alone, six for repair and lining together. You tie four knots close together in your own cotton cord, then two a little apart. You put the cord in your pack, ready for a puzzle about the price and the work it covers."
+  :use "On Red Sill, you cup the cord and quietly tell Lise about Rosa's four for repair and six for repair with lining. You show her all six knots, then cover the last two. Lise asks Mina, ‘If there are six altogether, how many are hidden?’ Mina guesses six. You uncover the two knots; Mina counts and laughs. ‘Two added, not six!’ You give the cord to Lise for the lesson."
+  :result "Mina discovered that two knots were added to four to make six, and Lise received the cord."
+  :question "What did Mina discover when the hidden knots were uncovered?"
+  :before "Mina had not yet counted the hidden knots."
+  :after "Mina discovered that two knots were added to four to make six."
+  :leave "lise-clay")

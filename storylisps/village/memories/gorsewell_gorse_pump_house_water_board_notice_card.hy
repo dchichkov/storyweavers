@@ -1,0 +1,3 @@
+(remember "gorsewell-21-gorse-way-doormat" "gorsewell-gorse-pump-house-water-board-notice-card" "lou-hart"
+  (when-ending "oval-end" "game-end" "choose-game" "‘A mistake can stay a mistake,’ Lou says. ‘Kit checked the paper oval I drew and cut, but I hadn't compared it with what it was meant to fit. If your wrong road stays, Dev, let's not call it the way to Well Steps.’")
+  (when-ending "guide-end" "map-end" "choose-map" "Lou says, ‘Kit made a guide after I read fifty five metres instead of fifty centimetres. I wrote the numbers, and he added an arrow at the start. I could use a clear guide again, Dev. Shall we make the real turn easy to follow?’"))

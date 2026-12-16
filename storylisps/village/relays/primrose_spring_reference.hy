@@ -1,0 +1,11 @@
+(relay "primrose-spring-reference" "maplefold-menswear-kit-price-holder"
+  :via "card-end"
+  :item "spring comparison stick"
+  :detail "Two lines start together on a wooden stick; one stops at a cross mark and the other goes past it."
+  :offer "On Violet Row, Dian draws two lines on a new wooden stick: one reaches a cross mark, and the other goes past it. ‘The first spring reached the reference mark; the second went past,’ she says. ‘Could I carry that?’ you ask. Dian gives you the stick. ‘The case still needs checking.’"
+  :use "Beside the board, Ray points to the lines on the stick. ‘Both reach the mark, so both matched?’ ‘Only the first,’ you say. ‘Dian checked the coils at rest.’ Tom points to the display. ‘Like the coils, the card meets the line and the holder goes past it. Shall we say that?’ ‘Yes,’ Ray says. You give him the stick, and he holds it beside the board."
+  :result "Tom and Ray agreed to distinguish meeting the line from going past it, and Ray received the spring comparison stick."
+  :question "What wording did Tom and Ray agree to use for the two tops after the spring stick demonstration?"
+  :before "Tom and Ray had not agreed on wording from the spring stick demonstration."
+  :after "They agreed to say the card meets the line and the holder goes past it."
+  :leave "ray-soto")

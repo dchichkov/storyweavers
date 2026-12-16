@@ -1,0 +1,11 @@
+(relay "dovecote-seed-seed-cup" "dovecote-ivo-cup-story"
+  :via "finish-notice"
+  :item "the clink tube"
+  :detail "A new wooden tube holds a loose stone, with a metal cap at one end and soft cloth at the other."
+  :offer "On Dove Street, Tim fits a new small stone inside a wooden tube, with a metal cap at one end and cloth at the other. He tips it: clink. Turned back, it gives a soft sound. ‘I thought Seed's cup had rolled. It was the stone I heard,’ he says. ‘Will you carry this? Someone else might make the same mistake.’ You open your pack, and Tim slips the tube inside."
+  :use "‘Your cup is rolling away,’ you joke, tipping the clink tube in your closed hand. Ivo peers at the chair. ‘I can't see it from here. Did it roll?’ You open your hand and tip the tube back: a soft sound. You tell them Tim heard a stone on a tray and guessed that Seed's cup had rolled. You hand Alda the tube. ‘After the notice, our visitor can make that mistake too,’ she says. ‘We should say sorry to the cup.’"
+  :result "Alda added a clink and a mistaken guess to the story, and received the clink tube."
+  :question "What mistake did Alda add after the notice in Ivo's story?"
+  :before "Alda had not added a mistaken guess after the notice."
+  :after "Alda added that the visitor mistook the clink of a stone for the cup rolling away."
+  :leave "alda-daw")

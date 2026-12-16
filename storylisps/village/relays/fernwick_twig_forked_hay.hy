@@ -1,0 +1,11 @@
+(relay "fernwick-twig-forked-hay" "fernwick-hal-amin-notebook"
+  :via "tray-end"
+  :item "the covered fork peg"
+  :detail "A hinged wooden cover shaped like a basket hides the forked end of a small wooden peg."
+  :offer "On Fern Road, Ivy holds a new forked wooden peg beneath a little hinged cover shaped like a basket. ‘Hal found a forked stem under the basket. I think Sam will guess there’s a fork under this cover before it’s opened. Will you tell me if I’m wrong?’ You agree. Ivy gives you the covered peg for Sam."
+  :use "Beside the tray, you bring out the covered fork peg. ‘Ivy made a prediction about what you’ll guess is under this cover,’ you tell Sam. ‘A straight end?’ they ask. You lift the cover, showing the fork. ‘She thought you would guess a fork. Hal found a forked stem under a basket.’ Sam laughs. ‘I’ll tell Ivy she was wrong.’ You give Sam the peg; they hold it while Hal keeps his notebook closed."
+  :result "Sam promised to tell Ivy that her prediction was wrong and received the covered fork peg."
+  :question "What did Sam promise to tell Ivy about her prediction?"
+  :before "Sam had made no promise to tell Ivy about her prediction."
+  :after "Sam promised to tell Ivy that her prediction was wrong."
+  :leave "sam-flint")

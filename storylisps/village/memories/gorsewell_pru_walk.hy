@@ -1,0 +1,3 @@
+(remember "gorsewell-pru-lead" "gorsewell-pru-walk" "osman-yildiz"
+  (when-ending "long-end" "white-end" "white-choice" "‘We took time to mark your whole strip,’ Osman says. ‘Waiting for the cart will leave less time to walk.’ Sena says, ‘I still want to see Whitepath. A short walk there is better than none.’")
+  (when-ending "pair-end" "well-end" "well-choice" "‘I liked the strip whole, but your two pieces show those short steps,’ Osman says. ‘We spent some walking time checking your count. Well Steps would let us start sooner.’ Sena says, ‘And I’d like to hold the lead. Could we go that way?’"))

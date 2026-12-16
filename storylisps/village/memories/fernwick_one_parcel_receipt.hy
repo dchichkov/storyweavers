@@ -1,0 +1,3 @@
+(remember "fernwick-school-annex-paper-table-place-marker" "fernwick-one-parcel-receipt" "joan-fox"
+  (when-ending "shared-end" "finish-joan" "choose-joan" "‘You held the corners when I had to try that fold again,’ Joan tells you. ‘I needed your help then. Mara has offered to help now, but I can carry this parcel myself. Ava, let me think whether I need her help this time.’")
+  (when-ending "welcome-end" "finish-mara" "choose-mara" "‘Someone turned away when I thought I had to keep people back,’ Joan tells Ava. ‘We made a welcome so others would know they could join. Now Mara has offered to hold this parcel for me. I want you to know exactly what I agree to, Ava.’"))

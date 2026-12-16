@@ -1,0 +1,11 @@
+(relay "maplefold-ginger-lead" "coppermead-nila-kaur-cloth-bag"
+  :via "mat-end"
+  :item "the ring cord"
+  :detail "A cord has three distinct knots spaced to match the center of each of the near, middle, and far rings on the Acorn Row game mat."
+  :offer "Sid holds a new cord above the mat and ties three distinct knots to match the middle of each ring, without disturbing the markers. ‘I moved the pale marker from near to far,’ he says. ‘I hadn't seen Lise push it at all.’ Lise points to the middle knot. ‘You sent it past this ring too.’ Sid offers you the cord so someone else can see the distance. You open your pack, and he drops it inside."
+  :use "You show June and Selma the ring cord beside the mat. ‘Sid moved Lise's marker from near to far, past the middle. The game goes one ring at a time.’ ‘That distance would go round Nila's bag,’ June guesses. ‘I think the seam is longer,’ Selma says. With Nila's permission, you follow the seam with the cord; the far knot falls short of the near knot. ‘You were right,’ June says. You hand Nila the cord. ‘Shall we try that game later, Selma?’ she asks."
+  :result "June and Selma found that the bag's seam was longer than the game's near-to-far distance."
+  :question "What did June and Selma find when they compared the bag's seam with the game's near-to-far distance?"
+  :before "June and Selma had not compared the bag's seam with the game's near-to-far distance."
+  :after "They found that the bag's seam was longer than the game's near-to-far distance."
+  :leave "nila-kaur")

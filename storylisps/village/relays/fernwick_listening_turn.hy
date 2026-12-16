@@ -1,0 +1,11 @@
+(relay "fernwick-listening-turn" "fernwick-ewan-book-choice"
+  :via "private-solution"
+  :item "the thinking cord"
+  :detail "A short wool cord has a knot at each end."
+  :offer "Back on School Brae, you think of what Ivy said: ‘I liked finding the first sound. I didn't like having to guess the next one while I was still thinking.’ You knot each end of a short wool cord. It could give someone a way to show when they are ready for another question. You put it in your pack."
+  :use "You hand Ewan the thinking cord and tell him and Sam how Ivy wanted to choose when the next sound began. Ewan slides a finger from one knot to the other. Sam asks, ‘Does the second knot mean your answer is right?’ ‘No,’ Ewan says. ‘It means I am ready for another question. Will you wait until my finger reaches it?’ ‘Yes,’ Sam says. Ewan gives Sam the cord."
+  :result "Sam agreed to wait until a finger reached the second knot of the thinking cord before asking another shape question."
+  :question "What signal did Sam agree to wait for before asking another shape question?"
+  :before "Sam had not agreed to wait for a signal before asking another shape question."
+  :after "Sam agreed to wait until a finger reached the second knot on the thinking cord."
+  :leave "sam-flint")

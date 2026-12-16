@@ -1,0 +1,3 @@
+(remember "coppermead-copper-notice-room-folding-screen-location-marker" "coppermead-ula-dunn-gloves" "ren-tan"
+  (when-ending "ledge-end" "ren-end" "choose-keep" "‘Selma still had cloth to work on after we settled her sheet on the ledge,’ Ren says. ‘She may still be busy. The box could support the wing while Ula gets the bird ready.’")
+  (when-ending "board-end" "selma-end" "choose-show" "Ren keeps his hands clear of the wing. ‘Selma opened the crooked end of her cloth and tried again against the wooden guide beside her clipped sheet. She might see how to support this without another crease.’"))

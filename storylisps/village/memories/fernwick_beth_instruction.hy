@@ -1,0 +1,3 @@
+(remember "fernwick-rack-replacement" "fernwick-beth-instruction" "ewan-knox"
+  (when-ending "finish-replace" "direct-end" "direct-choice" "‘How many checks are enough?’ Ewan asks. ‘Beth accepted Sam’s spare after one test, though we couldn’t check every job. Ava has already compared my different folds. Do we need another comparison before she tries the line?’")
+  (when-ending "finish-search" "contrast-end" "contrast-choice" "‘Beth left the loan open after Sam’s spare fit one screw,’ Ewan says. ‘That test couldn’t show how the spare would work on every job. My two matching line folds don’t show what happens when I just say a little. Ava, shall we look again at those different stops?’"))

@@ -1,0 +1,11 @@
+(relay "alderbank-miller-two-handoffs" "alderbank-oven-yard-two-waits"
+  :via "finish-show"
+  :item "the Miller Row cord"
+  :detail "Three lengths of yarn join at a knot, with one knot on one branch and two on another."
+  :offer "Back on Miller Row, you knot three lengths of your own yarn together. One knot marks the branch for Alder Close; two mark Brook Turn. You run a finger along the branch where you saw the first handoff. At the other branch you stop. What happened there? You tuck the Miller Row cord into your pack."
+  :use "At the rack, you give Mara the Miller Row cord, and she takes it. ‘Two turns, two handoffs?’ Salim asks. You follow one branch with your finger. ‘This is the only handoff I saw.’ ‘If roads could walk, we could all stay home,’ Mara says. ‘I’ll use this when I show the card. Like the roads, the first look alone can’t tell us what happened later. The note can show what we saw.’"
+  :result "Mara received the Miller Row cord and chose to use it when showing the checked card."
+  :question "What did Mara choose to use to show that two joined roads did not mean two handoffs?"
+  :before "Mara had not chosen anything to show that two joined roads did not mean two handoffs."
+  :after "Mara chose the Miller Row cord to show that two joined roads did not mean two handoffs."
+  :leave "mara-venn")

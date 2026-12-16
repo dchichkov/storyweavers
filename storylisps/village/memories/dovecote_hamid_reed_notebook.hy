@@ -1,0 +1,3 @@
+(remember "dovecote-hamid-reed-cloth-bag" "dovecote-hamid-reed-notebook" "hamid-reed"
+  (when-ending "hand-end" "spoken-end" "choose-spoken" "‘Hamid, could you wait through my pause?’ Jo asks. Hamid says, ‘You held the apple while I carried the damp paper. You needed me to open the door, and I needed a moment. I can give your boat a moment too, so nobody misses its turn.’")
+  (when-ending "board-end" "written-end" "choose-written" "Nell asks, ‘Hamid, would writing help?’ He says, ‘I nearly put the damp paper back in my bag before we saw the wet side. If I write my ending first, I can check the words before I read them out. I don't want to miss something again.’"))

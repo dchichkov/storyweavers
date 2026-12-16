@@ -1,0 +1,11 @@
+(relay "coppermead-corner-call-or-describe" "primrose-cake-four-pieces"
+  :via "finish-whole"
+  :item "blue-red knot cord"
+  :detail "The cord has one knot at its blue end and two knots at its red end."
+  :offer "On Copper Way, you knot a fresh blue cord to a red one. At the blue end you tie one knot; at the red end, two. Jay made no call before the practice bag landed on blue, so that landing was not a correct prior call. You coil the cord and put it in your pack."
+  :use "Farah holds the closed cake box. You hide one end of the cord. ‘What color?’ ‘Blue,’ says Farah. You show red. ‘Jay made no call before the practice bag landed on blue,’ you say. Farah feels the two knots. ‘Red now, but I called blue! I can’t say a piece was chosen before cutting just because someone has it now. I’ll ask each person what they want before cutting.’ You give Farah the cord; she holds it beside the box."
+  :result "Farah decided to ask for preferences before cutting and received the blue-red knot cord."
+  :question "What did Farah decide to ask before cutting the cake?"
+  :before "Farah had agreed to describe the cake as whole, but had not decided to ask each person's preference before cutting."
+  :after "Farah decided to ask each person's preference before cutting, rather than call the finished portions their earlier choice."
+  :leave "farah-bakr")

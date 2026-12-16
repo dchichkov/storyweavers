@@ -1,0 +1,11 @@
+(relay "coppermead-selma-kaur-rain-hat" "birchfield-erin-cole-rain-hat"
+  :via "return-end"
+  :item "Nila's clay line"
+  :detail "A clay block has a round hollow, with a groove crossing one edge, a small hole in the middle of the hollow, and dots beyond the groove marking the inside of the square."
+  :offer "On Copper Way, Nila makes a round hollow in a fresh block of clay for the stone. She cuts a groove across one edge for the chalk line, presses a small hole in the middle and adds dots beyond the groove. ‘The dots mark the inside of the square. Can you show someone how the stone could touch the line with its middle outside?’ You open your pack, and Nila places the block inside."
+  :use "Beside the sheltered drawing, you show Erin and Mae the clay block and explain that Nila made it to show her disputed throw. ‘Was the middle inside the square?’ Mae asks. You trace the groove and point out the dots. Erin points to the hole in the middle of the hollow. ‘It was outside.’ Mae says, ‘I'll draw that throw once I finish my kite. The line and the middle tell different stories.’ You give her the block, and she holds it carefully."
+  :result "Mae decided to draw Nila's throw with its edge touching and its middle outside."
+  :question "What did Mae decide to draw after seeing Nila's model?"
+  :before "Mae had not decided to draw Nila's throw."
+  :after "Mae decided to draw Nila's throw with its edge touching and its middle outside."
+  :leave "mae-cole")

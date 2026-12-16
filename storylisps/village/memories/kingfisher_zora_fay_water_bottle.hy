@@ -1,0 +1,4 @@
+(remember "kingfisher-panko-corner" "kingfisher-zora-fay-water-bottle" "zora-fay"
+  (when-ending "box-by-door" "boat-end" "choose-fold" "‘At Niall's, Panko went into the open box, and Niall waited until the cat had settled before he picked up the paper. I nearly picked yours up before you could think, Eli. I'd rather know what you need.’")
+  (when-ending "move-the-work" "aim-end" "choose-aim" "‘Niall and I moved our work to the side seat so Panko could keep the sunny patch,’ Zora says. ‘I nearly picked up your paper before you could think, Eli. If I set up a game now, I might set up the wrong one.’")
+  (when-ending "wait-for-panko" "boat-end" "choose-fold" "‘Niall put the copies away and waited while Panko stayed at the door. I agreed to come back later,’ Zora says. ‘I nearly picked up your paper too soon, Eli. I'll wait rather than start the wrong game.’"))

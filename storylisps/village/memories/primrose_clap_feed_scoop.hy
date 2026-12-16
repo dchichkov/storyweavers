@@ -1,0 +1,3 @@
+(remember "primrose-abel-nunn-pocket-ruler" "primrose-clap-feed-scoop" "blythe-pope"
+  (when-ending "bookmark-end" "card-end" "return-choice" "‘When you borrowed my scissors to trim the bookmark, I got them back after the work was done,’ Blythe says. ‘Sacha needs the scoop before this job is done. Arno, could we manage with the card?’")
+  (when-ending "band-end" "scoop-end" "request-time" "‘Could grain be a bundle?’ Blythe asks. ‘You tucked the ends of that paper band while I held one. It kept my loose papers together for a lift, but grain rolls. With the card, we may have to go back for the bits.’"))

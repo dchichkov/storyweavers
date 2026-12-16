@@ -1,0 +1,11 @@
+(relay "alderbank-event-time" "hazelcross-grip"
+  :via "tab-finished"
+  :item "the twelve to two cord"
+  :detail "The cotton cord has twelve small knots between two large end knots."
+  :offer "On Wren Lane, Kit knots a fresh cotton cord, making twelve small knots between two large ones. ‘I thought the event was at twelve, but it is Saturday at two,’ he says. He offers you the cord. ‘Someone could try finding both numbers without looking.’ The little knots are close together, and you want to try them yourself. Kit tucks the cord into your pack."
+  :use "At the Grip Stand, you lay the cord across your palm, with the small knots underneath. ‘How many knots can you find?’ you ask Huw. He feels the ends. ‘Two?’ You turn your palm over and explain Kit's mistake about twelve and two. Inez feels along the cord with her gloves. ‘Twelve more!’ she says. She asks to keep it for a game: finding the small knots between the two large ones. You give her the cord, and she holds it."
+  :result "Inez received the twelve to two cord and chose a game of finding knots."
+  :question "What game did Inez choose after feeling the cord?"
+  :before "Inez had not chosen a game with the twelve to two cord."
+  :after "Inez chose a game of finding twelve small knots between two large ones."
+  :leave "inez-vega")

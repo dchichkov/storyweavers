@@ -1,0 +1,3 @@
+(remember "maplefold-moss-water" "maplefold-stitch-brush" "rin-dan"
+  (when-ending "first-end" "tray-end" "choose-tray" "‘I wanted to water both pots, but sharing the cup didn't finish the job,’ Rin says. ‘We still needed to check them later. Let's watch Stitch before offering more than one stroke, too.’ Moss says, ‘I did want to finish brushing.’")
+  (when-ending "second-end" "box-end" "choose-box" "‘The paper made that sound again,’ Moss says. ‘I still want to finish brushing.’ ‘I wanted to water both pots,’ Rin says, ‘but the darker patch made us wait. The brush could still have bothered Stitch, so it can wait too.’"))

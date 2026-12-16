@@ -1,0 +1,11 @@
+(relay "coppermead-june-cope-pocket-tin" "coppermead-pond-watch-hut-log-bench-bench-brush"
+  :via "visitor-end"
+  :item "red fold cross"
+  :detail "Two short lengths of red yarn are knotted together at right angles."
+  :offer "On Bell Green, June knots two fresh lengths of red yarn together. ‘One across, one the other way, like the folds I remembered,’ she says. You feel the little cross between your fingers. ‘Not the paper itself,’ she adds. ‘You could remember the folds by touch.’ You nod, and June tucks the red fold cross into your pack."
+  :use "As Lew lifts his hands clear of the ferry, you reach into your pack and feel the red fold cross with your eyes shut, tracing each strand. ‘Zaki's thread has come aboard!’ you joke. Lew leans forward. ‘You found his tin?’ ‘No, sorry. June knotted this red yarn to show the two folds she remembered.’ You give the cross to June, who holds it up. ‘Then the ferry can take my wrong guess back for free,’ Lew says."
+  :result "Lew gave his wrong guess about Zaki's tin a free return trip on the ferry."
+  :question "What did Lew decide to send back on the ferry for free?"
+  :before "Lew had not decided to send a wrong guess back on the ferry for free."
+  :after "Lew decided to send his wrong guess that Zaki's tin had been found back for free."
+  :leave "june-cope")

@@ -1,0 +1,11 @@
+(relay "alderbank-pebble-brush" "gorsewell-haw-lane-lunch-room-chair-bay-location-marker"
+  :via "tray-end"
+  :item "brush-and-tin stick"
+  :detail "A short wooden stick has a gray cloth band at one end and a little tin flap at the other."
+  :offer "On Miller Row, Salim makes a small stick with a cloth band and a tin flap. He brushes the cloth softly, then flicks the flap with a bright clink. ‘The loud tin still seems first in my head, though my old note says Pebble's brush fell first,’ he says. ‘Perhaps someone can try the two sounds without an accident.’ He slips the new stick into your open pack before you can thank him."
+  :use "Beside the tray, you brush the cloth band on the stick, then flick its tin flap. Kiran closes their eyes; Usha watches your hand. ‘Tin first,’ Kiran says. ‘Cloth first,’ Usha says. You repeat the motions where both can see. ‘The loud one stayed with me,’ Kiran says. You explain Salim's reversed memory of Pebble's brush and the tin. Usha proposes that listeners ask the watcher about the first sound before deciding its order. Kiran agrees, and you give Usha the stick."
+  :result "Kiran and Usha agreed that a listener could ask the watcher about the first sound before deciding its order."
+  :question "What did Kiran and Usha agree a listener could ask the watcher before deciding the sound order?"
+  :before "Kiran and Usha had not agreed that a listener could ask the watcher about the first sound."
+  :after "Kiran and Usha agreed that a listener could ask the watcher about the first sound before deciding its order."
+  :leave "usha-patel")

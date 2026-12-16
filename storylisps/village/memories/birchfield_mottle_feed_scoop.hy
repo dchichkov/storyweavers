@@ -1,0 +1,3 @@
+(remember "birchfield-lime-box-errand" "birchfield-mottle-feed-scoop" "naji-hess"
+  (when-ending "finish-mae" "turns-end" "choose-turns" "‘Who gets to let go first?’ Naji says. ‘On Kite Rise, Mae took Dad's box for her papers, and I checked she had it. If we take turns here, we can make sure Dad has the sack before I let go.’")
+  (when-ending "finish-noel" "support-end" "choose-support" "Naji keeps his hands clear of the scoop. ‘Noel said yes to Dad's box for his cards on Orchard Bank. Before that, I thought Dad's request was already a gift. If the board holds the sack, I can ask to borrow the scoop, not just take it.’"))

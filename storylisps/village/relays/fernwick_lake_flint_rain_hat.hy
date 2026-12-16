@@ -1,0 +1,11 @@
+(relay "fernwick-lake-flint-rain-hat" "fernwick-toot-seed-scoop"
+  :via "paper-end"
+  :item "the rain tube"
+  :detail "A loose bead taps the bare end of a small wooden tube and falls quietly against the padded end."
+  :offer "Sam holds up a new wooden tube on Cress Lane. ‘One drop showed me the rail wouldn't keep the card dry,’ they say. ‘Listen.’ They tip the tube, and a bead taps its bare end. Tipped back, it lands quietly against a padded end. ‘Keep it for the next time someone is sure about the rain.’ Sam drops the tube into your open pack."
+  :use "Beside the mat, you tip the rain tube toward its bare end. ‘A drop for your paper boat,’ you tell Lake. ‘Is it raining again?’ Lake asks, looking at the open packet. Sam laughs. ‘Only inside the tube. That drop on the card was real, though.’ You give the tube to Lake, who turns it padded end down. ‘There. I've stopped the rain. Don't ask me to do the weather.’"
+  :result "Lake stopped the rain tap by turning the rain tube padded end down."
+  :question "How did Lake stop the rain tube's tap after the seed was packed?"
+  :before "Lake had not yet used the rain tube after the seed was packed."
+  :after "Lake turned the rain tube padded end down, so the bead fell quietly."
+  :leave "lake-flint")

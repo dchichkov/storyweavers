@@ -1,0 +1,3 @@
+(remember "kingfisher-leat-road-lifeguard-shed-kit-inventory-board" "kingfisher-panko-brush" "niall-price"
+  (when-ending "grass-end" "pass-to-lid" "choose-lid" "‘Niall, would a place help more than a hand?’ Zora asks. ‘At Eli's welcome, you put the board on the crate and had both hands free while he read the little letters,’ Niall says. ‘A place here would leave your hands free for the work too.’")
+  (when-ending "hand-end" "pass-to-zora" "choose-hand" "Zora asks, ‘Niall, would holding it keep you waiting?’ ‘No,’ Niall says. ‘Eli kept hold of the welcome after you let go, so your hands were free again. If you hold the brush, I'll have a hand free to make room inside before I go back to Panko.’"))

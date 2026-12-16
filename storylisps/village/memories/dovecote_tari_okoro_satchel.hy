@@ -1,0 +1,3 @@
+(remember "dovecote-pear-row-frame-shop-miter-bench-bench-brush" "dovecote-tari-okoro-satchel" "billy-dean"
+  (when-ending "weight-end" "carry-end" "choose-carry" "‘I thought my brush would clear the shavings, but holding the paper flat made the difference,’ Billy says. ‘I won't guess about the way out with the bowl. That board nearly sent it off, and you'll need both hands.’")
+  (when-ending "turn-end" "visit-end" "choose-visit" "‘Must the bowl move, Billy?’ Tari asks. ‘I thought my brush would clear the shavings, but even after we turned the paper, it pushed them against the edge,’ Billy says. ‘I don't want to guess about carrying the bowl after it nearly slipped off the board. Emmett could come here instead.’"))

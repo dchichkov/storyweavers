@@ -1,0 +1,11 @@
+(relay "kingfisher-mo-aster-notebook" "primrose-blythe-hidden-marks"
+  :via "finish-line"
+  :item "the blank-middle band"
+  :detail "A cloth band has a hand and a foot drawn at opposite ends of one side, with a blank middle and a plain reverse."
+  :offer "On Leat Road, Mo draws a hand and a foot at opposite ends of a fresh cloth band, leaving the middle blank. ‘Beni lost the middle of our game once,’ they say. ‘Someone else might enjoy making one up.’ Beni turns the band over. ‘Nothing on this side at all!’ Mo offers it to you for another game. At your nod, they slip the band into your pack."
+  :use "‘The other card can wait,’ Sacha says. You ask whether they would like a surprise. They agree and watch the plain side of the band while you show Abel the marked side. You quietly explain that the hand means clap, the foot means tap, and the blank middle is his to choose. ‘A duck,’ Abel whispers. He claps, ducks, and taps his foot. Sacha laughs. You give Abel the band; he holds it ready for another surprise."
+  :result "Abel chose a duck as the surprise middle of his sequence for Sacha."
+  :question "What middle did Abel choose for his surprise sequence for Sacha?"
+  :before "Abel had not chosen a middle for a surprise sequence for Sacha."
+  :after "Abel chose a duck between a clap and a foot tap."
+  :leave "abel-nunn")

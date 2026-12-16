@@ -25,4 +25,6 @@ Each district contributes four streets, six homes, six other buildings, 20 place
 
 Each batch of about ten modules gets a playable Storylisps story. Start with common situations such as asking for directions at a junction, checking a notice, collecting an order, returning a borrowed object, or helping a neighbor get something home. Build the setting and the stakes in prose, as in Puddles and Pirates. Give the characters enough dialogue to ask, answer, disagree, or make an arrangement. Let more than one defensible approach change what happens. Track the resulting differences in the runtime and let the player ask questions that distinguish them. Save the executable stories and their transcripts. Use the findings to refine the fact definitions, reusable runtime, or later batches.
 
+The [connection master plan](CONNECTIONS.md) assigns all 1,728 destinations a mix of returning witnesses, gifts, obligations, shared places and reports. [Browse the assignments by district](connection-plan.tsv).
+
 The [playable village plan](worlds/PLAN.md) extends that work to one new story per fact, with scene premises for every district, shared-road handoffs, and milestones for the 1,728-story collection.

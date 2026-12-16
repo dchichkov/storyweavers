@@ -1,0 +1,3 @@
+(remember "dovecote-tim-picture" "dovecote-seed-seed-cup" "tim-dean"
+  (when-ending "draw-end" "cloth-end" "lend-choice" "‘Ivo told me where he remembered the tree,’ Tim says. ‘I drew it there and gave him the picture with a note. His words helped me place it. Now I can help you find the cloth by voice.’")
+  (when-ending "fold-end" "board-end" "keep-choice" "‘Ivo knew the boat and bank would stay in view when he chose the smaller picture,’ Tim says. ‘I folded the rain-marked corner behind and gave it to him. I can describe where Tari is holding the cup and where the board lies, so you can guide her if you choose the board.’"))

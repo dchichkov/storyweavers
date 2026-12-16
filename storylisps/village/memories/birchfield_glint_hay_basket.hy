@@ -1,0 +1,3 @@
+(remember "birchfield-littlefield-store" "birchfield-glint-hay-basket" "noel-kim"
+  (when-ending "basket-ending" "turn-end" "turn-choice" "‘Not over the seam,’ Noel says. ‘When I told a story about a moon resting in a basket, Anwar asked if it wanted a blanket. I said it would ask for a pillow next. Here, the cloth might hide the hay if it goes over the seam.’")
+  (when-ending "sky-ending" "support-end" "support-choice" "‘Anwar blew our paper moon onto the paving,’ Noel says. ‘You put it back while I held the board. I don't want Tess to have to catch her basket too. Perhaps the cloth could help us keep it still while she works.’"))

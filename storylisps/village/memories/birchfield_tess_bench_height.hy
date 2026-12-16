@@ -1,0 +1,3 @@
+(remember "birchfield-kite-field-pavilion-pitch-gate-gate-pin" "birchfield-tess-bench-height" "edna-marsh"
+  (when-ending "drawing-end" "lower-end" "choose-low" "Edna says, ‘Mae drew an oval over a counter after the afternoon. I want to leave room around it in my picture, so I need to reach the middle. The sheet moved at the high stand. Perhaps the lower position would let me work without pulling it.’")
+  (when-ending "memories-end" "table-end" "choose-table" "‘Mae remembers the pin on the high shelf, and Danny remembers it on the counter,’ Edna says. ‘I want both places in my picture until I can ask them. The sheet moved when I reached at the stand. The table might let me reach across the picture without pulling it.’"))

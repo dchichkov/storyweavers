@@ -1,0 +1,3 @@
+(remember "primrose-huff-lead" "primrose-violet-watchmaker-pickup-case-location-marker" "dian-webb"
+  (when-ending "repair-end" "repair-end" "choose-repair" "‘You pressed tape across the tear in Zo's road,’ Dian says. ‘The corner stayed in place, though some of the white edge was covered. This band would hide the rough spots, but it might hold the clip together long enough to test the card.’")
+  (when-ending "keep-end" "evidence-end" "choose-evidence" "Dian says, ‘Zo left the corner of a torn road apart so Farah could see the edges. You might have rubbed this rough spot away, Abel, and the band would hide it.’ ‘Then I'd like a closer look at both spots,’ Abel says."))

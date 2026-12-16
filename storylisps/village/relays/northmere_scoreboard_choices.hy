@@ -1,0 +1,11 @@
+(relay "northmere-scoreboard-choices" "northmere-checked-score-notice"
+  :via "post-end"
+  :item "the five-knot cord"
+  :detail "A short wool cord has five knots, one for each of Bea and Luka's shared catches."
+  :offer "At Mirror Turn, you tie five knots in a short length of wool, one for each catch Bea and Luka made together in an earlier round. ‘Five catches, but no winner,’ you say. The cord might help someone remember what a number counts. You tuck it into your bag."
+  :use "Beside the posted report, you show Bea the cord. ‘Five catches and two pieces make seven points!’ ‘Not for this round,’ Bea says. ‘The knots are for our earlier catches, and the report counts two pieces in this round.’ You give her the cord. ‘I’ll ask the next players what each number counts before they decide whether to add them. Your joke scores one, all by itself.’"
+  :result "Bea received the five-knot cord and chose a new counting challenge."
+  :question "What challenge did Bea choose after seeing the five-knot cord?"
+  :before "Bea had not chosen a challenge using the five-knot cord."
+  :after "Bea chose to challenge the next players to say what the five knots and the posted two count before deciding whether to add them."
+  :leave "bea-cruz")

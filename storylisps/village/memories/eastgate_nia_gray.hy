@@ -1,0 +1,3 @@
+(remember "eastgate-gauge" "eastgate-nia-gray" "nia-gray"
+  (when-ending "short-finished" "old-end" "choose-old" "‘Bina missed the tall shape after Meg cut the stem for my cup, even though the piece was saved,’ Nia says. ‘I don't want to lose the wait too, Jem. We can try the part I remember without saying we know all the words.’")
+  (when-ending "tall-finished" "new-end" "choose-new" "‘I wanted the small cup, but Bina wanted the stems whole,’ Nia says. ‘Meg put them away from the window, and I could still see out. Jem, a new turn won't bring back the old middle, but we can play without pretending we know the missing words.’"))

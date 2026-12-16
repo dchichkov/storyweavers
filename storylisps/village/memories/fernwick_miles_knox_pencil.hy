@@ -1,0 +1,3 @@
+(remember "fernwick-wool-work" "fernwick-miles-knox-pencil" "miles-knox"
+  (when-ending "finish-fold" "end-long" "choose-long" "‘Miles, why keep the block?’ Beth asks. ‘The practice square moved when I lifted the sheet,’ Miles says. ‘That's why we folded the cloth before I carried it. We could leave the block and see if a change of direction stops my pencil sooner.’")
+  (when-ending "finish-sleeve" "end-open" "choose-open" "‘Would the low tray catch it?’ Ewan asks. Miles says, ‘It might. We left the scraps on the cloth after the practice square moved toward Wool. Here we can open the stop and see how far my pencil goes, without disturbing those scraps.’"))

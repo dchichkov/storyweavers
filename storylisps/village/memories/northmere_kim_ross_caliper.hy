@@ -1,0 +1,3 @@
+(remember "northmere-basin-edge-locker-kit-inventory-board" "northmere-kim-ross-caliper" "kim-ross"
+  (when-ending "count-end" "gauge-end" "choose-gauge" "‘Could we make a check that stays ready?’ Kim asks. ‘When Aled and Gita had different numbers for the mats, her note gave us the count. A notch could give us a quick check on another wheel, without using a ruler with the wrong marks.’")
+  (when-ending "memory-end" "display-end" "choose-display" "‘I had to leave before we could count at the locker,’ Kim says. ‘If we leave the joke out here, people can look at it even when I'm not here to measure the wheel for them. That might save a wait.’ ‘Dad can read it again,’ Luka says."))

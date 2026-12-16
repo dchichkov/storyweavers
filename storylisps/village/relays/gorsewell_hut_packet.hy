@@ -1,0 +1,11 @@
+(relay "gorsewell-hut-packet" "alderbank-jules-penn-cloth-bag"
+  :via "cover-end"
+  :item "three-bead pouch"
+  :detail "A small cloth pouch has a looped flap and three wooden beads tied to it with strings."
+  :offer "At the hut, Kiran folded and clipped an empty sample. Meera lifted it, and it stayed closed, but Jemal said that did not guarantee every packet. On Well Steps, you make a small cloth pouch from your own supplies and tie three wooden beads to it with strings. You fold its flap, catch the loop over a button and put the pouch in your pack."
+  :use "Beside the tray, you show Ada and Jules the three-bead pouch. ‘At the hut, Kiran folded and clipped an empty sample, and Meera lifted it. It stayed closed, but Jemal said that was no guarantee for every packet.’ Ada says, ‘That test doesn't tell us what the breeze will do to this bag. Jules, will you watch the shelter with me if it blows harder?’ ‘Yes,’ Jules says. You give him the pouch, and he holds it."
+  :result "Ada and Jules agreed to watch the shelter together if the breeze blows harder, and Jules received the three-bead pouch."
+  :question "What did Ada and Jules agree to do if the breeze blew harder?"
+  :before "Ada and Jules had not agreed to watch the shelter together if the breeze blew harder."
+  :after "Ada and Jules agreed to watch the shelter together if the breeze blew harder."
+  :leave "jules-penn")

@@ -1,0 +1,3 @@
+(remember "hazelcross-trough" "hazelcross-aki-kish-satchel" "aki-kish"
+  (when-ending "add-finished" "gold-end" "choose-gold" "‘At the trough I chose a second look, and Pio added the cup,’ Aki says. ‘I got to see the change I wanted. I’d like Hana to get her running loaf this time. What do you think?’ ‘The cat is ready,’ Hana says.")
+  (when-ending "look-finished" "blue-end" "choose-blue" "‘At the trough I chose to save Pio’s cup, though I wanted to see the water change,’ Aki says. ‘Hana got the clear look she wanted. I’d like to hear my bird this time. What do you think?’ ‘The cat can wait,’ Hana says."))

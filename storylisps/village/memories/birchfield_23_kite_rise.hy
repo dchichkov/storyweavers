@@ -1,0 +1,3 @@
+(remember "birchfield-kite-field-pavilion-string-bench-bench-brush" "birchfield-23-kite-rise" "lee-bell"
+  (when-ending "box-end" "continue-end" "choose-continue" "Lee holds their hands still. ‘At the pavilion I chose the open box for the spool. Someone else could tell us what they'd lost before we decided. Erin hasn't shown us where she meant red to go.’")
+  (when-ending "hand-end" "clear-end" "choose-clear" "Chalk dust comes off on Lee's thumb. ‘When Danny held the spool, I wrote the notice without our names. We didn't know whose it was. Here we do know whose turn was stopped. Would starting again still leave Erin a turn?’"))

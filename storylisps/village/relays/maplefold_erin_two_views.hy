@@ -1,0 +1,11 @@
+(relay "maplefold-erin-two-views" "birchfield-anwar-cue"
+  :via "use-words"
+  :item "the arrival beads"
+  :detail "Two blue beads and a middle bead painted with an eye are fixed in a row on a short cord."
+  :offer "On Red Sill, Tao fixes three new wooden beads in a row on a cord, paints the outer two blue and an eye on the middle one. ‘Three turns?’ Sami asks. ‘No, the middle one is my arrival,’ Tao says. The blue beads stand for the turns before and after it. ‘Someone could try joining in the middle,’ Tao says, offering you the beads. You agree, and Tao tucks them into your pack."
+  :use "‘Tao arrived between turns and saw only the second,’ you tell Naji and Anwar. You show them the arrival beads. ‘Want a game?’ You say ‘one’ and touch the first blue bead. At ‘look,’ you touch the eye. Naji joins and says ‘two’ as you touch the other blue bead. ‘Again, with Anwar joining between turns. I want to start,’ Naji says. ‘All right,’ Anwar says. You give Naji the beads; he holds the cord."
+  :result "Naji chose a game of joining between two turns and received the arrival beads."
+  :question "What game did Naji choose after trying the arrival beads?"
+  :before "Naji had not chosen a game with the arrival beads."
+  :after "Naji chose to play again with Anwar joining between the two turns."
+  :leave "naji-hess")

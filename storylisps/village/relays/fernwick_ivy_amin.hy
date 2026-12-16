@@ -1,0 +1,11 @@
+(relay "fernwick-ivy-amin" "alderbank-jules-penn-pocket-tin"
+  :via "old-end"
+  :item "the homeward boat"
+  :detail "A small wooden boat has a pointed front and a loose bead in a hollow; tipped point up, the bead rolls back with a click."
+  :offer "Hal brings out a new little wooden boat with a bead in its hollow. Ivy tips its point up, and the bead rolls back with a click. ‘That's the way home,’ she says. ‘The front goes first the other way, even on land.’ Hal offers you the boat. ‘Perhaps someone else can play with its journey.’ Ivy slips it into your pack before the bead can roll away."
+  :use "While Rafi gets ready for another turn, you hide the boat in your hand and quietly show Ada its bead. ‘Ivy says backward is the way home. Tip the point up for a surprise between taps.’ Ada takes the boat behind her back. After Rafi's first tap, she tips it: click! She shows him the boat. ‘Next time, I choose when it comes home,’ Rafi says. Ada agrees to wait for his signal."
+  :result "Ada surprised Rafi with the homeward boat's click, and agreed to wait for his signal next time."
+  :question "What happened when Ada tipped the homeward boat between taps?"
+  :before "Ada had not tipped the homeward boat between taps."
+  :after "Its bead clicked, surprising Rafi; Ada then agreed to wait for his signal next time."
+  :leave "ada-firth")

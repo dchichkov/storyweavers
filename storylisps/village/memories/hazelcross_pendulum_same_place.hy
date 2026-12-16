@@ -1,0 +1,3 @@
+(remember "hazelcross-clock-room-key-shelf-stock-slip" "hazelcross-pendulum-same-place" "ruth-lang"
+  (when-ending "tray-end" "finish-hold" "choose-hold" "‘It stayed down on the wet board, but not on the raised tray,’ Ruth tells Pio. ‘Huw found water under that edge. If we fit the tab again, let's check what actually stops the weight, rather than just call it held.’")
+  (when-ending "shelf-end" "finish-follow" "choose-follow" "‘Huw returned the stock slip to its shelf before I could have a longer look,’ Ruth tells Pio. ‘With the model, we can take another look at each place before Huw moves the weight on. I can write the order as you watch.’"))

@@ -1,0 +1,3 @@
+(remember "dovecote-emmett-reed-pocket-tin" "dovecote-sieve-catches" "emmett-reed"
+  (when-ending "measure-end" "finish-second" "choose-second" "‘The tin went straight when we took the paper off the board,’ Emmett says. ‘That change gave us a different result. The wider openings might change what falls here too. We could try the upper pair and leave the lower pair where it is.’")
+  (when-ending "feel-end" "finish-hand" "choose-hand" "‘I thought the tin would slide straight because its bottom felt flat,’ Emmett says. ‘Then Tari let me feel the doubled paper edge. I don't want to miss a small difference again. I could take the small husk out by hand and leave the upper pair alone.’"))

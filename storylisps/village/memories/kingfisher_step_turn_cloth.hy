@@ -1,0 +1,3 @@
+(remember "kingfisher-liv-aster-cloth-bag" "kingfisher-step-turn-cloth" "liv-aster"
+  (when-ending "mo-end" "spoken-turns" "spoken-turns" "‘Mo, I nearly forgot I promised you the first turn when my list blew away,’ Liv says. ‘After you carried your chalk, you gave my bag back and said ‘your turn.’ I like hearing whose turn it is. A clear answer could help here too.’")
+  (when-ending "liv-end" "visible-turns" "visible-turns" "Liv laughs. ‘Mo, when you waited for my bag after I used it for my parcel, you held out your hand until I offered it. I could see you were ready. A hand might help us here too.’"))

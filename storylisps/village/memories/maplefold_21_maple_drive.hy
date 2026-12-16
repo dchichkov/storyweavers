@@ -1,0 +1,3 @@
+(remember "maplefold-mina-witness" "maplefold-21-maple-drive" "mina-soto"
+  (when-ending "history-end" "tom-end" "choose-tom" "Mina says, ‘My longer report kept Ron's before and Tom's after. A place alone couldn't explain both.’ She holds out her empty hand. ‘Tom's curve needs saving too. If he waits with the sheet, the breeze might take it again. I can reach later.’")
+  (when-ending "place-end" "mina-end" "choose-mina" "‘The short note gave us the cup's checked place quickly,’ Mina says. ‘The earlier moves stayed on separate cards.’ She tries the lower reach again. ‘My recipe needs a place I can reach now, though Tom will have to keep hold of his sheet.’"))

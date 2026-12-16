@@ -1,0 +1,4 @@
+(remember "kingfisher-inventory-not-ownership" "kingfisher-sue-hale-pocket-tin" "sue-hale"
+  (when-ending "return-tin" "card-end" "choose-card" "‘Niall returned my tin when I chose to take it,’ Sue says. ‘I'm glad I have it with me. It'll keep the slip safe from the wind if I take it home.’ Beni asks, ‘Would you rather read it there?’")
+  (when-ending "loan-tin" "slat-end" "choose-slat" "‘I agreed that my tin would stay closed while Niall had it until four,’ Sue says. ‘I'd like to read the slip now, without shutting it away. And I don't want the wind to take it again.’ Beni asks, ‘Will the tin hold it on the tray?’")
+  (when-ending "show-copy" "card-end" "choose-card" "‘Zora drew my tin from the outside, not what might be inside,’ Sue says. ‘I'd rather keep this writing to myself too. There's no need to read it here.’ Beni asks, ‘Would you rather read it at home?’"))

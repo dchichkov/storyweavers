@@ -1,0 +1,11 @@
+(relay "northmere-lids-share" "primrose-potting-house-sowing-bench-bench-brush"
+  :via "rest-end"
+  :item "wide-and-small bead loop"
+  :detail "A knotted cord holds six wide beads and six small beads that can move along it."
+  :offer "At Basin Edge, Orla threads six wide beads and six small beads onto a new cord and knots it into a loop. ‘The slip counted twelve lids, but only six fit those jars,’ she says. Pavel moves the wide beads together. ‘Someone else might need both counts,’ he says. You hold your pack open, and Orla tucks the loop inside."
+  :use "Beside the tray, you slide the wide beads together, then the small ones. You tell Blythe and Abel how the slip counted twelve lids, but only six fit the jars. ‘Twelve was clear, but it wasn't the number that fit,’ Blythe says. Abel laughs. ‘Like my thirty eight. We should give both ends when we tell the brush story, so nobody takes the far end for the length.’ ‘Thirty and thirty eight,’ Blythe agrees. You give her the loop, and she holds it."
+  :result "Abel and Blythe agreed to include both scale marks when telling the story of the repeated reading, and Blythe received the bead loop."
+  :question "What did Abel and Blythe agree to include when telling the story of the repeated brush reading?"
+  :before "Abel and Blythe had not agreed what to include when telling the story of the repeated reading."
+  :after "They agreed to include both the thirty and the thirty eight marks."
+  :leave "blythe-pope")

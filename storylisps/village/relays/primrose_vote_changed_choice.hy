@@ -1,0 +1,11 @@
+(relay "primrose-vote-changed-choice" "gorsewell-enid-notes"
+  :via "finish-notes"
+  :item "the small-board cloth"
+  :detail "A cloth square has a stitched outline of a small board, with cloth beyond the outline."
+  :offer "On Low Meadow, Farah's words come back: ‘Only Sacha can move Sacha's counter.’ The sample sheet reached beyond the small board, but that sight was not itself a vote. You stitch a small-board outline onto a fresh cloth square, leaving the edges beyond it. The folds can hide those edges for another person's guess. One edge keeps escaping as you tuck the new cloth into your pack."
+  :use "You show Enid the cloth and quietly explain how the sheet reached beyond the small board. ‘Let Kit guess before I unfold it,’ you say. You fold the edges behind the outline and show Kit the face. ‘The cloth fits the board,’ he says. You unfold the edges. Enid laughs. ‘For the next reader, I'll let them guess first, then show them the edges, separately from the notes.’ You give her the cloth, and she holds it without disturbing the account."
+  :result "Enid chose to let the next reader guess the size of the cloth before showing its edges."
+  :question "What did Enid decide to do with the small-board cloth for the next reader?"
+  :before "Enid had not decided how to show the small-board cloth to the next reader."
+  :after "Enid decided to let the next reader guess its size before showing the edges."
+  :leave "enid-pike")

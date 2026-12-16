@@ -1,0 +1,3 @@
+(remember "gorsewell-osman-box" "gorsewell-osman-pad-first-favor" "osman-yildiz"
+  (when-ending "open-end" "finish-box" "choose-box" "‘I sealed Usha's box before I packed her cloth, and she chose to have me open it again,’ Osman says. ‘Eva only wants her box carried, not opened. Could I do that first, before I mix up the jobs?’ Sena says, ‘And the practice afterward?’")
+  (when-ending "separate-end" "finish-loop" "choose-loop" "‘Sena wrote the note for Usha when I sealed her box empty,’ Osman says. ‘She helped me explain why the cloth stayed separate, and I promised to help her with the ribbon. Could we do that first?’ Sena says, ‘If Eva can wait, I'd like that.’"))

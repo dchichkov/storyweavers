@@ -1,0 +1,3 @@
+(remember "northmere-aled-pond-pencil" "northmere-aled-shadow-check" "aled-pond"
+  (when-ending "long-end" "finish-small" "choose-small" "Aled holds his pencil clear of the paper. ‘I had to read that word under the fold because you couldn't see it. The smaller shadow was clear too. Would you like to use that one?’ Luka looks from the larger edge to the far place.")
+  (when-ending "separate-end" "finish-large" "choose-large" "Luka follows the larger shadow's edge with a finger in the air. Aled smiles. ‘Those notes stayed apart, and I could use either one. Here you can have a larger outline without joining anything.’ Luka looks at his single card, then back at the shadow."))

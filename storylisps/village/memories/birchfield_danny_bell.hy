@@ -1,0 +1,3 @@
+(remember "birchfield-danny-bell-pencil" "birchfield-danny-bell" "iona-bell"
+  (when-ending "fold-end" "notice-end" "choose-notice" "‘When you brought the folded screen to Kite Rise, it was mine to open,’ Iona says. ‘This drawing is Lee's, and I was wrong to reach for it. If you take the notice first, I'll keep the table still until you come back.’")
+  (when-ending "visit-end" "drawing-end" "choose-drawing" "‘Lee showed me the smallest kite in that open sky,’ Iona says. ‘You and Danny lifted the screen while Lee held the hinge. Today Lee needs your hand here again, before the first visitors pass.’"))

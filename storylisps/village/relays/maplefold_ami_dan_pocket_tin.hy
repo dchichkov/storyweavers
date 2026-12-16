@@ -1,0 +1,11 @@
+(relay "maplefold-ami-dan-pocket-tin" "maplefold-ami-dan-gloves"
+  :via "warm-end"
+  :item "the seed boat sponge"
+  :detail "A small soft sponge is cut like the paper boat Moss made for the runaway seed."
+  :offer "Moss holds up a new soft sponge cut like a little paper boat. ‘The card sent the seed toward the curb, but you got it into the boat,’ they say. ‘Would you bring this for someone to play with?’ ‘Boat!’ Ami says. Moss gives you the sponge, and you put it in your pack."
+  :use "Rin watches Ami open her gloved hands again. You bring out the seed boat sponge and tell Rin how Moss made a paper boat after the card sent the seed toward the curb. ‘It will stay flat!’ Ami says. You press the sponge in your palm, then open your hand. It opens back into a boat. You give it to Ami, who hands it to Rin. ‘Again,’ she says, and Rin presses it for her."
+  :result "Ami said the seed boat sponge would stay flat, and Rin received it after it opened back into a boat."
+  :question "What happened when Ami said the seed boat sponge would stay flat?"
+  :before "Ami had not yet said that the seed boat sponge would stay flat."
+  :after "The sponge opened back into a boat, and Ami gave it to Rin."
+  :leave "rin-dan")

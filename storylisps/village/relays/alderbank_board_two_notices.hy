@@ -1,0 +1,11 @@
+(relay "alderbank-board-two-notices" "fernwick-beth-notebook-view"
+  :via "copy-end"
+  :item "the open-end rattle"
+  :detail "A seed rolls inside a hollow reed between a soft cloth end and a narrow open end too small for the seed to escape."
+  :offer "On Wren Lane, you make a rattle from a fallen reed, a seed and cloth from your own supplies. Tipped one way it clicks; the other way it gives a soft tap. ‘Jules watched the band hold the test sheet in that breeze,’ you say. ‘That was only one test.’ You put the rattle in your pack."
+  :use "At the Bothy, Ewan holds the separate copy Beth gave him. You tip the open-end rattle for a click, then a soft tap, and tell Ewan and Mara how the band held the test sheet in the breeze at the board. Mara asks, ‘Does the soft end sound the same when I hold it?’ Ewan says, ‘I wanted the click first, but go ahead. I’ll wait.’ You give Mara the rattle. She tips it and listens to the soft tap."
+  :result "Mara tested the soft end first after Ewan gave up his turn with the end that makes a click."
+  :question "Who got the first turn testing the rattle at the Bothy, and what did Ewan give up?"
+  :before "Nobody had tested the rattle at the Bothy or given up a turn with it."
+  :after "Mara got the first turn, and Ewan gave up his turn with the end that makes a click."
+  :leave "mara-gill")

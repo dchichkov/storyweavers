@@ -1,0 +1,3 @@
+(remember "gorsewell-chair-story" "gorsewell-31-well-steps-doormat" "lou-hart"
+  (when-ending "extra-end" "wipes-end" "choose-wipes" "Lou says, ‘At the Chair Bay, Usha and I changed our rule so Meera could add a turn to our story. Her turn became part of the same round. Could my extra wipe count in this round too, without anyone calling it another boot?’")
+  (when-ending "new-end" "boots-end" "choose-boots" "Lou says, ‘At the Chair Bay, we kept the two-player rule, so Meera began a new story instead of adding a third turn to ours. I don't want another count to mean the wrong thing: two wipes can still be one boot. But I'd like the extra wipe to count. What do you think?’"))

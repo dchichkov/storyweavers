@@ -1,0 +1,3 @@
+(remember "northmere-irma-loop" "northmere-ruler-edge" "irma-pond"
+  (when-ending "finish-loop" "finish-long" "choose-long" "‘After I opened the button, Luka took his card free without a tear and hung it again. I’d rather not cut this long strip too short for the drawing,’ Irma says. ‘I can use it whole first; I’m much better at making things shorter than making them long again.’")
+  (when-ending "finish-pocket" "finish-short" "choose-short" "Irma says, ‘The card is back in its pocket, Luka, so we can leave the holder alone now. If you make your label first, I can keep the long strip flat for my drawing.’"))

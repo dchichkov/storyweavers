@@ -1,0 +1,11 @@
+(relay "gorsewell-ott-puzzle-choice" "dovecote-25-blocks"
+  :via "play-end"
+  :item "the red-blue spoon"
+  :detail "A small wooden spoon has one face painted red and the other blue."
+  :offer "Ott holds a new wooden spoon with one face painted red and the other blue. He turns it red, blue, red. ‘Will two reds fool anyone?’ he asks. ‘Not if they remember the pair,’ Eva says. Ott offers you the spoon to carry the pattern to another game. You open your pack, and he slips it inside."
+  :use "At the game tray, you turn the spoon red, blue, red and tell Cora and Billy how Ott invited Eva to join his puzzle after his check. ‘Another red?’ Billy asks. ‘Blue,’ Cora says. ‘I'll be red and you can be blue. It's my turn to choose where the top block goes, but Ott made room for Eva. You choose next; I'll wait for red.’ You turn the spoon blue and hand it to Billy. Cora leaves her blocks in place."
+  :result "Cora gave Billy the next turn and waited for her own."
+  :question "Who got the next turn in Cora's game, and what did Cora give up?"
+  :before "Cora had not given Billy the next turn using the spoon."
+  :after "Billy got the next turn, and Cora gave up her next turn to wait for red."
+  :leave "billy-dean")

@@ -1,0 +1,11 @@
+(relay "northmere-kim-ross-satchel" "dovecote-hall-booking"
+  :via "swap-end"
+  :item "two-turn cloth"
+  :detail "A small cloth has a solid stitched line to Mirror Turn and a dashed stitched line to Basin Edge."
+  :offer "On Northmere Lane, Kim stitches two lines on a fresh scrap of cloth and adds the turn names. ‘The solid one is where I drew the line; the dashed one is where I meant it to go,’ they say. Aled asks, ‘Will anyone else pick the wrong turn?’ ‘Let’s find out,’ Kim says. They give you the cloth to try on someone else, and you put it in your pack."
+  :use "Beside the changed hall slate, you unfold the two-turn cloth. You tell Billy that Kim meant to draw a route to Basin Edge, then ask him where the solid line goes. ‘Basin Edge?’ he guesses. He traces it to Mirror Turn instead. ‘I heard what Kim meant, not what the line said.’ Billy decides to ask his helper to say which event is at two, not just repeat the time. You give him the cloth; he holds it and tries the question aloud."
+  :result "Billy decided to check that his helper understood which event starts at two."
+  :question "What test did Billy decide to give his helper when passing on the changed time?"
+  :before "Billy had not decided to ask his helper which event starts at two."
+  :after "Billy decided to ask his helper which event starts at two, rather than just repeat the time."
+  :leave "billy-dean")

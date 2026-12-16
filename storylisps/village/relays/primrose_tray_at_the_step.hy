@@ -1,0 +1,11 @@
+(relay "primrose-tray-at-the-step" "fernwick-lobby-return"
+  :via "finish-lena"
+  :item "the two-knot loop"
+  :detail "A cord loop has two knots marking places for two hands."
+  :offer "At the shop, Blythe lifted the empty box with both hands. ‘I can feel when I have it,’ she said. Tari waited for her signal before letting go. On Primrose Road, you tie two knots in a fresh loop of cord from your own supplies, one for each hand."
+  :use "Beside the covered table, you tell Ivy and Mara how Blythe told Tari when she had the empty box, so Tari knew when to let go. You hold the two-knot loop while Ivy grips the knots. ‘Both hands?’ Mara asks. ‘Yes,’ Ivy says. ‘I have it.’ You let go. ‘I’ll ask Hal to wait until I’m ready before he lifts my tray to bring it out,’ Ivy says. You give her the loop to keep."
+  :result "Ivy decided to ask Hal about lifting her tray and received the two-knot loop."
+  :question "What did Ivy decide to ask Hal about when he brings her tray out?"
+  :before "Ivy had not decided to ask Hal about lifting her tray."
+  :after "Ivy decided to ask Hal about lifting her tray."
+  :leave "ivy-amin")

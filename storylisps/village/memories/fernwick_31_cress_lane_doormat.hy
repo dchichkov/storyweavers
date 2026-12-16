@@ -1,0 +1,3 @@
+(remember "fernwick-school-brae-kiosk-hatch-counter" "fernwick-31-cress-lane-doormat" "joan-fox"
+  (when-ending "open-end" "tray-end" "choose-tray" "Ava asks, ‘Joan, would you like to see this star on the tray too?’ Joan says, ‘At the kiosk, we left my yellow star out where I could see every point. Could this one stay showing, even if the sheet is folded?’")
+  (when-ending "box-end" "hand-end" "choose-hand" "Ava asks, ‘What do you think, Joan?’ Joan says, ‘At the kiosk, I chose a lid to keep things off the narrow points of my star. These points are drawn, so I can carry this star without hiding it. Could I have the sheet without a fold?’"))

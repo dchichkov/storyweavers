@@ -1,0 +1,3 @@
+(remember "primrose-cake-shop-window-shelf-stock-slip" "primrose-reading-step" "tari-day"
+  (when-ending "outside-end" "read-together" "read-together" "‘Let’s use the step,’ Tari says. ‘I nearly mixed up the stock count with Blythe’s gift before she saw it outside. Read the line aloud, Will, and I’ll repeat it. That way we can check it before you write.’ ‘A quick turn, then,’ Will says.")
+  (when-ending "inside-end" "read-from-ground" "read-from-ground" "‘Blythe has her gift inside now, but I nearly mixed up the stock count with it when I saw the big lid,’ Tari says. ‘Let’s stay on the ground. If I see a different line, I’ll ask you to check before you write.’ ‘Please do,’ Will says."))

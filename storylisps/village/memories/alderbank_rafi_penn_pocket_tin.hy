@@ -1,0 +1,3 @@
+(remember "alderbank-rafi-penn-jump-rope" "alderbank-rafi-penn-pocket-tin" "elin-venn"
+  (when-ending "catch-end" "finish-stones" "choose-stones" "‘Rafi suggested an arrow for next time, but we pointed in opposite directions,’ Elin says. ‘We never settled which came first. His counters go together and mine separately, so we could have another argument about the score. Are we counting counters or turns?’")
+  (when-ending "jump-end" "finish-turns" "choose-turns" "‘I'll make your boots big enough if I draw your next jump, Rafi, but I won't make your score bigger to match! Your counters go together and mine separately, so the two counts could give us different answers. I'll use whichever count our visitor chooses,’ Elin says."))

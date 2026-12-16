@@ -1,0 +1,11 @@
+(relay "hazelcross-rosa-dale-water-bottle" "dovecote-tim-dean-rain-hat"
+  :via "oval-end"
+  :item "the cord with eight centimeter sections"
+  :detail "The cord is twenty four centimeters long, with knots at eight and sixteen centimeters."
+  :offer "On Clock Lane, Femi holds up a new cord with two knots. ‘I called twenty four centimeters the width of the bottle, but that was the distance around it. Eight was across the narrow side.’ He runs a finger from the end to the first knot. ‘Each section is eight. Perhaps someone can use that difference.’ You hold your pack open, and Femi tucks the cord inside."
+  :use "Beside the board, Tim promises Billy, ‘I'll show you the width without making you read the marks.’ He feels the measuring strip. ‘I can't feel sixteen on it.’ You draw out the cord and explain that Femi made each section eight centimeters. You give it to Tim, who holds the end and second knot apart beside the strip. Billy closes his eyes and feels both, then checks the length against the strip."
+  :result "Tim used the cord with eight centimeter sections to show Billy sixteen centimeters by touch."
+  :question "What did Tim use to show Billy sixteen centimeters by touch?"
+  :before "Tim had not shown Billy sixteen centimeters by touch."
+  :after "Tim used two eight centimeter sections of the cord to show Billy sixteen centimeters by touch."
+  :leave "tim-dean")

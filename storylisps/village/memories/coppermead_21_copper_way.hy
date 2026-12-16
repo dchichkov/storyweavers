@@ -1,0 +1,3 @@
+(remember "coppermead-button-brush" "coppermead-21-copper-way" "mira-kaur"
+  (when-ending "flat-end" "board-end" "choose-board" "‘We showed Button's gray and tan stripes flat beside Ravi's plain brush,’ Mira says. ‘You could see both.’ Nila says, ‘I want to see the ticket writing too. On the board it won't get wet.’")
+  (when-ending "fold-end" "water-end" "choose-water" "Ravi says, ‘You kept the stripes hidden inside the standing fold, Mira.’ ‘For another turn of the game,’ she says. ‘This fold has a different job. The water could show us whether it holds.’ Nila says, ‘But what about the writing?’"))

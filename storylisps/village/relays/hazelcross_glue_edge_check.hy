@@ -1,0 +1,11 @@
+(relay "hazelcross-glue-edge-check" "dovecote-nell-notebook-promise"
+  :via "finish-spare"
+  :item "spot-and-flap cloth"
+  :detail "A small cloth strip has a red spot at one end, a plain end and a flap that can cover either end."
+  :offer "On Hazel Crescent, Ruth shows you a new spot-and-flap cloth and folds its flap over the spot. ‘That end is plain,’ Lena guesses. Ruth lifts the flap. ‘The sample edge was hidden too, until Lena lifted the mask. What will someone else guess is under this flap?’ Ruth gives you the cloth, and you put it in your pack."
+  :use "At the florist table, you unfold the spot-and-flap cloth with its spot hidden. Em guesses that the covered end is plain, then lifts the flap and finds the spot. ‘A ribbon could hide a mark too,’ they say. Jo points to their own flower. ‘You asked to use mine, and I said no. If you ever want to look under a ribbon on it, ask me first. I might say no then, too.’ Em agrees. You give Em the cloth, and they fold the flap over its plain end."
+  :result "Em agreed to ask Jo before looking under a ribbon on Jo's flower and received the spot-and-flap cloth."
+  :question "What did Em agree to ask Jo before doing?"
+  :before "Em had not agreed to ask Jo before looking under a ribbon on Jo's flower."
+  :after "Em agreed to ask Jo before looking under a ribbon on Jo's flower."
+  :leave "em-daw")

@@ -1,0 +1,3 @@
+(remember "birchfield-27-orchard-bank-doormat" "birchfield-ari-kim-notebook" "ari-kim"
+  (when-ending "tray-end" "rubbing-end" "try-rubbing" "Ari taps the loose sheet. ‘On Anwar's tray, the ribbon covered the green line on Dad's card. You pointed it out, and I moved the ribbon so he could see the line. I don't want either leaf hidden. Can the paper show both?’")
+  (when-ending "hand-end" "outline-end" "try-outline" "Against their coat, Ari holds the notebook tight. ‘Dad could open my card to see the sun again, even with the ribbon around it. I want a way to see this leaf again after it's gone. Could a line show its edge on the paper?’"))

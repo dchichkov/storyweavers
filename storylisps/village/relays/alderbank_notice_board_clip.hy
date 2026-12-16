@@ -1,0 +1,11 @@
+(relay "alderbank-notice-board-clip" "alderbank-mei-vale-rain-hat"
+  :via "cap-end"
+  :item "blue ribbon fold"
+  :detail "A blue ribbon is sewn inside a small folded cloth."
+  :offer "Morgan sews a blue ribbon inside a new folded cloth. ‘Like the words on our practice scrap,’ they say. ‘The fold rose even though someone thought it would hide them.’ They hold one end and blow across the other; the ribbon shows. ‘Take it for another test. Nobody has to put private words inside.’ You open your pack, and Morgan slips the folded cloth in."
+  :use "After the quiet rehearsal, you tell Nora how Morgan tested a fold and the air showed the words. ‘Would holding one end hide this one?’ Nora asks. You hold one end of the folded cloth and blow across the other. The edge rises, showing blue. Nora laughs. ‘Kit nearly came in too soon. May I open it to show him the blue after Mei's line?’ Kit agrees to wait for the blue. You give Nora the cloth; she holds it ready."
+  :result "Nora joined the rehearsal as Kit's silent cue maker and received the blue ribbon fold."
+  :question "What silent cue did Nora choose to give Kit after Mei's line?"
+  :before "Nora had not chosen a silent cue for Kit."
+  :after "Nora chose to open the cloth and show Kit the blue ribbon after Mei's line."
+  :leave "nora-vale")

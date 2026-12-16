@@ -1,0 +1,3 @@
+(remember "birchfield-kite-field-pavilion-kit-score-peg" "birchfield-kite-field-pavilion-string-bench-bench-brush" "danny-bell"
+  (when-ending "score-end" "box-end" "choose-box" "‘I said a peg on a number would look like a score,’ Danny says. ‘We made it a real score for the game. If the note says this spool belongs to Lee or Oona, someone else might think they can't ask about it.’")
+  (when-ending "arrow-end" "hand-end" "choose-hand" "Danny keeps the brush away from the lid. ‘The breeze blew a card Lee left near the edge off the board. You put it back in the middle, but this spool could roll off the lid even there. I don't want to reach across it.’"))

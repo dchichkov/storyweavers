@@ -1,0 +1,11 @@
+(relay "kingfisher-opening-in-reeds" "hazelcross-lune"
+  :via "wait-finished"
+  :item "the reed fork"
+  :detail "Two green cloth stems are tied to the arms of a small wooden fork; the arms bend and return, making the stems overlap when pressed together."
+  :offer "On Leat Road, you make a small wooden fork with arms that bend and return, and tie two green cloth stems to them. You press the arms together and the stems overlap. When you let go, they part. At Kingfisher, Fia said, ‘I can't see the place where the shape went now.’ You tuck the fork into your pack."
+  :use "You show Oded the reed fork and tell him a boat parted the reeds at Kingfisher. You press the arms together as you tell him Fia could no longer see where the shape went. ‘If I miss the next brush offer, I won't see what Lune does. Can I watch?’ Oded asks. ‘I'll wait until you're free and give you the next chance,’ Deniz says. ‘No quiet check alone. Lune can still walk away.’ You give Oded the fork; he holds it closed."
+  :result "Deniz promised Oded the next chance to watch a brush offer and gave up a quiet check alone."
+  :question "What did Deniz promise Oded after seeing the reed fork, and what did Deniz give up?"
+  :before "Deniz had offered to ask Oded if he was available, but had not promised him the next chance or given up a quiet check alone."
+  :after "Deniz promised Oded the next chance to watch a brush offer and gave up a quiet check alone, while leaving Lune free to walk away."
+  :leave "oded-lowe")

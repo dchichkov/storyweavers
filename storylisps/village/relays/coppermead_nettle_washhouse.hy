@@ -1,0 +1,11 @@
+(relay "coppermead-nettle-washhouse" "gorsewell-whitepath-parcel-shed-tall-rack"
+  :via "private-end"
+  :item "washhouse loop"
+  :detail "A cord is tied into a loop with a short tail that can be tucked inside or drawn outside."
+  :offer "Jay ties a fresh cord into a loop on Nettle End and tucks its short tail inside. ‘That was the yard in Mika's drawing,’ they say. Safa pulls the tail outside the loop. ‘And that's the real yard.’ Jay offers you the cord. ‘Someone else might like finding the way out, even if it costs you the first turn.’ Safa slips the washhouse loop into your pack."
+  :use "On Haw Lane, Eva watches you tuck the tail of the loop inside. ‘A parcel tie?’ she asks. You explain Mika's yard dot and pull the tail outside the washhouse loop. ‘Who should get the first turn at finding the way out, you or Sena?’ you ask. Eva smiles. ‘Sena. I'll have to wait for my turn.’ You give Eva the loop; she holds it in her free hand beside the sealed parcel."
+  :result "Eva chose to give Sena the first turn with the washhouse loop and received the cord."
+  :question "Who did Eva choose for the first turn with the washhouse loop?"
+  :before "Eva had not chosen who would take the first turn with the washhouse loop."
+  :after "Eva chose Sena, giving up her own first turn."
+  :leave "eva-piper")

@@ -1,0 +1,3 @@
+(remember "northmere-work-rail" "northmere-mirror-embroidery-shop-color-tray-sorting-scoop" "bryn-lake"
+  (when-ending "finish-single" "give-nell" "choose-turns" "‘Orla's piece had the whole rail first, so the other piece had to wait,’ Bryn says. ‘Nell, you can have the scoop once the beads are in the bowl.’ Nell says, ‘Good. I want to try the blue ones.’")
+  (when-ending "finish-shared" "give-bryn" "choose-support" "‘The card could leave your hands free,’ Nell says. Bryn says, ‘I still have the rest of Orla's edge to check after those short turns. If the card holds, I can help finish this job before I go back to it.’"))

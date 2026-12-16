@@ -1,0 +1,3 @@
+(remember "dovecote-seed-page" "dovecote-tari-okoro" "tari-okoro"
+  (when-ending "finish-sound" "public-end" "public-choice" "‘I left a blank after the tap on Seed’s page so people could hear their own answer,’ Tari says. ‘That was fine for a game. But Billy’s draft tells the street about my letter. If anything goes on the board, I want the letter left out.’")
+  (when-ending "finish-shape" "private-end" "private-choice" "‘Ivo helped with Seed’s picture from the path while Seed stayed at home,’ Tari says. ‘He could help with the book without coming inside. I’d like the same care with my letter: Emmett can hear the request without everyone else hearing it.’"))

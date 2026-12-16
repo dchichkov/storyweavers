@@ -1,0 +1,3 @@
+(remember "birchfield-tess-lark-cloth-bag" "birchfield-tess-lark-rain-hat" "tess-lark"
+  (when-ending "bag-finish" "stand-end" "choose-stand" "‘Noel, if your next loaf is as big as Edna's letters, Glint may choose it instead of my bag. Edna, could we see all your letters at once if the sheet goes on the stand?’ Tess asks.")
+  (when-ending "paper-finish" "fold-end" "choose-fold" "‘When you put Noel's paper loaf on the tray, I held my bag and Glint came toward me,’ Tess says. ‘I could still see the drawing without putting my bag down. We could use this tray for the welcome while I keep hold of my hat.’"))

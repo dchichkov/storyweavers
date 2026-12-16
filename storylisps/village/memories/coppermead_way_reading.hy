@@ -1,0 +1,3 @@
+(remember "coppermead-selma-story-boat" "coppermead-way-reading" "mira-kaur"
+  (when-ending "finish-dock" "inside-end" "inside-choice" "‘At the dock, Nila wrote WELCOME and Selma read it when I brought the boat in,’ Mira says. ‘A listener won't find us inside just from a welcome. The sign would need to name the cafe.’")
+  (when-ending "finish-bridge" "outside-end" "outside-choice" "‘Nila asked me to check the boat really fit under her bridge,’ Mira says. ‘It did, and I guided it to the far place. I don't want to guess about room for people here, either. Ren heard me near the edge, so let's check the path.’"))

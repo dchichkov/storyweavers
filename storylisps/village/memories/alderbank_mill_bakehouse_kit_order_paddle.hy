@@ -1,0 +1,3 @@
+(remember "alderbank-mat-under-crate" "alderbank-mill-bakehouse-kit-order-paddle" "mara-venn"
+  (when-ending "finish-place" "rack-end" "choose-rack" "‘At the step I wiped the water and checked before Salim placed the mat,’ Mara says. ‘I don't want to put anything against a wet place here, either. The writing could rub off on the paddle. The rack could keep the edge clear.’")
+  (when-ending "finish-wait" "flat-end" "choose-tray" "‘We left the water we found under the crate visible rather than cover it with the mat,’ Mara says. ‘Let's not cover the words here, either. The tray could work once there's space for the whole order.’"))

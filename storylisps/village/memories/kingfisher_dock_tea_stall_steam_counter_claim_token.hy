@@ -1,0 +1,3 @@
+(remember "kingfisher-25-willow-run-doormat" "kingfisher-dock-tea-stall-steam-counter-claim-token" "tara-crow"
+  (when-ending "turn-finish" "tray-end" "choose-tray" "‘At Willow Run, we used a tray to keep the wet sign flat,’ Tara says. ‘The sign needed that space to dry. Salma, could you work beside this tray if Vik kept the token here?’")
+  (when-ending "support-finish" "shelf-end" "choose-shelf" "‘At Willow Run, we left the sign on a board, so the tray was clear,’ Tara says. ‘If the token went inside, Salma could use this tray for her work. Vik, would going in for it be too much trouble?’"))

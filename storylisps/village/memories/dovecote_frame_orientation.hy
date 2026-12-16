@@ -1,0 +1,3 @@
+(remember "dovecote-tari-okoro-pencil" "dovecote-frame-orientation" "billy-dean"
+  (when-ending "fold-end" "finish-hang" "choose-hang" "‘I could read your folded arrow from the pavement, and it stayed standing when Tim turned the stone,’ Billy says. ‘To make this arrow clear from the pavement too, would you rather have it on the wall, Tari? I can move the hanger to the top, but we’ll need another test.’")
+  (when-ending "flat-end" "finish-stand" "choose-stand" "Billy says, ‘When Tim tipped the board, your pencil rolled and the paper slid. I reached out, but left you to decide about the pencil. This support held the frame upright, and we can check it again without moving the hanger. Would you rather use it, Tari?’"))

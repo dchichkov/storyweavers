@@ -1,0 +1,3 @@
+(remember "northmere-barber-shop-kit-price-holder" "northmere-barber-shop-clippers-shelf-stock-slip" "aled-pond"
+  (when-ending "board-finish" "row-end" "choose-row" "‘You chose where the price sheet went, Luka, and guided it while I fastened the clip,’ Aled says. ‘You can choose this game too. I'll keep my hands clear; tell me if you want help. Which will it be?’")
+  (when-ending "tray-finish" "tin-end" "choose-tin" "‘I nearly reached for the counters after the stack fell,’ Aled says. ‘Last time, Luka, you chose where the price sheet went and laid it on the tray yourself. This game is yours too. Which one do you want? I'll keep my hands back.’"))

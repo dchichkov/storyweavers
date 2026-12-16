@@ -1,0 +1,3 @@
+(remember "primrose-window-rolls" "primrose-road-crossing" "sacha-noel"
+  (when-ending "low-end" "finish-cart" "choose-cart" "‘Blythe could read seven after I handed her a roll and changed the card from eight,’ Sacha says. ‘A check can go out of date when something moves. Suri, if you choose the cart, will you watch the parcels while Arno pushes?’")
+  (when-ending "high-end" "finish-carry" "choose-carry" "Sacha says, ‘Tari took time to check the tray before answering Blythe. I need to watch the crossing while you carry, so I can't check the parcels then. Who will take each one? Suri, can you check both at the far table?’"))

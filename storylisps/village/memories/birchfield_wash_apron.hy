@@ -1,0 +1,3 @@
+(remember "birchfield-anwar-hess-gloves" "birchfield-wash-apron" "erin-cole"
+  (when-ending "hill-end" "cloth-end" "cloth-choice" "‘Six!’ Erin says. ‘That's what I called when the king's crown fell over his eyes, and Mae was holding up one finger. If we use the cloth, I'll check the patch with fresh paper instead of guessing.’")
+  (when-ending "harbor-end" "wait-end" "wait-choice" "‘The crown didn't wait, but I can,’ Erin says. ‘After Anwar called the boat going uphill when it slid down, I want to see what waiting really does to this patch. Mae, I'll save the fresh corner for a later check.’"))

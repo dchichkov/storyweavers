@@ -1,0 +1,11 @@
+(relay "birchfield-lime-fold-shelter-timetable-glass-wipe" "primrose-blythe-satchel-line"
+  :via "read-end"
+  :item "line and light frame"
+  :detail "A small wooden frame holds a fixed dark thread beside a bright bead that slides on a cord when the frame is tilted."
+  :offer "On Orchard Bank, Naji makes a small wooden frame with a dark thread and a bright bead on a separate cord. He tilts it, and the bead slides. ‘Like the reflection and the line,’ he says. Mae laughs. ‘I was too quick to take them together.’ Naji offers you the frame so someone else can try separating the two. With your agreement, he slips it into your pack."
+  :use "On Low Meadow, you tilt the frame and tell Sacha and Blythe how Mae had taken the reflection and the dark line together. ‘Both moved?’ Sacha asks. You tilt it again; the thread stays still as the bead slides. Blythe says, ‘My line had room for one more voice. Let’s keep it, like the thread, and add a new line each time the bead moves.’ ‘And one more chair,’ Sacha says. Blythe laughs. You give Sacha the frame."
+  :result "Blythe made a game of keeping her line and adding another as the bead moved; Sacha received the frame."
+  :question "What game did Blythe suggest after seeing the line and light frame?"
+  :before "Blythe had not suggested a game with the frame."
+  :after "Blythe suggested keeping her spoken line and adding a new one when the bead moved."
+  :leave "sacha-noel")

@@ -1,0 +1,3 @@
+(remember "coppermead-safa-ames-plant-labels" "coppermead-zaki-ames-pocket-tin" "zaki-ames"
+  (when-ending "sun-end" "return-tin" "choose-open" "‘I put the tray in the shade when I took June's pointing for an answer,’ Zaki says. ‘Then you went close so she could hear sun. I don't want to be that quick with this tin. A look inside might help, though it may not settle it.’")
+  (when-ending "mat-end" "wait-end" "choose-wait" "‘June, I took your pointing for an answer and put the tray in the shade,’ Zaki says. ‘I don't want to be that quick with a tin that might be yours. If we open it, we might read your paper.’ ‘Or yours,’ June says. ‘I don't want us reading the wrong paper.’") )

@@ -1,0 +1,11 @@
+(relay "primrose-25-violet-row-doormat" "fernwick-ewan-knox"
+  :via "cover-end"
+  :item "the two-view boat"
+  :detail "The little wooden boat has a plain flat deck, a rounded underside, and a wave and a door painted at opposite ends."
+  :offer "Zo brings a new little wooden boat from their pocket. ‘The mat had no arrow, so our boat could choose either way,’ they say, pointing to the painted wave and door. Ella turns the boat over. ‘It's round underneath, but flat on top.’ Zo offers it to you. ‘Someone else might like a boat with more than one way to look at it.’ At your nod, they slip it into your pack."
+  :use "‘Ewan, why did you think that side was flat?’ Beth asks, still facing the road. ‘I was looking from above,’ he says. ‘I was lower down and saw the round side,’ Tom says. You put the two-view boat into Beth’s hand. She feels its flat deck and rounded underside. ‘So you had different views,’ she says. ‘No need to turn round to see that!’"
+  :result "Beth discovered why Ewan and Tom had different views of the pebble, and kept the two-view boat."
+  :question "What did Beth discover about Ewan and Tom's views of the pebble test?"
+  :before "Beth had not used the two-view boat to compare their views."
+  :after "Beth discovered that Ewan saw the pebble from above while Tom saw its round side from lower down."
+  :leave "beth-knox")

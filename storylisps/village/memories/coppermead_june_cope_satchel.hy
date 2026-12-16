@@ -1,0 +1,4 @@
+(remember "coppermead-play-shed-turn" "coppermead-june-cope-satchel" "lew-cope"
+  (when-ending "hoop-game" "sight-end" "choose-sight" "‘Ren stopped his turn when June crossed the path,’ Lew says. ‘We could pause the game, but could June find her bag without us stopping our talk? What would you try?’")
+  (when-ending "chalk-game" "sound-end" "choose-sound" "Lew laughs. ‘At my chalk line, I took a small turn and Ren took a larger one. We each chose what worked for us. I shouldn't choose a cue just because I can hear it close up. What would you try for June?’")
+  (when-ending "shared-game" "sight-end" "choose-sight" "‘Ren put the shed hoop beside my chalk line for our game, then returned it,’ Lew says. ‘We can try Selma's card beside June's satchel without giving either away, too. What do you think June should try?’"))

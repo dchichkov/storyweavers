@@ -1,0 +1,11 @@
+(relay "fernwick-joan-fox-pocket-tin" "fernwick-joan-fox-pencil"
+  :via "reverse-end"
+  :item "the groove toy"
+  :detail "The small wooden toy has a dark bead under a cloth flap and a shallow groove sloping into a pocket."
+  :offer "Joan fits a dark bead beneath the cloth flap of a new wooden toy. A shallow groove leads from the bead into a pocket. ‘Ava meant to hold her stone still when she pressed through the paper,’ she says. Ava laughs. ‘And sent it into the groove instead.’ Joan offers you the toy. You press the flap, and the bead slips into the pocket. Joan lifts the flap, puts the bead back at the top of the groove, and tucks the toy into your pack."
+  :use "Beside the pencil board, you hold the groove toy level and tell Hal how Ava pressed her stone into a groove. Hal eyes the covered toy. ‘I think this bead stays still. If it slips into the pocket, I'll sing peas, like the word on Joan's note!’ You press through the flap, then lift it: the bead has slipped into the pocket. Hal sings ‘Peas, peas, rolling peas!’ toward the kiosk. You give him the toy, and he holds it up for Ava to see."
+  :result "Hal predicted the bead would stay still, sang about peas when it slipped, and received the groove toy."
+  :question "What did Hal sing after predicting that the covered bead would stay still?"
+  :before "Hal had not predicted what the covered bead would do, and there was no peas song yet."
+  :after "Hal sang ‘Peas, peas, rolling peas!’ after the bead slipped into the pocket."
+  :leave "hal-amin")

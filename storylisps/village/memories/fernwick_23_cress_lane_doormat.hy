@@ -1,0 +1,3 @@
+(remember "fernwick-cress-steps-library-return-slot-location-marker" "fernwick-23-cress-lane-doormat" "lake-flint"
+  (when-ending "map-end" "strip-end" "choose-strip" "‘At the library, my oval ran into the wrong arrow,’ Lake says. ‘I didn't see where the lines joined until you pointed to the little point. I don't want to join my marks by mistake. I want to see where each space starts.’")
+  (when-ending "game-end" "oval-end" "choose-oval" "‘On my game card, the red oval stood for the library,’ Lake says. ‘This oval could be our mat, with my dot in it. I like the dot having a place in the picture.’"))

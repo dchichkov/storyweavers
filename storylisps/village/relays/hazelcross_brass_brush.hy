@@ -1,0 +1,11 @@
+(relay "hazelcross-brass-brush" "coppermead-safa-ames-plant-labels"
+  :via "mat-end"
+  :item "the turn cord"
+  :detail "A knot divides the turn cord into a long end and a short end."
+  :offer "‘I got to choose how Dad could go on after the bell,’ Ruth says. ‘In a new game, I could choose who goes next.’ Huw knots a new cord off center. ‘The long end means the player who was interrupted goes next; the short end means the person choosing does.’ Ruth picks up the short end. ‘Then I can choose myself!’ She tucks the turn cord into your pack."
+  :use "Beside the mat, you show June and Safa the turn cord and explain Huw and Ruth's new game. ‘My question was lost in the wagon noise,’ June says. ‘Safa, will you choose who has the next turn to practise a signal? I'll wait if you choose yourself.’ You hold out both ends. Safa picks the short one and raises her hand for sun. June waits, and you give her the cord."
+  :result "Safa chose the next signal turn for herself, and June waited and received the turn cord."
+  :question "Who chose the next turn to practise a signal?"
+  :before "Nobody had chosen a next signal turn with the turn cord."
+  :after "Safa chose the next signal turn for herself, and June waited."
+  :leave "june-cope")

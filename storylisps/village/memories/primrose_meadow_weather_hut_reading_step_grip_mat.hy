@@ -1,0 +1,3 @@
+(remember "primrose-meadow-weather-hut-rain-scale-check-weight" "primrose-meadow-weather-hut-reading-step-grip-mat" "will-day"
+  (when-ending "whole-end" "will-end" "choose-will" "‘You put the tile on my side for counting one whole weight,’ Will says. ‘I held the hut's weight, but it wasn't mine. Tari, if I hold the ribbon, you can still ask me for it.’")
+  (when-ending "ends-end" "tari-end" "choose-tari" "‘You got the point for two ends, Tari, but you first took the seam for a join,’ Will says. ‘The right number didn't mean two pieces. If you hold the ribbon, that won't make it yours, and I'll still know who to ask.’"))

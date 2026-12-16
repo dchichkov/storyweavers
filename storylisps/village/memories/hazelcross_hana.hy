@@ -1,0 +1,3 @@
+(remember "hazelcross-hana-kish-water-bottle" "hazelcross-hana" "hana-kish"
+  (when-ending "tray-end" "steps-finished" "steps-choice" "Hana says, ‘Aki, the card shifted when you tapped the tray. I wanted my bottle to stay still, not slide again. I can keep the rope still too, so you can take your time between steps. Would you like that? Pio can count if we both want help.’")
+  (when-ending "hand-end" "turns-finished" "turns-choice" "‘My hand needed drying before I could get a good grip on my bottle,’ Hana says. ‘Aki, you can take your time getting ready too. Would you like slow turns? I'll wait for you to say ready, and stop when you call stop.’"))

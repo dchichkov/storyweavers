@@ -1,0 +1,3 @@
+(remember "dovecote-27-stone-arch-doormat" "dovecote-rill-food-spoon" "billy-dean"
+  (when-ending "board-end" "paper-end" "choose-paper" "‘We left Anna’s corrected card on the board for people outside to read,’ Billy says. ‘I’d like something I can show people inside too. A fish on paper could come in with me, even with the fold. My coat isn’t very flat either.’")
+  (when-ending "hand-end" "ground-end" "choose-ground" "Billy laughs. ‘Tim saw only the round end of my offcut, and Anna wrote that the mat had gone. A big fish here would be hard to miss, and people could see the whole thing. I won’t try taking the pavement to the frame shop.’"))

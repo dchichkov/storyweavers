@@ -1,0 +1,11 @@
+(relay "kingfisher-eli-fay-pencil" "kingfisher-willow-fuel-shed-dry-bin"
+  :via "willow-end"
+  :item "two-hand stick"
+  :detail "The short wooden stick has a wooden hand at each end, both pointing outward."
+  :offer "Vik holds out a new wooden stick, with a hand at each end pointing outward. ‘When Eli said I could come when I was ready, I thought he meant when he was ready,’ he says. ‘This can point to both meanings at once. Perhaps someone else will like it.’ He slips the stick into your pack."
+  :use "As Mo interrupts Beni’s description of a turn, you hold the two-hand stick between them, one hand pointing at each. ‘It says you must both wait until the other is ready,’ you joke. Mo frowns. ‘But we’ve already started.’ Beni suggests using the hands to mark two branches instead. You angle them toward clear pavement for his turn and Mo’s turn, then give the stick to Mo. They hold it steady. ‘Our trail goes both ways at once!’"
+  :result "Mo and Beni made two branches of their trail with the two-hand stick."
+  :question "What did Mo and Beni use the two-hand stick to mark in their trail game?"
+  :before "Mo and Beni had not used the two-hand stick in their trail game."
+  :after "They used its two hands to mark the turn Beni was describing and the different turn Mo suggested as two branches of their trail."
+  :leave "mo-aster")

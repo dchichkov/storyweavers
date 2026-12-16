@@ -1,0 +1,3 @@
+(remember "primrose-violet-watchmaker-tiny-spring-tray-sorting-scoop" "primrose-kiosk-change" "zo-webb"
+  (when-ending "cup-end" "finish-two" "choose-two" "‘Zo, why count aloud again?’ Farah asks. Zo says, ‘At the game, the second counter clicked against the first in the cup. I knew both were in. Here, say each value too, so we don't mistake two coins for two in change.’")
+  (when-ending "line-end" "finish-ones" "choose-ones" "‘At the game, I could see the red and blue counters side by side,’ Zo says. ‘These ones have matching marks, so I could count one twice. Farah, point to each coin and I'll count. Which set shall we use?’"))

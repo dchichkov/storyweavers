@@ -1,0 +1,11 @@
+(relay "coppermead-skip-two-patches" "eastgate-scale"
+  :via "packed-finished"
+  :item "Skip finger puppet"
+  :detail "The cloth guinea pig finger puppet has a tan front and a brown back."
+  :offer "Back on Bell Green, you remember Lew saying, ‘That is what I placed, not what I know.’ Skip showed a tan front, then a brown back after turning by itself. From fresh cloth you stitch a small finger puppet with those two ends. ‘Someone could guess the hidden end,’ you say. The puppet catches on your finger as you pack it, then slips in."
+  :use "At the Street Scale, you show Reem the puppet and quietly explain how Skip turned to reveal its brown back. Reem agrees to help hide the tan front from Faris. You hold out the brown back. ‘Brown all over?’ Faris guesses. You give Reem the puppet, and she turns it to show him the tan front. Faris grins. They agree to invite the next customer to guess the hidden end, without using the scale."
+  :result "Reem and Faris planned a guessing game with the puppet, which Reem received."
+  :question "What did Reem and Faris decide to ask the next customer to guess?"
+  :before "Reem and Faris had not planned a guessing game with the puppet."
+  :after "Reem and Faris decided to ask the next customer to guess the puppet's hidden end."
+  :leave "reem-moss")

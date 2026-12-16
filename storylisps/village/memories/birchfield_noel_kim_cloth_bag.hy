@@ -1,0 +1,3 @@
+(remember "birchfield-lime-fold-shelter-ticket-box-location-marker" "birchfield-noel-kim-cloth-bag" "anwar-hess"
+  (when-ending "open-finish" "bag-end" "choose-bag" "Anwar says, ‘I guessed Naji's dots would go on the floor, and I thought this parcel was empty. I’d still rather tie the paper, Noel, but I’ve been wrong before; your bag could help keep the wing hidden too.’")
+  (when-ending "fold-finish" "paper-end" "choose-paper" "‘At Naji's show I guessed the dots were under the fold,’ Anwar says softly. ‘Mae wanted the sheet shut so the next viewer could guess. I tucked this corner back after it came loose; a tie could keep it shut until Noel is ready.’"))

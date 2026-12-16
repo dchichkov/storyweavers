@@ -1,0 +1,3 @@
+(remember "gorsewell-dove-sound" "gorsewell-gorse-pump-house-filter-bench-bench-brush" "kit-hart"
+  (when-ending "pad-end" "card-end" "choose-card" "Kit says, ‘Jemal asked me to stop my counter game after a sharp clack. The pad made the next drop sound softer, so I could keep playing. I don't want this game to stop with a crushed boat. Which way, Captain?’")
+  (when-ending "move-end" "tray-end" "choose-tray" "‘After the sharp clack, Jemal asked me to stop my counter game,’ Kit says. ‘Lou helped me move it to Well Steps, so I could play again away from Dove's window. I want this game to keep going too. Which way, Captain?’"))

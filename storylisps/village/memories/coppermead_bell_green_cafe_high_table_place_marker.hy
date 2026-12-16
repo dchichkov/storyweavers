@@ -1,0 +1,3 @@
+(remember "coppermead-nila-kaur-cloth-bag" "coppermead-bell-green-cafe-high-table-place-marker" "nila-kaur"
+  (when-ending "lend-end" "open-end" "choose-open" "Nila says, ‘When June couldn't see all of my bag, she thought I'd left it. Even when you carried it for me, it was out of sight in your pack. Let's let people see all the circles and count them, so they don't have to guess. What do you think?’")
+  (when-ending "mat-end" "fold-end" "choose-fold" "Nila says, ‘June thought I'd left my bag when she could see only a gray edge. Once I put it on the mat to fix my cuff, she could see the whole bag. What if we let people guess at the sheet before they see inside?’"))

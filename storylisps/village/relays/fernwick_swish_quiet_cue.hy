@@ -1,0 +1,11 @@
+(relay "fernwick-swish-quiet-cue" "eastgate-wolf-care-time"
+  :via "finish-now"
+  :item "Swish's sealed rattle tin"
+  :detail "A small sealed tin holds beads that rattle when it is shaken."
+  :offer "On Fern Road, Ava holds up a new little sealed tin of beads. ‘Swish knows a rattle, but shaking her feed tin sent grain over the edge,’ she says. She shakes the little tin; the beads rattle inside. ‘This one can make the sound without moving any feed. Perhaps it will fool someone.’ She gives you the tin, and you put it in your pack."
+  :use "At the Wait Step, you whisper to Reem that Ava gave you a sealed rattle tin because shaking Swish's feed tin scattered grain. ‘Help me surprise Enzo,’ you say. ‘Look at my model,’ Reem tells him. You shake the tin behind your back. ‘It rattles even shut?’ Enzo asks. Reem laughs as you reveal it and give it to her. ‘I'll use this to surprise people at my next model demonstration.’"
+  :result "Reem received Swish's sealed rattle tin and chose to use it at her next model demonstration."
+  :question "What did Reem choose to use at her next model demonstration?"
+  :before "Reem had not chosen Swish's sealed rattle tin for her next model demonstration."
+  :after "Reem chose Swish's sealed rattle tin for her next model demonstration."
+  :leave "reem-moss")

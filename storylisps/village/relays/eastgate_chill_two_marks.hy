@@ -1,0 +1,11 @@
+(relay "eastgate-chill-two-marks" "hazelcross-counter-gap"
+  :via "finish-washer"
+  :item "the two-mark rattle"
+  :detail "A bead inside the wooden rattle makes a low clack at one end and a high clack at the other when tipped."
+  :offer "On Milk Row, Bina fits a bead inside a new wooden rattle and tips it from end to end. A low clack answers a high one. ‘A low clack for my mark, a high one for Mel’s,’ she says. ‘Mel was to wait for two after I left. Perhaps someone can make a game of it.’ She offers you the rattle; at your nod, she slips it into your pack."
+  :use "At the counter, you whisper to Rosa, out of Huw's hearing, ‘Bina left after mark one; Mel waited for mark two. Tap twice when you hear the second mark. Let's surprise Huw.’ You tip the two-mark rattle for a low clack, wait, then tip it for a high one. Rosa taps the table twice. ‘Has my drawer found a voice?’ Huw asks. Rosa laughs and points to the rattle. You give it to her, and she tries the two sounds."
+  :result "Rosa helped turn the two pickup marks into a surprise rhythm for Huw and received the rattle."
+  :question "What rhythm did Rosa help make for Huw?"
+  :before "Rosa had not made a surprise rhythm for Huw."
+  :after "Rosa tapped twice after the rattle sounded the second pickup mark."
+  :leave "rosa-dale")

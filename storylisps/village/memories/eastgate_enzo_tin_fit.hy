@@ -1,0 +1,3 @@
+(remember "eastgate-clamp-test" "eastgate-enzo-tin-fit" "enzo-lane"
+  (when-ending "finish-fix" "packed-end" "choose-pack" "‘When Ned touched the stand I fixed, Ciro's counter stayed on,’ Enzo says. ‘That was one gentle test, not a test of every load. I can't promise the lid will close without a test either, Reem. Shall we try it gently over the narrow piece?’")
+  (when-ending "finish-tie" "wait-end" "choose-wait" "‘Ned chose the tie to keep the wood unchanged, and it held the counter,’ Enzo says. ‘I don't want to bend the wide piece just to shut the tin. Shall we leave it flat and wait to decide how to carry it, Reem?’"))

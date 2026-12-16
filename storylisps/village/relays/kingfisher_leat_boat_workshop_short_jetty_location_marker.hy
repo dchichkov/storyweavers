@@ -1,0 +1,11 @@
+(relay "kingfisher-leat-boat-workshop-short-jetty-location-marker" "kingfisher-leat-boat-workshop-keel-bay-location-marker"
+  :via "near-end"
+  :item "the boot-point ribbon"
+  :detail "The ribbon has a pointed end with a little boot stitched beside it, and an oval loop at the other end."
+  :offer "Fia knots a fresh ribbon into an oval loop, cuts the other end to a point and stitches a little boot beside it. ‘My first arrow had its point by the boots instead of the oval,’ she says. ‘Could somebody else read it?’ ‘I read the first one wrong,’ Beni says. Fia gives you the ribbon as a challenge for another reader, and you tuck it into your pack."
+  :use "The boot-point ribbon comes out of your pack. You lay it beside the open arrow, without touching the game. ‘Do both points mark the start?’ Rami asks. Fia shakes her head. ‘On mine, the point was supposed to lead from the boots to the oval. This arrow shows where to start looking.’ Rami studies both. ‘Next time I'll ask what the point marks before I follow it.’ You give him the ribbon, and he loops it around his finger."
+  :result "Rami received the boot-point ribbon and decided to ask what an arrow's point marks before following it."
+  :question "What did Rami decide to ask before following an arrow?"
+  :before "Rami had not decided to ask what an arrow's point marks before following it."
+  :after "Rami decided to ask what an arrow's point marks before following it."
+  :leave "rami-saab")

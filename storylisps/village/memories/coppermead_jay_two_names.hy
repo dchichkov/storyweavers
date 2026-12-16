@@ -1,0 +1,3 @@
+(remember "coppermead-jay-north-satchel" "coppermead-jay-two-names" "mika-north"
+  (when-ending "stones-end" "private-name" "private-name" "‘When you lent the satchel for the packet, you didn't have to leave it with me,’ Mika says. ‘You don't have to leave your label here either. Would you rather keep the name in your drawing?’")
+  (when-ending "round-end" "ask-neighbors" "ask-neighbors" "‘That wet edge on the seed packet was enough trouble. Zaki said he was in a hurry to pass it over,’ Jay says. ‘Could people feel they have to answer in a hurry too?’ Mika says, ‘They might. Let's leave room for names later.’"))

@@ -1,0 +1,11 @@
+(relay "alderbank-beads" "alderbank-nora-vale-pocket-ruler"
+  :via "blue-end"
+  :item "four-loop cord"
+  :detail "A short cord has four loops tied along its length."
+  :offer "On Wren Lane, Kit ties four loops in a new short cord. ‘My beads count parts after they happen,’ he says. ‘Could the loops help someone count without borrowing them?’ Mei pinches a loop and lets it go. ‘And someone could choose when a quiet part ends.’ You ask Kit for the cord to try that idea elsewhere; he tucks it into your pack."
+  :use "After Nora catches Kit's shoulder, you bring out the four-loop cord and explain how his beads count completed parts. Mina wants to join a sound game without making a sound. ‘Then I choose when the quiet part ends,’ she says, pinching the third loop. Kit taps, claps and waits until Mina releases it, then taps again. After each part, you pass a loop through your fingers. Mina receives the cord to keep."
+  :result "Mina chose a quiet part that ended when she released the third loop."
+  :question "What part did Mina choose for the new four-part game?"
+  :before "Mina had not chosen a part for a new four-part game."
+  :after "Mina chose a quiet part that ended when she released the third loop."
+  :leave "mina-dari")

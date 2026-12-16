@@ -1,0 +1,11 @@
+(relay "primrose-reading-step" "eastgate-parcel-reading"
+  :via "finish-hold"
+  :item "clay reading step"
+  :detail "The small clay reading step has room for one fingertip on its raised step and two side by side on its base."
+  :offer "On Primrose Road, you remember Tari saying to Will, ‘I would rather be next to you and understand the reading.’ You shape clay from your pack into a little step with a wider base. One fingertip fits above, but two fit beside each other below. It might help someone picture the choice Will and Tari had. Once the clay is firm enough to carry, you put the little step in your pack."
+  :use "After Faris leaves, you show Reem the clay reading step. One fingertip fits above; two fit on the base. You explain that Tari wanted to follow the reading, so Will and Tari compared a quick view for one with a slower view they could share. ‘Em might want to follow the pages too,’ Reem says. ‘When Faris brings her answer, I'll ask him to offer to read them with her, or read them aloud to her.’ You give Reem the model. She keeps the parcel while awaiting Em's reply."
+  :result "Reem added a choice about reading together to her plan and received the clay reading step."
+  :question "What did Reem add to her plan for Em's pages?"
+  :before "Reem had not added a choice about reading together to her plan."
+  :after "Reem decided to ask Faris to offer Em a choice between reading the pages together and having Faris read them aloud to her."
+  :leave "reem-moss")

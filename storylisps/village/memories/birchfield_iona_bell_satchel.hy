@@ -1,0 +1,3 @@
+(remember "birchfield-counter-two-receipts" "birchfield-iona-bell-satchel" "iona-bell"
+  (when-ending "finish-both" "stop-end" "choose-stop" "‘Noel checked our receipt marks before giving Tess and me our bags,’ Iona says. ‘It mattered whose things they were. The wheel is yours, Oona, and the satchel is mine. How would you like to use it for your game?’")
+  (when-ending "finish-hold" "store-end" "choose-store" "‘Tess kept her receipt folded at the counter,’ Iona says, ‘so Noel left the other bag there rather than guess it was hers. I won't guess what you want for your wheel, Oona. How would you like to use my satchel?’"))

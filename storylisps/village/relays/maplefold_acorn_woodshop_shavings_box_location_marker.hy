@@ -1,0 +1,11 @@
+(relay "maplefold-acorn-woodshop-shavings-box-location-marker" "maplefold-fit"
+  :via "fold-finished"
+  :item "oval-width cord"
+  :detail "Two knots on the cord mark the widest span of the wooden Shavings Box marker."
+  :offer "At Red Sill, Mina lays a new cord beside the marker on the tray and ties knots across its widest part. ‘The drawing was close, but it didn't prove what Moss saw,’ she says. ‘This will give someone the width without giving them the marker.’ She offers you the cord, then tucks it into your pack, leaving the marker and the other things on the tray."
+  :use "Beside the board, you stretch the cord between its knots. ‘This shows the width of a wooden marker. A quick drawing looked close, but it didn't prove what someone saw at the window.’ You feed the cord through the frame. ‘The marker fits too!’ Tao laughs. ‘Only if it has turned into cord. Give it here; I'll ask the next player to show me its width between those knots.’ You hand him the cord."
+  :result "Tao received the oval-width cord and chose a new width challenge."
+  :question "What new challenge did Tao choose after seeing the oval-width cord?"
+  :before "Tao had not chosen a challenge using the oval-width cord."
+  :after "Tao chose to ask the next player to show the width of the marker using the cord."
+  :leave "tao-park")

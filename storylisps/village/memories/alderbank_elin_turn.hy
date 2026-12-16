@@ -1,0 +1,3 @@
+(remember "alderbank-elin-venn-satchel" "alderbank-elin-turn" "elin-venn"
+  (when-ending "tapping-end" "shared-end" "shared-choice" "‘You tapped between the parts of my rain line, and I waited for the sound to end,’ Elin says. ‘I liked sharing the line with you. Mina, would you like to make something with me too, with room for both our parts?’")
+  (when-ending "quiet-end" "turn-end" "turn-choice" "‘Salim said waiting during my rain line made him want to hear what came next,’ Elin says. ‘Now I want to see what you draw, Mina. If you go first, will you tell me when you have finished? I can wait for my pencil until then.’"))

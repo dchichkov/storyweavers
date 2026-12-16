@@ -1,0 +1,11 @@
+(relay "birchfield-string-keeper" "birchfield-kite-field-pavilion-wind-post-location-marker"
+  :via "new-end"
+  :item "blue tip coil"
+  :detail "A length of blue yarn has a short free tip and can be gathered into a loose coil."
+  :offer "On Kite Rise, you gather a length of your own blue yarn into a loose coil, leaving its short tip visible. At the bench, Lee wanted the end easy to find, and Oona wanted the loops to stay together for a lift. ‘Someone else might like to choose where to start,’ you say, tucking the blue tip coil into your pack."
+  :use "‘At the String Bench, Lee wanted the end easy to find, and Oona wanted the loops to stay together for a lift,’ you tell Edna. ‘This coil has a tip to point to, but its loops can spread.’ Edna points to the tip. ‘Could a player point to it instead of tapping?’ ‘What if the loops spread?’ Lee asks. ‘Everyone waits while we gather them,’ Edna says. Lee agrees, and you give Edna the blue tip coil."
+  :result "Edna and Lee added a pointing turn with the blue tip coil, and Edna received it."
+  :question "What rule did Edna and Lee add for turns with the blue tip coil?"
+  :before "Edna and Lee had not added a rule for turns with the blue tip coil."
+  :after "A player can point to the tip instead of tapping, and everyone waits if the loops need gathering."
+  :leave "edna-marsh")

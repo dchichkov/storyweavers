@@ -1,0 +1,11 @@
+(relay "alderbank-dot-feed-scoop" "alderbank-brook-footbridge-waymark"
+  :via "new-end"
+  :item "round-edge bead cup"
+  :detail "A bead on a cord is tied inside a small wooden cup with a round edge."
+  :offer "Rafi brings a new wooden cup from his pocket, with a bead tied inside. ‘I thought shaking fast would keep Dot's grain together,’ he says. ‘It went over the scoop's round edge instead. Jules showed me a slow turn, and then I watched the space before the grain got there.’ He tips the cup and the bead swings over its edge, but the cord catches it. ‘Someone else could try watching that space.’ He tucks the cup into your pack."
+  :use "You shake the bead cup quickly; the bead swings over its edge. ‘It went over!’ Ada says. Rafi tells her about his first shake of Dot's scoop. ‘Watch the space before the round edge,’ he says. You return the bead to the cup and turn it slowly while Rafi raises both hands, then stop when he raises one. ‘Let's stop while there's still space between the bead and the edge,’ Ada says. You give her the cup, and she tries."
+  :result "Ada chose a bead cup round in which the turn must stop while a space still shows."
+  :question "What rule did Ada choose for the bead cup round?"
+  :before "Ada had not chosen a rule for a bead cup round."
+  :after "Ada chose to stop the turn while a space still showed between the bead and the round edge."
+  :leave "ada-firth")

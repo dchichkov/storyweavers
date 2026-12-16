@@ -1,0 +1,11 @@
+(relay "dovecote-pantry-arrange" "dovecote-pantry-boxes"
+  :via "finish-stack"
+  :item "the loaf-and-fruit twist"
+  :detail "A soft cloth strip has two stitched loaves at one end on one face and two stitched fruits at the other end on the reverse."
+  :offer "At Stone Arch, Tari stitches two loaves and two fruits onto a new cloth strip, putting the fruits on the reverse. ‘Those are the four things Anna brought out,’ she says. ‘The same four worked in either arrangement. Perhaps this will remind someone to ask what people want.’ You thank her, and she tucks the strip into your pack."
+  :use "You show Em the strip. Cora says, ‘Anna offered Ivo and Tari two loaves and two fruits. They could each have a mixed bag, or Ivo could have both loaves and Tari both fruits. This stack hides its lower lids. Can you show all four marks without turning the whole strip over? If you do, I'll introduce the stack as a loaf!’ You twist the middle. ‘Four!’ says Em. ‘Now let's hear the loaf.’ Cora takes the strip and clears her throat."
+  :result "Cora received the loaf-and-fruit twist and promised to introduce the stack as a loaf."
+  :question "What did Cora promise after seeing all four marks at once?"
+  :before "Cora had not yet promised to introduce the stack as a loaf."
+  :after "Cora promised to introduce the stack as a loaf."
+  :leave "cora-yu")

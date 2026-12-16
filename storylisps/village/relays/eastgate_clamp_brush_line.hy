@@ -1,0 +1,11 @@
+(relay "eastgate-clamp-brush-line" "dovecote-tile"
+  :via "show-pair"
+  :item "the line block"
+  :detail "A small wooden block has one straight line on one face and a blank opposite face."
+  :offer "On Market Walk, Ned says, ‘We saw one straight line after Enzo swept the shavings into the tray. Turning my strip face down would not make it go away.’ Ciro draws a single straight line on one face of a new small wooden block and turns it blank side up. ‘Gone!’ he says. ‘Only from sight,’ Ned replies. Ciro offers the block as a reminder and drops it into your pack."
+  :use "On the porch, you show the block and tell Jo how Enzo cleared Ned's strip. ‘Does that mean the tile's line is still there?’ Jo asks. ‘We can't tell from this block,’ you say. ‘Ned saw his line after the sweep.’ ‘Nell, you just tried the comparison,’ Jo says. ‘Ask the next visitor what they can tell; I'll wait. Blank for you, line for me.’ Jo turns the block blank side up. You give it to Nell, who agrees to turn it line up afterward."
+  :result "Jo chose Nell to ask the next visitor and agreed to wait for the turn after."
+  :question "Who did Jo choose to ask the next visitor?"
+  :before "Jo had not chosen who would ask the next visitor using the line block."
+  :after "Jo chose Nell to ask the next visitor and agreed to wait for the turn after."
+  :leave "nell-reed")

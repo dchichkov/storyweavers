@@ -1,0 +1,3 @@
+(remember "dovecote-21-dove-street" "dovecote-calico-ball" "jo-reed"
+  (when-ending "display-end" "stop-end" "stop-choice" "Hamid asks Jo, ‘Could the cloth block Calico's way?’ Jo says, ‘When Em came early, Nell nearly asked them to wait because she thought they wanted to lead the flowers. Em wanted to help and chose the street display. Let's leave Calico a way past the cloth rather than decide the cat wants to stay.’")
+  (when-ending "posy-end" "tray-end" "tray-choice" "Jo tells Hamid, ‘Nell nearly asked Em to wait because she thought they wanted to lead the flowers. Em chose to hold the bunch instead. We can't know what Calico wants, so let's put just the ball in the tray.’ Hamid asks, ‘And the cat?’ ‘Free to come or go,’ Jo says."))

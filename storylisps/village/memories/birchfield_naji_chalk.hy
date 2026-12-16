@@ -1,0 +1,3 @@
+(remember "birchfield-anwar-ruler-start" "birchfield-naji-chalk" "naji-hess"
+  (when-ending "finish-tab" "finish-label" "choose-label" "‘The tab stayed at the near mark, and we left the card blank,’ Naji says. ‘It made the start easier to find without changing the board. We could keep this arrow too, but it needs words or Oona may follow it to the wrong gate again.’")
+  (when-ending "finish-card" "finish-fresh" "choose-fresh" "Naji says, ‘Noel first read eight as the length. His card showed both readings and the difference, so a reader could see where the six came from. We could clear the confusing arrow and use a picture and words to name the gate for Oona.’"))

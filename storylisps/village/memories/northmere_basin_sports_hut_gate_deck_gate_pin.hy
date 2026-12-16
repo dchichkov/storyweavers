@@ -1,0 +1,3 @@
+(remember "northmere-gita-satchel-turn" "northmere-basin-sports-hut-gate-deck-gate-pin" "gita-sen"
+  (when-ending "finish-loan" "stone-end" "stone-choice" "Gita says, ‘Kim took their paper out before returning my satchel. I had to wait until then to see the blue circle again. I’d rather not wait to see the arrow too. Which place will you choose?’")
+  (when-ending "finish-self" "tray-end" "tray-choice" "‘Kim left their folded paper on a rest at Dock Leaf, with the blue circle showing,’ Gita says. ‘I could see the mark without turning the paper. I’d like to read this arrow without turning the card once it’s down. Which place do you choose?’"))

@@ -1,0 +1,11 @@
+(relay "maplefold-red-sill-grocer-paper-bag-hook-loop" "kingfisher-mo-aster-rain-hat"
+  :via "tilt-end"
+  :item "touch-and-stay ribbon"
+  :detail "A cloth ribbon has a stitched circle at each end: one shows a pebble touching the edge and jumping out, the other a pebble resting inside."
+  :offer "Moss stitches two circles onto a fresh ribbon. One shows a pebble touching the edge and jumping out; the other shows a pebble resting inside. ‘Those two rules gave us different winners,’ Rin says. ‘And you chose which one counted,’ Moss says. ‘Will you carry this for another time?’ You agree, and Moss puts the ribbon in your pack."
+  :use "You unfold the ribbon. ‘Rin’s pebble touched and jumped out; Ami’s stayed inside. They let me choose which counted.’ Mo points to the touching end. ‘The drop touched my hat first.’ ‘And stopped on the board,’ Liv says, pointing to the other end. ‘Liv, would you like the next turn?’ you ask. ‘Yes! I’ll watch where it stops.’ ‘May she use your dropper, Mo?’ ‘Yes,’ Mo says. You hand Liv the dropper and the ribbon."
+  :result "Liv received the ribbon and the visitor gave her the next turn with Mo's dropper."
+  :question "Who received the next turn with Mo's dropper after the ribbon was used?"
+  :before "Nobody had received that turn through the ribbon."
+  :after "Liv received the next turn with Mo's dropper."
+  :leave "liv-aster")

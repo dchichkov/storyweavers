@@ -1,0 +1,3 @@
+(remember "dovecote-25-pear-tree-row-doormat" "dovecote-wink-hay-basket" "anna-yu"
+  (when-ending "oval-end" "basket-end" "choose-basket" "‘Your blue oval showed me the shape of the mat, Cora, but not its size,’ Anna says. ‘A picture can show the basket on its side, but it can't show how the edge feels. I can help the class feel it and show how it might tip.’")
+  (when-ending "stand-end" "picture-end" "choose-pictures" "‘When you chose the fold, Cora, I saw the little room underneath,’ Anna says. ‘I might have missed it if we'd made the oval I wanted. I don't want the class to miss your leaf, either. The pictures show where it was as well as the basket.’"))

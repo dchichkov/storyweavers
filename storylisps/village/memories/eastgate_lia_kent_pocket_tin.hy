@@ -1,0 +1,3 @@
+(remember "eastgate-milk-row-dairy" "eastgate-lia-kent-pocket-tin" "lia-kent"
+  (when-ending "cow-end" "old-end" "old-choice" "‘In Mel's cow story, my milk walked off in the cow's boots and then had to ask the way home,’ Lia says. ‘Mel's cow said that was the trouble with not asking first. Could listening help us find the missing middle before another guess?’")
+  (when-ending "milk-end" "new-end" "new-choice" "Lia makes a tiny clump. ‘In our milk story, I offered Mel's cow a job as the milk's driver, and the cow asked for her boots back. We made up what happened next. Mel, do we have to find the old middle?’"))

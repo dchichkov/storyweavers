@@ -1,0 +1,3 @@
+(remember "gorsewell-gauge-outline" "gorsewell-gorse-pump-house-tap-stand-rinse-cup" "meera-patel"
+  (when-ending "finish-trace" "restore-end" "restore-choice" "‘Dev checked my outline against the gauge Lou had held for me,’ Meera tells Kit. ‘He only said what he could see. I can see your red counter, but not which side you'll put it on. I can still guess that.’")
+  (when-ending "finish-talk" "fresh-end" "fresh-choice" "‘I chose to draw the gauge from memory later, Kit, without a line to help me,’ Meera says. ‘If you look away when I put my counter down, you won't know which side it's on. You could have a guess without a clue, too.’"))

@@ -1,0 +1,11 @@
+(relay "eastgate-route-card-window" "eastgate-thread-turns"
+  :via "finish-pegs"
+  :item "the blue and gold flap"
+  :detail "Two small cloth patches, one blue and one gold, are joined along an edge so either can fold over the other."
+  :offer "On Gravel Cross, you join two small cloth patches along one edge, blue and gold, so either can fold over the other. Lia read the first road while Bina covered the second; Reem agreed not to ask Lia to guess. You fold blue over gold and put the new flap in your pack for a game where someone can wait instead of guessing."
+  :use "At the thread table, you show Nia the blue and gold flap, with gold folded behind blue. You tell her how Reem agreed not to ask Lia to guess the covered road. ‘Must I guess a name before I see the colour?’ Nia asks. ‘Not in this game,’ you say. ‘Then passing on a name counts as a turn, and I can point instead,’ Nia says. She says ‘Pass’ and points to blue. You unfold the flap and give it to Nia; she points to gold."
+  :result "Nia chose a rule for the patch game and received the blue and gold flap."
+  :question "What rule did Nia choose for the patch game after the thread checks?"
+  :before "Nia had not chosen a rule for the patch game."
+  :after "Nia chose that passing on a name counts as a turn and that she can point instead."
+  :leave "nia-gray")

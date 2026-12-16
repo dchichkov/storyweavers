@@ -1,0 +1,3 @@
+(remember "alderbank-mill-bakehouse-order-shelf-stock-slip" "alderbank-21-miller-row-doormat" "mara-venn"
+  (when-ending "plate-end" "mat-end" "choose-mat" "Mara says, ‘Elin, at the bakehouse we put the saved rolls on their own plate so they wouldn't go with a new order. I nearly agreed with your guess without checking, too.’ Elin whispers to you, ‘Two quiet taps might fool her. Your choice.’")
+  (when-ending "stand-end" "paving-end" "choose-paving" "Mara says, ‘Elin, we put the band across the saved rolls so anyone could see they were saved. I nearly agreed with your guess without checking, too.’ Elin whispers to you, ‘Two clear taps might help her make sure. Your choice.’"))

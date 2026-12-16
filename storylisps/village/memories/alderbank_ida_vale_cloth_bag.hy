@@ -1,0 +1,3 @@
+(remember "alderbank-four-wren-lane" "alderbank-ida-vale-cloth-bag" "ida-vale"
+  (when-ending "fold-end" "wait-end" "choose-wait" "‘I said I would wait for a guess before Kit opens the folded card,’ Ida says. ‘A guess is one thing, but how long will the sorting take, Mei? I still need to get to the shop.’ ‘Not all afternoon,’ Mei says. ‘Just time to finish.’")
+  (when-ending "turn-end" "return-end" "choose-return" "‘Kit said you might turn the card the wrong way and show him the mat,’ Ida says. ‘It was funny, but I don't want to see the red packet on the paving again. Could you carry the tray slowly, Mei?’ ‘And you can take the bag to the shop,’ Mei says."))

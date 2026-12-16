@@ -1,0 +1,11 @@
+(relay "northmere-gita-sen-cloth-bag" "birchfield-window-return"
+  :via "finish-loan"
+  :item "the turn-back clicker"
+  :detail "A wooden clicker has a tongue that bends and clicks once each time it is pressed."
+  :offer "On Mirror Turn, Kim takes a new wooden clicker from their pocket and presses it once. ‘One click at the edge, then the stone fell,’ they say. They press it twice. Gita smiles. ‘I half remembered two light taps before we chose.’ Kim offers you the clicker. ‘Someone else might want to compare signals by sound.’ You open your pack, and Kim slips it inside."
+  :use "On Kite Rise, you press the turn-back clicker once. ‘Would one click mean a return is complete?’ Edna asks. ‘My bell meant I was ready, not that I had received it,’ Tess says. You explain that Kim heard one click at the edge before the stone fell. You press twice for the taps Gita half remembered. ‘Two clicks could request a return check, not prove a return,’ Edna says. Tess agrees. Edna checks the note. You give the clicker to Tess, who presses it twice."
+  :result "Tess and Edna agreed that two clicks request a return check, and Tess received the turn-back clicker."
+  :question "What did Tess and Edna agree that two clicks on the turn-back clicker would request?"
+  :before "Tess and Edna had not agreed on a use for two clicks on the turn-back clicker."
+  :after "Tess and Edna agreed that two clicks would request a check of a return, not prove one."
+  :leave "tess-lark")

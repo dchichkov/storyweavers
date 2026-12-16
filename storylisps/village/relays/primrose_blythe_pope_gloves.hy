@@ -1,0 +1,11 @@
+(relay "primrose-blythe-pope-gloves" "alderbank-25-wren-lane-doormat"
+  :via "guide-end"
+  :item "the half-call cord"
+  :detail "A short wool cord has a knot halfway along it."
+  :offer "Sacha says, ‘I wanted to choose who heard why I might need the gloves. Please keep that reason private.’ Blythe knots a short wool cord halfway along. ‘A knot for the point where Abel stopped his call. Here, this is for you.’ She coils the cord into your pack."
+  :use "You show Ada and Morgan the cord. ‘Abel nearly told the street why Sacha might want gloves. Sacha wanted to choose who heard the reason, so I won't tell you.’ Morgan says, ‘Ada, ask me before you tell my part of the count.’ Ada asks, ‘May I tell how I said six cards and you made six half-card moves?’ ‘Yes, and the three whole cards too,’ Morgan says. ‘Then I'll tell both parts,’ Ada says. You give her the cord."
+  :result "Ada decided to include her view and Morgan's when telling the story of the count, and received the half-call cord."
+  :question "How did Ada decide to tell the story of the count?"
+  :before "Ada had not decided to include both her view and Morgan's when telling the story."
+  :after "Ada decided to include both her view and Morgan's when telling the story."
+  :leave "ada-firth")

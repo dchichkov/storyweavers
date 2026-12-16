@@ -1,0 +1,3 @@
+(remember "birchfield-erin-cole-cloth-bag" "birchfield-mae-cole" "erin-cole"
+  (when-ending "stool-end" "slope-end" "choose-slope" "‘Last time Lee's boat sat beside my bag on the stool,’ Erin says. ‘Lee asked if the boat brought a shopper. I want to see how a boat moves, not just where it sits.’ Mae says, ‘A sitting boat can be funny, too.’")
+  (when-ending "mae-end" "sail-end" "choose-sail" "‘Lee asked the paper boat for an answer when Mae had my bag behind her coat,’ Erin says. ‘It stayed on the patch. I wonder what it would take to make a boat move on a flat place.’ Mae says, ‘That boat was a good listener, though.’"))

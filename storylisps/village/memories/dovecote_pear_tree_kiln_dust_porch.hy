@@ -1,0 +1,3 @@
+(remember "dovecote-cooling-rest" "dovecote-pear-tree-kiln-dust-porch" "jo-reed"
+  (when-ending "stand-end" "sight-end" "choose-sight" "‘Nell read my card from the front when I left it upright in the checked clay rest,’ Jo says. ‘This blue face disappeared when it was flat, Tari. I'd like you to have a clear front to see, too.’")
+  (when-ending "flat-end" "sound-end" "choose-sound" "Jo keeps a hand beside the blue card. ‘Nell drew a tree on my card when I left it flat. I liked having room for her drawing. I'd like to keep this one free for a drawing too. You could hear the bell even with your head down, Tari.’"))

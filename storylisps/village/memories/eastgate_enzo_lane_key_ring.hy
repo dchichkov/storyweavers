@@ -1,0 +1,3 @@
+(remember "eastgate-ciro-lane-rain-hat" "eastgate-enzo-lane-key-ring" "ciro-lane"
+  (when-ending "ciro-end" "sight-end" "choose-sight" "‘The bell in my ending could tell someone on shore where to look,’ Ciro says. ‘Here I missed your first taps, so perhaps I need to see the ring instead. What do you think?’ ‘Or hear me first,’ Enzo says.")
+  (when-ending "enzo-end" "sound-end" "choose-sound" "Ciro considers the tray. ‘In your ending, Enzo, someone in the low cloud followed the bell home. I missed your first taps, so I’d like to hear a clear sound before I take the ring. What do you think?’ ‘The card might help too,’ Enzo says."))

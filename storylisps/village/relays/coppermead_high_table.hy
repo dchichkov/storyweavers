@@ -1,0 +1,11 @@
+(relay "coppermead-high-table" "coppermead-jay-north-pocket-tin"
+  :via "board-end"
+  :item "blank-edge cloth"
+  :detail "The small cloth has a blue center and a plain blank edge."
+  :offer "On Copper Way, you have a fresh small cloth with a blue center and a plain blank edge. At the High Table, Mira folded the blank edge of her drawing so it would fit beside the book without folding the picture. You fold just the edge of the cloth, leaving the blue center visible, then slip it into your pack for someone to practise with."
+  :use "Beside the padded board, you show Mika the blank-edge cloth. ‘At the High Table, Mira folded the blank edge of her drawing to make room for the book without folding the picture.’ You hand the cloth to Mika, who folds only the plain edge to show Jay. ‘Could we practise that first?’ Jay asks. ‘I don't want to fold too much of my pocket when I mend it.’ Mika holds the cloth for Jay to try. The closed tin stays on its cloth."
+  :result "Mika received the blank-edge cloth and showed Jay its narrow fold for mending practice."
+  :question "What did Mika show Jay with the blank-edge cloth?"
+  :before "Mika had not shown Jay a fold with the blank-edge cloth."
+  :after "Mika showed Jay how to fold only the blank edge for mending practice."
+  :leave "mika-north")

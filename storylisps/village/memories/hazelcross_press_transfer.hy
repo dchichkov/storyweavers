@@ -1,0 +1,3 @@
+(remember "hazelcross-santi-vega-satchel" "hazelcross-press-transfer" "lena-vega"
+  (when-ending "tray-end" "wait-end" "wait-page" "‘Santi couldn't reach his card across the board,’ Lena says, ‘but he could reach it when you put it on the near tray. He kept his satchel there too. That makes me want to keep this spare free for other work, Huw. The page can wait for another check.’")
+  (when-ending "lena-end" "spare-end" "use-spare" "‘Santi wanted to hold his card, so I held his satchel,’ Lena says. ‘That let him show Inez both sides. I'd use this spare to help your work along too, Huw. It can take the contact and keep the cover clean now, though it won't be free for other work.’"))

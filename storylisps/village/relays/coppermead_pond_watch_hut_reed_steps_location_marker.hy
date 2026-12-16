@@ -1,0 +1,11 @@
+(relay "coppermead-pond-watch-hut-reed-steps-location-marker" "dovecote-bin-marker-return"
+  :via "finish-guide"
+  :item "the loop cord"
+  :detail "A small loop is tied at one end of the cord, leaving a long plain end."
+  :offer "Lew ties a small loop at one end of a new cord. ‘I let go of the sheet when June had only a corner. I should have asked what she had.’ June holds the long end. ‘This loop can stand for what someone agrees to hold, not the whole thing.’ Lew coils the cord and hands it to you. ‘It might help someone ask before they let go.’"
+  :use "Billy looks at the shop marker. ‘I can't watch it every moment. Could you watch it for me, Edna?’ You show her the loop cord. ‘Lew let go of a sheet when June held only one corner. He thought she had the whole thing.’ ‘I can watch, but I can't take responsibility for the marker,’ Edna says. ‘I'll stay responsible,’ Billy says. ‘Will you tell me before you stop watching?’ ‘I will,’ Edna says. You hand her the cord."
+  :result "Billy kept responsibility for the marker, and Edna agreed to say before she stopped watching it."
+  :question "What did Edna agree to tell Billy about watching the marker?"
+  :before "Edna had not agreed to tell Billy before she stopped watching the marker."
+  :after "Edna agreed to tell Billy before she stopped watching the marker."
+  :leave "edna-marsh")

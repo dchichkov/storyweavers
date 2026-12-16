@@ -1,0 +1,3 @@
+(remember "coppermead-pond-watch-hut-log-bench-bench-brush" "coppermead-lew-cope-cloth-bag" "lew-cope"
+  (when-ending "visitor-end" "ring-end" "choose-ring" "‘The ring looks ready,’ Lew says. ‘That doesn't mean I am,’ Mira says. Lew says, ‘June waited until you were ready to take the brush for the ferry tray. I should have waited before moving red, Mira. Which would you like?’")
+  (when-ending "lew-end" "tray-end" "choose-tray" "‘Starting again would take longer,’ Lew says. ‘So might choosing for me,’ Mira says. ‘June waited until I was ready to take the brush for the ferry way,’ Lew says. ‘I moved red before you finished your turn, Mira. I won't choose for you.’"))

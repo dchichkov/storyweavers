@@ -1,0 +1,11 @@
+(relay "alderbank-23-brook-turn" "gorsewell-laundry-wash-sink-location-marker"
+  :via "window-end"
+  :item "mouse squeak toy"
+  :detail "A small rubber toy has a reed that makes a squeak when the toy is squeezed."
+  :offer "Jules squeezes a small rubber toy. Rafi jumps at the squeak. ‘I thought you had a mouse!’ Jules laughs. ‘Now you know how I felt when you made that sound. Here, it's yours.’ Rafi takes the toy, tries it and hands it to you. ‘Someone else might want to make a mouse without paper.’ You put it in your pack."
+  :use "You squeeze the mouse squeak toy beside the ledge. ‘Did my monster make that sound?’ Ott asks. ‘That was me,’ you say. ‘Rafi made a squeak for his paper mouse, and Jules jumped.’ Ott grins. ‘My monster caught a boot, so the boot should squeak like a mouse!’ You give him the toy. He squeezes it as Osman makes his way past with his bundle."
+  :result "Ott chose a mouse squeak for a boot caught by his monster."
+  :question "What sound did Ott choose for a boot caught by his monster?"
+  :before "Ott had not chosen a sound for a boot caught by his monster."
+  :after "Ott chose a mouse squeak for a boot caught by his monster."
+  :leave "ott-piper")

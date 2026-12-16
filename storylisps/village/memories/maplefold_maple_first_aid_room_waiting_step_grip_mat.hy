@@ -1,0 +1,3 @@
+(remember "maplefold-erin-muir-gloves" "maplefold-maple-first-aid-room-waiting-step-grip-mat" "tao-park"
+  (when-ending "boat-end" "return-end" "return-choice" "‘Sami, you tipped the boat with one push, but it held the gloves for our roof,’ Tao says. ‘The wedge might hold this board too. I’ll need help keeping it steady, though. What do you think we should try?’")
+  (when-ending "hill-end" "extend-end" "extend-choice" "‘I said a hat was close enough for a pillow,’ Tao says. ‘But I don’t know if the wedge is close enough to hold the board. Sami tipped the boat with one push; I don’t want the paper to slip again. Should we ask him for more time?’"))

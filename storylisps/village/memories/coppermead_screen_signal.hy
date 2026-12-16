@@ -1,0 +1,3 @@
+(remember "coppermead-pond-watch-hut-watch-window-desk-bell" "coppermead-screen-signal" "june-cope"
+  (when-ending "end-order" "finish-call" "choose-call" "‘Zaki heard bell, then tin and saw the card beside the chalk arrow,’ June says. ‘I could call the move once, Selma. You could follow my words, then check the card after you act.’")
+  (when-ending "end-change" "finish-open" "choose-open" "‘Your card made me doubt the second bell ring, Selma,’ June says. ‘The tin brought back the feel of its rim, but I still can't see my hand in that old moment. You could read this card before you move, rather than wait to check my words.’"))

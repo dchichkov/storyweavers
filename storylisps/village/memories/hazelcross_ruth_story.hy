@@ -1,0 +1,3 @@
+(remember "hazelcross-ruth-lang-chalk-box" "hazelcross-ruth-story" "ruth-lang"
+  (when-ending "turn-end" "finish-together" "choose-together" "‘I drew Huw holding the paper with a very long arm, and all three of us under a big clock,’ Ruth tells Aki. ‘I like having everyone together, even Huw with his long arm.’ Huw says, ‘Even? That arm held the paper!’")
+  (when-ending "cradle-end" "finish-sequence" "choose-sequence" "‘The box slid off the paper before we made the card cradle,’ Ruth tells Aki. ‘If I tell it with the catch first, you'd think the cradle didn't work.’ Huw asks, ‘Could Aki follow the bird that way too?’ ‘If I show them how,’ Ruth says."))

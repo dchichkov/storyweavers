@@ -1,0 +1,11 @@
+(relay "hazelcross-aki-kish-pencil" "hazelcross-chair"
+  :via "card-finished"
+  :item "the oval rubber pebble"
+  :detail "The soft rubber pebble has a broad side and a rounded edge."
+  :offer "Aki holds out a new oval rubber pebble. ‘My pencil stayed for a moment on the tipped card, then rolled down to the block. What would this soft one do on a slope?’ Hana presses its broad side. ‘It might stay longer than your pencil.’ You offer to carry it for another test, and Aki slips the pebble into your pack."
+  :use "At the window chair, you show Oded the pebble and explain the pencil test with Aki. Hana says, ‘I think the soft one will stay on your hand. If it rolls, I’ll read you a page in a squeaky whisper.’ You tip your palm; the pebble rests, then rolls into your other hand. Hana reads Oded a page in a squeaky whisper. Oded laughs quietly and holds out his hand. You give him the pebble."
+  :result "Hana predicted that the oval rubber pebble would stay on a tilted hand, but it rolled; she read Oded a page in a squeaky whisper, and Oded received the pebble."
+  :question "What did Hana do after predicting that the oval rubber pebble would stay on a tilted hand?"
+  :before "Hana had not yet predicted that the oval rubber pebble would stay on a tilted hand or read Oded a page in a squeaky whisper."
+  :after "Hana predicted that the pebble would stay on a tilted hand, but it rolled, and she read Oded a page in a squeaky whisper."
+  :leave "oded-lowe")

@@ -1,0 +1,11 @@
+(relay "hazelcross-clock" "hazelcross-deniz-lowe-cloth-bag"
+  :via "stone-end"
+  :item "the folding minute gauge"
+  :detail "The wooden gauge has seven minute marks and a hinged one-minute tab that can fold alongside the first mark."
+  :offer "At the Queue Porch, Huw offers you a new wooden minute gauge. ‘We tested Rosa's full three-minute story and Pio's four-minute demonstration,’ he says. ‘People may count his setup minute twice.’ He opens the one-minute tab, then folds it alongside the first story mark. ‘His setup happens during her story.’ You accept the gauge so you can show someone the difference, and slip it into your pack."
+  :use "As Pio turns toward the street, you take out the gauge and describe the full clock-room plan. ‘I bet you a silly greeting it takes eight minutes,’ Oded says. You unfold the setup tab and count eight, then fold it alongside the first story minute and count seven. ‘Welcome, clock hands!’ Oded says. ‘Next time, I'll prepare a welcome while Pio gives his greeting.’ You give Oded the gauge, and he folds the tab again."
+  :result "Oded lost his bet, offered a silly greeting, and received the gauge."
+  :question "What did Oded say after losing his bet about the clock-room plan?"
+  :before "Oded had not yet bet on the clock-room plan."
+  :after "Oded said, ‘Welcome, clock hands!’"
+  :leave "oded-lowe")

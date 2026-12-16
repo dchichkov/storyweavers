@@ -1,0 +1,3 @@
+(remember "primrose-cake-shop-cooling-rack-rack-peg" "primrose-suri-noel-cloth-bag" "sacha-noel"
+  (when-ending "bell-end" "return-end" "choose-return" "‘At the cake shop, Farah could read the note on the tray while Tari showed her what he remembered holding,’ Sacha says. ‘Arno, the tray here would let you see the pictures, and Suri could have her bag.’")
+  (when-ending "doubt-end" "loan-end" "choose-loan" "‘The note didn't tell Farah everything, so she wanted to hear both Tari and me,’ Sacha says. ‘I should have asked when you needed the bag, Suri. If you lend it longer, let's agree when it comes back.’"))

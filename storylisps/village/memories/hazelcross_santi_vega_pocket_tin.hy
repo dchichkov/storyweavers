@@ -1,0 +1,3 @@
+(remember "hazelcross-lena-vega-pocket-ruler" "hazelcross-santi-vega-pocket-tin" "inez-vega"
+  (when-ending "fold-end" "hang-end" "choose-rail" "Inez says, ‘Huw's first fold hid the words on our tea sign. We folded the blank end under instead, and there was room for my cup. I'd like to see both your bird's wings, Santi. The rail could leave them in view and the crate clear.’")
+  (when-ending "slide-end" "tray-end" "choose-tray" "‘The tray has low sides,’ Lena says. Inez turns to Santi. ‘Lena checked the space for our tea sign. We kept it flat on the far patch, but it left no room for my cup. Would your bird's wings have room in the tray without bending again?’"))

@@ -1,0 +1,3 @@
+(remember "fernwick-lena-wheels" "fernwick-hal-amin-gloves" "lena-amin"
+  (when-ending "finish-joined" "tray-end" "choose-tray" "‘When I turned my paper wheels for Ivy, the second went the other way,’ Lena says. ‘I want a dry hand for my drawing and for another game with those wheels. Where can your gloves go, Hal, with this wet cloth here?’ ‘Somewhere I can see them,’ Hal says.")
+  (when-ending "finish-apart" "stand-end" "choose-stand" "Lena keeps the cloth close to her side. ‘Ivy turned the second paper wheel herself, and I watched the first stay still. I want a dry hand for my drawing and another game. Hal, where can your gloves go? I may need the tray for my paper.’ ‘I want them close,’ Hal says."))

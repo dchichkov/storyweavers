@@ -1,0 +1,11 @@
+(relay "gorsewell-29-gorse-way" "gorsewell-rail-shadow-story"
+  :via "finish-shadow"
+  :item "the pencil corner"
+  :detail "A dark pencil line follows the right angle of two short wooden sticks joined together."
+  :offer "On Gorse Way, Eva joins two fresh sticks at a right angle and shades the bend with pencil. She turns it in the light. ‘I mistook the shine on Jemal's folded drawing for a key,’ she says. ‘This corner shines too, but you can feel its shape.’ She offers you the new corner to share with someone else, then slips it into your open pack."
+  :use "At Drying Rail, you hold the pencil corner beside the round shadow. ‘Eva thought a shine on Jemal's folded card was his key,’ you tell Ott. ‘It was pencil.’ Ott traces the bend with his eyes shut. ‘One corner! Let’s count corners by touch, only with our eyes shut.’ ‘Yes,’ Enid says, ‘that’s our rule.’ You give Ott the pencil corner, and he holds it clear of the cloth."
+  :result "Ott and Enid agreed that corners count only with eyes shut, and Ott received the pencil corner."
+  :question "What rule did Ott and Enid agree on for counting corners at the rail?"
+  :before "Ott and Enid had not agreed on a rule for counting corners."
+  :after "Ott and Enid agreed that corners count only with eyes shut."
+  :leave "ott-piper")

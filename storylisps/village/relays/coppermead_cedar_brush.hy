@@ -1,0 +1,11 @@
+(relay "coppermead-cedar-brush" "coppermead-bench-brush-witness"
+  :via "finish-wait"
+  :item "the little line box"
+  :detail "A small wooden box has a white stripe on one side."
+  :offer "Jay offers you a new little wooden box with a white stripe on its side. ‘The red disk crossed the line before the box hid where it stopped,’ they say. ‘This can show someone the difference without another game.’ Ren points at the stripe. ‘I might still call it too soon.’ ‘I'd like it,’ you say, opening your pack. Jay slips the little line box inside."
+  :use "You hold the little line box with its white stripe in view. Ren says, ‘That red disk crossed the line, but we couldn't see where it stopped until you moved the box. I called the game too soon. Selma, will you watch the cover for now, without guessing the shape underneath? I want another witness later.’ ‘Yes. Still covered,’ Selma says. You hand her the little line box. ‘I'll keep it,’ she says."
+  :result "Selma witnessed the cover without guessing the shape of the mark and received the little line box."
+  :question "What did Selma agree to witness after Ren left his mark covered?"
+  :before "Selma had not agreed to witness the cover without guessing the shape of the mark."
+  :after "Selma agreed to witness the cover without guessing the shape of the mark."
+  :leave "selma-kaur")

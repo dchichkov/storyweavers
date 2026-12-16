@@ -1,0 +1,11 @@
+(relay "eastgate-29-east-avenue" "eastgate-press-fold"
+  :via "finish-middle"
+  :item "the guessing ribbon"
+  :detail "A stiff cloth ribbon has a straight red line and a blue line that bends toward a sharp crease."
+  :offer "On East Avenue, Bina folds a new stiff cloth ribbon and paints two lines on it. ‘The red is my guess,’ Jem says, tracing the straight line. ‘I thought Titch was going to the dish.’ Bina follows the blue turn toward the crease. ‘And this is the turn I saw toward the paper.’ She offers you the ribbon so someone else can compare them. Jem slips it into your pack once the paint is dry."
+  :use "Outside the Needle Room, you unfold the guessing ribbon beside Nia and explain Jem's guess and Titch's turn past the dish toward the paper. You trace the red line, then the blue. ‘Red is the turn?’ Meg asks. ‘Blue,’ Nia says, guiding her finger along it. ‘Red is what Jem expected.’ Nia asks to keep the ribbon for a guessing game with Meg: one will trace a line and the other must say which account it shows. You give Nia the ribbon."
+  :result "Nia kept the guessing ribbon for a game comparing Jem's guess with Titch's observed turn."
+  :question "What did Nia choose to use for a game about Jem's guess and Titch's turn?"
+  :before "Nia had not chosen anything for a game about Jem's guess and Titch's turn."
+  :after "Nia chose the guessing ribbon for a game comparing Jem's guess with Titch's observed turn."
+  :leave "nia-gray")

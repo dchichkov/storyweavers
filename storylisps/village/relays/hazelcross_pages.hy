@@ -1,0 +1,11 @@
+(relay "hazelcross-pages" "hazelcross-rimmer-glimpse"
+  :via "finish-glimpse"
+  :item "the fox pause cord"
+  :detail "A cord has six knots, with a small loop at the fourth knot."
+  :offer "On Clock Lane you try tying six evenly spaced knots in a new cord. The fourth slips against the third; your fox reaches the gate and pauses at once. You undo it and try again, leaving a loop at the fourth knot for the pause Huw showed between gate and opening. You remember Santi saying, ‘Six pictures give the movement time.’ The cord could help someone else try that timing, so you tuck it into your pack."
+  :use "Beside the window, you show Inez the cord. ‘Huw showed us six steps for a fox, with a pause at the fourth.’ ‘Did Rimmer pause too?’ Rosa asks. ‘I only saw the tail briefly,’ Inez says. You show her how the loop marks a pause in a story. Inez runs her fingers along the knots. ‘I can tell a fish story in six stages and keep my drawing for what I saw.’ You give her the cord, and she holds it ready."
+  :result "Inez chose to tell a fish story in six stages with the fox pause cord, separate from her drawing of the glimpse."
+  :question "What did Inez decide to do with the fox pause cord after drawing Rimmer's tail?"
+  :before "Inez had not tried the fox pause cord or decided to tell a fish story in six stages."
+  :after "Inez decided to tell a fish story in six stages, separate from her drawing of the glimpse."
+  :leave "inez-vega")

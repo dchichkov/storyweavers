@@ -1,0 +1,3 @@
+(remember "birchfield-shelter-apology" "birchfield-lime-fold-shelter-trestle-bay-location-marker" "naji-hess"
+  (when-ending "noel-end" "sound-end" "choose-sound" "‘Noel took my apology and question to Tess and brought back her yes,’ Naji says. ‘His help meant I could stay out of the rain. Mae could help me here too, if I can tell the bell from the cart.’ Mae says, ‘The marker wouldn't need a quiet street.’")
+  (when-ending "naji-end" "sight-end" "choose-sight" "‘I waited for the rain to stop before I spoke to Tess myself,’ Naji says. ‘She said yes to another game. That wait worked, but if I have to wait for someone to ring, I could be stuck outside when I need to get in.’ Anwar says, ‘But you can hear a bell without looking for it.’"))

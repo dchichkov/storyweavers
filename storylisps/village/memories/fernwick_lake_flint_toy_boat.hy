@@ -1,0 +1,3 @@
+(remember "fernwick-cress-steps-library-picture-alcove-location-marker" "fernwick-lake-flint-toy-boat" "sam-flint"
+  (when-ending "frame-end" "calm-end" "choose-calm" "‘When Hal first read the strip, he called it eighteen long,’ Sam says. ‘We checked where it started and found it was only eight. I don't want to say the boat turns on its own after one look. Still water would give us a comparison.’")
+  (when-ending "card-end" "turn-end" "choose-turn" "‘I read the direction card at the library, but a visitor still asked if the alcove was inside,’ Sam says. ‘My test didn't tell me everything. One boat trial might not either. Let's set the water turning again and watch the trim.’"))

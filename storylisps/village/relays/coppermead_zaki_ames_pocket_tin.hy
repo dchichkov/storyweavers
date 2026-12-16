@@ -1,0 +1,11 @@
+(relay "coppermead-zaki-ames-pocket-tin" "hazelcross-lena-vega-pocket-ruler"
+  :via "slide-end"
+  :item "the round-and-flat wire loop"
+  :detail "The small wire loop has a round side and a straight side."
+  :offer "June takes a fresh length of wire from her satchel and bends it into a small loop, round on one side and straight on the other. ‘I expected a flat tin edge, and the one we tested was round,’ she says. ‘Could someone find the straight side of this without looking?’ Zaki runs a finger along the curve, then finds the straight side. June offers you the loop for the challenge, and slips it into your pack."
+  :use "Beside the flat sign, you hold the wire loop out to Huw, covering its straight side. He touches the curve. You tell him how June expected a flat tin edge but found a round one. ‘This feels round too,’ he says. Inez asks, ‘Will you promise to find the straight side without looking?’ ‘I promise,’ Huw says. He shuts his eyes. You uncover the wire, and he feels along it until he finds the straight side. You give Huw the loop; he holds it up to check."
+  :result "Huw kept his promise to find the straight side of the loop without looking."
+  :question "How did Huw keep his promise to find the straight side of the loop without looking?"
+  :before "Huw had not promised to find the straight side of the loop."
+  :after "Huw felt along the loop with his eyes shut and found its straight side."
+  :leave "huw-lang")

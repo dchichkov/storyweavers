@@ -1,0 +1,11 @@
+(relay "fernwick-lake-flint-notebook" "alderbank-brook-cycle-shed-bench-bay-bench-brush"
+  :via "slide-end"
+  :item "the swinging corner"
+  :detail "A corner of the little wooden square swings on a pin, lying flat or folding over."
+  :offer "Sam brings a new little wooden square from their coat and swings its corner over. ‘Lake expected a fold, but the notebook corner was flat,’ they say. Lake smiles. ‘And that didn't settle whose notebook it was.’ Sam offers you the square. ‘It might remind someone to check before deciding.’ You agree, and Sam slips the swinging corner into your open pack."
+  :use "‘When should I let go?’ you ask. ‘I’m still deciding where to start,’ Rafi says. You show him the swinging corner. ‘Lake was sure a notebook corner would be folded, but it was flat. I don’t want to guess and let go too soon.’ ‘Then flat means wait, and folded means let go,’ Rafi says. You give him the square, flat, and keep the board steady."
+  :result "Rafi chose the swinging corner as his signal for when you should release the board."
+  :question "What signal did Rafi choose for releasing the board?"
+  :before "Rafi had not chosen a signal for releasing the board."
+  :after "Rafi chose a flat corner to mean wait and a folded corner to mean let go."
+  :leave "rafi-penn")

@@ -1,0 +1,3 @@
+(remember "coppermead-23-bell-green" "coppermead-pinboard-reading" "june-cope"
+  (when-ending "cover-end" "question-end" "question-choice" "‘Rain was falling while Lew and I sat beside his covered drawing,’ June says. ‘Rain can change the water level, so our old reading may not answer the question about the next look. Ula, I'd leave room for a new answer.’")
+  (when-ending "rack-end" "post-end" "post-choice" "June keeps the report raised. ‘After the rain started, blue ran down Lew's drawing on the rack. Rain can change the water level, so the time of our look matters as much as the line. Ula, the report can give both to a reader across the room.’"))

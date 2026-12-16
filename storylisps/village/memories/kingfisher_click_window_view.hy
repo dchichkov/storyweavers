@@ -1,0 +1,3 @@
+(remember "kingfisher-click-seed-scoop" "kingfisher-click-window-view" "zora-fay"
+  (when-ending "cover-end" "finish-screen" "choose-screen" "‘When you lifted my scoop, Eli found his paper finch,’ Zora says. ‘Earlier, the scoop's tap made me think Click was outside. I don't want to guess about what we can see again. If we need the facing mirror, the tested screen can come aside.’")
+  (when-ending "perch-end" "finish-turn" "choose-turn" "‘Eli's paper finch slid from the scoop to the board,’ Zora says. ‘Earlier, that scoop's tap made me think Click was outside. I'd rather see which way the mirror faces than guess again. With the screen aside, we can check it.’"))

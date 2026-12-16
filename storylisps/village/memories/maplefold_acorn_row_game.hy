@@ -1,0 +1,3 @@
+(remember "maplefold-erin-muir-cloth-bag" "maplefold-acorn-row-game" "sami-park"
+  (when-ending "blank-end" "wait-end" "wait-choice" "‘At Erin’s show, you chose the blank side first,’ Sami says to you. ‘The passerby could guess what was underneath, but the choice was already made. Rin, waiting would leave the first line for you and Ami to choose together. Shall I write that plan?’")
+  (when-ending "star-end" "start-end" "start-choice" "‘At Erin’s show, you chose to show the stars first,’ Sami says to you. ‘A passerby saw them and stopped. Rin, you could make a start now for Ami to see later, but she wouldn’t get to help with that first line. What do you think?’"))

@@ -1,0 +1,3 @@
+(remember "eastgate-token-two-names" "eastgate-31-market-walk-doormat" "jem-nash"
+  (when-ending "finish-swap" "mat-end" "choose-mat" "Jem says, ‘After Bina and Mina exchanged tokens at the Token Slot, I checked two matches but called only Bina for the first turn. Two matches didn't mean two first turns. I don't want to call three mats for three words. What would you count?’")
+  (when-ending "finish-correct" "details-end" "choose-details" "Jem says, ‘After Bina and Mina chose to keep their tokens, I had to change both name cards before calling Mina first. Getting just one name right wasn't enough. I'd give each right detail a point here. What would you count?’"))

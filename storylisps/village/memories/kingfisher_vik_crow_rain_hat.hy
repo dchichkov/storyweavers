@@ -1,0 +1,3 @@
+(remember "kingfisher-pike" "kingfisher-vik-crow-rain-hat" "tara-crow"
+  (when-ending "repair-end" "keep-end" "choose-keep" "‘When we put my route board up, the black line went out of sight, but we had your drawing, Dad,’ Tara says. ‘If the hat slips out of your open pouch, we might not find it again. Better keep it in your hand for now.’")
+  (when-ending "evidence-end" "lend-end" "choose-lend" "Tara shifts her boot against the stool. ‘I left my route board flat so we could see the black line on the wedge. I wanted it standing, but not yet. Zora, you could borrow Dad’s hat if you agree when to bring it back. I keep mistaking not yet for never.’"))

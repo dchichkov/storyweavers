@@ -1,0 +1,3 @@
+(remember "kingfisher-31-leat-road-doormat" "kingfisher-leat-seen-and-asked" "niall-price"
+  (when-ending "lid-end" "finish-question" "choose-question" "‘I guessed red boat when Sue said red mat,’ Niall says. ‘After the lid rang and Sue waited, I heard her line. Mo, if Liv hasn't chosen a species, could we leave room for a question instead of guessing?’")
+  (when-ending "card-end" "finish-seen" "choose-seen" "Niall laughs. ‘I heard only red and door in Sue's line, then read the rest on her card. Mo, if we describe Liv's bars, how will a reader know we saw them in her picture and not outdoors?’"))

@@ -1,0 +1,3 @@
+(remember "coppermead-31-bell-green" "coppermead-ulas-dough-card" "ula-dunn"
+  (when-ending "patch-end" "lend-card" "lend-card" "‘At Bell Green, Selma named the patch before you moved the piece,’ Ula tells Zaki. ‘Ren knew where it was going before he heard the scrape. I want my card back in my hand, so I’ll lend it for just the one pass.’")
+  (when-ending "tray-end" "keep-card" "keep-card" "‘You set the piece in the tray at Bell Green,’ Ula tells Zaki. ‘Ren heard it land, but Selma named the place before he answered. He said her word let him know. Tell me what you see at the edge as I work; then I’ll know how you’re following the turn.’"))

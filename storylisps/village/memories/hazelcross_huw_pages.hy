@@ -1,0 +1,3 @@
+(remember "hazelcross-huw-lang-bone-folder" "hazelcross-huw-pages" "huw-lang"
+  (when-ending "corner-end" "rebind-end" "rebind-choice" "Huw says, ‘At Ruth's lesson, the first corner fold went crooked. We opened it, but the crease stayed; matching the edges made a straight fold beside it. Here, cutting the thread can't be undone. Is having the pages in order worth that change to you, Aki?’")
+  (when-ending "edge-end" "guide-end" "guide-choice" "‘I thought Ruth would fold across the middle, but she had you tuck the corner to hold the paper together,’ Huw says. ‘Your guide would be separate, Aki, so a reader might miss it and start with the ending. The old thread would stay uncut, though. Would that work for you?’"))

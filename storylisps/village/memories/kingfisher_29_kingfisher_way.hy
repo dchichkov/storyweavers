@@ -1,0 +1,3 @@
+(remember "kingfisher-leat-road-lifeguard-shed-throw-line-box-location-marker" "kingfisher-29-kingfisher-way" "zora-fay"
+  (when-ending "tray-end" "tray-end" "choose-tray" "Zora says, ‘Eli had to come closer to see the card and marker behind the screen at the shed. I don't want Sue or me to have to ask for a look at the tin while we think about whose it is. What do you say?’")
+  (when-ending "edge-end" "hand-end" "choose-hand" "Zora says, ‘At the shed, the damp edge held the card when you and Eli tried the breeze, but it left the paper wet. This paper could be Sue's, so I don't want to keep handling it to find a mark. Niall can hold the tin while we think. What do you say?’"))

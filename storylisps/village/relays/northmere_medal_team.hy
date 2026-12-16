@@ -1,0 +1,11 @@
+(relay "northmere-medal-team" "northmere-food"
+  :via "share-finished"
+  :item "the knotted wool braid"
+  :detail "The soft wool braid has a thick knot at the bend and a smaller knot at each end."
+  :offer "At Mirror Turn, you use some of your own wool to make a small path. Bea called ‘bend’ and Luka said ‘ready’ before moving; at the bend they swapped jobs. You tie a thick knot to mark that place, and a smaller knot at each end. The braid can help someone else try taking turns, so you tuck it into your pack."
+  :use "Outside the food store, you spread the braid on your palm. ‘Is the big knot the end?’ Aled asks. You explain that it marks the bend, where Bea and Luka changed jobs. Aled calls ‘bend’; Orla says ‘ready’ and moves a finger there. ‘End,’ Orla calls. Aled says ‘ready’ and moves his finger to the end. ‘We can take turns setting up the next shared table,’ Orla says. Aled agrees, and you give him the braid."
+  :result "Aled received the knotted wool braid, and he and Orla agreed to use it for the next shared table setup."
+  :question "What did Aled and Orla agree to use to take turns setting up the next shared table?"
+  :before "Aled and Orla had not agreed to use anything to take turns setting up the next shared table."
+  :after "Aled and Orla agreed to use the knotted wool braid to take turns setting up the next shared table."
+  :leave "aled-pond")

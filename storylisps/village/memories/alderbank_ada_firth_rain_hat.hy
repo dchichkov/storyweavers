@@ -1,0 +1,3 @@
+(remember "alderbank-dry-rack" "alderbank-ada-firth-rain-hat" "jules-penn"
+  (when-ending "open-end" "hand-end" "choose-hand" "‘At the boat store, Ida kept her cloth while she waited for rack space,’ Jules says. ‘I wrote her a tag saying it was waiting, not that it was dry. For once my pencil knew when to stop. The correction can say you have your hat, Ada, even if you carry it away.’")
+  (when-ending "shared-end" "show-end" "choose-show" "Jules gives the pencil a little turn. ‘At the boat store, both cloths fit on the rack, but Kit's had a damp fold I still need to check. I won't claim that seeing your hat now tells us what Morgan saw, Ada. Still, people could see where it is.’"))

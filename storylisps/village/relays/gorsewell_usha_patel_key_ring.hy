@@ -1,0 +1,11 @@
+(relay "gorsewell-usha-patel-key-ring" "eastgate-meg-gray-key-ring"
+  :via "stone-end"
+  :item "Meera's gust cord"
+  :detail "A gray bead sits beside a square wooden bead on a cord, with a blue cloth tied beside a brown bead farther along."
+  :offer "On Well Steps, Meera threads new beads onto a cord and ties a little blue cloth beside one. ‘The blue cloth is the sign, the square is the board, the gray bead is Usha's ring, and the brown bead is the damp patch,’ she says. ‘The sign landed there, but the ring stayed on the board. Someone might like to see how it happened.’ She tucks the gust cord into your pack."
+  :use "Beside the trestle, you tell Bina and Nia how Meera's lunch sign slid onto a damp patch. ‘Did the ring land there too?’ Bina asks. You spread Meera's gust cord from your pack and explain her beads. Your finger follows the blue cloth to the brown bead, then points to the gray bead beside the square one. ‘I'll make another picture, with the sign on the damp patch and the ring on the board. That way people can see the ring didn't hold the sign,’ Bina says. You give the cord to Nia, who holds it up to study."
+  :result "Bina decided to picture Meera's sign and ring apart, and Nia received the gust cord."
+  :question "How did Bina decide to picture the sign and ring after Meera's first gust?"
+  :before "Bina had not decided how to picture Meera's first gust."
+  :after "Bina decided to picture the sign on the damp patch and the ring on the board."
+  :leave "nia-gray")

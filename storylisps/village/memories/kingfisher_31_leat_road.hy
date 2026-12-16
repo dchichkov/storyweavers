@@ -1,0 +1,3 @@
+(remember "kingfisher-sorting-table-corner" "kingfisher-31-leat-road" "sue-hale"
+  (when-ending "finish-show" "extend-end" "extend-choice" "Sue says, ‘At the Sorting Table, the first turn fitted at the edges, but the blue lines didn't meet. We left the square showing the turn that did match. I want this cloth to match too. I need one straight line, but Beni needs his tool.’")
+  (when-ending "finish-reset" "return-end" "return-choice" "Sue says, ‘I put the practice square back in its tray so the next learner could use it. I don't want to keep Beni's straightedge when he needs it for his work. But I can't mark the cloth by eye. What else can I use?’"))

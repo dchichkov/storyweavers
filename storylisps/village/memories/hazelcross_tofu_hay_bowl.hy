@@ -1,0 +1,3 @@
+(remember "hazelcross-hana-kish-cloth-bag" "hazelcross-tofu-hay-bowl" "hana-kish"
+  (when-ending "stand-end" "flat-end" "choose-flat" "‘Pio, we tested where to put my bag with paper first. The wet paint left a gray mark on it,’ Hana says. ‘That showed why the bag needed a gap. Aki, how can we test what the scrap did under the bowl?’")
+  (when-ending "crate-end" "fold-end" "choose-fold" "Hana says, ‘Aki asked before taking my bag to the crate and set it beside the marked paper. Pio, it's your bowl, so let's agree on a test before you move it. That scrap had a fold; I wonder what it did under the edge.’"))

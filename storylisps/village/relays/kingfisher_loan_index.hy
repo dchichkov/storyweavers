@@ -1,0 +1,11 @@
+(relay "kingfisher-loan-index" "kingfisher-zora-two-accounts"
+  :via "walk-way"
+  :item "Ada map cord"
+  :detail "A long cord has one knot in the middle and two loose ends."
+  :offer "On Leat Road, Zora knots a new cord in the middle and holds up its ends. ‘Start with Ada or start with map,’ she says, running a finger from either end to the knot. ‘Both ways lead to the same practice card.’ Niall adds, ‘The knot can travel; the board stays here.’ Zora offers you the cord for another finding game and tucks it into your pack."
+  :use "On Willow Run, Vik says, ‘I don't think one knot can mark both arrivals and leave both middle streets clear. If it can, I'll sing Eli a song.’ You lay the cord on the map, its ends together at Dock End, its knot at Leat Road, and its sides following the two routes. You give Vik the cord to show Eli. ‘Two trips, one arrival. I'll sing Eli that song,’ he says."
+  :result "Vik received the Ada map cord and promised to sing Eli a song."
+  :question "What did Vik promise Eli after the cord marked both arrivals?"
+  :before "Vik had not yet promised to sing Eli a song."
+  :after "Vik promised to sing Eli a song."
+  :leave "vik-crow")

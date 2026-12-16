@@ -1,0 +1,3 @@
+(remember "hazelcross-femi-blake-square" "hazelcross-paint-stock-nine" "deniz-lowe"
+  (when-ending "side-end" "finish-loan" "choose-loan" "‘Deniz, how did Femi lend you his square at the board?’ Rosa asks. Deniz says, ‘I asked for it for the next line, and he put it in my hand. Here, we can name the two pots and the time, so the three for the stage stay separate.’")
+  (when-ending "tray-end" "finish-mark" "choose-mark" "Rosa asks, ‘Deniz, will Femi still have the pot if he shows the mark?’ Deniz says, ‘Yes. When Femi handed our visitor the square, my card stayed on the tray. I could still see where the wet paint had touched it. One mark here might tell you all you need, too.’"))
