@@ -4,18 +4,20 @@ Engine improvements inspired by interactive fiction systems (Ink, ChoiceScript, 
 
 ## Storyformers, Storyrules and Lean · 640K ought to be enough for anybody
 
-**Hypothesis.** At a fixed number of active features per token, the number of
-useful distinctions may grow superlinearly with the available dimensions.
-Treat 640,000 as a size to test. In the
-[chair probe](storyrules/experiments/chair/Chair.lean), a backed barstool
-passes every test for a chair. Would either work at a child's desk?
+**Start with at least 640,000 symbolic dimensions.** Freeze that space as
+the reference. Find concepts that let us pack its states densely, then
+recover every state exactly before selecting a smaller space. The working
+hypothesis is that useful distinctions grow superlinearly with the available
+dimensions even when few are active at once.
+
+### Build the reference space
 
 - [ ] **Establish what counts as a dimension.** The [catalog](storyformers/catalog/README.md)
       has 1,024 typed fields. Give each reusable predicate a stable ID, such as
       `seated_in(actor, seat)`. Bind the participants, scope and evidence at
-      runtime. Count the predicate once across all stories. Measure the current
-      inventory, active IDs, payload bytes and lookup time per token. Keep a
-      version that only re-encodes the old facts as a control.
+      runtime. Count the predicate once across all stories. Publish the
+      inventory with definitions, activation rules and examples. If we run
+      short of 640K distinct predicates, report the gap and keep mining.
 - [ ] **Mine candidates from stories.** Join nouns to predicates through
       story-local entity IDs in the [annotated bank](storyformers/runs/catalog_annotation_20261107/README.md).
       Recover Mateo's sitting relation from “left” in “hadn’t left his chair.”
@@ -23,7 +25,8 @@ passes every test for a chair. Would either work at a child's desk?
       cross-story profiles. Test whether a profile predicts a new use of an
       object. One chair holding up a sheet is weak evidence for the furniture
       industry's intentions.
-- [ ] **Grow the vocabulary from failed substitutions.** In Storyrules, swap
+- [ ] **Grow the vocabulary from failed substitutions.** The [chair probe](storyrules/experiments/chair/Chair.lean)
+      gives a backed barstool full marks on the chair exam. In Storyrules, swap
       a chair for a backed barstool at a low desk and at a high counter. Vary
       the seat height independently of its name. Try one relation,
       `fits_work_surface(seat, person, surface)`, then remove it and repeat.
@@ -35,18 +38,44 @@ passes every test for a chair. Would either work at a child's desk?
       predicates, distinctions proposed from training errors, and combinations
       of existing predicates that share an argument. For example, join
       `seated_in(person, seat)` and `controls(person, seat)` on both participants.
-      Compare with computing the same joins on demand. Index candidates by
-      their inputs and activate only the best supported ones. Record which
-      dimensions ever fire and which duplicate an existing prediction.
-- [ ] **Run a sparse width sweep in Storyformers.** Freeze the training data,
-      model, update budget and selection rule. Try nested pools of 1K, 4K,
-      16K, 64K, 256K and 640K distinct predicates with up to 32 active per token.
-      Use smaller pools if candidates run out. Compare with shuffled bindings
-      and with spending the same compute on more active features in a smaller
-      pool. Report memory, time per token and feature coverage alongside quality.
+      Compare with computing the same joins on demand. Record which dimensions
+      ever fire and which duplicate an existing prediction. Freeze the full
+      states before trying any compression. Retain even rare activations.
+
+### Pack and unpack the full space
+
+- [ ] **Find concepts that pack densely.** Compare a sparse list of active
+      IDs and values with two reversible encodings. Group mutually exclusive
+      values under one typed field. Separately, learn recurring bundles from
+      training stories and encode each as a shared template plus exact edits.
+      For example, reuse a seat template and record that this stool lacks a
+      back. Preserve the difference between an absent back and an unmentioned
+      one. Fall back to literal records for unfamiliar combinations.
+- [ ] **Prove the round trip in Lean.** For a fixed, versioned dictionary,
+      prove `unpack(pack(x)) = x` for every valid reference state. Preserve
+      values, bindings, polarity, scope, time and evidence. Test empty states,
+      conflicting reports, unseen combinations and states with more than 32
+      active features. Replay Storyrules from decoded states and compare each
+      step. One mismatch disqualifies the encoding even if the story reads well.
+- [ ] **Price the dictionary.** Measure total bits per token including the
+      dictionary, bindings, exceptions and indexes. Report peak memory,
+      lookup time and packing and unpacking time on fresh stories. Compare
+      against the sparse baseline. A dictionary the size of the library
+      should have to pay rent.
+
+### Only then compare smaller spaces
+
+- [ ] **Work down from the full reference.** Try 256K, 64K, 16K, 4K and 1K
+      coordinates. For each, specify the value types and bit budget and
+      require exact reconstruction of the original 640K-plus state before
+      selecting it. Report dropped predicates and top-k truncation separately
+      as lossy controls. Keep the full space if no smaller one saves resources
+      and passes the round trip.
 - [ ] **Test the scaling claim.** Use the 20 inspected stories for development.
       Reserve fresh story families, object combinations and paraphrases before
-      mining. Feed only the [visible prefix](storyformers/PREFIX_ANNOTATION.md).
+      mining. Compare deliberately restricted predicate inventories as a
+      separate ablation. Hold training data, updates and the activation budget
+      fixed. Feed only the [visible prefix](storyformers/PREFIX_ANNOTATION.md).
       Score the next word and its referent jointly. For each minimal pair,
       change one fact and require both answers to be right. Include pairs where
       the answer should stay put. On a fixed suite, count distinct contrasts
