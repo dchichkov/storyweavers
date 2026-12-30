@@ -1,6 +1,18 @@
 # Concise and sarcastic playful high quality research notes
 
+## Storyformers · 2026-11-21
+
+**2026-12-29 · 640K ought to be enough for anybody...** Dmitry’s hypothesis is that Storyformers needs a much larger symbolic embedding. Around **640,000 dimensions** may suffice if the number of useful distinctions grows superlinearly with the number of available dimensions. The [current catalog](storyformers/catalog/README.md) counts 1,024 typed fields, some of which hold several values. To test the idea, keep the number of active features per token fixed, widen the pool, and see how often the model gets both the next word and its referent right on unseen stories. “The” has had a good run.
+
+## Lean · 2026-12-29
+
+**640K ought to be enough for anybody...** Dmitry’s working hypothesis is that we need a much larger symbolic embedding and that **roughly 640,000 dimensions** should suffice. The bet is that the number of useful distinctions grows superlinearly with the number of dimensions. Even with just two active at a time, doubling the dimensions roughly quadruples the possible pairs. How many of those pairs earn their keep is an open question. [Lean chair probe](storyrules/experiments/chair/Chair.lean)
+
 ## Storyrules · 2026-11-21
+
+**2026-12-29 · The barstool requests a recount.** Dmitry suspects the [1,024-field catalog](storyformers/catalog/README.md) leaves us far too few dimensions. His estimate is **around 640K symbolic dimensions**, sparsely active, on the hypothesis that useful combinations grow superlinearly as we add dimensions. A first test would be to see which new features distinguish a chair from a backed barstool in unseen stories. The [three-feature probe](storyrules/experiments/chair/Chair.lean) still gives them identical marks.
+
+**2026-12-15 · The crate gets the job.** We tried defining a chair by the continuations it licenses. Six chairs give Miri six planned places. Swap in stools and the count survives, but the guests lose the presumption of a backrest. Swap in benches and we owe somebody a head count. For Lily, a broken chair failed the support check and an upturned crate passed. The three authored features help predict what happens next. They also give a barstool with a back a perfect score on the chair exam. [Lean probe and replay command](storyrules/experiments/chair/Chair.lean) · [Museum](storyformers/runs/catalog_annotation_20261107/inputs/16_museum/story.txt)
 
 **How far should one edit travel?** Ten source stories produced 42 tellings, originals included, and 90 QA pairs. In Bakery, changing Hobb to Reed broke both icing-letter checks. Repairing one reference scored 1/2. Repairing both scored 2/2. A different edit removed Tessa’s memory of a mended kite. The cake still got shared, but the QA lost its evidence for calling the gift repayment. The baker can have his cake even after we delete his backstory. These checks cover dependencies someone marked by hand. [Paired stories and QA](storyrules/examples/ten-story-comparison.md) · [Mutation checks](storyrules/Main.lean)
 

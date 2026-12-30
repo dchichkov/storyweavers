@@ -2,6 +2,60 @@
 
 Engine improvements inspired by interactive fiction systems (Ink, ChoiceScript, Inform 7, Twine, TADS).
 
+## Storyformers, Storyrules and Lean · 640K ought to be enough for anybody
+
+**Hypothesis.** At a fixed number of active features per token, the number of
+useful distinctions may grow superlinearly with the available dimensions.
+Treat 640,000 as a size to test. In the
+[chair probe](storyrules/experiments/chair/Chair.lean), a backed barstool
+passes every test for a chair. Would either work at a child's desk?
+
+- [ ] **Establish what counts as a dimension.** The [catalog](storyformers/catalog/README.md)
+      has 1,024 typed fields. Give each reusable predicate a stable ID, such as
+      `seated_in(actor, seat)`. Bind the participants, scope and evidence at
+      runtime. Count the predicate once across all stories. Measure the current
+      inventory, active IDs, payload bytes and lookup time per token. Keep a
+      version that only re-encodes the old facts as a control.
+- [ ] **Mine candidates from stories.** Join nouns to predicates through
+      story-local entity IDs in the [annotated bank](storyformers/runs/catalog_annotation_20261107/README.md).
+      Recover Mateo's sitting relation from “left” in “hadn’t left his chair.”
+      Keep negation and evidence spans. Compare noun-only, linked-event and
+      cross-story profiles. Test whether a profile predicts a new use of an
+      object. One chair holding up a sheet is weak evidence for the furniture
+      industry's intentions.
+- [ ] **Grow the vocabulary from failed substitutions.** In Storyrules, swap
+      a chair for a backed barstool at a low desk and at a high counter. Vary
+      the seat height independently of its name. Try one relation,
+      `fits_work_surface(seat, person, surface)`, then remove it and repeat.
+      In Lean, check that a broken seat changes physical suitability while its
+      design survives, and that a proposed repair leaves the seat broken.
+      Repeat with tools, containers and lights. Keep predicates that transfer
+      to new objects or wording.
+- [ ] **Compare ways to expand.** At the same inventory size, try mined
+      predicates, distinctions proposed from training errors, and combinations
+      of existing predicates that share an argument. For example, join
+      `seated_in(person, seat)` and `controls(person, seat)` on both participants.
+      Compare with computing the same joins on demand. Index candidates by
+      their inputs and activate only the best supported ones. Record which
+      dimensions ever fire and which duplicate an existing prediction.
+- [ ] **Run a sparse width sweep in Storyformers.** Freeze the training data,
+      model, update budget and selection rule. Try nested pools of 1K, 4K,
+      16K, 64K, 256K and 640K distinct predicates with up to 32 active per token.
+      Use smaller pools if candidates run out. Compare with shuffled bindings
+      and with spending the same compute on more active features in a smaller
+      pool. Report memory, time per token and feature coverage alongside quality.
+- [ ] **Test the scaling claim.** Use the 20 inspected stories for development.
+      Reserve fresh story families, object combinations and paraphrases before
+      mining. Feed only the [visible prefix](storyformers/PREFIX_ANNOTATION.md).
+      Score the next word and its referent jointly. For each minimal pair,
+      change one fact and require both answers to be right. Include pairs where
+      the answer should stay put. On a fixed suite, count distinct contrasts
+      solved across paraphrases at each width. Before the suite saturates,
+      does quadrupling the pool more than quadruple the number solved above
+      the unchanged baseline? Repeat across seeds and report uncertainty by
+      story family. A plateau or a tie with shuffled bindings belongs in the
+      [research notes](CONCISE_AND_SARCASTIC_PLAYFUL_HIGH_QUALITY_RESEARCH_NOTES.md) too.
+
 ## Word-distribution experiment
 
 - **Ten-round improvement campaign** (2026-11-03–04): complete; all ten rounds measured. `grammarworlds/runs/ten_rounds_20261103/REPORT.md`
